@@ -15998,40 +15998,22 @@
     }
   },
   "EX_BOSS_MIDASMEDUSAS": {
-    "bName": {
-      "_value": {
-        "en": "Wall of Greed",
-        "fr": "Wall of Greed",
-        "it": "Wall of Greed",
-        "de": "Wall of Greed",
-        "es": "Wall of Greed",
-        "pt-BR": "Wall of Greed",
-        "pl": "Wall of Greed",
-        "ru": "Wall of Greed",
-        "tr": "Wall of Greed",
-        "zh-CN": "Wall of Greed",
-        "ja": "Wall of Greed",
-        "ko": "Wall of Greed",
-        "zh-TW": "Wall of Greed",
-        "uk": "Wall of Greed"
-      }
-    },
     "bDesc": {
       "_value": {
-        "en": "It's the golden toe, it's the midas medusas, it's the wall of greed.",
-        "fr": "It's the golden toe, it's the midas medusas, it's the wall of greed.",
-        "it": "It's the golden toe, it's the midas medusas, it's the wall of greed.",
-        "de": "It's the golden toe, it's the midas medusas, it's the wall of greed.",
-        "es": "It's the golden toe, it's the midas medusas, it's the wall of greed.",
-        "pt-BR": "It's the golden toe, it's the midas medusas, it's the wall of greed.",
-        "pl": "It's the golden toe, it's the midas medusas, it's the wall of greed.",
-        "ru": "It's the golden toe, it's the midas medusas, it's the wall of greed.",
-        "tr": "It's the golden toe, it's the midas medusas, it's the wall of greed.",
-        "zh-CN": "It's the golden toe, it's the midas medusas, it's the wall of greed.",
-        "ja": "It's the golden toe, it's the midas medusas, it's the wall of greed.",
-        "ko": "It's the golden toe, it's the midas medusas, it's the wall of greed.",
-        "zh-TW": "It's the golden toe, it's the midas medusas, it's the wall of greed.",
-        "uk": "It's the golden toe, it's the midas medusas, it's the wall of greed."
+        "en": "The road that takes you from rags to riches doesn’t run forever, and neither can you with what waits at the end. Every coin to have passed through your grasping fingers added another layer of unflinching stone, the first check you ever cashed was in truth a death warrant. When it inevitably crushes your flesh and bones and hair and stuff, it will add your mangled corpse to the horrible squishy green bit in its center. \nBest of luck with all that!",
+        "fr": null,
+        "it": null,
+        "de": null,
+        "es": null,
+        "pt-BR": null,
+        "pl": null,
+        "ru": null,
+        "tr": null,
+        "zh-CN": null,
+        "ja": null,
+        "ko": null,
+        "zh-TW": null,
+        "uk": null
       }
     },
     "bDefeatedAt": {
@@ -16061,15 +16043,15 @@
         "it": "Gorgonzola",
         "de": "Gorgonzola",
         "es": "Gorgonzola",
-        "pt-BR": "Gorgonzola",
+        "pt-BR": "Gorgonazola",
         "pl": "Gorgonzola",
-        "ru": "Gorgonzola",
+        "ru": "Горгонзола",
         "tr": "Gorgonzola",
-        "zh-CN": "Gorgonzola",
-        "ja": "Gorgonzola",
-        "ko": "Gorgonzola",
-        "zh-TW": "Gorgonzola",
-        "uk": "Gorgonzola"
+        "zh-CN": "戈尔贡佐拉",
+        "ja": "ゴルゴンゾーラ",
+        "ko": "고르곤졸라",
+        "zh-TW": "戈爾貢卓拉",
+        "uk": "Горгонзола"
       }
     },
     "bDesc": {
@@ -16095,19 +16077,19 @@
     "bName": {
       "_value": {
         "en": "Killed Killer Rabbit",
-        "fr": "Killed Killer Rabbit",
-        "it": "Killed Killer Rabbit",
-        "de": "Killed Killer Rabbit",
-        "es": "Killed Killer Rabbit",
-        "pt-BR": "Killed Killer Rabbit",
-        "pl": "Killed Killer Rabbit",
-        "ru": "Killed Killer Rabbit",
-        "tr": "Killed Killer Rabbit",
-        "zh-CN": "Killed Killer Rabbit",
-        "ja": "Killed Killer Rabbit",
-        "ko": "Killed Killer Rabbit",
-        "zh-TW": "Killed Killer Rabbit",
-        "uk": "Killed Killer Rabbit"
+        "fr": "Lapin tueur tué",
+        "it": "Coniglio assassino assassinato",
+        "de": "Gekillter Killerhase",
+        "es": "Conejo asesino abatido",
+        "pt-BR": "Coelho Assassino Zumbi",
+        "pl": "Martwy morderczy królik",
+        "ru": "Убитый кролик-убийца",
+        "tr": "Katledilen Katil Tavşan",
+        "zh-CN": "被杀的杀手兔",
+        "ja": "倒された殺人ウサギ",
+        "ko": "처치된 킬러 래빗",
+        "zh-TW": "已死去的嗜血兔",
+        "uk": "Убитий кріль-убивця"
       }
     },
     "bDesc": {
@@ -16133,19 +16115,19 @@
     "bName": {
       "_value": {
         "en": "Barely Scratched Black Knight",
-        "fr": "Barely Scratched Black Knight",
-        "it": "Barely Scratched Black Knight",
-        "de": "Barely Scratched Black Knight",
-        "es": "Barely Scratched Black Knight",
-        "pt-BR": "Barely Scratched Black Knight",
-        "pl": "Barely Scratched Black Knight",
-        "ru": "Barely Scratched Black Knight",
-        "tr": "Barely Scratched Black Knight",
-        "zh-CN": "Barely Scratched Black Knight",
-        "ja": "Barely Scratched Black Knight",
-        "ko": "Barely Scratched Black Knight",
-        "zh-TW": "Barely Scratched Black Knight",
-        "uk": "Barely Scratched Black Knight"
+        "fr": "Chevalier noir en pleine forme",
+        "it": "Cavaliere nero con solo un graffio",
+        "de": "Schwarzer Ritter mit nur einem Kratzer",
+        "es": "Caballero negro sin un rasguño",
+        "pt-BR": "Cavaleiro Negro Quase Ileso",
+        "pl": "Ledwo draśnięty czarny rycerz",
+        "ru": "Чёрный рыцарь с царапинкой",
+        "tr": "Hafif Sıyrıkla Atlatan Kara Şövalye",
+        "zh-CN": "不痛不痒黑骑士",
+        "ja": "ほぼ無傷の黒騎士",
+        "ko": "간신히 긁힌 흑기사",
+        "zh-TW": "聲稱「只是一點小傷」的黑騎士",
+        "uk": "Майже не подряпаний Чорний Лицар"
       }
     },
     "bDesc": {
@@ -16171,19 +16153,19 @@
     "bName": {
       "_value": {
         "en": "Sig.ra Giallo",
-        "fr": "Sig.ra Giallo",
+        "fr": "Dame jaunâtre",
         "it": "Sig.ra Giallo",
         "de": "Sig.ra Giallo",
-        "es": "Sig.ra Giallo",
+        "es": "Sra. amarilla",
         "pt-BR": "Sig.ra Giallo",
-        "pl": "Sig.ra Giallo",
-        "ru": "Sig.ra Giallo",
+        "pl": "Signora Giallo",
+        "ru": "Синьора Джалло",
         "tr": "Sig.ra Giallo",
-        "zh-CN": "Sig.ra Giallo",
-        "ja": "Sig.ra Giallo",
-        "ko": "Sig.ra Giallo",
-        "zh-TW": "Sig.ra Giallo",
-        "uk": "Sig.ra Giallo"
+        "zh-CN": "黄女士",
+        "ja": "シニョーラ・ジャッロ",
+        "ko": "시뇨라 지알로",
+        "zh-TW": "懸疑黃衣夫人",
+        "uk": "Сіґра Джалло"
       }
     },
     "bDesc": {
@@ -16209,19 +16191,19 @@
     "bName": {
       "_value": {
         "en": "Skelebean",
-        "fr": "Skelebean",
-        "it": "Skelebean",
-        "de": "Skelebean",
+        "fr": "Harisquelette",
+        "it": "Schelefagiolo",
+        "de": "Skellibohne",
         "es": "Skelebean",
-        "pt-BR": "Skelebean",
-        "pl": "Skelebean",
-        "ru": "Skelebean",
-        "tr": "Skelebean",
-        "zh-CN": "Skelebean",
-        "ja": "Skelebean",
-        "ko": "Skelebean",
-        "zh-TW": "Skelebean",
-        "uk": "Skelebean"
+        "pt-BR": "Esquelebobo",
+        "pl": "Fasolkoszkielet",
+        "ru": "Скелебоб",
+        "tr": "İskelefasulye",
+        "zh-CN": "骷髅豆人",
+        "ja": "スケルビーン",
+        "ko": "스켈레빈",
+        "zh-TW": "骷髏逗寶",
+        "uk": "Скелебоб"
       }
     },
     "bDesc": {

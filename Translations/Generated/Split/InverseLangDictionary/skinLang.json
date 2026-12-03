@@ -726,7 +726,7 @@
     },
     "SKIN_SEFIROTTO_CHESTELLO": {
       "description": {
-        "_value": "Might consume coin pickups to gain Might."
+        "_value": "Peut consommer des pièces pour gagne de la puissance."
       },
       "charName": {
         "_value": "Chest'Ello"
@@ -734,7 +734,7 @@
     },
     "SKIN_SEFIROTTO_CICOVA": {
       "description": {
-        "_value": "Gains an incremental Cooldown bonus while standing still (Max -20%)."
+        "_value": "Obtient un bonus de recharge en restant immobile (-20 % max)."
       },
       "charName": {
         "_value": "Cicova"
@@ -750,10 +750,10 @@
     },
     "SKIN_HUSKER_ONLY_EBONY": {
       "suffix": {
-        "_value": "(Ebony)"
+        "_value": "(Ébène)"
       },
       "description": {
-        "_value": "Has only a hidden Ebony Wings."
+        "_value": "Possède uniquement des Ailes d'ébène cachées."
       }
     },
     "SKIN_HUSKER_ONLY_PAKO": {
@@ -761,7 +761,7 @@
         "_value": "(Pako)"
       },
       "description": {
-        "_value": "Has only a hidden Pako Battiliar."
+        "_value": "Possède uniquement un Pako Battiliar caché."
       }
     }
   },
@@ -1109,7 +1109,7 @@
     },
     "SKIN_SEFIROTTO_CHESTELLO": {
       "description": {
-        "_value": "Might consume coin pickups to gain Might."
+        "_value": "Potrebbe consumare monete d'oro collezionabili per guadagnare Potenza."
       },
       "charName": {
         "_value": "Chest'Ello"
@@ -1117,7 +1117,7 @@
     },
     "SKIN_SEFIROTTO_CICOVA": {
       "description": {
-        "_value": "Gains an incremental Cooldown bonus while standing still (Max -20%)."
+        "_value": "Guadagna un bonus incrementale al Tempo di ricarica quando immobile (massimo -20%)."
       },
       "charName": {
         "_value": "Cicova"
@@ -1133,10 +1133,10 @@
     },
     "SKIN_HUSKER_ONLY_EBONY": {
       "suffix": {
-        "_value": "(Ebony)"
+        "_value": "(Ebano)"
       },
       "description": {
-        "_value": "Has only a hidden Ebony Wings."
+        "_value": "Ha solo una Ali d'ebano nascosta."
       }
     },
     "SKIN_HUSKER_ONLY_PAKO": {
@@ -1144,7 +1144,7 @@
         "_value": "(Pako)"
       },
       "description": {
-        "_value": "Has only a hidden Pako Battiliar."
+        "_value": "Ha solo una Pako Battiliar nascosta."
       }
     }
   },
@@ -1492,7 +1492,7 @@
     },
     "SKIN_SEFIROTTO_CHESTELLO": {
       "description": {
-        "_value": "Might consume coin pickups to gain Might."
+        "_value": "Kann Münzen aufsammeln, um Macht zu erhalten."
       },
       "charName": {
         "_value": "Chest'Ello"
@@ -1500,7 +1500,7 @@
     },
     "SKIN_SEFIROTTO_CICOVA": {
       "description": {
-        "_value": "Gains an incremental Cooldown bonus while standing still (Max -20%)."
+        "_value": "Erhält einen inkrementellen Abklingzeit-Bonus, während du stillstehst (max. -20%)."
       },
       "charName": {
         "_value": "Cicova"
@@ -1516,10 +1516,10 @@
     },
     "SKIN_HUSKER_ONLY_EBONY": {
       "suffix": {
-        "_value": "(Ebony)"
+        "_value": "(Ebenholz)"
       },
       "description": {
-        "_value": "Has only a hidden Ebony Wings."
+        "_value": "Hat nur einen versteckten Ebenholzflügel."
       }
     },
     "SKIN_HUSKER_ONLY_PAKO": {
@@ -1527,7 +1527,7 @@
         "_value": "(Pako)"
       },
       "description": {
-        "_value": "Has only a hidden Pako Battiliar."
+        "_value": "Hat nur einen versteckten Pako Battiliar."
       }
     }
   },
@@ -1875,7 +1875,7 @@
     },
     "SKIN_SEFIROTTO_CHESTELLO": {
       "description": {
-        "_value": "Might consume coin pickups to gain Might."
+        "_value": "Puede que consuma monedas recogidas para ganar poder."
       },
       "charName": {
         "_value": "Chest'Ello"
@@ -1883,7 +1883,7 @@
     },
     "SKIN_SEFIROTTO_CICOVA": {
       "description": {
-        "_value": "Gains an incremental Cooldown bonus while standing still (Max -20%)."
+        "_value": "Gana una bonificación progresiva de recarga al permanecer inmóvil (máx.: -20 %)."
       },
       "charName": {
         "_value": "Cicova"
@@ -1899,10 +1899,10 @@
     },
     "SKIN_HUSKER_ONLY_EBONY": {
       "suffix": {
-        "_value": "(Ebony)"
+        "_value": "(Ébano)"
       },
       "description": {
-        "_value": "Has only a hidden Ebony Wings."
+        "_value": "Solo tiene unas alas de ébano ocultas."
       }
     },
     "SKIN_HUSKER_ONLY_PAKO": {
@@ -1910,7 +1910,7 @@
         "_value": "(Pako)"
       },
       "description": {
-        "_value": "Has only a hidden Pako Battiliar."
+        "_value": "Solo tiene una banda damurcie oculta."
       }
     }
   },
@@ -2258,7 +2258,7 @@
     },
     "SKIN_SEFIROTTO_CHESTELLO": {
       "description": {
-        "_value": "Might consume coin pickups to gain Might."
+        "_value": "Pode consumir coletáveis de moedas para ganhar Poder."
       },
       "charName": {
         "_value": "Chest'Ello"
@@ -2266,7 +2266,7 @@
     },
     "SKIN_SEFIROTTO_CICOVA": {
       "description": {
-        "_value": "Gains an incremental Cooldown bonus while standing still (Max -20%)."
+        "_value": "Ganha uma Recarga bônus progressiva enquanto estiver imóvel (máx. de -20%)."
       },
       "charName": {
         "_value": "Cicova"
@@ -2282,10 +2282,10 @@
     },
     "SKIN_HUSKER_ONLY_EBONY": {
       "suffix": {
-        "_value": "(Ebony)"
+        "_value": "(Ébano)"
       },
       "description": {
-        "_value": "Has only a hidden Ebony Wings."
+        "_value": "Tem apenas Asas de Ébano ocultas."
       }
     },
     "SKIN_HUSKER_ONLY_PAKO": {
@@ -2293,7 +2293,7 @@
         "_value": "(Pako)"
       },
       "description": {
-        "_value": "Has only a hidden Pako Battiliar."
+        "_value": "Tem apenas Pako Battiliar oculto."
       }
     }
   },
@@ -2641,15 +2641,15 @@
     },
     "SKIN_SEFIROTTO_CHESTELLO": {
       "description": {
-        "_value": "Might consume coin pickups to gain Might."
+        "_value": "Może zużyć podniesione monety, aby zyskać Moc."
       },
       "charName": {
-        "_value": "Chest'Ello"
+        "_value": "Skrzynello"
       }
     },
     "SKIN_SEFIROTTO_CICOVA": {
       "description": {
-        "_value": "Gains an incremental Cooldown bonus while standing still (Max -20%)."
+        "_value": "Podczas stania w miejscu otrzymuje stopniową premię do Odnawiania (maks. -20%)."
       },
       "charName": {
         "_value": "Cicova"
@@ -2665,18 +2665,18 @@
     },
     "SKIN_HUSKER_ONLY_EBONY": {
       "suffix": {
-        "_value": "(Ebony)"
+        "_value": "(Heban)"
       },
       "description": {
-        "_value": "Has only a hidden Ebony Wings."
+        "_value": "Ma tylko ukryte Czarne skrzydła."
       }
     },
     "SKIN_HUSKER_ONLY_PAKO": {
       "suffix": {
-        "_value": "(Pako)"
+        "_value": "(Wielo)"
       },
       "description": {
-        "_value": "Has only a hidden Pako Battiliar."
+        "_value": "Ma tylko ukrytego Wielotoperza."
       }
     }
   },
@@ -3024,18 +3024,18 @@
     },
     "SKIN_SEFIROTTO_CHESTELLO": {
       "description": {
-        "_value": "Might consume coin pickups to gain Might."
+        "_value": "Может поглощать подобранные монеты для увеличения силы."
       },
       "charName": {
-        "_value": "Chest'Ello"
+        "_value": "Чест'Элло"
       }
     },
     "SKIN_SEFIROTTO_CICOVA": {
       "description": {
-        "_value": "Gains an incremental Cooldown bonus while standing still (Max -20%)."
+        "_value": "Пока вы стоите на месте, постепенно снижает перезарядку (макс. -20%)."
       },
       "charName": {
-        "_value": "Cicova"
+        "_value": "Чикова"
       }
     },
     "SKIN_SEFIROTTO_SEFIROTTO": {
@@ -3043,23 +3043,23 @@
         "_value": null
       },
       "charName": {
-        "_value": "Sefi Rotto"
+        "_value": "Сефи Ротто"
       }
     },
     "SKIN_HUSKER_ONLY_EBONY": {
       "suffix": {
-        "_value": "(Ebony)"
+        "_value": "(Чёрные крылья)"
       },
       "description": {
-        "_value": "Has only a hidden Ebony Wings."
+        "_value": "Имеет только скрытые Чёрные крылья."
       }
     },
     "SKIN_HUSKER_ONLY_PAKO": {
       "suffix": {
-        "_value": "(Pako)"
+        "_value": "(Пако)"
       },
       "description": {
-        "_value": "Has only a hidden Pako Battiliar."
+        "_value": "Имеет только скрытый Пако Бэтильяр."
       }
     }
   },
@@ -3407,7 +3407,7 @@
     },
     "SKIN_SEFIROTTO_CHESTELLO": {
       "description": {
-        "_value": "Might consume coin pickups to gain Might."
+        "_value": "Toplanan akçeleri hiç ederek Kuvvet kazanır."
       },
       "charName": {
         "_value": "Chest'Ello"
@@ -3415,7 +3415,7 @@
     },
     "SKIN_SEFIROTTO_CICOVA": {
       "description": {
-        "_value": "Gains an incremental Cooldown bonus while standing still (Max -20%)."
+        "_value": "Hareketsiz dururken, artan bir Bekleme Süresi bonusu kazanır (Maks -%20)."
       },
       "charName": {
         "_value": "Cicova"
@@ -3431,10 +3431,10 @@
     },
     "SKIN_HUSKER_ONLY_EBONY": {
       "suffix": {
-        "_value": "(Ebony)"
+        "_value": "(Abanoz)"
       },
       "description": {
-        "_value": "Has only a hidden Ebony Wings."
+        "_value": "Sadece gizli Abanoz Kanatlar'ı vardır."
       }
     },
     "SKIN_HUSKER_ONLY_PAKO": {
@@ -3442,7 +3442,7 @@
         "_value": "(Pako)"
       },
       "description": {
-        "_value": "Has only a hidden Pako Battiliar."
+        "_value": "Sadece gizli Pako Battiliar'ı vardır."
       }
     }
   },
@@ -3790,18 +3790,18 @@
     },
     "SKIN_SEFIROTTO_CHESTELLO": {
       "description": {
-        "_value": "Might consume coin pickups to gain Might."
+        "_value": "可能会消耗金币拾取物来获得力量。"
       },
       "charName": {
-        "_value": "Chest'Ello"
+        "_value": "宝箱饿啰"
       }
     },
     "SKIN_SEFIROTTO_CICOVA": {
       "description": {
-        "_value": "Gains an incremental Cooldown bonus while standing still (Max -20%)."
+        "_value": "静止不动时，获得逐渐增加的冷却时间加成，最多-20%。"
       },
       "charName": {
-        "_value": "Cicova"
+        "_value": "奇卡哇"
       }
     },
     "SKIN_SEFIROTTO_SEFIROTTO": {
@@ -3809,23 +3809,23 @@
         "_value": null
       },
       "charName": {
-        "_value": "Sefi Rotto"
+        "_value": "塞菲·罗托"
       }
     },
     "SKIN_HUSKER_ONLY_EBONY": {
       "suffix": {
-        "_value": "(Ebony)"
+        "_value": "（黑翼）"
       },
       "description": {
-        "_value": "Has only a hidden Ebony Wings."
+        "_value": "只有一个隐藏黑翼。"
       }
     },
     "SKIN_HUSKER_ONLY_PAKO": {
       "suffix": {
-        "_value": "(Pako)"
+        "_value": "（蝙蝠群）"
       },
       "description": {
-        "_value": "Has only a hidden Pako Battiliar."
+        "_value": "只有一个隐藏蝙蝠群。"
       }
     }
   },
@@ -4173,18 +4173,18 @@
     },
     "SKIN_SEFIROTTO_CHESTELLO": {
       "description": {
-        "_value": "Might consume coin pickups to gain Might."
+        "_value": "攻撃力は拾った金貨を消費して、攻撃力を獲得する。"
       },
       "charName": {
-        "_value": "Chest'Ello"
+        "_value": "チェステッロ"
       }
     },
     "SKIN_SEFIROTTO_CICOVA": {
       "description": {
-        "_value": "Gains an incremental Cooldown bonus while standing still (Max -20%)."
+        "_value": "止まっている間、クールダウンボーナスが徐々に増加する（最大-20%）。"
       },
       "charName": {
-        "_value": "Cicova"
+        "_value": "チコーヴァ"
       }
     },
     "SKIN_SEFIROTTO_SEFIROTTO": {
@@ -4192,23 +4192,23 @@
         "_value": null
       },
       "charName": {
-        "_value": "Sefi Rotto"
+        "_value": "セフィ・ロット"
       }
     },
     "SKIN_HUSKER_ONLY_EBONY": {
       "suffix": {
-        "_value": "(Ebony)"
+        "_value": "（エボニー）"
       },
       "description": {
-        "_value": "Has only a hidden Ebony Wings."
+        "_value": "隠された漆黒の鳩のみ持っている。"
       }
     },
     "SKIN_HUSKER_ONLY_PAKO": {
       "suffix": {
-        "_value": "(Pako)"
+        "_value": "（パコ）"
       },
       "description": {
-        "_value": "Has only a hidden Pako Battiliar."
+        "_value": "隠されたパコ・バッティリアのみ持っている。"
       }
     }
   },
@@ -4556,18 +4556,18 @@
     },
     "SKIN_SEFIROTTO_CHESTELLO": {
       "description": {
-        "_value": "Might consume coin pickups to gain Might."
+        "_value": "금화 픽업을 소모해 피해량을 얻을 수도 있습니다."
       },
       "charName": {
-        "_value": "Chest'Ello"
+        "_value": "체스텔로"
       }
     },
     "SKIN_SEFIROTTO_CICOVA": {
       "description": {
-        "_value": "Gains an incremental Cooldown bonus while standing still (Max -20%)."
+        "_value": "가만히 서 있으면 재사용 대기시간 감소 보너스를 점진적으로 얻습니다(최대 -20%)."
       },
       "charName": {
-        "_value": "Cicova"
+        "_value": "치코바"
       }
     },
     "SKIN_SEFIROTTO_SEFIROTTO": {
@@ -4575,23 +4575,23 @@
         "_value": null
       },
       "charName": {
-        "_value": "Sefi Rotto"
+        "_value": "세피 로토"
       }
     },
     "SKIN_HUSKER_ONLY_EBONY": {
       "suffix": {
-        "_value": "(Ebony)"
+        "_value": "(에보니)"
       },
       "description": {
-        "_value": "Has only a hidden Ebony Wings."
+        "_value": "숨겨진 검은 비둘기만 보유합니다."
       }
     },
     "SKIN_HUSKER_ONLY_PAKO": {
       "suffix": {
-        "_value": "(Pako)"
+        "_value": "(파코)"
       },
       "description": {
-        "_value": "Has only a hidden Pako Battiliar."
+        "_value": "숨겨진 파코 바틸리아만 보유합니다."
       }
     }
   },
@@ -4939,18 +4939,18 @@
     },
     "SKIN_SEFIROTTO_CHESTELLO": {
       "description": {
-        "_value": "Might consume coin pickups to gain Might."
+        "_value": "有機率透過消耗拾取到的金幣來獲得力量加成。"
       },
       "charName": {
-        "_value": "Chest'Ello"
+        "_value": "香茲哈羅"
       }
     },
     "SKIN_SEFIROTTO_CICOVA": {
       "description": {
-        "_value": "Gains an incremental Cooldown bonus while standing still (Max -20%)."
+        "_value": "在你靜止不動的時候，你可以逐步獲得冷卻時間加成（最多 -20% 的冷卻時間加成）。"
       },
       "charName": {
-        "_value": "Cicova"
+        "_value": "奇嬌娃"
       }
     },
     "SKIN_SEFIROTTO_SEFIROTTO": {
@@ -4958,23 +4958,23 @@
         "_value": null
       },
       "charName": {
-        "_value": "Sefi Rotto"
+        "_value": "賽菲羅托"
       }
     },
     "SKIN_HUSKER_ONLY_EBONY": {
       "suffix": {
-        "_value": "(Ebony)"
+        "_value": "（黑翼）"
       },
       "description": {
-        "_value": "Has only a hidden Ebony Wings."
+        "_value": "只會有隱藏的黑翼。"
       }
     },
     "SKIN_HUSKER_ONLY_PAKO": {
       "suffix": {
-        "_value": "(Pako)"
+        "_value": "（湧動蝙蝠）"
       },
       "description": {
-        "_value": "Has only a hidden Pako Battiliar."
+        "_value": "只會有隱藏的湧動蝙蝠。"
       }
     }
   },
@@ -5322,18 +5322,18 @@
     },
     "SKIN_SEFIROTTO_CHESTELLO": {
       "description": {
-        "_value": "Might consume coin pickups to gain Might."
+        "_value": "Може поглинати підібрані монети, щоб отримати силу."
       },
       "charName": {
-        "_value": "Chest'Ello"
+        "_value": "Скринело"
       }
     },
     "SKIN_SEFIROTTO_CICOVA": {
       "description": {
-        "_value": "Gains an incremental Cooldown bonus while standing still (Max -20%)."
+        "_value": "Поступово зменшує бонус відновлення, коли стоїть на місці (макс. -20%)."
       },
       "charName": {
-        "_value": "Cicova"
+        "_value": "Чікова"
       }
     },
     "SKIN_SEFIROTTO_SEFIROTTO": {
@@ -5341,23 +5341,23 @@
         "_value": null
       },
       "charName": {
-        "_value": "Sefi Rotto"
+        "_value": "Сефі Ротто"
       }
     },
     "SKIN_HUSKER_ONLY_EBONY": {
       "suffix": {
-        "_value": "(Ebony)"
+        "_value": "(Ебеновий)"
       },
       "description": {
-        "_value": "Has only a hidden Ebony Wings."
+        "_value": "Має лише приховані Ебенові крила."
       }
     },
     "SKIN_HUSKER_ONLY_PAKO": {
       "suffix": {
-        "_value": "(Pako)"
+        "_value": "(Пако)"
       },
       "description": {
-        "_value": "Has only a hidden Pako Battiliar."
+        "_value": "Має лише прихований Пако Бетільяр."
       }
     }
   }

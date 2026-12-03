@@ -938,6 +938,16 @@
         "AchievementUnlockType": "SurviveXSeconds",
         "RequiredSurvivedSeconds": 1200
       }
+    ],
+    "PlatformsData": [
+      {
+        "Platfrom": "GameCore",
+        "Data": "287"
+      },
+      {
+        "Platfrom": "PS5",
+        "Data": "0287"
+      }
     ]
   },
   "Survive20MinutesInSpace54": {
@@ -1442,6 +1452,16 @@
           "EX_HAMMER2"
         ]
       }
+    ],
+    "PlatformsData": [
+      {
+        "Platfrom": "GameCore",
+        "Data": "285"
+      },
+      {
+        "Platfrom": "PS5",
+        "Data": "0285"
+      }
     ]
   },
   "GetPhas3rToLevel7": {
@@ -1940,6 +1960,16 @@
           "EX_AMIMIC1"
         ]
       }
+    ],
+    "PlatformsData": [
+      {
+        "Platfrom": "GameCore",
+        "Data": "290"
+      },
+      {
+        "Platfrom": "PS5",
+        "Data": "0290"
+      }
     ]
   },
   "FindManyOrologions": {
@@ -2115,6 +2145,16 @@
         "RequiredItems": [
           "GILDED"
         ]
+      }
+    ],
+    "PlatformsData": [
+      {
+        "Platfrom": "GameCore",
+        "Data": "284"
+      },
+      {
+        "Platfrom": "PS5",
+        "Data": "0284"
       }
     ]
   },
@@ -2690,6 +2730,16 @@
           "RELIC_ANTIPYRETIC"
         ]
       }
+    ],
+    "PlatformsData": [
+      {
+        "Platfrom": "GameCore",
+        "Data": "289"
+      },
+      {
+        "Platfrom": "PS5",
+        "Data": "0289"
+      }
     ]
   },
   "BuyGreenEyesVizard": {
@@ -2873,6 +2923,16 @@
         "RequiredItems": [
           "RELIC_MPSHOUT"
         ]
+      }
+    ],
+    "PlatformsData": [
+      {
+        "Platfrom": "GameCore",
+        "Data": "294"
+      },
+      {
+        "Platfrom": "PS5",
+        "Data": "0294"
       }
     ]
   },
@@ -3712,7 +3772,17 @@
   "Defeat1000SelfDestructEnemies": {
     "contentGroup": "EXTRA",
     "description": "Defeat 1999 self-destructing enemies.",
-    "weaponToUnlock": "EX_CANNON1"
+    "weaponToUnlock": "EX_CANNON1",
+    "PlatformsData": [
+      {
+        "Platfrom": "GameCore",
+        "Data": "291"
+      },
+      {
+        "Platfrom": "PS5",
+        "Data": "0291"
+      }
+    ]
   },
   "Unlock3Hypers": {
     "description": "Unlock Hyper mode for any normal stage.",
@@ -5398,6 +5468,16 @@
           "EX_CANNON2"
         ]
       }
+    ],
+    "PlatformsData": [
+      {
+        "Platfrom": "GameCore",
+        "Data": "292"
+      },
+      {
+        "Platfrom": "PS5",
+        "Data": "0292"
+      }
     ]
   },
   "EvolveUnearthlyBolt": {
@@ -6204,6 +6284,16 @@
           "EX_HAMMER2"
         ]
       }
+    ],
+    "PlatformsData": [
+      {
+        "Platfrom": "GameCore",
+        "Data": "286"
+      },
+      {
+        "Platfrom": "PS5",
+        "Data": "0286"
+      }
     ]
   },
   "EvolvePhas3r": {
@@ -6459,7 +6549,17 @@
     "description": "Deal 1,000,000 total damage with Cannone Ladonna's invulnerability explosions.",
     "arcanaToUnlock": "29",
     "requiresChar": "CANNONE",
-    "requiresItem": "RELIC_DARKASSO"
+    "requiresItem": "RELIC_DARKASSO",
+    "PlatformsData": [
+      {
+        "Platfrom": "GameCore",
+        "Data": "293"
+      },
+      {
+        "Platfrom": "PS5",
+        "Data": "0293"
+      }
+    ]
   },
   "Dark_08ParaKooleo": {
     "contentGroup": "EXTRA",
@@ -6561,13 +6661,33 @@
     "description": "Remain invulnerable for 30 seconds with Amberborne.",
     "arcanaToUnlock": "36",
     "requiresChar": "AMBERBORNE",
-    "requiresItem": "RELIC_DARKASSO"
+    "requiresItem": "RELIC_DARKASSO",
+    "PlatformsData": [
+      {
+        "Platfrom": "GameCore",
+        "Data": "288"
+      },
+      {
+        "Platfrom": "PS5",
+        "Data": "0288"
+      }
+    ]
   },
   "Dark_15Challenge": {
     "contentGroup": "EXTRA",
     "description": "Accumulate 1,000,000 coins in a single Treasury run.",
     "arcanaToUnlock": "37",
-    "requiresItem": "RELIC_DARKASSO"
+    "requiresItem": "RELIC_DARKASSO",
+    "PlatformsData": [
+      {
+        "Platfrom": "GameCore",
+        "Data": "295"
+      },
+      {
+        "Platfrom": "PS5",
+        "Data": "0295"
+      }
+    ]
   },
   "Dark_18Challenge": {
     "contentGroup": "EXTRA",

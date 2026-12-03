@@ -18662,16 +18662,16 @@
         "fr": "Amberborne",
         "it": "Amberborne",
         "de": "Amberborne",
-        "es": "Amberborne",
+        "es": "Ambarino",
         "pt-BR": "Amberborne",
-        "pl": "Amberborne",
-        "ru": "Amberborne",
+        "pl": "Amberbone",
+        "ru": "Янтарник",
         "tr": "Amberborne",
-        "zh-CN": "Amberborne",
-        "ja": "Amberborne",
-        "ko": "Amberborne",
-        "zh-TW": "Amberborne",
-        "uk": "Amberborne"
+        "zh-CN": "安珀博恩",
+        "ja": "アンバーボーン",
+        "ko": "앰버본",
+        "zh-TW": "琥珀仔",
+        "uk": "Янтарнород"
       }
     },
     "surname": {
@@ -18695,19 +18695,19 @@
     "description": {
       "_value": {
         "en": "Bumps into everything. When moving, can retaliate by turning enemies bouncy. Vincible: has a luck-based chance to re-trigger the invulnerability window.",
-        "fr": "Bumps into everything. When moving, can retaliate by turning enemies bouncy. Vincible: has a luck-based chance to re-trigger the invulnerability window.",
-        "it": "Bumps into everything. When moving, can retaliate by turning enemies bouncy. Vincible: has a luck-based chance to re-trigger the invulnerability window.",
-        "de": "Bumps into everything. When moving, can retaliate by turning enemies bouncy. Vincible: has a luck-based chance to re-trigger the invulnerability window.",
-        "es": "Bumps into everything. When moving, can retaliate by turning enemies bouncy. Vincible: has a luck-based chance to re-trigger the invulnerability window.",
-        "pt-BR": "Bumps into everything. When moving, can retaliate by turning enemies bouncy. Vincible: has a luck-based chance to re-trigger the invulnerability window.",
-        "pl": "Bumps into everything. When moving, can retaliate by turning enemies bouncy. Vincible: has a luck-based chance to re-trigger the invulnerability window.",
-        "ru": "Bumps into everything. When moving, can retaliate by turning enemies bouncy. Vincible: has a luck-based chance to re-trigger the invulnerability window.",
-        "tr": "Bumps into everything. When moving, can retaliate by turning enemies bouncy. Vincible: has a luck-based chance to re-trigger the invulnerability window.",
-        "zh-CN": "Bumps into everything. When moving, can retaliate by turning enemies bouncy. Vincible: has a luck-based chance to re-trigger the invulnerability window.",
-        "ja": "Bumps into everything. When moving, can retaliate by turning enemies bouncy. Vincible: has a luck-based chance to re-trigger the invulnerability window.",
-        "ko": "Bumps into everything. When moving, can retaliate by turning enemies bouncy. Vincible: has a luck-based chance to re-trigger the invulnerability window.",
-        "zh-TW": "Bumps into everything. When moving, can retaliate by turning enemies bouncy. Vincible: has a luck-based chance to re-trigger the invulnerability window.",
-        "uk": "Bumps into everything. When moving, can retaliate by turning enemies bouncy. Vincible: has a luck-based chance to re-trigger the invulnerability window."
+        "fr": "Se cogne partout. Peut riposter en rendant ses adversaires rebondissants lorsqu'il se déplace. Vulnérable : votre chance détermine la probabilité de réactiver la fenêtre d'invulnérabilité.",
+        "it": "Va sbattere contro qualsiasi cosa. Quando si muove, può contrattaccare rendendo i nemici elastici. Vincibile: ha una probabilità basata su Fortuna di riattivare gli intervalli di invulnerabilità.",
+        "de": "Stößt gegen absolut alles. Kann in Bewegung Vergeltung üben, indem sie Gegner abprallen lässt. Verwundbar: Löst mit einer glücksbasierten Chance Unverwundbarkeit erneut aus.",
+        "es": "Choca contra todo. Al moverse, puede reflejar daño haciendo que los enemigos reboten. Vencible: tiene una probabilidad según la suerte de volver a activar la ventana de invulnerabilidad.",
+        "pt-BR": "Bate em tudo. Ao se mover, pode retaliar fazendo inimigos ricochetearem. Quando a invulnerabilidade acaba, tem uma chance com base na Sorte de reativar a janela de invulnerabilidade.",
+        "pl": "Na wszystko wpada. Podczas ruchu może wziąć odwet, sprawiając, że wrogowie zaczynają się odbijać. Zniszczalność: ma zależną od Szczęścia szansę na ponowne wyzwolenie niezniszczalności.",
+        "ru": "Врезается во всё подряд. При движении может контратаковать, делая врагов отскакивающими. Когда уязвим: есть шанс (зависящий от удачи) повторно активировать окно неуязвимости.",
+        "tr": "Önüne gelen her şeye toslar. Hareket hâlindeyken düşmanları sektirerek misilleme yapar.\nYenilir: Şansa dayalı bir ihtimalle dokunulmazlığı yeniden tetikler.",
+        "zh-CN": "无所不撞。移动时，可通过让敌人弹跳起来进行反击。无敌结束时：有一定几率（受运气影响）再次触发无敌状态。",
+        "ja": "何にでもぶつかる。移動中は、敵に跳ね返り効果を付与して報復できる。無敵：運に基づいて無敵状態を再発動する可能性がある。",
+        "ko": "모든 것에 부딪힙니다. 이동 중 적을 통통 튀게 만들어 반격할 수 있습니다. 빈서블: 운에 따라 무적 시간을 다시 발동할 확률이 있습니다.",
+        "zh-TW": "會撞上眼前的一切事物。在移動時，能夠進行反擊並讓敵人變成一個跳跳單位。無敵效果結束時：有一定的機率（取決於運氣數值高低）能夠重新觸發無敵狀態。",
+        "uk": "Натикається на все. В русі може відплатити ворогам, зробивши їх стрибучими. Вразливість: може повторно активувати вікно невразливості (залежить від удачі)."
       }
     }
   },
@@ -18737,15 +18737,15 @@
         "it": "Cannone",
         "de": "Cannone",
         "es": "Cannone",
-        "pt-BR": "Cannone",
+        "pt-BR": "Canhão",
         "pl": "Cannone",
-        "ru": "Cannone",
+        "ru": "Канноне",
         "tr": "Cannone",
-        "zh-CN": "Cannone",
-        "ja": "Cannone",
-        "ko": "Cannone",
-        "zh-TW": "Cannone",
-        "uk": "Cannone"
+        "zh-CN": "加农",
+        "ja": "キャノーネ",
+        "ko": "칸노네",
+        "zh-TW": "巨砲",
+        "uk": "Каноне"
       }
     },
     "surname": {
@@ -18757,31 +18757,31 @@
         "es": "Ladonna",
         "pt-BR": "Ladonna",
         "pl": "Ladonna",
-        "ru": "Ladonna",
+        "ru": "Ладонна",
         "tr": "Ladonna",
-        "zh-CN": "Ladonna",
-        "ja": "Ladonna",
-        "ko": "Ladonna",
-        "zh-TW": "Ladonna",
-        "uk": "Ladonna"
+        "zh-CN": "拉多纳",
+        "ja": "・ラドンナ",
+        "ko": "라돈나",
+        "zh-TW": "女王",
+        "uk": "Ладонна"
       }
     },
     "description": {
       "_value": {
         "en": "Gains +1% Fever every 3 levels. Starts with Amimic Apollo. Accumulates explosions while invulnerable and releases them every time the clock strikes a minute.",
-        "fr": "Gains +1% Fever every 3 levels. Starts with Amimic Apollo. Accumulates explosions while invulnerable and releases them every time the clock strikes a minute.",
-        "it": "Gains +1% Fever every 3 levels. Starts with Amimic Apollo. Accumulates explosions while invulnerable and releases them every time the clock strikes a minute.",
-        "de": "Gains +1% Fever every 3 levels. Starts with Amimic Apollo. Accumulates explosions while invulnerable and releases them every time the clock strikes a minute.",
-        "es": "Gains +1% Fever every 3 levels. Starts with Amimic Apollo. Accumulates explosions while invulnerable and releases them every time the clock strikes a minute.",
-        "pt-BR": "Gains +1% Fever every 3 levels. Starts with Amimic Apollo. Accumulates explosions while invulnerable and releases them every time the clock strikes a minute.",
-        "pl": "Gains +1% Fever every 3 levels. Starts with Amimic Apollo. Accumulates explosions while invulnerable and releases them every time the clock strikes a minute.",
-        "ru": "Gains +1% Fever every 3 levels. Starts with Amimic Apollo. Accumulates explosions while invulnerable and releases them every time the clock strikes a minute.",
-        "tr": "Gains +1% Fever every 3 levels. Starts with Amimic Apollo. Accumulates explosions while invulnerable and releases them every time the clock strikes a minute.",
-        "zh-CN": "Gains +1% Fever every 3 levels. Starts with Amimic Apollo. Accumulates explosions while invulnerable and releases them every time the clock strikes a minute.",
-        "ja": "Gains +1% Fever every 3 levels. Starts with Amimic Apollo. Accumulates explosions while invulnerable and releases them every time the clock strikes a minute.",
-        "ko": "Gains +1% Fever every 3 levels. Starts with Amimic Apollo. Accumulates explosions while invulnerable and releases them every time the clock strikes a minute.",
-        "zh-TW": "Gains +1% Fever every 3 levels. Starts with Amimic Apollo. Accumulates explosions while invulnerable and releases them every time the clock strikes a minute.",
-        "uk": "Gains +1% Fever every 3 levels. Starts with Amimic Apollo. Accumulates explosions while invulnerable and releases them every time the clock strikes a minute."
+        "fr": "Obtient +1 % de fièvre tous les 3 niveaux. Commence avec un Amimic Apollo. Accumule des explosions en étant invulnérable et les libère chaque nouvelle minute.",
+        "it": "Guadagna +1% di Febbre ogni tre livelli. Comincia con Amimic Apollo. Accumula esplosioni quando invulnerabile e le scatena ogni volta che passa un minuto.",
+        "de": "Erhält alle drei Level +1% Rausch. Beginnt mit Amimic Apollo. Sammelt während Unverwundbarkeit Explosionen an und löst sie jedes Mal aus, wenn die Uhr eine Minute schlägt.",
+        "es": "Gana +1 % de fiebre cada 3 niveles. Empieza con el amimo Apolo. Acumula explosiones mientras es invulnerable y las libera cada vez que el reloj marca un minuto.",
+        "pt-BR": "Ganha +1% de Febre a cada 3 níveis. Começa com Amímigo Apolo. Acumula explosões quando invulnerável e depois as libera a cada minuto fechado pelo relógio.",
+        "pl": "Otrzymuje +1% Gorączki co 3 poziomy. Zaczyna z Amimikiem Apollo. W trakcie niezniszczalności kumuluje eksplozje i wyzwala je za każdym razem, gdy zegar wybije minutę.",
+        "ru": "Получает +1% к лихорадке каждые 3 уровня. Начинает с Амимиком-Аполлоном. Накапливает взрывы во время неуязвимости и выпускает их каждый раз, когда стрелка часов отсчитывает минуту.",
+        "tr": "Her 3 seviyede bir +%1 Kasırga kazanır. Amimic Apollo ile başlar. Dokunulmazken patlamaları biriktirir ve 1 dakika geçtiğinde bunları tetikler.",
+        "zh-CN": "每3级，狂热+1%。开局自带谜谜怪阿波罗。无敌状态期间累积爆炸，并在整分钟时释放。",
+        "ja": "3レベルごとにフィーバーが+1%増加。アミミック・アポロから始まる。無敵状態の間に爆発を蓄積し、時計が1分を刻むたびに爆発を繰り出す。",
+        "ko": "3 레벨마다 피버가 +1% 증가합니다. 아미믹 아폴로로 시작합니다. 무적 상태일 때 폭발을 축적하고, 매분 시계가 울릴 때마다 방출합니다.",
+        "zh-TW": "每升 3 級，獲得 +1% 的狂潮加成。開場時，寶友箱・阿波羅即會陪伴你。在處於無敵狀態的期間，會持續累積爆炸，並在時間達到整分鐘的時候一次釋放累積起來的爆炸。",
+        "uk": "Отримує +1% до лихоманки кожні 3 рівні. Починає з Дружньоміміком-Аполлоном. Накопичує вибухи під час невразливості й вивільняє їх щоразу, коли минає хвилина."
       }
     }
   },
@@ -18807,19 +18807,19 @@
     "charName": {
       "_value": {
         "en": "Real Trio",
-        "fr": "Real Trio",
+        "fr": "Véritable trio",
         "it": "Real Trio",
-        "de": "Real Trio",
-        "es": "Real Trio",
+        "de": "Echtes Trio",
+        "es": "Trío real",
         "pt-BR": "Real Trio",
-        "pl": "Real Trio",
-        "ru": "Real Trio",
-        "tr": "Real Trio",
-        "zh-CN": "Real Trio",
-        "ja": "Real Trio",
-        "ko": "Real Trio",
-        "zh-TW": "Real Trio",
-        "uk": "Real Trio"
+        "pl": "Prawdziwe trio",
+        "ru": "Настоящее Трио",
+        "tr": "Efsane Üçlü",
+        "zh-CN": "真三人组",
+        "ja": "リアル・トリオ",
+        "ko": "리얼 트리오",
+        "zh-TW": "正港三人組",
+        "uk": "Реальна трійця"
       }
     },
     "surname": {
@@ -18843,19 +18843,19 @@
     "description": {
       "_value": {
         "en": "Charge ability affected by Might: ultimate sword sweeps the battlefield.",
-        "fr": "Charge ability affected by Might: ultimate sword sweeps the battlefield.",
-        "it": "Charge ability affected by Might: ultimate sword sweeps the battlefield.",
-        "de": "Charge ability affected by Might: ultimate sword sweeps the battlefield.",
-        "es": "Charge ability affected by Might: ultimate sword sweeps the battlefield.",
-        "pt-BR": "Charge ability affected by Might: ultimate sword sweeps the battlefield.",
-        "pl": "Charge ability affected by Might: ultimate sword sweeps the battlefield.",
-        "ru": "Charge ability affected by Might: ultimate sword sweeps the battlefield.",
-        "tr": "Charge ability affected by Might: ultimate sword sweeps the battlefield.",
-        "zh-CN": "Charge ability affected by Might: ultimate sword sweeps the battlefield.",
-        "ja": "Charge ability affected by Might: ultimate sword sweeps the battlefield.",
-        "ko": "Charge ability affected by Might: ultimate sword sweeps the battlefield.",
-        "zh-TW": "Charge ability affected by Might: ultimate sword sweeps the battlefield.",
-        "uk": "Charge ability affected by Might: ultimate sword sweeps the battlefield."
+        "fr": "La puissance affecte la compétence de charge : l'épée ultime fauche le champ de bataille.",
+        "it": "Carica abilità influenzate da Potenza: una spada suprema si abbatte sul campo di battaglia.",
+        "de": "Aufladefähigkeit durch Macht beeinflusst: Das ultimative Schwert fegt über das Schlachtfeld.",
+        "es": "La habilidad de carga se ve afectada por el poder: la espada definitiva surca el campo de batalla.",
+        "pt-BR": "Habilidade de carga afetada pelo Poder: a espada definitiva varre o campo de batalha.",
+        "pl": "Ładowana umiejętność zależna od Mocy: potężny miecz przeczesuje pole bitwy.",
+        "ru": "Способность с зарядами, зависящая от силы: абсолютный клинок сметает всё на поле боя.",
+        "tr": "Hücum yeteneği Kuvvet'ten etkilenir: mükemmel kılıç darbeleriyle savaş alanında kimseyi ayakta bırakmaz.",
+        "zh-CN": "充能技能受力量影响：终极之剑横扫战场。",
+        "ja": "究極の剣が戦場を薙ぎ払う。チャージ能力は攻撃力に左右される。",
+        "ko": "피해량의 영향을 받는 충전 능력: 궁극의 검이 전장을 휩쓸어 버립니다.",
+        "zh-TW": "蓄力能力的威力取決於力量值：以究極之劍橫掃整個戰場。",
+        "uk": "На здатність заряджатися впливає сила: нищівний меч змітає все на полі бою."
       }
     }
   },
@@ -18864,18 +18864,18 @@
       "_value": {
         "en": "Baron",
         "fr": "Baron",
-        "it": "Baron",
+        "it": "Barone",
         "de": "Baron",
-        "es": "Baron",
-        "pt-BR": "Baron",
+        "es": "Barón",
+        "pt-BR": "Barão",
         "pl": "Baron",
-        "ru": "Baron",
+        "ru": "Барон",
         "tr": "Baron",
-        "zh-CN": "Baron",
-        "ja": "Baron",
-        "ko": "Baron",
-        "zh-TW": "Baron",
-        "uk": "Baron"
+        "zh-CN": "男爵",
+        "ja": null,
+        "ko": "바론",
+        "zh-TW": null,
+        "uk": "Барон"
       }
     },
     "charName": {
@@ -18887,13 +18887,13 @@
         "es": "Husker",
         "pt-BR": "Husker",
         "pl": "Husker",
-        "ru": "Husker",
+        "ru": "Хаскер",
         "tr": "Husker",
-        "zh-CN": "Husker",
-        "ja": "Husker",
-        "ko": "Husker",
-        "zh-TW": "Husker",
-        "uk": "Husker"
+        "zh-CN": "哈斯克",
+        "ja": "ハスカー",
+        "ko": "허스커",
+        "zh-TW": "哈斯克",
+        "uk": "Хаскер"
       }
     },
     "surname": {
@@ -18908,28 +18908,28 @@
         "ru": null,
         "tr": null,
         "zh-CN": null,
-        "ja": null,
+        "ja": "男爵",
         "ko": null,
-        "zh-TW": null,
+        "zh-TW": "男爵",
         "uk": null
       }
     },
     "description": {
       "_value": {
         "en": "Corn might drop from light sources and defeated enemies. Consuming Corn triggers a random pickup bonus and a stat bonus. XP Crystals heal when injured. Cannot recover HP from food. Has hidden Ebony Wings and Pako Battiliar.",
-        "fr": "Corn might drop from light sources and defeated enemies. Consuming Corn triggers a random pickup bonus and a stat bonus. XP Crystals heal when injured. Cannot recover HP from food. Has hidden Ebony Wings and Pako Battiliar.",
-        "it": "Corn might drop from light sources and defeated enemies. Consuming Corn triggers a random pickup bonus and a stat bonus. XP Crystals heal when injured. Cannot recover HP from food. Has hidden Ebony Wings and Pako Battiliar.",
-        "de": "Corn might drop from light sources and defeated enemies. Consuming Corn triggers a random pickup bonus and a stat bonus. XP Crystals heal when injured. Cannot recover HP from food. Has hidden Ebony Wings and Pako Battiliar.",
-        "es": "Corn might drop from light sources and defeated enemies. Consuming Corn triggers a random pickup bonus and a stat bonus. XP Crystals heal when injured. Cannot recover HP from food. Has hidden Ebony Wings and Pako Battiliar.",
-        "pt-BR": "Corn might drop from light sources and defeated enemies. Consuming Corn triggers a random pickup bonus and a stat bonus. XP Crystals heal when injured. Cannot recover HP from food. Has hidden Ebony Wings and Pako Battiliar.",
-        "pl": "Corn might drop from light sources and defeated enemies. Consuming Corn triggers a random pickup bonus and a stat bonus. XP Crystals heal when injured. Cannot recover HP from food. Has hidden Ebony Wings and Pako Battiliar.",
-        "ru": "Corn might drop from light sources and defeated enemies. Consuming Corn triggers a random pickup bonus and a stat bonus. XP Crystals heal when injured. Cannot recover HP from food. Has hidden Ebony Wings and Pako Battiliar.",
-        "tr": "Corn might drop from light sources and defeated enemies. Consuming Corn triggers a random pickup bonus and a stat bonus. XP Crystals heal when injured. Cannot recover HP from food. Has hidden Ebony Wings and Pako Battiliar.",
-        "zh-CN": "Corn might drop from light sources and defeated enemies. Consuming Corn triggers a random pickup bonus and a stat bonus. XP Crystals heal when injured. Cannot recover HP from food. Has hidden Ebony Wings and Pako Battiliar.",
-        "ja": "Corn might drop from light sources and defeated enemies. Consuming Corn triggers a random pickup bonus and a stat bonus. XP Crystals heal when injured. Cannot recover HP from food. Has hidden Ebony Wings and Pako Battiliar.",
-        "ko": "Corn might drop from light sources and defeated enemies. Consuming Corn triggers a random pickup bonus and a stat bonus. XP Crystals heal when injured. Cannot recover HP from food. Has hidden Ebony Wings and Pako Battiliar.",
-        "zh-TW": "Corn might drop from light sources and defeated enemies. Consuming Corn triggers a random pickup bonus and a stat bonus. XP Crystals heal when injured. Cannot recover HP from food. Has hidden Ebony Wings and Pako Battiliar.",
-        "uk": "Corn might drop from light sources and defeated enemies. Consuming Corn triggers a random pickup bonus and a stat bonus. XP Crystals heal when injured. Cannot recover HP from food. Has hidden Ebony Wings and Pako Battiliar."
+        "fr": "Les sources de lumière et les ennemis vaincus peuvent lâcher du Maïs. Consommer du Maïs déclenche l'effet d'un boost aléatoire et octroie un bonus de statistique. Lorsque le personnage est blessé, les cristaux d'EXP le soignent. Ne peut pas récupérer de PV via la nourriture. Possède des Ailes d'ébène et un Pako Battiliar cachés.",
+        "it": "Le fonti di luce e i nemici sconfitti possono rilasciare Granturco. Consumare il Granturco attiva l'effetto di un collezionabile casuale e conferisce un bonus a una statistica. Quando è ferito, le gemme PE lo curano. Non può recuperare PS consumando il cibo. Ha Ali d'ebano e Pako Battiliar nascosti.",
+        "de": "Lichtquellen und besiegte Gegner können Körner fallen lassen. Das Verzehren von Körnern löst den Effekt eines zufälligen Pickups aus und gewährt einen Wertebonus. Bei Verletzung heilen Erfahrungsedelsteine. Nahrung heilt keine LP. Besitzt versteckte Ebenholzflügel und einen versteckten Pako Battiliar.",
+        "es": "Las fuentes de luz y los enemigos derrotados pueden soltar maíz. Consumir maíz activa el efecto de un objeto aleatorio y otorga una bonificación de atributo. Cuando está herido, las gemas de EXP lo curan. No puede recuperar PS con comida. Tiene unas alas de ébano y una banda damurcie ocultas.",
+        "pt-BR": "Fontes de luz e inimigos derrotados podem conceder Milho. Consumir Milho ativa o efeito de um coletável aleatório e concede um bônus de atributo. Enquanto estiver ferido, cristais de EXP curam. Não pode recuperar PV com comida. Tem Asas de Ébano e Pako Battiliar ocultos.",
+        "pl": "Źródła światła i pokonani wrogowie mogą pozostawić Kukurydzę. Zjedzenie Kukurydzy aktywuje efekt losowego łupu i zapewnia premię do parametrów. Po otrzymaniu obrażeń kryształy PD przywracają zdrowie. Jedzenie nie przywraca PZ. Ma ukryte Czarne skrzydła i ukrytego Wielotoperza.",
+        "ru": "Источники света и побеждённые враги могут оставлять кукурузу. Поедание кукурузы активирует эффект случайной находки и даёт бонус к характеристикам. Пока персонаж ранен, кристаллы опыта восполняют здоровье. Не может восполнять здоровье едой. Имеет скрытые Черные крылья и Пако Бэтильяр.",
+        "tr": "Işık kaynaklarından ve öldürülen düşmanlardan mısır düşebilir. Mısır tüketmek rastgele bir toplanabilirin etkisini tetikler ve bir istatistik bonusu verir. Yaralıyken XP Mücevherleri iyileştirir. Yiyecekler iyileştirmez. Gizli Abanoz Kanatları ve Pako Battiliar'ı vardır.",
+        "zh-CN": "光源和落败的敌人可能会掉落玉米。食用玉米会触发一个随机拾取物的效果，并获得一项属性加成。受伤时，经验水晶会恢复生命值。无法通过食物恢复生命值。拥有隐藏的黑翼和蝙蝠群。",
+        "ja": "光源や倒した敵がコーンをドロップすることがある。コーンを消費すると、ランダムなピックアップの効果が発動し、ステータスボーナスを獲得する。負傷中はXPクリスタルでHPが回復する。食べ物でHPを回復できない。隠された漆黒の鳩とパコ・バッティリアを持っている。",
+        "ko": "광원과 처치한 적이 옥수수를 떨어뜨릴 수 있습니다. 옥수수를 먹으면 무작위 픽업 효과가 발동하고 능력치 보너스를 획득합니다. 부상을 입은 동안 XP 수정이 체력을 회복시킵니다. 음식으로 체력을 회복할 수 없습니다. 숨겨진 검은 비둘기와 파코 바틸리아를 보유합니다.",
+        "zh-TW": "光源和擊敗的敵人可能會掉落玉米。食用玉米會觸發一種隨機拾取物的效果，並獲得一組屬性加成。受傷時，經驗值水晶會恢復生命值。無法透過吃東西來恢復生命值。擁有隱藏的黑翼和湧動蝙蝠。",
+        "uk": "Джерела світла й убиті вороги можуть викидати зерно. Поїдання зерна активує ефект випадкової знахідки й дає бонус до характеристики. Поки персонаж поранений, самоцвіти досвіду лікують. Неможливо відновити ОЗ від їжі. Має приховані Ебенові крила та Пако Бетільяр."
       }
     }
   }

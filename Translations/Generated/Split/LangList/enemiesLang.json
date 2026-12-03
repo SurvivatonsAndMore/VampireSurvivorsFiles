@@ -15998,40 +15998,22 @@
     }
   },
   "EX_BOSS_MIDASMEDUSAS": {
-    "bName": {
-      "_value": [
-        "Wall of Greed",
-        "Wall of Greed",
-        "Wall of Greed",
-        "Wall of Greed",
-        "Wall of Greed",
-        "Wall of Greed",
-        "Wall of Greed",
-        "Wall of Greed",
-        "Wall of Greed",
-        "Wall of Greed",
-        "Wall of Greed",
-        "Wall of Greed",
-        "Wall of Greed",
-        "Wall of Greed"
-      ]
-    },
     "bDesc": {
       "_value": [
-        "It's the golden toe, it's the midas medusas, it's the wall of greed.",
-        "It's the golden toe, it's the midas medusas, it's the wall of greed.",
-        "It's the golden toe, it's the midas medusas, it's the wall of greed.",
-        "It's the golden toe, it's the midas medusas, it's the wall of greed.",
-        "It's the golden toe, it's the midas medusas, it's the wall of greed.",
-        "It's the golden toe, it's the midas medusas, it's the wall of greed.",
-        "It's the golden toe, it's the midas medusas, it's the wall of greed.",
-        "It's the golden toe, it's the midas medusas, it's the wall of greed.",
-        "It's the golden toe, it's the midas medusas, it's the wall of greed.",
-        "It's the golden toe, it's the midas medusas, it's the wall of greed.",
-        "It's the golden toe, it's the midas medusas, it's the wall of greed.",
-        "It's the golden toe, it's the midas medusas, it's the wall of greed.",
-        "It's the golden toe, it's the midas medusas, it's the wall of greed.",
-        "It's the golden toe, it's the midas medusas, it's the wall of greed."
+        "The road that takes you from rags to riches doesn’t run forever, and neither can you with what waits at the end. Every coin to have passed through your grasping fingers added another layer of unflinching stone, the first check you ever cashed was in truth a death warrant. When it inevitably crushes your flesh and bones and hair and stuff, it will add your mangled corpse to the horrible squishy green bit in its center. \nBest of luck with all that!",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
       ]
     },
     "bDefeatedAt": {
@@ -16061,15 +16043,15 @@
         "Gorgonzola",
         "Gorgonzola",
         "Gorgonzola",
+        "Gorgonazola",
         "Gorgonzola",
+        "Горгонзола",
         "Gorgonzola",
-        "Gorgonzola",
-        "Gorgonzola",
-        "Gorgonzola",
-        "Gorgonzola",
-        "Gorgonzola",
-        "Gorgonzola",
-        "Gorgonzola"
+        "戈尔贡佐拉",
+        "ゴルゴンゾーラ",
+        "고르곤졸라",
+        "戈爾貢卓拉",
+        "Горгонзола"
       ]
     },
     "bDesc": {
@@ -16095,19 +16077,19 @@
     "bName": {
       "_value": [
         "Killed Killer Rabbit",
-        "Killed Killer Rabbit",
-        "Killed Killer Rabbit",
-        "Killed Killer Rabbit",
-        "Killed Killer Rabbit",
-        "Killed Killer Rabbit",
-        "Killed Killer Rabbit",
-        "Killed Killer Rabbit",
-        "Killed Killer Rabbit",
-        "Killed Killer Rabbit",
-        "Killed Killer Rabbit",
-        "Killed Killer Rabbit",
-        "Killed Killer Rabbit",
-        "Killed Killer Rabbit"
+        "Lapin tueur tué",
+        "Coniglio assassino assassinato",
+        "Gekillter Killerhase",
+        "Conejo asesino abatido",
+        "Coelho Assassino Zumbi",
+        "Martwy morderczy królik",
+        "Убитый кролик-убийца",
+        "Katledilen Katil Tavşan",
+        "被杀的杀手兔",
+        "倒された殺人ウサギ",
+        "처치된 킬러 래빗",
+        "已死去的嗜血兔",
+        "Убитий кріль-убивця"
       ]
     },
     "bDesc": {
@@ -16133,19 +16115,19 @@
     "bName": {
       "_value": [
         "Barely Scratched Black Knight",
-        "Barely Scratched Black Knight",
-        "Barely Scratched Black Knight",
-        "Barely Scratched Black Knight",
-        "Barely Scratched Black Knight",
-        "Barely Scratched Black Knight",
-        "Barely Scratched Black Knight",
-        "Barely Scratched Black Knight",
-        "Barely Scratched Black Knight",
-        "Barely Scratched Black Knight",
-        "Barely Scratched Black Knight",
-        "Barely Scratched Black Knight",
-        "Barely Scratched Black Knight",
-        "Barely Scratched Black Knight"
+        "Chevalier noir en pleine forme",
+        "Cavaliere nero con solo un graffio",
+        "Schwarzer Ritter mit nur einem Kratzer",
+        "Caballero negro sin un rasguño",
+        "Cavaleiro Negro Quase Ileso",
+        "Ledwo draśnięty czarny rycerz",
+        "Чёрный рыцарь с царапинкой",
+        "Hafif Sıyrıkla Atlatan Kara Şövalye",
+        "不痛不痒黑骑士",
+        "ほぼ無傷の黒騎士",
+        "간신히 긁힌 흑기사",
+        "聲稱「只是一點小傷」的黑騎士",
+        "Майже не подряпаний Чорний Лицар"
       ]
     },
     "bDesc": {
@@ -16171,19 +16153,19 @@
     "bName": {
       "_value": [
         "Sig.ra Giallo",
+        "Dame jaunâtre",
         "Sig.ra Giallo",
         "Sig.ra Giallo",
+        "Sra. amarilla",
         "Sig.ra Giallo",
+        "Signora Giallo",
+        "Синьора Джалло",
         "Sig.ra Giallo",
-        "Sig.ra Giallo",
-        "Sig.ra Giallo",
-        "Sig.ra Giallo",
-        "Sig.ra Giallo",
-        "Sig.ra Giallo",
-        "Sig.ra Giallo",
-        "Sig.ra Giallo",
-        "Sig.ra Giallo",
-        "Sig.ra Giallo"
+        "黄女士",
+        "シニョーラ・ジャッロ",
+        "시뇨라 지알로",
+        "懸疑黃衣夫人",
+        "Сіґра Джалло"
       ]
     },
     "bDesc": {
@@ -16209,19 +16191,19 @@
     "bName": {
       "_value": [
         "Skelebean",
+        "Harisquelette",
+        "Schelefagiolo",
+        "Skellibohne",
         "Skelebean",
-        "Skelebean",
-        "Skelebean",
-        "Skelebean",
-        "Skelebean",
-        "Skelebean",
-        "Skelebean",
-        "Skelebean",
-        "Skelebean",
-        "Skelebean",
-        "Skelebean",
-        "Skelebean",
-        "Skelebean"
+        "Esquelebobo",
+        "Fasolkoszkielet",
+        "Скелебоб",
+        "İskelefasulye",
+        "骷髅豆人",
+        "スケルビーン",
+        "스켈레빈",
+        "骷髏逗寶",
+        "Скелебоб"
       ]
     },
     "bDesc": {

@@ -2904,62 +2904,62 @@
     },
     "FindManyGildedClovers": {
       "description": {
-        "_value": "EXTRA: BIggus Discus"
+        "_value": "EXTRA : Biggus Discus"
       }
     },
     "GetMartHelloToLevel7": {
       "description": {
-        "_value": "EXTRA: Mart-Hello"
+        "_value": "EXTRA : Mart'Ello"
       }
     },
     "EvolveMartHello": {
       "description": {
-        "_value": "EXTRA: Hammer-Dah"
+        "_value": "EXTRA : Hammer-Dah"
       }
     },
     "Survive20minutesInScutum": {
       "description": {
-        "_value": "EXTRA: Amberborne"
+        "_value": "EXTRA : Amberborne"
       }
     },
     "Dark_14Amberborne": {
       "description": {
-        "_value": "EXTRA: XIV - Jaws of a Golden Sky"
+        "_value": "EXTRA: XIV - Mâchoires d'un ciel doré"
       }
     },
     "FindAntipyretic": {
       "description": {
-        "_value": "EXTRA: Antipyretic"
+        "_value": "EXTRA : Antipyrétique"
       }
     },
     "FindAmimic": {
       "description": {
-        "_value": "EXTRA: Amimic"
+        "_value": "EXTRA : Amimic"
       }
     },
     "Defeat1000SelfDestructEnemies": {
       "description": {
-        "_value": "EXTRA: Garneton"
+        "_value": "EXTRA : Garneton"
       }
     },
     "EvolveGarneton": {
       "description": {
-        "_value": "EXTRA: Cannone Ladonna"
+        "_value": "EXTRA : Cannone Ladonna"
       }
     },
     "Dark_07Cannone": {
       "description": {
-        "_value": "EXTRA: VII - Colorful Wall"
+        "_value": "EXTRA : VII - Mur coloré"
       }
     },
     "FindMPShout": {
       "description": {
-        "_value": "EXTRA: MP Shout"
+        "_value": "EXTRA : MP Shout"
       }
     },
     "Dark_15Challenge": {
       "description": {
-        "_value": "EXTRA: Everything to Lose"
+        "_value": "EXTRA : Tout à perdre"
       }
     }
   },
@@ -4386,7 +4386,7 @@
     },
     "FindManyGildedClovers": {
       "description": {
-        "_value": "EXTRA: BIggus Discus"
+        "_value": "EXTRA: Biggus Discus"
       }
     },
     "GetMartHelloToLevel7": {
@@ -4406,12 +4406,12 @@
     },
     "Dark_14Amberborne": {
       "description": {
-        "_value": "EXTRA: XIV - Jaws of a Golden Sky"
+        "_value": "EXTRA: XIV - Fauci di un cielo dorato"
       }
     },
     "FindAntipyretic": {
       "description": {
-        "_value": "EXTRA: Antipyretic"
+        "_value": "EXTRA: Antipiretico"
       }
     },
     "FindAmimic": {
@@ -4431,17 +4431,17 @@
     },
     "Dark_07Cannone": {
       "description": {
-        "_value": "EXTRA: VII - Colorful Wall"
+        "_value": "EXTRA: VII - Muro variopinto"
       }
     },
     "FindMPShout": {
       "description": {
-        "_value": "EXTRA: MP Shout"
+        "_value": "EXTRA: Grido MP"
       }
     },
     "Dark_15Challenge": {
       "description": {
-        "_value": "EXTRA: Everything to Lose"
+        "_value": "EXTRA: Tutto da perdere"
       }
     }
   },
@@ -5868,7 +5868,7 @@
     },
     "FindManyGildedClovers": {
       "description": {
-        "_value": "EXTRA: BIggus Discus"
+        "_value": "EXTRA: Biggus Discus"
       }
     },
     "GetMartHelloToLevel7": {
@@ -5888,12 +5888,12 @@
     },
     "Dark_14Amberborne": {
       "description": {
-        "_value": "EXTRA: XIV - Jaws of a Golden Sky"
+        "_value": "EXTRA: XIV - Schlund des Goldhimmels"
       }
     },
     "FindAntipyretic": {
       "description": {
-        "_value": "EXTRA: Antipyretic"
+        "_value": "EXTRA: Fiebersenker"
       }
     },
     "FindAmimic": {
@@ -5913,7 +5913,7 @@
     },
     "Dark_07Cannone": {
       "description": {
-        "_value": "EXTRA: VII - Colorful Wall"
+        "_value": "EXTRA: VII - Farbenfrohe Wand"
       }
     },
     "FindMPShout": {
@@ -5923,7 +5923,7 @@
     },
     "Dark_15Challenge": {
       "description": {
-        "_value": "EXTRA: Everything to Lose"
+        "_value": "EXTRA: Alles oder nichts"
       }
     }
   },
@@ -7350,62 +7350,62 @@
     },
     "FindManyGildedClovers": {
       "description": {
-        "_value": "EXTRA: BIggus Discus"
+        "_value": "ADICIONAL: Biggus Discus"
       }
     },
     "GetMartHelloToLevel7": {
       "description": {
-        "_value": "EXTRA: Mart-Hello"
+        "_value": "ADICIONAL: Mart-hello"
       }
     },
     "EvolveMartHello": {
       "description": {
-        "_value": "EXTRA: Hammer-Dah"
+        "_value": "ADICIONAL: Martillo-dah"
       }
     },
     "Survive20minutesInScutum": {
       "description": {
-        "_value": "EXTRA: Amberborne"
+        "_value": "ADICIONAL: Ambarino"
       }
     },
     "Dark_14Amberborne": {
       "description": {
-        "_value": "EXTRA: XIV - Jaws of a Golden Sky"
+        "_value": "ADICIONAL: XIV: Fauces de un cielo dorado"
       }
     },
     "FindAntipyretic": {
       "description": {
-        "_value": "EXTRA: Antipyretic"
+        "_value": "ADICIONAL: Antipirético"
       }
     },
     "FindAmimic": {
       "description": {
-        "_value": "EXTRA: Amimic"
+        "_value": "ADICIONAL: Amimo"
       }
     },
     "Defeat1000SelfDestructEnemies": {
       "description": {
-        "_value": "EXTRA: Garneton"
+        "_value": "ADICIONAL: Garneton"
       }
     },
     "EvolveGarneton": {
       "description": {
-        "_value": "EXTRA: Cannone Ladonna"
+        "_value": "ADICIONAL: Cannone Ladonna"
       }
     },
     "Dark_07Cannone": {
       "description": {
-        "_value": "EXTRA: VII - Colorful Wall"
+        "_value": "ADICIONAL: VII: Muro colorido"
       }
     },
     "FindMPShout": {
       "description": {
-        "_value": "EXTRA: MP Shout"
+        "_value": "ADICIONAL: Grito MP"
       }
     },
     "Dark_15Challenge": {
       "description": {
-        "_value": "EXTRA: Everything to Lose"
+        "_value": "ADICIONAL: Todo que perder"
       }
     }
   },
@@ -8832,7 +8832,7 @@
     },
     "FindManyGildedClovers": {
       "description": {
-        "_value": "EXTRA: BIggus Discus"
+        "_value": "EXTRA: Biggus Discus"
       }
     },
     "GetMartHelloToLevel7": {
@@ -8842,7 +8842,7 @@
     },
     "EvolveMartHello": {
       "description": {
-        "_value": "EXTRA: Hammer-Dah"
+        "_value": "EXTRA: Mertadelo"
       }
     },
     "Survive20minutesInScutum": {
@@ -8852,17 +8852,17 @@
     },
     "Dark_14Amberborne": {
       "description": {
-        "_value": "EXTRA: XIV - Jaws of a Golden Sky"
+        "_value": "EXTRA: XIV - Confins de um Céu Dourado"
       }
     },
     "FindAntipyretic": {
       "description": {
-        "_value": "EXTRA: Antipyretic"
+        "_value": "EXTRA: Antipirético"
       }
     },
     "FindAmimic": {
       "description": {
-        "_value": "EXTRA: Amimic"
+        "_value": "EXTRA: Amímigo"
       }
     },
     "Defeat1000SelfDestructEnemies": {
@@ -8872,12 +8872,12 @@
     },
     "EvolveGarneton": {
       "description": {
-        "_value": "EXTRA: Cannone Ladonna"
+        "_value": "EXTRA: Canhão Ladonna"
       }
     },
     "Dark_07Cannone": {
       "description": {
-        "_value": "EXTRA: VII - Colorful Wall"
+        "_value": "EXTRA: VII - Muralha Colorida"
       }
     },
     "FindMPShout": {
@@ -8887,7 +8887,7 @@
     },
     "Dark_15Challenge": {
       "description": {
-        "_value": "EXTRA: Everything to Lose"
+        "_value": "EXTRA: Tudo a Perder"
       }
     }
   },
@@ -10314,62 +10314,62 @@
     },
     "FindManyGildedClovers": {
       "description": {
-        "_value": "EXTRA: BIggus Discus"
+        "_value": "EKSTRA: Biggus Discus"
       }
     },
     "GetMartHelloToLevel7": {
       "description": {
-        "_value": "EXTRA: Mart-Hello"
+        "_value": "EKSTRA: Mart-hello"
       }
     },
     "EvolveMartHello": {
       "description": {
-        "_value": "EXTRA: Hammer-Dah"
+        "_value": "EKSTRA: Młot-bum"
       }
     },
     "Survive20minutesInScutum": {
       "description": {
-        "_value": "EXTRA: Amberborne"
+        "_value": "EKSTRA: Amberbone"
       }
     },
     "Dark_14Amberborne": {
       "description": {
-        "_value": "EXTRA: XIV - Jaws of a Golden Sky"
+        "_value": "EKSTRA: XIV – Szczęki Złotego Nieba"
       }
     },
     "FindAntipyretic": {
       "description": {
-        "_value": "EXTRA: Antipyretic"
+        "_value": "EKSTRA: Paracetamol"
       }
     },
     "FindAmimic": {
       "description": {
-        "_value": "EXTRA: Amimic"
+        "_value": "EKSTRA: Amimik"
       }
     },
     "Defeat1000SelfDestructEnemies": {
       "description": {
-        "_value": "EXTRA: Garneton"
+        "_value": "EKSTRA: Garneton"
       }
     },
     "EvolveGarneton": {
       "description": {
-        "_value": "EXTRA: Cannone Ladonna"
+        "_value": "EKSTRA: Cannone Ladonna"
       }
     },
     "Dark_07Cannone": {
       "description": {
-        "_value": "EXTRA: VII - Colorful Wall"
+        "_value": "EKSTRA: VII – Ściana kolorów"
       }
     },
     "FindMPShout": {
       "description": {
-        "_value": "EXTRA: MP Shout"
+        "_value": "EKSTRA: MP Shout"
       }
     },
     "Dark_15Challenge": {
       "description": {
-        "_value": "EXTRA: Everything to Lose"
+        "_value": "EKSTRA: Wysoka stawka"
       }
     }
   },
@@ -11796,62 +11796,62 @@
     },
     "FindManyGildedClovers": {
       "description": {
-        "_value": "EXTRA: BIggus Discus"
+        "_value": "ДОПОЛНИТЕЛЬНО: Биггус-Дискус"
       }
     },
     "GetMartHelloToLevel7": {
       "description": {
-        "_value": "EXTRA: Mart-Hello"
+        "_value": "ДОПОЛНИТЕЛЬНО: Март-Прив"
       }
     },
     "EvolveMartHello": {
       "description": {
-        "_value": "EXTRA: Hammer-Dah"
+        "_value": "ДОПОЛНИТЕЛЬНО: Да-Молот"
       }
     },
     "Survive20minutesInScutum": {
       "description": {
-        "_value": "EXTRA: Amberborne"
+        "_value": "ДОПОЛНИТЕЛЬНО: Янтарник"
       }
     },
     "Dark_14Amberborne": {
       "description": {
-        "_value": "EXTRA: XIV - Jaws of a Golden Sky"
+        "_value": "ДОПОЛНИТЕЛЬНО: XIV — Жерло золотого неба"
       }
     },
     "FindAntipyretic": {
       "description": {
-        "_value": "EXTRA: Antipyretic"
+        "_value": "ДОПОЛНИТЕЛЬНО: Жаропонижающее"
       }
     },
     "FindAmimic": {
       "description": {
-        "_value": "EXTRA: Amimic"
+        "_value": "ДОПОЛНИТЕЛЬНО: Амимик"
       }
     },
     "Defeat1000SelfDestructEnemies": {
       "description": {
-        "_value": "EXTRA: Garneton"
+        "_value": "ДОПОЛНИТЕЛЬНО: Гарнетон"
       }
     },
     "EvolveGarneton": {
       "description": {
-        "_value": "EXTRA: Cannone Ladonna"
+        "_value": "ДОПОЛНИТЕЛЬНО: Канноне Ладонна"
       }
     },
     "Dark_07Cannone": {
       "description": {
-        "_value": "EXTRA: VII - Colorful Wall"
+        "_value": "ДОПОЛНИТЕЛЬНО: VII — Пёстрая стена"
       }
     },
     "FindMPShout": {
       "description": {
-        "_value": "EXTRA: MP Shout"
+        "_value": "ДОПОЛНИТЕЛЬНО: Мегакрик"
       }
     },
     "Dark_15Challenge": {
       "description": {
-        "_value": "EXTRA: Everything to Lose"
+        "_value": "ДОПОЛНИТЕЛЬНО: Всё на кону"
       }
     }
   },
@@ -13278,62 +13278,62 @@
     },
     "FindManyGildedClovers": {
       "description": {
-        "_value": "EXTRA: BIggus Discus"
+        "_value": "EKSTRA: Biggus Discus"
       }
     },
     "GetMartHelloToLevel7": {
       "description": {
-        "_value": "EXTRA: Mart-Hello"
+        "_value": "EKSTRA: Mart-Hello"
       }
     },
     "EvolveMartHello": {
       "description": {
-        "_value": "EXTRA: Hammer-Dah"
+        "_value": "EKSTRA: Çekiç-Dah"
       }
     },
     "Survive20minutesInScutum": {
       "description": {
-        "_value": "EXTRA: Amberborne"
+        "_value": "EKSTRA: Amberborne"
       }
     },
     "Dark_14Amberborne": {
       "description": {
-        "_value": "EXTRA: XIV - Jaws of a Golden Sky"
+        "_value": "EKSTRA: IV - Altın Gökün Dişleri"
       }
     },
     "FindAntipyretic": {
       "description": {
-        "_value": "EXTRA: Antipyretic"
+        "_value": "EKSTRA: Antipiretik"
       }
     },
     "FindAmimic": {
       "description": {
-        "_value": "EXTRA: Amimic"
+        "_value": "EKSTRA: Amimic"
       }
     },
     "Defeat1000SelfDestructEnemies": {
       "description": {
-        "_value": "EXTRA: Garneton"
+        "_value": "EKSTRA: Garneton"
       }
     },
     "EvolveGarneton": {
       "description": {
-        "_value": "EXTRA: Cannone Ladonna"
+        "_value": "EKSTRA: Cannone Ladonna"
       }
     },
     "Dark_07Cannone": {
       "description": {
-        "_value": "EXTRA: VII - Colorful Wall"
+        "_value": "EKSTRA: VII - Rengârenk Duvar"
       }
     },
     "FindMPShout": {
       "description": {
-        "_value": "EXTRA: MP Shout"
+        "_value": "EKSTRA: MP Shout"
       }
     },
     "Dark_15Challenge": {
       "description": {
-        "_value": "EXTRA: Everything to Lose"
+        "_value": "EKSTRA: Kaybedilecek Her Şey"
       }
     }
   },
@@ -14760,62 +14760,62 @@
     },
     "FindManyGildedClovers": {
       "description": {
-        "_value": "EXTRA: BIggus Discus"
+        "_value": "额外：比格迪克斯"
       }
     },
     "GetMartHelloToLevel7": {
       "description": {
-        "_value": "EXTRA: Mart-Hello"
+        "_value": "额外：玛特-哈喽"
       }
     },
     "EvolveMartHello": {
       "description": {
-        "_value": "EXTRA: Hammer-Dah"
+        "_value": "额外：锤子-哒"
       }
     },
     "Survive20minutesInScutum": {
       "description": {
-        "_value": "EXTRA: Amberborne"
+        "_value": "额外：安珀博恩"
       }
     },
     "Dark_14Amberborne": {
       "description": {
-        "_value": "EXTRA: XIV - Jaws of a Golden Sky"
+        "_value": "额外：XIV - 金色苍穹之颚"
       }
     },
     "FindAntipyretic": {
       "description": {
-        "_value": "EXTRA: Antipyretic"
+        "_value": "额外：退烧药"
       }
     },
     "FindAmimic": {
       "description": {
-        "_value": "EXTRA: Amimic"
+        "_value": "额外：谜谜怪"
       }
     },
     "Defeat1000SelfDestructEnemies": {
       "description": {
-        "_value": "EXTRA: Garneton"
+        "_value": "额外：加内顿"
       }
     },
     "EvolveGarneton": {
       "description": {
-        "_value": "EXTRA: Cannone Ladonna"
+        "_value": "额外：加农 拉多纳"
       }
     },
     "Dark_07Cannone": {
       "description": {
-        "_value": "EXTRA: VII - Colorful Wall"
+        "_value": "额外： VII - 多彩墙壁"
       }
     },
     "FindMPShout": {
       "description": {
-        "_value": "EXTRA: MP Shout"
+        "_value": "额外：MP啸啸"
       }
     },
     "Dark_15Challenge": {
       "description": {
-        "_value": "EXTRA: Everything to Lose"
+        "_value": "额外：倾家荡产"
       }
     }
   },
@@ -16242,62 +16242,62 @@
     },
     "FindManyGildedClovers": {
       "description": {
-        "_value": "EXTRA: BIggus Discus"
+        "_value": "追加：大円盤"
       }
     },
     "GetMartHelloToLevel7": {
       "description": {
-        "_value": "EXTRA: Mart-Hello"
+        "_value": "追加：マルト・ハロー"
       }
     },
     "EvolveMartHello": {
       "description": {
-        "_value": "EXTRA: Hammer-Dah"
+        "_value": "追加：ハンマー・ダー"
       }
     },
     "Survive20minutesInScutum": {
       "description": {
-        "_value": "EXTRA: Amberborne"
+        "_value": "追加：アンバーボーン"
       }
     },
     "Dark_14Amberborne": {
       "description": {
-        "_value": "EXTRA: XIV - Jaws of a Golden Sky"
+        "_value": "追加：XIV - 大口開く黄金の空"
       }
     },
     "FindAntipyretic": {
       "description": {
-        "_value": "EXTRA: Antipyretic"
+        "_value": "追加：解熱剤"
       }
     },
     "FindAmimic": {
       "description": {
-        "_value": "EXTRA: Amimic"
+        "_value": "追加：アミミック"
       }
     },
     "Defeat1000SelfDestructEnemies": {
       "description": {
-        "_value": "EXTRA: Garneton"
+        "_value": "追加：ガルネトン"
       }
     },
     "EvolveGarneton": {
       "description": {
-        "_value": "EXTRA: Cannone Ladonna"
+        "_value": "追加：キャノーネ・ラドンナ"
       }
     },
     "Dark_07Cannone": {
       "description": {
-        "_value": "EXTRA: VII - Colorful Wall"
+        "_value": "追加：VII - 多彩な壁"
       }
     },
     "FindMPShout": {
       "description": {
-        "_value": "EXTRA: MP Shout"
+        "_value": "追加：MPシャウト"
       }
     },
     "Dark_15Challenge": {
       "description": {
-        "_value": "EXTRA: Everything to Lose"
+        "_value": "追加：失うものすべて"
       }
     }
   },
@@ -17724,62 +17724,62 @@
     },
     "FindManyGildedClovers": {
       "description": {
-        "_value": "EXTRA: BIggus Discus"
+        "_value": "추가: 비거스 디스커스"
       }
     },
     "GetMartHelloToLevel7": {
       "description": {
-        "_value": "EXTRA: Mart-Hello"
+        "_value": "추가: 마트-헬로"
       }
     },
     "EvolveMartHello": {
       "description": {
-        "_value": "EXTRA: Hammer-Dah"
+        "_value": "추가: 해머-다"
       }
     },
     "Survive20minutesInScutum": {
       "description": {
-        "_value": "EXTRA: Amberborne"
+        "_value": "추가: 앰버본"
       }
     },
     "Dark_14Amberborne": {
       "description": {
-        "_value": "EXTRA: XIV - Jaws of a Golden Sky"
+        "_value": "추가: XIV - 황금 하늘의 주둥이"
       }
     },
     "FindAntipyretic": {
       "description": {
-        "_value": "EXTRA: Antipyretic"
+        "_value": "추가: 해열제"
       }
     },
     "FindAmimic": {
       "description": {
-        "_value": "EXTRA: Amimic"
+        "_value": "추가: 아미믹"
       }
     },
     "Defeat1000SelfDestructEnemies": {
       "description": {
-        "_value": "EXTRA: Garneton"
+        "_value": "추가: 가네톤"
       }
     },
     "EvolveGarneton": {
       "description": {
-        "_value": "EXTRA: Cannone Ladonna"
+        "_value": "추가: 칸노네 라돈나"
       }
     },
     "Dark_07Cannone": {
       "description": {
-        "_value": "EXTRA: VII - Colorful Wall"
+        "_value": "추가: VII - 다채로운 벽"
       }
     },
     "FindMPShout": {
       "description": {
-        "_value": "EXTRA: MP Shout"
+        "_value": "추가: MP 샤우트"
       }
     },
     "Dark_15Challenge": {
       "description": {
-        "_value": "EXTRA: Everything to Lose"
+        "_value": "추가: 죄다 잃을 것들"
       }
     }
   },
@@ -19206,62 +19206,62 @@
     },
     "FindManyGildedClovers": {
       "description": {
-        "_value": "EXTRA: BIggus Discus"
+        "_value": "額外：巨碟舞廳"
       }
     },
     "GetMartHelloToLevel7": {
       "description": {
-        "_value": "EXTRA: Mart-Hello"
+        "_value": "額外：哈囉鎚"
       }
     },
     "EvolveMartHello": {
       "description": {
-        "_value": "EXTRA: Hammer-Dah"
+        "_value": "額外：鏘鏘鎚"
       }
     },
     "Survive20minutesInScutum": {
       "description": {
-        "_value": "EXTRA: Amberborne"
+        "_value": "額外：琥珀仔"
       }
     },
     "Dark_14Amberborne": {
       "description": {
-        "_value": "EXTRA: XIV - Jaws of a Golden Sky"
+        "_value": "額外：XIV－黃金蒼穹之顎"
       }
     },
     "FindAntipyretic": {
       "description": {
-        "_value": "EXTRA: Antipyretic"
+        "_value": "額外：退燒藥"
       }
     },
     "FindAmimic": {
       "description": {
-        "_value": "EXTRA: Amimic"
+        "_value": "額外：寶友箱"
       }
     },
     "Defeat1000SelfDestructEnemies": {
       "description": {
-        "_value": "EXTRA: Garneton"
+        "_value": "額外：石榴巨砲"
       }
     },
     "EvolveGarneton": {
       "description": {
-        "_value": "EXTRA: Cannone Ladonna"
+        "_value": "額外：巨砲女王"
       }
     },
     "Dark_07Cannone": {
       "description": {
-        "_value": "EXTRA: VII - Colorful Wall"
+        "_value": "額外：VII－繽紛之牆"
       }
     },
     "FindMPShout": {
       "description": {
-        "_value": "EXTRA: MP Shout"
+        "_value": "額外：尬廣大聲公"
       }
     },
     "Dark_15Challenge": {
       "description": {
-        "_value": "EXTRA: Everything to Lose"
+        "_value": "額外：傾家蕩產"
       }
     }
   },
@@ -20688,62 +20688,62 @@
     },
     "FindManyGildedClovers": {
       "description": {
-        "_value": "EXTRA: BIggus Discus"
+        "_value": "ДОДАТКОВО: Великий Дискач"
       }
     },
     "GetMartHelloToLevel7": {
       "description": {
-        "_value": "EXTRA: Mart-Hello"
+        "_value": "ДОДАТКОВО: Молотело"
       }
     },
     "EvolveMartHello": {
       "description": {
-        "_value": "EXTRA: Hammer-Dah"
+        "_value": "ДОДАТКОВО: Моло-Так"
       }
     },
     "Survive20minutesInScutum": {
       "description": {
-        "_value": "EXTRA: Amberborne"
+        "_value": "ДОДАТКОВО: Янтарнород"
       }
     },
     "Dark_14Amberborne": {
       "description": {
-        "_value": "EXTRA: XIV - Jaws of a Golden Sky"
+        "_value": "ДОДАТКОВО: XIV — «Паща Золотих Небес»"
       }
     },
     "FindAntipyretic": {
       "description": {
-        "_value": "EXTRA: Antipyretic"
+        "_value": "ДОДАТКОВО: Жарознижувальне"
       }
     },
     "FindAmimic": {
       "description": {
-        "_value": "EXTRA: Amimic"
+        "_value": "ДОДАТКОВО: Дружньомімік"
       }
     },
     "Defeat1000SelfDestructEnemies": {
       "description": {
-        "_value": "EXTRA: Garneton"
+        "_value": "ДОДАТКОВО: Гранатон"
       }
     },
     "EvolveGarneton": {
       "description": {
-        "_value": "EXTRA: Cannone Ladonna"
+        "_value": "ДОДАТКОВО: Каноне Ладонна"
       }
     },
     "Dark_07Cannone": {
       "description": {
-        "_value": "EXTRA: VII - Colorful Wall"
+        "_value": "ДОДАТКОВО: VII — «Різнобарвна Стіна»"
       }
     },
     "FindMPShout": {
       "description": {
-        "_value": "EXTRA: MP Shout"
+        "_value": "ДОДАТКОВО: Крик МП"
       }
     },
     "Dark_15Challenge": {
       "description": {
-        "_value": "EXTRA: Everything to Lose"
+        "_value": "ДОДАТКОВО: Усе програти"
       }
     }
   }

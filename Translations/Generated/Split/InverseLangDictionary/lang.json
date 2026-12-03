@@ -2944,6 +2944,18 @@
     },
     "stageSelection_expansions": {
       "_value": "Expansions"
+    },
+    "workshopItemDownload_title": {
+      "_value": "Downloading Character"
+    },
+    "workshopItemDownload_desc": {
+      "_value": "Downloading a teammate's custom character from the Steam Workshop. Please wait..."
+    },
+    "workshopItemDownloadFailed_desc": {
+      "_value": "A teammate's custom character couldn't be downloaded from the Steam Workshop. They'll need to pick another character."
+    },
+    "workshopItemSharedFailed_desc": {
+      "_value": "A teammate couldn't download this character. Pick another one."
     }
   },
   "fr": {
@@ -5761,136 +5773,148 @@
       "_value": "Mods"
     },
     "mods_workshop_page": {
-      "_value": "Vampire Survivors Steam Workshop"
+      "_value": "Workshop Steam de Vampire Survivors"
     },
     "mods_active_items": {
-      "_value": "Active Workshop items"
+      "_value": "Objets du Workshop actifs"
     },
     "mods_no_items": {
-      "_value": "No Workshop items are subscribed."
+      "_value": "Aucun abonnement à un objet du Workshop."
     },
     "mods_upload_desc": {
-      "_value": "Upload a character to the Workshop"
+      "_value": "Charger un personnage sur le Workshop"
     },
     "mods_upload": {
-      "_value": "UPLOAD"
+      "_value": "PUBLIER"
     },
     "mods_upload_title": {
-      "_value": "Upload a character to the Workshop"
+      "_value": "Publier un personnage sur le Workshop"
     },
     "mods_select_file": {
-      "_value": "Select character file (.zip)"
+      "_value": "Sélectionner un fichier personnage (.zip)"
     },
     "mods_select_preview": {
-      "_value": "Select preview image"
+      "_value": "Sélectionner une image d'aperçu"
     },
     "mods_no_item_id": {
-      "_value": "No workshop ID"
+      "_value": "Aucun identifiant Workshop"
     },
     "mods_terms": {
-      "_value": "By submitting this item, you agree to the"
+      "_value": "En soumettant cet objet, vous acceptez les"
     },
     "mods_terms_link": {
-      "_value": "workshop terms of service"
+      "_value": "conditions générales du Workshop"
     },
     "mods_instructions": {
       "_value": "Instructions"
     },
     "mods_instructions_1": {
-      "_value": "1) Select the character you want to upload (a .zip made with a character editor)"
+      "_value": "1) Sélectionnez le personnage que vous souhaitez publier (un fichier .zip créé via un éditeur de personnage)."
     },
     "mods_instructions_2": {
-      "_value": "2) Select a preview image (.png or .jpg, up to 1 MB)"
+      "_value": "2) Sélectionnez une image d'aperçu (.png ou .jpg, taille maximale de 1 Mo)."
     },
     "mods_instructions_3": {
-      "_value": "3) Add the character's Workshop ID if you're updating it, leave empty if it's a new character"
+      "_value": "3) Ajoutez l'identifiant Workshop du personnage s'il s'agit d'une mise à jour de personnage, laissez le champ vide s'il s'agit d'un nouveau personnage."
     },
     "mods_instructions_4": {
-      "_value": "4) Upload it and take note of the Workshop ID if it's a new character. Use it when you want to update it"
+      "_value": "4) Publiez-le et notez l'identifiant Workshop s'il s'agit d'un nouveau personnage. Vous en aurez besoin lorsque vous souhaiterez le mettre à jour."
     },
     "mods_instructions_5": {
-      "_value": "5) Check and edit your character in the Steam Workshop, then set it public when it's ready"
+      "_value": "5) Vérifiez et modifiez votre personnage sur le Workshop Steam, puis rendez-le public lorsqu'il est prêt."
     },
     "mods_steam_ok": {
-      "_value": "Steam initialization OK!"
+      "_value": "Initialisation de Steam réussie !"
     },
     "mods_steam_missing": {
-      "_value": "Steam is not running, so uploading is not available."
+      "_value": "Steam n'est pas en cours d'exécution, la publication n'est donc pas disponible."
     },
     "mods_no_picker": {
-      "_value": "No file dialog is available here. Type or paste the path instead."
+      "_value": "Il n'y a pas de boîte de dialogue de sélection de fichier. À la place, saisissez ou collez le chemin d'accès."
     },
     "mods_selected": {
-      "_value": "Selected"
+      "_value": "Sélectionné"
     },
     "mods_uploading": {
-      "_value": "Uploading"
+      "_value": "Publication en cours"
     },
     "mods_item_id_title": {
-      "_value": "Mod ID (optional)"
+      "_value": "Identifiant du mod (facultatif)"
     },
     "mods_status_downloading": {
-      "_value": "Downloading {0}%"
+      "_value": "Téléchargement à {0} %"
     },
     "mods_status_pending": {
-      "_value": "Waiting to download"
+      "_value": "En attente de téléchargement"
     },
     "mods_status_not_downloaded": {
-      "_value": "Not downloaded"
+      "_value": "Téléchargement non effectué"
     },
     "mods_status_update": {
-      "_value": "Update pending"
+      "_value": "Mise à jour en attente"
     },
     "mods_status_not_loaded": {
-      "_value": "Downloaded, reload to play"
+      "_value": "Téléchargement effectué, actualisez pour jouer"
     },
     "mods_status_unsubscribed": {
-      "_value": "Unsubscribed, reload to remove"
+      "_value": "Désabonné, actualisez pour retirer"
     },
     "mods_load_new": {
-      "_value": "RELOAD"
+      "_value": "ACTUALISER"
     },
     "mods_loading": {
-      "_value": "Reloading the Workshop characters..."
+      "_value": "Actualisation des personnages du Workshop…"
     },
     "mods_status_unsubscribed_done": {
-      "_value": "Unsubscribed"
+      "_value": "Désabonné"
     },
     "mods_reload_changes": {
-      "_value": "Since the characters were loaded: {0} downloaded, {1} unsubscribed"
+      "_value": "Depuis le chargement des personnages : {0} téléchargé(s), {1} désabonné(s)"
     },
     "mods_unsubscribe_confirm": {
-      "_value": "Unsubscribe from this item?"
+      "_value": "Se désabonner de cet objet ?"
     },
     "options_announcer": {
-      "_value": "Announcer (Menu)"
+      "_value": "ANNONCEUR (Menu)"
     },
     "options_announcer_volume": {
-      "_value": "Voice volume"
+      "_value": "Volume des voix"
     },
     "scutusSelector_title": {
-      "_value": "Shield Selector"
+      "_value": "Sélectionneur de bouclier"
     },
     "options_announcer_gameplay": {
-      "_value": "Announcer (Game)"
+      "_value": "ANNONCEUR (Jeu)"
     },
     "credits_announcer_game": {
-      "_value": "GAME ANNOUNCER VO"
+      "_value": "ANNONCEUR DE JEU VO"
     },
     "joyConsAttached_title": {
-      "_value": "Joy-Con attached"
+      "_value": "Joy-Con attaché"
     },
     "joyConsAttached_desc": {
-      "_value": "Please detach the Joy-Con from the console to continue playing co-op."
+      "_value": "Veuillez détacher le Joy-Con de la console pour continuer à jouer en coop."
     },
     "options_showHelpers": {
-      "_value": "Show menu helpers"
+      "_value": "Afficher les aides de menu"
     },
     "stageSelection_baseGame": {
-      "_value": "Base Game"
+      "_value": "Jeu de base"
     },
     "stageSelection_expansions": {
-      "_value": "Expansions"
+      "_value": "Extensions"
+    },
+    "workshopItemDownload_title": {
+      "_value": "Downloading Character"
+    },
+    "workshopItemDownload_desc": {
+      "_value": "Downloading a teammate's custom character from the Steam Workshop. Please wait..."
+    },
+    "workshopItemDownloadFailed_desc": {
+      "_value": "A teammate's custom character couldn't be downloaded from the Steam Workshop. They'll need to pick another character."
+    },
+    "workshopItemSharedFailed_desc": {
+      "_value": "A teammate couldn't download this character. Pick another one."
     }
   },
   "it": {
@@ -8705,139 +8729,151 @@
       "_value": "Projectiles bounce %0 more time.\\n"
     },
     "options_tab_mods": {
-      "_value": "Mods"
+      "_value": "Mod"
     },
     "mods_workshop_page": {
-      "_value": "Vampire Survivors Steam Workshop"
+      "_value": "Steam Workshop di Vampire Survivors"
     },
     "mods_active_items": {
-      "_value": "Active Workshop items"
+      "_value": "Elementi Workshop attivi"
     },
     "mods_no_items": {
-      "_value": "No Workshop items are subscribed."
+      "_value": "Non hai sottoscrizioni attive per nessun elemento del Workshop."
     },
     "mods_upload_desc": {
-      "_value": "Upload a character to the Workshop"
+      "_value": "Carica un personaggio sul Workshop"
     },
     "mods_upload": {
-      "_value": "UPLOAD"
+      "_value": "CARICA"
     },
     "mods_upload_title": {
-      "_value": "Upload a character to the Workshop"
+      "_value": "Carica un personaggio sul Workshop"
     },
     "mods_select_file": {
-      "_value": "Select character file (.zip)"
+      "_value": "Seleziona il file di un personaggio (.zip)"
     },
     "mods_select_preview": {
-      "_value": "Select preview image"
+      "_value": "Seleziona l'immagine di anteprima"
     },
     "mods_no_item_id": {
-      "_value": "No workshop ID"
+      "_value": "Nessun ID Workshop"
     },
     "mods_terms": {
-      "_value": "By submitting this item, you agree to the"
+      "_value": "Caricando questo elemento, accetti"
     },
     "mods_terms_link": {
-      "_value": "workshop terms of service"
+      "_value": "i termini di servizio del Workshop."
     },
     "mods_instructions": {
-      "_value": "Instructions"
+      "_value": "Istruzioni"
     },
     "mods_instructions_1": {
-      "_value": "1) Select the character you want to upload (a .zip made with a character editor)"
+      "_value": "1) Seleziona il personaggio che vuoi caricare (un file .zip creato con un editor di personaggi)."
     },
     "mods_instructions_2": {
-      "_value": "2) Select a preview image (.png or .jpg, up to 1 MB)"
+      "_value": "2) Seleziona l'immagine di anteprima (in formato .png o .jpg, fino a 1 MB di dimensioni)."
     },
     "mods_instructions_3": {
-      "_value": "3) Add the character's Workshop ID if you're updating it, leave empty if it's a new character"
+      "_value": "3) Se si tratta di un aggiornamento, aggiungi l'identificativo Workshop del personaggio; se si tratta di un nuovo personaggio, non è necessario aggiungerlo."
     },
     "mods_instructions_4": {
-      "_value": "4) Upload it and take note of the Workshop ID if it's a new character. Use it when you want to update it"
+      "_value": "4) Se si tratta di un nuovo personaggio, caricalo e annota l'identificativo Workshop. Ti servirà quando vorrai aggiornarlo."
     },
     "mods_instructions_5": {
-      "_value": "5) Check and edit your character in the Steam Workshop, then set it public when it's ready"
+      "_value": "5) Controlla e modifica il tuo personaggio nel Workshop di Steam, e quando è pronto impostalo come pubblico."
     },
     "mods_steam_ok": {
-      "_value": "Steam initialization OK!"
+      "_value": "Inizializzazione di Steam riuscita!"
     },
     "mods_steam_missing": {
-      "_value": "Steam is not running, so uploading is not available."
+      "_value": "Steam non è in esecuzione, pertanto non è possibile caricare file."
     },
     "mods_no_picker": {
-      "_value": "No file dialog is available here. Type or paste the path instead."
+      "_value": "Nessuna finestra informativa dei file disponibile. Digita manualmente o incolla il percorso."
     },
     "mods_selected": {
-      "_value": "Selected"
+      "_value": "Selezionato"
     },
     "mods_uploading": {
-      "_value": "Uploading"
+      "_value": "Caricamento in corso"
     },
     "mods_item_id_title": {
-      "_value": "Mod ID (optional)"
+      "_value": "ID mod (opzionale)"
     },
     "mods_status_downloading": {
-      "_value": "Downloading {0}%"
+      "_value": "Download {0}%"
     },
     "mods_status_pending": {
-      "_value": "Waiting to download"
+      "_value": "Download in attesa"
     },
     "mods_status_not_downloaded": {
-      "_value": "Not downloaded"
+      "_value": "Non scaricato"
     },
     "mods_status_update": {
-      "_value": "Update pending"
+      "_value": "Aggiornamento in attesa"
     },
     "mods_status_not_loaded": {
-      "_value": "Downloaded, reload to play"
+      "_value": "Scaricato, pronto all'uso"
     },
     "mods_status_unsubscribed": {
-      "_value": "Unsubscribed, reload to remove"
+      "_value": "Sottoscrizione annullata, ricarica per rimuoverla"
     },
     "mods_load_new": {
-      "_value": "RELOAD"
+      "_value": "RICARICA"
     },
     "mods_loading": {
-      "_value": "Reloading the Workshop characters..."
+      "_value": "Ricaricamento dei personaggi del Workshop..."
     },
     "mods_status_unsubscribed_done": {
-      "_value": "Unsubscribed"
+      "_value": "Sottoscrizione annullata"
     },
     "mods_reload_changes": {
-      "_value": "Since the characters were loaded: {0} downloaded, {1} unsubscribed"
+      "_value": "Da quando sono stati caricati i personaggi: download {0}, sottoscrizioni annullate {1}"
     },
     "mods_unsubscribe_confirm": {
-      "_value": "Unsubscribe from this item?"
+      "_value": "Vuoi rimuovere la sottoscrizione per questo elemento?"
     },
     "options_announcer": {
-      "_value": "Announcer (Menu)"
+      "_value": "Annunciatore (Menu)"
     },
     "options_announcer_volume": {
-      "_value": "Voice volume"
+      "_value": "Volume voce"
     },
     "scutusSelector_title": {
-      "_value": "Shield Selector"
+      "_value": "Selezione scudo"
     },
     "options_announcer_gameplay": {
-      "_value": "Announcer (Game)"
+      "_value": "Annunciatore (Gioco)"
     },
     "credits_announcer_game": {
-      "_value": "GAME ANNOUNCER VO"
+      "_value": "DOPPIAGGIO ANNUNCIATORE GIOCO"
     },
     "joyConsAttached_title": {
-      "_value": "Joy-Con attached"
+      "_value": "Joy-Con collegato"
     },
     "joyConsAttached_desc": {
-      "_value": "Please detach the Joy-Con from the console to continue playing co-op."
+      "_value": "Scollega il Joy-Con dalla console per continuare a giocare in modalità cooperativa."
     },
     "options_showHelpers": {
-      "_value": "Show menu helpers"
+      "_value": "Mostra gli aiuti nel menu"
     },
     "stageSelection_baseGame": {
-      "_value": "Base Game"
+      "_value": "Gioco di base"
     },
     "stageSelection_expansions": {
-      "_value": "Expansions"
+      "_value": "Espansioni"
+    },
+    "workshopItemDownload_title": {
+      "_value": "Downloading Character"
+    },
+    "workshopItemDownload_desc": {
+      "_value": "Downloading a teammate's custom character from the Steam Workshop. Please wait..."
+    },
+    "workshopItemDownloadFailed_desc": {
+      "_value": "A teammate's custom character couldn't be downloaded from the Steam Workshop. They'll need to pick another character."
+    },
+    "workshopItemSharedFailed_desc": {
+      "_value": "A teammate couldn't download this character. Pick another one."
     }
   },
   "de": {
@@ -11658,133 +11694,145 @@
       "_value": "Vampire Survivors Steam Workshop"
     },
     "mods_active_items": {
-      "_value": "Active Workshop items"
+      "_value": "Aktive Workshop-Abonnements"
     },
     "mods_no_items": {
-      "_value": "No Workshop items are subscribed."
+      "_value": "Du hast keine aktiven Abonnements."
     },
     "mods_upload_desc": {
-      "_value": "Upload a character to the Workshop"
+      "_value": "Einen Charakter im Workshop hochladen"
     },
     "mods_upload": {
-      "_value": "UPLOAD"
+      "_value": "HOCHLADEN"
     },
     "mods_upload_title": {
-      "_value": "Upload a character to the Workshop"
+      "_value": "Einen Charakter im Workshop hochladen"
     },
     "mods_select_file": {
-      "_value": "Select character file (.zip)"
+      "_value": "Charakterdatei auswählen (.zip)"
     },
     "mods_select_preview": {
-      "_value": "Select preview image"
+      "_value": "Vorschaubild auswählen"
     },
     "mods_no_item_id": {
-      "_value": "No workshop ID"
+      "_value": "Keine Workshop-ID"
     },
     "mods_terms": {
-      "_value": "By submitting this item, you agree to the"
+      "_value": "Durch das Hochladen dieser Datei akzeptierst du die"
     },
     "mods_terms_link": {
-      "_value": "workshop terms of service"
+      "_value": "Nutzungsbedingungen des Workshops"
     },
     "mods_instructions": {
-      "_value": "Instructions"
+      "_value": "Anleitung"
     },
     "mods_instructions_1": {
-      "_value": "1) Select the character you want to upload (a .zip made with a character editor)"
+      "_value": "1) Wähle den Charakter, den du hochladen möchtest (eine .zip-Datei, die mit Hilfe des Charaktereditors erstellt wurde)"
     },
     "mods_instructions_2": {
-      "_value": "2) Select a preview image (.png or .jpg, up to 1 MB)"
+      "_value": "2) Wähle ein Vorschaubild (.png oder .jpg, bis zu 1 MB)"
     },
     "mods_instructions_3": {
-      "_value": "3) Add the character's Workshop ID if you're updating it, leave empty if it's a new character"
+      "_value": "3) Gib die Workshop-ID des Charakters ein, falls du ein Update hochlädst. Leer lassen, wenn es ein neuer Charakter ist"
     },
     "mods_instructions_4": {
-      "_value": "4) Upload it and take note of the Workshop ID if it's a new character. Use it when you want to update it"
+      "_value": "4) Lade die Datei hoch und notiere dir die Workshop-ID, wenn es ein neuer Charakter ist. Willst du ihn später updaten, benötigst du sie"
     },
     "mods_instructions_5": {
-      "_value": "5) Check and edit your character in the Steam Workshop, then set it public when it's ready"
+      "_value": "5) Überprüfe deinen Charakter im Steam-Workshop und passe ihn eventuell an. Wenn alles bereit ist, setz ihn auf Öffentlich"
     },
     "mods_steam_ok": {
-      "_value": "Steam initialization OK!"
+      "_value": "Steam erfolgreich initialisiert!"
     },
     "mods_steam_missing": {
-      "_value": "Steam is not running, so uploading is not available."
+      "_value": "Steam ist nicht geöffnet. Keine Uploads verfügbar."
     },
     "mods_no_picker": {
-      "_value": "No file dialog is available here. Type or paste the path instead."
+      "_value": "Kein Dateidialog verfügbar. Gib oder füge stattdessen den Pfad ein."
     },
     "mods_selected": {
-      "_value": "Selected"
+      "_value": "Ausgewählt"
     },
     "mods_uploading": {
-      "_value": "Uploading"
+      "_value": "Lädt hoch"
     },
     "mods_item_id_title": {
-      "_value": "Mod ID (optional)"
+      "_value": "Mod-ID (optional)"
     },
     "mods_status_downloading": {
-      "_value": "Downloading {0}%"
+      "_value": "Lädt runter {0}%"
     },
     "mods_status_pending": {
-      "_value": "Waiting to download"
+      "_value": "Warte auf Download"
     },
     "mods_status_not_downloaded": {
-      "_value": "Not downloaded"
+      "_value": "Nicht heruntergeladen"
     },
     "mods_status_update": {
-      "_value": "Update pending"
+      "_value": "Ausstehendes Update"
     },
     "mods_status_not_loaded": {
-      "_value": "Downloaded, reload to play"
+      "_value": "Heruntergeladen, neu laden zum Spielen"
     },
     "mods_status_unsubscribed": {
-      "_value": "Unsubscribed, reload to remove"
+      "_value": "Abonnement entfernt, neu laden zum Entfernen"
     },
     "mods_load_new": {
-      "_value": "RELOAD"
+      "_value": "NEU LADEN"
     },
     "mods_loading": {
-      "_value": "Reloading the Workshop characters..."
+      "_value": "Lädt Workshop-Charaktere neu ..."
     },
     "mods_status_unsubscribed_done": {
-      "_value": "Unsubscribed"
+      "_value": "Abonnement entfernt"
     },
     "mods_reload_changes": {
-      "_value": "Since the characters were loaded: {0} downloaded, {1} unsubscribed"
+      "_value": "Seit Charaktere geladen wurden: {0} heruntergeladen, {1} Abonnement(s) entfernt"
     },
     "mods_unsubscribe_confirm": {
-      "_value": "Unsubscribe from this item?"
+      "_value": "Abonnement entfernen?"
     },
     "options_announcer": {
-      "_value": "Announcer (Menu)"
+      "_value": "Sprecher (Menü)"
     },
     "options_announcer_volume": {
-      "_value": "Voice volume"
+      "_value": "Sprachlautstärke"
     },
     "scutusSelector_title": {
-      "_value": "Shield Selector"
+      "_value": "Schildauswahl"
     },
     "options_announcer_gameplay": {
-      "_value": "Announcer (Game)"
+      "_value": "Sprecher (Spiel)"
     },
     "credits_announcer_game": {
-      "_value": "GAME ANNOUNCER VO"
+      "_value": "SPRECHER (SPIEL)"
     },
     "joyConsAttached_title": {
-      "_value": "Joy-Con attached"
+      "_value": "Joy-Con angeschlossen"
     },
     "joyConsAttached_desc": {
-      "_value": "Please detach the Joy-Con from the console to continue playing co-op."
+      "_value": "Bitte entferne den Joy-Con von der Konsole, um weiter im Koop zu spielen."
     },
     "options_showHelpers": {
-      "_value": "Show menu helpers"
+      "_value": "Menü-Hilfen anzeigen"
     },
     "stageSelection_baseGame": {
-      "_value": "Base Game"
+      "_value": "Basisspiel"
     },
     "stageSelection_expansions": {
-      "_value": "Expansions"
+      "_value": "Erweiterungen"
+    },
+    "workshopItemDownload_title": {
+      "_value": "Downloading Character"
+    },
+    "workshopItemDownload_desc": {
+      "_value": "Downloading a teammate's custom character from the Steam Workshop. Please wait..."
+    },
+    "workshopItemDownloadFailed_desc": {
+      "_value": "A teammate's custom character couldn't be downloaded from the Steam Workshop. They'll need to pick another character."
+    },
+    "workshopItemSharedFailed_desc": {
+      "_value": "A teammate couldn't download this character. Pick another one."
     }
   },
   "es": {
@@ -14602,136 +14650,148 @@
       "_value": "Mods"
     },
     "mods_workshop_page": {
-      "_value": "Vampire Survivors Steam Workshop"
+      "_value": "Steam Workshop de Vampire Survivors"
     },
     "mods_active_items": {
-      "_value": "Active Workshop items"
+      "_value": "Elementos activos del Workshop"
     },
     "mods_no_items": {
-      "_value": "No Workshop items are subscribed."
+      "_value": "No hay suscripciones a elementos del Workshop."
     },
     "mods_upload_desc": {
-      "_value": "Upload a character to the Workshop"
+      "_value": "Subir un personaje al Workshop"
     },
     "mods_upload": {
-      "_value": "UPLOAD"
+      "_value": "SUBIR"
     },
     "mods_upload_title": {
-      "_value": "Upload a character to the Workshop"
+      "_value": "Subir un personaje al Workshop"
     },
     "mods_select_file": {
-      "_value": "Select character file (.zip)"
+      "_value": "Seleccionar archivo de personaje (.zip)"
     },
     "mods_select_preview": {
-      "_value": "Select preview image"
+      "_value": "Seleccionar imagen de vista previa"
     },
     "mods_no_item_id": {
-      "_value": "No workshop ID"
+      "_value": "Sin ID del Workshop"
     },
     "mods_terms": {
-      "_value": "By submitting this item, you agree to the"
+      "_value": "Al enviar este elemento, aceptas los"
     },
     "mods_terms_link": {
-      "_value": "workshop terms of service"
+      "_value": "términos de servicio del Workshop"
     },
     "mods_instructions": {
-      "_value": "Instructions"
+      "_value": "Instrucciones"
     },
     "mods_instructions_1": {
-      "_value": "1) Select the character you want to upload (a .zip made with a character editor)"
+      "_value": "1) Elige el personaje que quieras subir (un archivo .zip creado con un editor de personajes)."
     },
     "mods_instructions_2": {
-      "_value": "2) Select a preview image (.png or .jpg, up to 1 MB)"
+      "_value": "2) Elige una imagen de vista previa (.png o .jpg de hasta 1 MB)."
     },
     "mods_instructions_3": {
-      "_value": "3) Add the character's Workshop ID if you're updating it, leave empty if it's a new character"
+      "_value": "3) Añade el ID del Workshop del personaje si vas a actualizarlo o déjalo vacío si es un personaje nuevo."
     },
     "mods_instructions_4": {
-      "_value": "4) Upload it and take note of the Workshop ID if it's a new character. Use it when you want to update it"
+      "_value": "4) Súbelo y anota el ID del Workshop si es un personaje nuevo, lo tendrás que usar cuando quieras actualizarlo."
     },
     "mods_instructions_5": {
-      "_value": "5) Check and edit your character in the Steam Workshop, then set it public when it's ready"
+      "_value": "5) Revisa y edita tu personaje en el Steam Workshop y publícalo cuando esté listo."
     },
     "mods_steam_ok": {
-      "_value": "Steam initialization OK!"
+      "_value": "¡Inicialización de Steam completada!"
     },
     "mods_steam_missing": {
-      "_value": "Steam is not running, so uploading is not available."
+      "_value": "Steam no se está ejecutando, así que no se puede subir."
     },
     "mods_no_picker": {
-      "_value": "No file dialog is available here. Type or paste the path instead."
+      "_value": "No hay ningún cuadro de diálogo de archivo disponible. Escribe o pega la ruta en su lugar."
     },
     "mods_selected": {
-      "_value": "Selected"
+      "_value": "Seleccionado"
     },
     "mods_uploading": {
-      "_value": "Uploading"
+      "_value": "Subiendo"
     },
     "mods_item_id_title": {
-      "_value": "Mod ID (optional)"
+      "_value": "ID del mod (opcional)"
     },
     "mods_status_downloading": {
-      "_value": "Downloading {0}%"
+      "_value": "Descargando {0} %"
     },
     "mods_status_pending": {
-      "_value": "Waiting to download"
+      "_value": "Esperando descarga"
     },
     "mods_status_not_downloaded": {
-      "_value": "Not downloaded"
+      "_value": "No descargado"
     },
     "mods_status_update": {
-      "_value": "Update pending"
+      "_value": "Actualización pendiente"
     },
     "mods_status_not_loaded": {
-      "_value": "Downloaded, reload to play"
+      "_value": "Descargado, recarga para jugar"
     },
     "mods_status_unsubscribed": {
-      "_value": "Unsubscribed, reload to remove"
+      "_value": "Suscripción cancelada, recarga para eliminar"
     },
     "mods_load_new": {
-      "_value": "RELOAD"
+      "_value": "RECARGAR"
     },
     "mods_loading": {
-      "_value": "Reloading the Workshop characters..."
+      "_value": "Recargando los personajes del Workshop..."
     },
     "mods_status_unsubscribed_done": {
-      "_value": "Unsubscribed"
+      "_value": "Suscripción cancelada"
     },
     "mods_reload_changes": {
-      "_value": "Since the characters were loaded: {0} downloaded, {1} unsubscribed"
+      "_value": "Desde que se cargaron los personajes: descargas ({0}), suscripciones canceladas ({1})"
     },
     "mods_unsubscribe_confirm": {
-      "_value": "Unsubscribe from this item?"
+      "_value": "¿Cancelar la suscripción a este elemento?"
     },
     "options_announcer": {
-      "_value": "Announcer (Menu)"
+      "_value": "Narrador (menú)"
     },
     "options_announcer_volume": {
-      "_value": "Voice volume"
+      "_value": "Volumen de voz"
     },
     "scutusSelector_title": {
-      "_value": "Shield Selector"
+      "_value": "Selector de escudo"
     },
     "options_announcer_gameplay": {
-      "_value": "Announcer (Game)"
+      "_value": "Narrador (partida)"
     },
     "credits_announcer_game": {
-      "_value": "GAME ANNOUNCER VO"
+      "_value": "VOZ DEL NARRADOR DE LA PARTIDA"
     },
     "joyConsAttached_title": {
-      "_value": "Joy-Con attached"
+      "_value": "Mandos Joy-Con encajados"
     },
     "joyConsAttached_desc": {
-      "_value": "Please detach the Joy-Con from the console to continue playing co-op."
+      "_value": "Desencaja los mandos Joy-Con de la consola para continuar jugando en cooperativo."
     },
     "options_showHelpers": {
-      "_value": "Show menu helpers"
+      "_value": "Mostrar ayuda en menús"
     },
     "stageSelection_baseGame": {
-      "_value": "Base Game"
+      "_value": "Juego base"
     },
     "stageSelection_expansions": {
-      "_value": "Expansions"
+      "_value": "Expansiones"
+    },
+    "workshopItemDownload_title": {
+      "_value": "Downloading Character"
+    },
+    "workshopItemDownload_desc": {
+      "_value": "Downloading a teammate's custom character from the Steam Workshop. Please wait..."
+    },
+    "workshopItemDownloadFailed_desc": {
+      "_value": "A teammate's custom character couldn't be downloaded from the Steam Workshop. They'll need to pick another character."
+    },
+    "workshopItemSharedFailed_desc": {
+      "_value": "A teammate couldn't download this character. Pick another one."
     }
   },
   "pt-BR": {
@@ -17546,139 +17606,151 @@
       "_value": "Projectiles bounce %0 more time.\\n"
     },
     "options_tab_mods": {
-      "_value": "Mods"
+      "_value": "Modificações"
     },
     "mods_workshop_page": {
-      "_value": "Vampire Survivors Steam Workshop"
+      "_value": "Oficina Steam do Vampire Survivors"
     },
     "mods_active_items": {
-      "_value": "Active Workshop items"
+      "_value": "Itens ativos da Oficina"
     },
     "mods_no_items": {
-      "_value": "No Workshop items are subscribed."
+      "_value": "Você não está inscrito em nenhum item da Oficina."
     },
     "mods_upload_desc": {
-      "_value": "Upload a character to the Workshop"
+      "_value": "Envie um personagem para a Oficina"
     },
     "mods_upload": {
-      "_value": "UPLOAD"
+      "_value": "ENVIAR"
     },
     "mods_upload_title": {
-      "_value": "Upload a character to the Workshop"
+      "_value": "Envie um personagem para a Oficina"
     },
     "mods_select_file": {
-      "_value": "Select character file (.zip)"
+      "_value": "Selecione um arquivo de personagem (.zip)"
     },
     "mods_select_preview": {
-      "_value": "Select preview image"
+      "_value": "Selecione uma imagem de pré-visualização"
     },
     "mods_no_item_id": {
-      "_value": "No workshop ID"
+      "_value": "Sem ID da Oficina"
     },
     "mods_terms": {
-      "_value": "By submitting this item, you agree to the"
+      "_value": "Ao enviar este item, você concorda com os"
     },
     "mods_terms_link": {
-      "_value": "workshop terms of service"
+      "_value": "termos de serviço da Oficina."
     },
     "mods_instructions": {
-      "_value": "Instructions"
+      "_value": "Instruções"
     },
     "mods_instructions_1": {
-      "_value": "1) Select the character you want to upload (a .zip made with a character editor)"
+      "_value": "1) Selecione o personagem que você quer enviar (um arquivo .zip feito com um editor de personagem);"
     },
     "mods_instructions_2": {
-      "_value": "2) Select a preview image (.png or .jpg, up to 1 MB)"
+      "_value": "2) Selecione uma imagem de pré-visualização (.png ou .jpg de até 1 MB);"
     },
     "mods_instructions_3": {
-      "_value": "3) Add the character's Workshop ID if you're updating it, leave empty if it's a new character"
+      "_value": "3) Adicione o ID da Oficina do personagem se estiver atualizando-o. Deixe vazio se for um personagem novo;"
     },
     "mods_instructions_4": {
-      "_value": "4) Upload it and take note of the Workshop ID if it's a new character. Use it when you want to update it"
+      "_value": "4) Envie o personagem e guarde o ID da Oficina se for um personagem novo. Utilize o ID para atualizá-lo;"
     },
     "mods_instructions_5": {
-      "_value": "5) Check and edit your character in the Steam Workshop, then set it public when it's ready"
+      "_value": "5) Confira e edite o seu personagem na Oficina Steam, e publique quando estiver tudo pronto."
     },
     "mods_steam_ok": {
-      "_value": "Steam initialization OK!"
+      "_value": "Inicialização do Steam OK!"
     },
     "mods_steam_missing": {
-      "_value": "Steam is not running, so uploading is not available."
+      "_value": "Envio indisponível. O Steam não está em execução."
     },
     "mods_no_picker": {
-      "_value": "No file dialog is available here. Type or paste the path instead."
+      "_value": "Sem diálogo de arquivo disponível aqui. Digite ou cole o caminho."
     },
     "mods_selected": {
-      "_value": "Selected"
+      "_value": "Selecionado"
     },
     "mods_uploading": {
-      "_value": "Uploading"
+      "_value": "Enviando"
     },
     "mods_item_id_title": {
-      "_value": "Mod ID (optional)"
+      "_value": "ID da modificação (opcional)"
     },
     "mods_status_downloading": {
-      "_value": "Downloading {0}%"
+      "_value": "Baixando {0}%"
     },
     "mods_status_pending": {
-      "_value": "Waiting to download"
+      "_value": "Esperando download"
     },
     "mods_status_not_downloaded": {
-      "_value": "Not downloaded"
+      "_value": "Não baixado"
     },
     "mods_status_update": {
-      "_value": "Update pending"
+      "_value": "Atualização pendente"
     },
     "mods_status_not_loaded": {
-      "_value": "Downloaded, reload to play"
+      "_value": "Baixado. Recarregue para jogar."
     },
     "mods_status_unsubscribed": {
-      "_value": "Unsubscribed, reload to remove"
+      "_value": "Inscrição cancelada. Recarregue para remover."
     },
     "mods_load_new": {
-      "_value": "RELOAD"
+      "_value": "RECARREGAR"
     },
     "mods_loading": {
-      "_value": "Reloading the Workshop characters..."
+      "_value": "Recarregando personagens da Oficina..."
     },
     "mods_status_unsubscribed_done": {
-      "_value": "Unsubscribed"
+      "_value": "Inscrição cancelada"
     },
     "mods_reload_changes": {
-      "_value": "Since the characters were loaded: {0} downloaded, {1} unsubscribed"
+      "_value": "Desde que os personagens foram carregados: Baixados - {0}, Inscrições canceladas - {1}"
     },
     "mods_unsubscribe_confirm": {
-      "_value": "Unsubscribe from this item?"
+      "_value": "Cancelar inscrição neste item?"
     },
     "options_announcer": {
-      "_value": "Announcer (Menu)"
+      "_value": "Locução (Menu)"
     },
     "options_announcer_volume": {
-      "_value": "Voice volume"
+      "_value": "Volume da voz"
     },
     "scutusSelector_title": {
-      "_value": "Shield Selector"
+      "_value": "Seleção de escudo"
     },
     "options_announcer_gameplay": {
-      "_value": "Announcer (Game)"
+      "_value": "Locução (Jogo)"
     },
     "credits_announcer_game": {
-      "_value": "GAME ANNOUNCER VO"
+      "_value": "LOCUÇÃO DO JOGO"
     },
     "joyConsAttached_title": {
-      "_value": "Joy-Con attached"
+      "_value": "Joy-Con conectado"
     },
     "joyConsAttached_desc": {
-      "_value": "Please detach the Joy-Con from the console to continue playing co-op."
+      "_value": "Desconecte o Joy-Con do console para continuar jogando o modo cooperativo."
     },
     "options_showHelpers": {
-      "_value": "Show menu helpers"
+      "_value": "Mostrar descrições de menu"
     },
     "stageSelection_baseGame": {
-      "_value": "Base Game"
+      "_value": "Jogo base"
     },
     "stageSelection_expansions": {
-      "_value": "Expansions"
+      "_value": "Expansões"
+    },
+    "workshopItemDownload_title": {
+      "_value": "Downloading Character"
+    },
+    "workshopItemDownload_desc": {
+      "_value": "Downloading a teammate's custom character from the Steam Workshop. Please wait..."
+    },
+    "workshopItemDownloadFailed_desc": {
+      "_value": "A teammate's custom character couldn't be downloaded from the Steam Workshop. They'll need to pick another character."
+    },
+    "workshopItemSharedFailed_desc": {
+      "_value": "A teammate couldn't download this character. Pick another one."
     }
   },
   "pl": {
@@ -20493,139 +20565,151 @@
       "_value": "Projectiles bounce %0 more time.\\n"
     },
     "options_tab_mods": {
-      "_value": "Mods"
+      "_value": "Mody"
     },
     "mods_workshop_page": {
-      "_value": "Vampire Survivors Steam Workshop"
+      "_value": "Warsztat Steam Vampire Survivors"
     },
     "mods_active_items": {
-      "_value": "Active Workshop items"
+      "_value": "Aktywne przedmioty w Warsztacie"
     },
     "mods_no_items": {
-      "_value": "No Workshop items are subscribed."
+      "_value": "Brak subskrypcji przedmiotów z Warsztatu."
     },
     "mods_upload_desc": {
-      "_value": "Upload a character to the Workshop"
+      "_value": "Prześlij bohatera do Warsztatu"
     },
     "mods_upload": {
-      "_value": "UPLOAD"
+      "_value": "PRZEŚLIJ"
     },
     "mods_upload_title": {
-      "_value": "Upload a character to the Workshop"
+      "_value": "Prześlij bohatera do Warsztatu"
     },
     "mods_select_file": {
-      "_value": "Select character file (.zip)"
+      "_value": "Wybierz plik bohatera (.zip)"
     },
     "mods_select_preview": {
-      "_value": "Select preview image"
+      "_value": "Wybierz obraz podglądu"
     },
     "mods_no_item_id": {
-      "_value": "No workshop ID"
+      "_value": "Brak ID Warsztatu"
     },
     "mods_terms": {
-      "_value": "By submitting this item, you agree to the"
+      "_value": "Przesyłając ten przedmiot, wyrażasz zgodę na"
     },
     "mods_terms_link": {
-      "_value": "workshop terms of service"
+      "_value": "Warunki korzystania Warsztatu"
     },
     "mods_instructions": {
-      "_value": "Instructions"
+      "_value": "Instrukcja"
     },
     "mods_instructions_1": {
-      "_value": "1) Select the character you want to upload (a .zip made with a character editor)"
+      "_value": "1) Wybierz bohatera, którego chcesz przesłać (plik .zip stworzony za pomocą edytora bohaterów)"
     },
     "mods_instructions_2": {
-      "_value": "2) Select a preview image (.png or .jpg, up to 1 MB)"
+      "_value": "2) Wybierz obraz poglądu (plik .png lub .jpg, do 1 MB)"
     },
     "mods_instructions_3": {
-      "_value": "3) Add the character's Workshop ID if you're updating it, leave empty if it's a new character"
+      "_value": "3) Dodaj ID Warsztatu bohatera, jeśli go edytujesz, albo pozostaw pole puste, jeśli to nowy bohater"
     },
     "mods_instructions_4": {
-      "_value": "4) Upload it and take note of the Workshop ID if it's a new character. Use it when you want to update it"
+      "_value": "4) Prześlij go i zapisz ID Warsztatu, jeśli to nowy bohater. Użyj ID, aby edytować bohatera"
     },
     "mods_instructions_5": {
-      "_value": "5) Check and edit your character in the Steam Workshop, then set it public when it's ready"
+      "_value": "5) Sprawdź i edytuj swojego bohatera w Warsztacie Steam, a gdy będzie gotowy, udostępnij go publicznie"
     },
     "mods_steam_ok": {
-      "_value": "Steam initialization OK!"
+      "_value": "Inicjalizacja Steam UDANA!"
     },
     "mods_steam_missing": {
-      "_value": "Steam is not running, so uploading is not available."
+      "_value": "Steam nie jest uruchomiony, więc przesłanie nie jest możliwe."
     },
     "mods_no_picker": {
-      "_value": "No file dialog is available here. Type or paste the path instead."
+      "_value": "Okno dialogowe wyboru pliku jest niedostępne. Zamiast tego wpisz lub wklej ścieżkę."
     },
     "mods_selected": {
-      "_value": "Selected"
+      "_value": "Wybrano"
     },
     "mods_uploading": {
-      "_value": "Uploading"
+      "_value": "Przesyłanie"
     },
     "mods_item_id_title": {
-      "_value": "Mod ID (optional)"
+      "_value": "ID modu (opcjonalne)"
     },
     "mods_status_downloading": {
-      "_value": "Downloading {0}%"
+      "_value": "Pobieranie {0}%"
     },
     "mods_status_pending": {
-      "_value": "Waiting to download"
+      "_value": "Oczekiwanie na pobranie"
     },
     "mods_status_not_downloaded": {
-      "_value": "Not downloaded"
+      "_value": "Nie pobrano"
     },
     "mods_status_update": {
-      "_value": "Update pending"
+      "_value": "Oczekująca aktualizacja"
     },
     "mods_status_not_loaded": {
-      "_value": "Downloaded, reload to play"
+      "_value": "Pobrano, wczytaj ponownie, by zagrać"
     },
     "mods_status_unsubscribed": {
-      "_value": "Unsubscribed, reload to remove"
+      "_value": "Zrezygnowano z subskrypcji, wczytaj ponownie, by usunąć"
     },
     "mods_load_new": {
-      "_value": "RELOAD"
+      "_value": "WCZYTAJ PONOWNIE"
     },
     "mods_loading": {
-      "_value": "Reloading the Workshop characters..."
+      "_value": "Ponowne wczytywanie bohaterów z Warsztatu..."
     },
     "mods_status_unsubscribed_done": {
-      "_value": "Unsubscribed"
+      "_value": "Zrezygnowano z subskrypcji"
     },
     "mods_reload_changes": {
-      "_value": "Since the characters were loaded: {0} downloaded, {1} unsubscribed"
+      "_value": "Od momentu wczytania bohaterów: pobrania: {0}, rezygnacje z subskrypcji: {1}"
     },
     "mods_unsubscribe_confirm": {
-      "_value": "Unsubscribe from this item?"
+      "_value": "Przestać subskrybować ten przedmiot?"
     },
     "options_announcer": {
-      "_value": "Announcer (Menu)"
+      "_value": "Narrator (menu)"
     },
     "options_announcer_volume": {
-      "_value": "Voice volume"
+      "_value": "Głośność głosu"
     },
     "scutusSelector_title": {
-      "_value": "Shield Selector"
+      "_value": "Wybór tarczy"
     },
     "options_announcer_gameplay": {
-      "_value": "Announcer (Game)"
+      "_value": "Narrator (gra)"
     },
     "credits_announcer_game": {
-      "_value": "GAME ANNOUNCER VO"
+      "_value": "LEKTOR W GRZE"
     },
     "joyConsAttached_title": {
-      "_value": "Joy-Con attached"
+      "_value": "Podłączono Joy-Con"
     },
     "joyConsAttached_desc": {
-      "_value": "Please detach the Joy-Con from the console to continue playing co-op."
+      "_value": "Odłącz Joy-Con od konsoli, aby kontynuować grę w trybie kooperacji."
     },
     "options_showHelpers": {
-      "_value": "Show menu helpers"
+      "_value": "Pokaż asystenta menu"
     },
     "stageSelection_baseGame": {
-      "_value": "Base Game"
+      "_value": "Gra podstawowa"
     },
     "stageSelection_expansions": {
-      "_value": "Expansions"
+      "_value": "Rozszerzenia"
+    },
+    "workshopItemDownload_title": {
+      "_value": "Downloading Character"
+    },
+    "workshopItemDownload_desc": {
+      "_value": "Downloading a teammate's custom character from the Steam Workshop. Please wait..."
+    },
+    "workshopItemDownloadFailed_desc": {
+      "_value": "A teammate's custom character couldn't be downloaded from the Steam Workshop. They'll need to pick another character."
+    },
+    "workshopItemSharedFailed_desc": {
+      "_value": "A teammate couldn't download this character. Pick another one."
     }
   },
   "ru": {
@@ -23440,139 +23524,151 @@
       "_value": "Projectiles bounce %0 more time.\\n"
     },
     "options_tab_mods": {
-      "_value": "Mods"
+      "_value": "Моды"
     },
     "mods_workshop_page": {
-      "_value": "Vampire Survivors Steam Workshop"
+      "_value": "Мастерская Steam для Vampire Survivors"
     },
     "mods_active_items": {
-      "_value": "Active Workshop items"
+      "_value": "Активные объекты мастерской"
     },
     "mods_no_items": {
-      "_value": "No Workshop items are subscribed."
+      "_value": "Нет подписок на объекты мастерской."
     },
     "mods_upload_desc": {
-      "_value": "Upload a character to the Workshop"
+      "_value": "Загрузить персонажа в мастерскую"
     },
     "mods_upload": {
-      "_value": "UPLOAD"
+      "_value": "ЗАГРУЗИТЬ"
     },
     "mods_upload_title": {
-      "_value": "Upload a character to the Workshop"
+      "_value": "Загрузка персонажа в мастерскую"
     },
     "mods_select_file": {
-      "_value": "Select character file (.zip)"
+      "_value": "Выберите файл персонажа (.zip)"
     },
     "mods_select_preview": {
-      "_value": "Select preview image"
+      "_value": "Выберите изображение для предпросмотра"
     },
     "mods_no_item_id": {
-      "_value": "No workshop ID"
+      "_value": "Нет ID мастерской"
     },
     "mods_terms": {
-      "_value": "By submitting this item, you agree to the"
+      "_value": "Отправляя этот объект, вы принимаете"
     },
     "mods_terms_link": {
-      "_value": "workshop terms of service"
+      "_value": "Условия использования мастерской"
     },
     "mods_instructions": {
-      "_value": "Instructions"
+      "_value": "Инструкции"
     },
     "mods_instructions_1": {
-      "_value": "1) Select the character you want to upload (a .zip made with a character editor)"
+      "_value": "1) Выберите персонажа, которого вы хотите загрузить (архив .zip, созданный в редакторе персонажа)."
     },
     "mods_instructions_2": {
-      "_value": "2) Select a preview image (.png or .jpg, up to 1 MB)"
+      "_value": "2) Выберите изображение для предпросмотра (.png или .jpg до 1 МБ)."
     },
     "mods_instructions_3": {
-      "_value": "3) Add the character's Workshop ID if you're updating it, leave empty if it's a new character"
+      "_value": "3) Укажите ID мастерской для персонажа, если обновляете его. Оставьте поле пустым, если это новый персонаж."
     },
     "mods_instructions_4": {
-      "_value": "4) Upload it and take note of the Workshop ID if it's a new character. Use it when you want to update it"
+      "_value": "4) Загрузите его и запишите ID мастерской, если это новый персонаж. Используйте его для будущих обновлений."
     },
     "mods_instructions_5": {
-      "_value": "5) Check and edit your character in the Steam Workshop, then set it public when it's ready"
+      "_value": "5) Проверьте и отредактируйте персонажа в мастерской Steam, а затем откройте к нему доступ, когда всё будет готово."
     },
     "mods_steam_ok": {
-      "_value": "Steam initialization OK!"
+      "_value": "Инициализация Steam прошла успешно!"
     },
     "mods_steam_missing": {
-      "_value": "Steam is not running, so uploading is not available."
+      "_value": "Steam не работает. Загрузка недоступна."
     },
     "mods_no_picker": {
-      "_value": "No file dialog is available here. Type or paste the path instead."
+      "_value": "Диалоговое окно для выбора файла недоступно. Введите или вставьте путь вручную."
     },
     "mods_selected": {
-      "_value": "Selected"
+      "_value": "Выбрано"
     },
     "mods_uploading": {
-      "_value": "Uploading"
+      "_value": "Загрузка"
     },
     "mods_item_id_title": {
-      "_value": "Mod ID (optional)"
+      "_value": "ID мода (необязательно)"
     },
     "mods_status_downloading": {
-      "_value": "Downloading {0}%"
+      "_value": "Скачивание {0}%"
     },
     "mods_status_pending": {
-      "_value": "Waiting to download"
+      "_value": "Ожидание скачивания"
     },
     "mods_status_not_downloaded": {
-      "_value": "Not downloaded"
+      "_value": "Не скачано"
     },
     "mods_status_update": {
-      "_value": "Update pending"
+      "_value": "Ожидает обновления"
     },
     "mods_status_not_loaded": {
-      "_value": "Downloaded, reload to play"
+      "_value": "Скачано, перезагрузите для игры"
     },
     "mods_status_unsubscribed": {
-      "_value": "Unsubscribed, reload to remove"
+      "_value": "Отписано, перезагрузите для удаления"
     },
     "mods_load_new": {
-      "_value": "RELOAD"
+      "_value": "ПЕРЕЗАГРУЗИТЬ"
     },
     "mods_loading": {
-      "_value": "Reloading the Workshop characters..."
+      "_value": "Перезагрузка персонажей мастерской..."
     },
     "mods_status_unsubscribed_done": {
-      "_value": "Unsubscribed"
+      "_value": "Отписано"
     },
     "mods_reload_changes": {
-      "_value": "Since the characters were loaded: {0} downloaded, {1} unsubscribed"
+      "_value": "С момента загрузки персонажей: скачано — {0}, отписано — {1}"
     },
     "mods_unsubscribe_confirm": {
-      "_value": "Unsubscribe from this item?"
+      "_value": "Отписаться от этого объекта?"
     },
     "options_announcer": {
-      "_value": "Announcer (Menu)"
+      "_value": "Диктор (меню)"
     },
     "options_announcer_volume": {
-      "_value": "Voice volume"
+      "_value": "Громкость голоса"
     },
     "scutusSelector_title": {
-      "_value": "Shield Selector"
+      "_value": "Выбор щита"
     },
     "options_announcer_gameplay": {
-      "_value": "Announcer (Game)"
+      "_value": "Диктор (игра)"
     },
     "credits_announcer_game": {
-      "_value": "GAME ANNOUNCER VO"
+      "_value": "ГОЛОС ДИКТОРА В ИГРЕ"
     },
     "joyConsAttached_title": {
-      "_value": "Joy-Con attached"
+      "_value": "Joy-Con прикреплён"
     },
     "joyConsAttached_desc": {
-      "_value": "Please detach the Joy-Con from the console to continue playing co-op."
+      "_value": "Открепите Joy-Con от консоли, чтобы продолжить совместную игру."
     },
     "options_showHelpers": {
-      "_value": "Show menu helpers"
+      "_value": "Показывать вспомогательные элементы меню"
     },
     "stageSelection_baseGame": {
-      "_value": "Base Game"
+      "_value": "Базовая игра"
     },
     "stageSelection_expansions": {
-      "_value": "Expansions"
+      "_value": "Расширения"
+    },
+    "workshopItemDownload_title": {
+      "_value": "Downloading Character"
+    },
+    "workshopItemDownload_desc": {
+      "_value": "Downloading a teammate's custom character from the Steam Workshop. Please wait..."
+    },
+    "workshopItemDownloadFailed_desc": {
+      "_value": "A teammate's custom character couldn't be downloaded from the Steam Workshop. They'll need to pick another character."
+    },
+    "workshopItemSharedFailed_desc": {
+      "_value": "A teammate couldn't download this character. Pick another one."
     }
   },
   "tr": {
@@ -26387,139 +26483,151 @@
       "_value": "Projectiles bounce %0 more time.\\n"
     },
     "options_tab_mods": {
-      "_value": "Mods"
+      "_value": "Modlar"
     },
     "mods_workshop_page": {
-      "_value": "Vampire Survivors Steam Workshop"
+      "_value": "Vampire Survivors Steam Atölyesi"
     },
     "mods_active_items": {
-      "_value": "Active Workshop items"
+      "_value": "Aktif Atölye ögeleri"
     },
     "mods_no_items": {
-      "_value": "No Workshop items are subscribed."
+      "_value": "Abone olunan atölye ögesi yok."
     },
     "mods_upload_desc": {
-      "_value": "Upload a character to the Workshop"
+      "_value": "Atölyeye karakter yükle."
     },
     "mods_upload": {
-      "_value": "UPLOAD"
+      "_value": "YÜKLE"
     },
     "mods_upload_title": {
-      "_value": "Upload a character to the Workshop"
+      "_value": "Atölyeye karakter yükle"
     },
     "mods_select_file": {
-      "_value": "Select character file (.zip)"
+      "_value": "Karakter dosyası seç (.zip)"
     },
     "mods_select_preview": {
-      "_value": "Select preview image"
+      "_value": "Önizleme resmi seç"
     },
     "mods_no_item_id": {
-      "_value": "No workshop ID"
+      "_value": "Atölye ID'si bulunamadı"
     },
     "mods_terms": {
-      "_value": "By submitting this item, you agree to the"
+      "_value": "Bu ögeyi yükleyerek atölye servis sözleşmesini"
     },
     "mods_terms_link": {
-      "_value": "workshop terms of service"
+      "_value": "kabul etmiş olursun"
     },
     "mods_instructions": {
-      "_value": "Instructions"
+      "_value": "Talimatlar"
     },
     "mods_instructions_1": {
-      "_value": "1) Select the character you want to upload (a .zip made with a character editor)"
+      "_value": "1) Yüklemek istediğin karakteri seç (karakter editörüyle oluşturulmuş .zip dosyası)"
     },
     "mods_instructions_2": {
-      "_value": "2) Select a preview image (.png or .jpg, up to 1 MB)"
+      "_value": "2) Önizleme resmi seç (en fazla 1 MB boyutunda .png veya .jpg)"
     },
     "mods_instructions_3": {
-      "_value": "3) Add the character's Workshop ID if you're updating it, leave empty if it's a new character"
+      "_value": "3) Karakteri güncelliyorsan karakterin Atölye ID'sini ekle ama yeni bir karakterse boş bırak"
     },
     "mods_instructions_4": {
-      "_value": "4) Upload it and take note of the Workshop ID if it's a new character. Use it when you want to update it"
+      "_value": "4) Yükle ve yeni karakterse Atölye ID'sini bir yere kaydet ki karakteri güncelleyeceğin zaman kullanabilesin"
     },
     "mods_instructions_5": {
-      "_value": "5) Check and edit your character in the Steam Workshop, then set it public when it's ready"
+      "_value": "5) Karakterine Steam Atölyesi'nden bakıp düzenle, sonra hazır olduğunda herkese açık olarak paylaş"
     },
     "mods_steam_ok": {
-      "_value": "Steam initialization OK!"
+      "_value": "Steam başarıyla başlatıldı!"
     },
     "mods_steam_missing": {
-      "_value": "Steam is not running, so uploading is not available."
+      "_value": "Steam açık olmadığı için dosya yüklemesi yapılamıyor."
     },
     "mods_no_picker": {
-      "_value": "No file dialog is available here. Type or paste the path instead."
+      "_value": "Burada dosya seçme penceresi bulunmuyor. O yüzden dizin adresini yaz veya yapıştır."
     },
     "mods_selected": {
-      "_value": "Selected"
+      "_value": "Seçildi"
     },
     "mods_uploading": {
-      "_value": "Uploading"
+      "_value": "Yükleniyor"
     },
     "mods_item_id_title": {
-      "_value": "Mod ID (optional)"
+      "_value": "MOD ID'si (isteğe bağlı)"
     },
     "mods_status_downloading": {
-      "_value": "Downloading {0}%"
+      "_value": "İndiriliyor %{0}"
     },
     "mods_status_pending": {
-      "_value": "Waiting to download"
+      "_value": "İndirme bekleniyor"
     },
     "mods_status_not_downloaded": {
-      "_value": "Not downloaded"
+      "_value": "İndirilmedi"
     },
     "mods_status_update": {
-      "_value": "Update pending"
+      "_value": "Güncelleme bekleniyor"
     },
     "mods_status_not_loaded": {
-      "_value": "Downloaded, reload to play"
+      "_value": "İndirme tamamlandı, oynamak için yeniden yükle"
     },
     "mods_status_unsubscribed": {
-      "_value": "Unsubscribed, reload to remove"
+      "_value": "Abonelikten çıkıldı, kaldırmak için yeniden yükle"
     },
     "mods_load_new": {
-      "_value": "RELOAD"
+      "_value": "YENİDEN YÜKLE"
     },
     "mods_loading": {
-      "_value": "Reloading the Workshop characters..."
+      "_value": "Atölye karakterleri yeniden yükleniyor…"
     },
     "mods_status_unsubscribed_done": {
-      "_value": "Unsubscribed"
+      "_value": "Abonelikten çıkıldı"
     },
     "mods_reload_changes": {
-      "_value": "Since the characters were loaded: {0} downloaded, {1} unsubscribed"
+      "_value": "Karakterler yüklendikten bu yana: {0} indirme, {1} abonelikten çıkma"
     },
     "mods_unsubscribe_confirm": {
-      "_value": "Unsubscribe from this item?"
+      "_value": "Bu ögenin aboneliğinden çık"
     },
     "options_announcer": {
-      "_value": "Announcer (Menu)"
+      "_value": "Seslendirmen (Menü)"
     },
     "options_announcer_volume": {
-      "_value": "Voice volume"
+      "_value": "Konuşma ses seviyesi"
     },
     "scutusSelector_title": {
-      "_value": "Shield Selector"
+      "_value": "Kalkan Seçici"
     },
     "options_announcer_gameplay": {
-      "_value": "Announcer (Game)"
+      "_value": "Seslendirmen (Oyun)"
     },
     "credits_announcer_game": {
-      "_value": "GAME ANNOUNCER VO"
+      "_value": "OYUN SESLENDİRMENİ"
     },
     "joyConsAttached_title": {
-      "_value": "Joy-Con attached"
+      "_value": "Joy-Con bağlı"
     },
     "joyConsAttached_desc": {
-      "_value": "Please detach the Joy-Con from the console to continue playing co-op."
+      "_value": "Eşli oynamaya devam etmek için lütfen Joy-Con'u konsoldan çıkar."
     },
     "options_showHelpers": {
-      "_value": "Show menu helpers"
+      "_value": "Menü ipuçlarını göster"
     },
     "stageSelection_baseGame": {
-      "_value": "Base Game"
+      "_value": "Ana Oyun"
     },
     "stageSelection_expansions": {
-      "_value": "Expansions"
+      "_value": "Genişlemeler"
+    },
+    "workshopItemDownload_title": {
+      "_value": "Downloading Character"
+    },
+    "workshopItemDownload_desc": {
+      "_value": "Downloading a teammate's custom character from the Steam Workshop. Please wait..."
+    },
+    "workshopItemDownloadFailed_desc": {
+      "_value": "A teammate's custom character couldn't be downloaded from the Steam Workshop. They'll need to pick another character."
+    },
+    "workshopItemSharedFailed_desc": {
+      "_value": "A teammate couldn't download this character. Pick another one."
     }
   },
   "zh-CN": {
@@ -29334,139 +29442,151 @@
       "_value": "Projectiles bounce %0 more time.\\n"
     },
     "options_tab_mods": {
-      "_value": "Mods"
+      "_value": "模组"
     },
     "mods_workshop_page": {
-      "_value": "Vampire Survivors Steam Workshop"
+      "_value": "《Vampire Survivors》Steam 创意工坊"
     },
     "mods_active_items": {
-      "_value": "Active Workshop items"
+      "_value": "已启用的创意工坊物品"
     },
     "mods_no_items": {
-      "_value": "No Workshop items are subscribed."
+      "_value": "暂未订阅任何创意工坊物品。"
     },
     "mods_upload_desc": {
-      "_value": "Upload a character to the Workshop"
+      "_value": "上传角色至创意工坊"
     },
     "mods_upload": {
-      "_value": "UPLOAD"
+      "_value": "上传"
     },
     "mods_upload_title": {
-      "_value": "Upload a character to the Workshop"
+      "_value": "上传角色至创意工坊"
     },
     "mods_select_file": {
-      "_value": "Select character file (.zip)"
+      "_value": "选择角色文件（.zip）"
     },
     "mods_select_preview": {
-      "_value": "Select preview image"
+      "_value": "选择预览图片"
     },
     "mods_no_item_id": {
-      "_value": "No workshop ID"
+      "_value": "无创意工坊ID"
     },
     "mods_terms": {
-      "_value": "By submitting this item, you agree to the"
+      "_value": "提交此物品即表明您同意"
     },
     "mods_terms_link": {
-      "_value": "workshop terms of service"
+      "_value": "创意工坊服务条款"
     },
     "mods_instructions": {
-      "_value": "Instructions"
+      "_value": "操作说明"
     },
     "mods_instructions_1": {
-      "_value": "1) Select the character you want to upload (a .zip made with a character editor)"
+      "_value": "1) 选择您要上传的角色（使用角色编辑器制作，格式为.zip）"
     },
     "mods_instructions_2": {
-      "_value": "2) Select a preview image (.png or .jpg, up to 1 MB)"
+      "_value": "2) 选择一张预览图片（格式为.png或.jpg，不超过1 MB）"
     },
     "mods_instructions_3": {
-      "_value": "3) Add the character's Workshop ID if you're updating it, leave empty if it's a new character"
+      "_value": "3) 更新角色时请添加角色的创意工坊ID，新建角色时此栏留空"
     },
     "mods_instructions_4": {
-      "_value": "4) Upload it and take note of the Workshop ID if it's a new character. Use it when you want to update it"
+      "_value": "4) 上传角色（如果是新角色，请记下创意工坊ID，以便后续更新时使用）"
     },
     "mods_instructions_5": {
-      "_value": "5) Check and edit your character in the Steam Workshop, then set it public when it's ready"
+      "_value": "5) 在 Steam 创意工坊中查看和编辑您的角色，确认准备就绪后将其设为公开"
     },
     "mods_steam_ok": {
-      "_value": "Steam initialization OK!"
+      "_value": "Steam 初始化完成！"
     },
     "mods_steam_missing": {
-      "_value": "Steam is not running, so uploading is not available."
+      "_value": "Steam 未运行，因此无法上传。"
     },
     "mods_no_picker": {
-      "_value": "No file dialog is available here. Type or paste the path instead."
+      "_value": "此处不支持文件对话框，请直接输入或粘贴路径。"
     },
     "mods_selected": {
-      "_value": "Selected"
+      "_value": "已选"
     },
     "mods_uploading": {
-      "_value": "Uploading"
+      "_value": "正在上传"
     },
     "mods_item_id_title": {
-      "_value": "Mod ID (optional)"
+      "_value": "模组ID（可选）"
     },
     "mods_status_downloading": {
-      "_value": "Downloading {0}%"
+      "_value": "正在下载{0}%"
     },
     "mods_status_pending": {
-      "_value": "Waiting to download"
+      "_value": "正在等待下载"
     },
     "mods_status_not_downloaded": {
-      "_value": "Not downloaded"
+      "_value": "未下载"
     },
     "mods_status_update": {
-      "_value": "Update pending"
+      "_value": "待更新"
     },
     "mods_status_not_loaded": {
-      "_value": "Downloaded, reload to play"
+      "_value": "已下载，重新加载即可游玩"
     },
     "mods_status_unsubscribed": {
-      "_value": "Unsubscribed, reload to remove"
+      "_value": "已退订，重新加载即可移除"
     },
     "mods_load_new": {
-      "_value": "RELOAD"
+      "_value": "重新加载"
     },
     "mods_loading": {
-      "_value": "Reloading the Workshop characters..."
+      "_value": "正在重新加载创意工坊角色……"
     },
     "mods_status_unsubscribed_done": {
-      "_value": "Unsubscribed"
+      "_value": "已退订"
     },
     "mods_reload_changes": {
-      "_value": "Since the characters were loaded: {0} downloaded, {1} unsubscribed"
+      "_value": "自角色上次加载后：{0}已下载，{1}已退订"
     },
     "mods_unsubscribe_confirm": {
-      "_value": "Unsubscribe from this item?"
+      "_value": "是否退订此物品？"
     },
     "options_announcer": {
-      "_value": "Announcer (Menu)"
+      "_value": "播报员（菜单）"
     },
     "options_announcer_volume": {
-      "_value": "Voice volume"
+      "_value": "音量"
     },
     "scutusSelector_title": {
-      "_value": "Shield Selector"
+      "_value": "护盾选择器"
     },
     "options_announcer_gameplay": {
-      "_value": "Announcer (Game)"
+      "_value": "播报员（游戏）"
     },
     "credits_announcer_game": {
-      "_value": "GAME ANNOUNCER VO"
+      "_value": "游戏播报员配音"
     },
     "joyConsAttached_title": {
-      "_value": "Joy-Con attached"
+      "_value": "Joy-Con已装上"
     },
     "joyConsAttached_desc": {
-      "_value": "Please detach the Joy-Con from the console to continue playing co-op."
+      "_value": "请从主机上取下Joy-Con以继续游玩合作模式。"
     },
     "options_showHelpers": {
-      "_value": "Show menu helpers"
+      "_value": "显示菜单帮助"
     },
     "stageSelection_baseGame": {
-      "_value": "Base Game"
+      "_value": "游戏本体"
     },
     "stageSelection_expansions": {
-      "_value": "Expansions"
+      "_value": "拓展内容"
+    },
+    "workshopItemDownload_title": {
+      "_value": "Downloading Character"
+    },
+    "workshopItemDownload_desc": {
+      "_value": "Downloading a teammate's custom character from the Steam Workshop. Please wait..."
+    },
+    "workshopItemDownloadFailed_desc": {
+      "_value": "A teammate's custom character couldn't be downloaded from the Steam Workshop. They'll need to pick another character."
+    },
+    "workshopItemSharedFailed_desc": {
+      "_value": "A teammate couldn't download this character. Pick another one."
     }
   },
   "ja": {
@@ -32281,139 +32401,151 @@
       "_value": "Projectiles bounce %0 more time.\\n"
     },
     "options_tab_mods": {
-      "_value": "Mods"
+      "_value": "モッド"
     },
     "mods_workshop_page": {
-      "_value": "Vampire Survivors Steam Workshop"
+      "_value": "Vampire Survivors Steamワークショップ"
     },
     "mods_active_items": {
-      "_value": "Active Workshop items"
+      "_value": "アクティブなワークショップアイテム"
     },
     "mods_no_items": {
-      "_value": "No Workshop items are subscribed."
+      "_value": "ワークショップでサブスクリプション登録されているアイテムはありません。"
     },
     "mods_upload_desc": {
-      "_value": "Upload a character to the Workshop"
+      "_value": "ワークショップにキャラクターをアップロードする"
     },
     "mods_upload": {
-      "_value": "UPLOAD"
+      "_value": "アップロード"
     },
     "mods_upload_title": {
-      "_value": "Upload a character to the Workshop"
+      "_value": "ワークショップにキャラクターをアップロードする"
     },
     "mods_select_file": {
-      "_value": "Select character file (.zip)"
+      "_value": "キャラクターファイルを選択する（.zip形式）"
     },
     "mods_select_preview": {
-      "_value": "Select preview image"
+      "_value": "プレビュー画像を選択"
     },
     "mods_no_item_id": {
-      "_value": "No workshop ID"
+      "_value": "ワークショップIDがありません"
     },
     "mods_terms": {
-      "_value": "By submitting this item, you agree to the"
+      "_value": "このアイテムを送信することで、以下の内容に同意したものとみなされます："
     },
     "mods_terms_link": {
-      "_value": "workshop terms of service"
+      "_value": "ワークショップ利用規約"
     },
     "mods_instructions": {
-      "_value": "Instructions"
+      "_value": "手順"
     },
     "mods_instructions_1": {
-      "_value": "1) Select the character you want to upload (a .zip made with a character editor)"
+      "_value": "1）アップロードするキャラクターを選択（キャラクターエディターで作成した.zipファイル）"
     },
     "mods_instructions_2": {
-      "_value": "2) Select a preview image (.png or .jpg, up to 1 MB)"
+      "_value": "2）プレビュー画像を選択（1 MBまでの.png、.jpgファイル）"
     },
     "mods_instructions_3": {
-      "_value": "3) Add the character's Workshop ID if you're updating it, leave empty if it's a new character"
+      "_value": "3）既存ファイルを更新する場合はキャラクターのワークショップIDを追記し、新規でアップロードする場合は空欄のまま送信してください"
     },
     "mods_instructions_4": {
-      "_value": "4) Upload it and take note of the Workshop ID if it's a new character. Use it when you want to update it"
+      "_value": "4）新規キャラクターの場合は、アップロード実行後にワークショップIDをお控えください。こちらはファイル更新の際に必要となります"
     },
     "mods_instructions_5": {
-      "_value": "5) Check and edit your character in the Steam Workshop, then set it public when it's ready"
+      "_value": "5）Steamワークショップでキャラクターの確認・編集が完了したら、ファイルを公開してください"
     },
     "mods_steam_ok": {
-      "_value": "Steam initialization OK!"
+      "_value": "Steam初期化が完了しました！"
     },
     "mods_steam_missing": {
-      "_value": "Steam is not running, so uploading is not available."
+      "_value": "Steamが起動していないため、アップロードができません。"
     },
     "mods_no_picker": {
-      "_value": "No file dialog is available here. Type or paste the path instead."
+      "_value": "利用可能なファイルダイアログがありません。代わりにパスを入力するか、貼り付けてください。"
     },
     "mods_selected": {
-      "_value": "Selected"
+      "_value": "選択済み"
     },
     "mods_uploading": {
-      "_value": "Uploading"
+      "_value": "アップロード中"
     },
     "mods_item_id_title": {
-      "_value": "Mod ID (optional)"
+      "_value": "モッドID（任意）"
     },
     "mods_status_downloading": {
-      "_value": "Downloading {0}%"
+      "_value": "ダウンドード中：{0}%"
     },
     "mods_status_pending": {
-      "_value": "Waiting to download"
+      "_value": "ダウンロード待ち中"
     },
     "mods_status_not_downloaded": {
-      "_value": "Not downloaded"
+      "_value": "ダウンロード未完"
     },
     "mods_status_update": {
-      "_value": "Update pending"
+      "_value": "更新中"
     },
     "mods_status_not_loaded": {
-      "_value": "Downloaded, reload to play"
+      "_value": "ダウンロード済み、プレイを開始するには再度読み込んでください"
     },
     "mods_status_unsubscribed": {
-      "_value": "Unsubscribed, reload to remove"
+      "_value": "サブスクリプション解除済み：再度読み込むと削除されます"
     },
     "mods_load_new": {
-      "_value": "RELOAD"
+      "_value": "再読み込み"
     },
     "mods_loading": {
-      "_value": "Reloading the Workshop characters..."
+      "_value": "ワークショップのキャラクターを読み込んでいます…"
     },
     "mods_status_unsubscribed_done": {
-      "_value": "Unsubscribed"
+      "_value": "サブスクリプション解除済み"
     },
     "mods_reload_changes": {
-      "_value": "Since the characters were loaded: {0} downloaded, {1} unsubscribed"
+      "_value": "キャラクターの読み込み完了後のダウンロード数：{0}\nサブスクリプション解除数：{1}"
     },
     "mods_unsubscribe_confirm": {
-      "_value": "Unsubscribe from this item?"
+      "_value": "このアイテムのサブスクリプションを解除しますか？"
     },
     "options_announcer": {
-      "_value": "Announcer (Menu)"
+      "_value": "アナウンサー（メニュー）"
     },
     "options_announcer_volume": {
-      "_value": "Voice volume"
+      "_value": "音声音量"
     },
     "scutusSelector_title": {
-      "_value": "Shield Selector"
+      "_value": "シールドセレクター"
     },
     "options_announcer_gameplay": {
-      "_value": "Announcer (Game)"
+      "_value": "アナウンサー（ゲーム）"
     },
     "credits_announcer_game": {
-      "_value": "GAME ANNOUNCER VO"
+      "_value": "ゲームアナウンサー音声"
     },
     "joyConsAttached_title": {
-      "_value": "Joy-Con attached"
+      "_value": "Joy-Con接続あり"
     },
     "joyConsAttached_desc": {
-      "_value": "Please detach the Joy-Con from the console to continue playing co-op."
+      "_value": "マルチプレイを続行するには、本体からJoy-Conの接続を解除してください。"
     },
     "options_showHelpers": {
-      "_value": "Show menu helpers"
+      "_value": "メニューヘルプを表示"
     },
     "stageSelection_baseGame": {
-      "_value": "Base Game"
+      "_value": "本編"
     },
     "stageSelection_expansions": {
-      "_value": "Expansions"
+      "_value": "追加コンテンツ"
+    },
+    "workshopItemDownload_title": {
+      "_value": "Downloading Character"
+    },
+    "workshopItemDownload_desc": {
+      "_value": "Downloading a teammate's custom character from the Steam Workshop. Please wait..."
+    },
+    "workshopItemDownloadFailed_desc": {
+      "_value": "A teammate's custom character couldn't be downloaded from the Steam Workshop. They'll need to pick another character."
+    },
+    "workshopItemSharedFailed_desc": {
+      "_value": "A teammate couldn't download this character. Pick another one."
     }
   },
   "ko": {
@@ -35228,139 +35360,151 @@
       "_value": "Projectiles bounce %0 more time.\\n"
     },
     "options_tab_mods": {
-      "_value": "Mods"
+      "_value": "모드"
     },
     "mods_workshop_page": {
-      "_value": "Vampire Survivors Steam Workshop"
+      "_value": "Vampire Survivors Steam 창작마당"
     },
     "mods_active_items": {
-      "_value": "Active Workshop items"
+      "_value": "활성화된 창작마당 아이템"
     },
     "mods_no_items": {
-      "_value": "No Workshop items are subscribed."
+      "_value": "구독 중인 창작마당 항목이 없습니다."
     },
     "mods_upload_desc": {
-      "_value": "Upload a character to the Workshop"
+      "_value": "캐릭터를 창작마당에 업로드"
     },
     "mods_upload": {
-      "_value": "UPLOAD"
+      "_value": "업로드"
     },
     "mods_upload_title": {
-      "_value": "Upload a character to the Workshop"
+      "_value": "캐릭터를 창작마당에 업로드"
     },
     "mods_select_file": {
-      "_value": "Select character file (.zip)"
+      "_value": "캐릭터 파일 선택 (.zip)"
     },
     "mods_select_preview": {
-      "_value": "Select preview image"
+      "_value": "미리보기 이미지 선택"
     },
     "mods_no_item_id": {
-      "_value": "No workshop ID"
+      "_value": "창작마당 ID 없음"
     },
     "mods_terms": {
-      "_value": "By submitting this item, you agree to the"
+      "_value": "이 항목을 제출하면"
     },
     "mods_terms_link": {
-      "_value": "workshop terms of service"
+      "_value": "창작마당 이용 약관에 동의하는 것과 같습니다."
     },
     "mods_instructions": {
-      "_value": "Instructions"
+      "_value": "안내"
     },
     "mods_instructions_1": {
-      "_value": "1) Select the character you want to upload (a .zip made with a character editor)"
+      "_value": "1) 업로드할 캐릭터를 선택하세요(캐릭터 편집기로 만든 .zip 파일)"
     },
     "mods_instructions_2": {
-      "_value": "2) Select a preview image (.png or .jpg, up to 1 MB)"
+      "_value": "2) 미리보기 이미지를 선택하세요(.png 또는 .jpg, 최대 1MB)"
     },
     "mods_instructions_3": {
-      "_value": "3) Add the character's Workshop ID if you're updating it, leave empty if it's a new character"
+      "_value": "3) 업데이트하는 경우 캐릭터의 창작마당 ID를 입력하세요. 새 캐릭터인 경우 비워 두세요"
     },
     "mods_instructions_4": {
-      "_value": "4) Upload it and take note of the Workshop ID if it's a new character. Use it when you want to update it"
+      "_value": "4) 업로드한 뒤, 새 캐릭터라면 창작마당 ID를 기록해 두세요. 업데이트할 때 사용하세요."
     },
     "mods_instructions_5": {
-      "_value": "5) Check and edit your character in the Steam Workshop, then set it public when it's ready"
+      "_value": "5) Steam 창작마당에서 캐릭터를 확인하고 편집한 다음, 준비가 되면 공개로 설정하세요."
     },
     "mods_steam_ok": {
-      "_value": "Steam initialization OK!"
+      "_value": "Steam 시작 성공!"
     },
     "mods_steam_missing": {
-      "_value": "Steam is not running, so uploading is not available."
+      "_value": "Steam이 실행되고 있지 않아 업로드할 수 없습니다."
     },
     "mods_no_picker": {
-      "_value": "No file dialog is available here. Type or paste the path instead."
+      "_value": "파일 대화 상자를 사용할 수 없습니다. 대신 경로를 직접 입력하거나 붙여 넣으세요."
     },
     "mods_selected": {
-      "_value": "Selected"
+      "_value": "선택됨"
     },
     "mods_uploading": {
-      "_value": "Uploading"
+      "_value": "업로드 중"
     },
     "mods_item_id_title": {
-      "_value": "Mod ID (optional)"
+      "_value": "모드 ID (선택 사항)"
     },
     "mods_status_downloading": {
-      "_value": "Downloading {0}%"
+      "_value": "{0}% 다운로드 중"
     },
     "mods_status_pending": {
-      "_value": "Waiting to download"
+      "_value": "다운로드 대기 중"
     },
     "mods_status_not_downloaded": {
-      "_value": "Not downloaded"
+      "_value": "다운로드되지 않음"
     },
     "mods_status_update": {
-      "_value": "Update pending"
+      "_value": "업데이트 대기 중"
     },
     "mods_status_not_loaded": {
-      "_value": "Downloaded, reload to play"
+      "_value": "다운로드됨, 새로고침 후 플레이 가능"
     },
     "mods_status_unsubscribed": {
-      "_value": "Unsubscribed, reload to remove"
+      "_value": "구독 해제됨, 새로고침 후 제거"
     },
     "mods_load_new": {
-      "_value": "RELOAD"
+      "_value": "새로고침"
     },
     "mods_loading": {
-      "_value": "Reloading the Workshop characters..."
+      "_value": "창작마당 캐릭터 새로고침 중..."
     },
     "mods_status_unsubscribed_done": {
-      "_value": "Unsubscribed"
+      "_value": "구독 해제됨"
     },
     "mods_reload_changes": {
-      "_value": "Since the characters were loaded: {0} downloaded, {1} unsubscribed"
+      "_value": "캐릭터를 불러온 후 변경 사항: {0}개 다운로드됨, {1}개 구독 해제됨"
     },
     "mods_unsubscribe_confirm": {
-      "_value": "Unsubscribe from this item?"
+      "_value": "이 아이템의 구독을 해제하시겠습니까?"
     },
     "options_announcer": {
-      "_value": "Announcer (Menu)"
+      "_value": "아나운서(메뉴)"
     },
     "options_announcer_volume": {
-      "_value": "Voice volume"
+      "_value": "음성 볼륨"
     },
     "scutusSelector_title": {
-      "_value": "Shield Selector"
+      "_value": "방패 선택기"
     },
     "options_announcer_gameplay": {
-      "_value": "Announcer (Game)"
+      "_value": "아나운서(게임)"
     },
     "credits_announcer_game": {
-      "_value": "GAME ANNOUNCER VO"
+      "_value": "게임 아나운서 음성"
     },
     "joyConsAttached_title": {
-      "_value": "Joy-Con attached"
+      "_value": "Joy-Con이 본체에 장착되어 있습니다"
     },
     "joyConsAttached_desc": {
-      "_value": "Please detach the Joy-Con from the console to continue playing co-op."
+      "_value": "계속 코옵 모드로 플레이하려면 본체에서 Joy-Con을 분리해 주세요."
     },
     "options_showHelpers": {
-      "_value": "Show menu helpers"
+      "_value": "메뉴 조작 안내 표시"
     },
     "stageSelection_baseGame": {
-      "_value": "Base Game"
+      "_value": "기본 게임"
     },
     "stageSelection_expansions": {
-      "_value": "Expansions"
+      "_value": "확장 콘텐츠"
+    },
+    "workshopItemDownload_title": {
+      "_value": "Downloading Character"
+    },
+    "workshopItemDownload_desc": {
+      "_value": "Downloading a teammate's custom character from the Steam Workshop. Please wait..."
+    },
+    "workshopItemDownloadFailed_desc": {
+      "_value": "A teammate's custom character couldn't be downloaded from the Steam Workshop. They'll need to pick another character."
+    },
+    "workshopItemSharedFailed_desc": {
+      "_value": "A teammate couldn't download this character. Pick another one."
     }
   },
   "zh-TW": {
@@ -38175,139 +38319,151 @@
       "_value": "Projectiles bounce %0 more time.\\n"
     },
     "options_tab_mods": {
-      "_value": "Mods"
+      "_value": "模組"
     },
     "mods_workshop_page": {
-      "_value": "Vampire Survivors Steam Workshop"
+      "_value": "《Vampire Survivors》的 Steam 工作坊"
     },
     "mods_active_items": {
-      "_value": "Active Workshop items"
+      "_value": "已有啟用的工作坊項目"
     },
     "mods_no_items": {
-      "_value": "No Workshop items are subscribed."
+      "_value": "尚未訂閱任何工作坊項目。"
     },
     "mods_upload_desc": {
-      "_value": "Upload a character to the Workshop"
+      "_value": "將角色上傳至工作坊"
     },
     "mods_upload": {
-      "_value": "UPLOAD"
+      "_value": "上傳"
     },
     "mods_upload_title": {
-      "_value": "Upload a character to the Workshop"
+      "_value": "將角色上傳至工作坊"
     },
     "mods_select_file": {
-      "_value": "Select character file (.zip)"
+      "_value": "選定角色檔案（.zip）"
     },
     "mods_select_preview": {
-      "_value": "Select preview image"
+      "_value": "選定預覽圖片"
     },
     "mods_no_item_id": {
-      "_value": "No workshop ID"
+      "_value": "沒有工作坊 ID"
     },
     "mods_terms": {
-      "_value": "By submitting this item, you agree to the"
+      "_value": "提交這個項目即表示你已同意了"
     },
     "mods_terms_link": {
-      "_value": "workshop terms of service"
+      "_value": "《工作坊服務條款》"
     },
     "mods_instructions": {
-      "_value": "Instructions"
+      "_value": "操作說明"
     },
     "mods_instructions_1": {
-      "_value": "1) Select the character you want to upload (a .zip made with a character editor)"
+      "_value": "1) 選定你要上傳的角色（以角色編輯器所製作出的 .zip 檔）"
     },
     "mods_instructions_2": {
-      "_value": "2) Select a preview image (.png or .jpg, up to 1 MB)"
+      "_value": "2) 選定一張預覽圖片（.png 或是 .jpg 檔，檔案大小不得超過 1 MB）"
     },
     "mods_instructions_3": {
-      "_value": "3) Add the character's Workshop ID if you're updating it, leave empty if it's a new character"
+      "_value": "3) 想要更新工作坊項目的話，請輸入該角色的工作坊 ID；如果你是要上傳全新角色的話，那麼留空即可"
     },
     "mods_instructions_4": {
-      "_value": "4) Upload it and take note of the Workshop ID if it's a new character. Use it when you want to update it"
+      "_value": "4) 在成功上傳了角色以後，請記得要記錄好你全新角色的工作坊 ID；如果你之後要更新角色的話，你會需要知道你角色的工作坊 ID 才能夠更新角色"
     },
     "mods_instructions_5": {
-      "_value": "5) Check and edit your character in the Steam Workshop, then set it public when it's ready"
+      "_value": "5) 到 Steam 工作坊檢查並編輯你的角色，在確認了所有資訊都正確無誤之後，再將你角色的狀態調整為「公開」"
     },
     "mods_steam_ok": {
-      "_value": "Steam initialization OK!"
+      "_value": "Steam 初始化成功！"
     },
     "mods_steam_missing": {
-      "_value": "Steam is not running, so uploading is not available."
+      "_value": "未啟動 Steam，故無法進行上傳。"
     },
     "mods_no_picker": {
-      "_value": "No file dialog is available here. Type or paste the path instead."
+      "_value": "無法在這裡開啟選擇檔案的對話方塊，請直接輸入或是貼上檔案路徑。"
     },
     "mods_selected": {
-      "_value": "Selected"
+      "_value": "已選定"
     },
     "mods_uploading": {
-      "_value": "Uploading"
+      "_value": "上傳中"
     },
     "mods_item_id_title": {
-      "_value": "Mod ID (optional)"
+      "_value": "模組 ID（選填）"
     },
     "mods_status_downloading": {
-      "_value": "Downloading {0}%"
+      "_value": "下載中 {0}%"
     },
     "mods_status_pending": {
-      "_value": "Waiting to download"
+      "_value": "準備下載"
     },
     "mods_status_not_downloaded": {
-      "_value": "Not downloaded"
+      "_value": "尚未下載"
     },
     "mods_status_update": {
-      "_value": "Update pending"
+      "_value": "待更新"
     },
     "mods_status_not_loaded": {
-      "_value": "Downloaded, reload to play"
+      "_value": "已下載，只要重新載入遊戲，就可以開始遊玩了"
     },
     "mods_status_unsubscribed": {
-      "_value": "Unsubscribed, reload to remove"
+      "_value": "已取消訂閱，只要重新載入遊戲，就可以將其移除了"
     },
     "mods_load_new": {
-      "_value": "RELOAD"
+      "_value": "重新載入"
     },
     "mods_loading": {
-      "_value": "Reloading the Workshop characters..."
+      "_value": "正在重新載入工作坊角色⋯"
     },
     "mods_status_unsubscribed_done": {
-      "_value": "Unsubscribed"
+      "_value": "已取消訂閱"
     },
     "mods_reload_changes": {
-      "_value": "Since the characters were loaded: {0} downloaded, {1} unsubscribed"
+      "_value": "自載入了這個角色以來：有 {0} 位玩家下載了這個角色，有 {1} 位玩家取消訂閱了這個角色"
     },
     "mods_unsubscribe_confirm": {
-      "_value": "Unsubscribe from this item?"
+      "_value": "確定要取消訂閱這個項目嗎？"
     },
     "options_announcer": {
-      "_value": "Announcer (Menu)"
+      "_value": "解說員（選單）"
     },
     "options_announcer_volume": {
-      "_value": "Voice volume"
+      "_value": "語音音量"
     },
     "scutusSelector_title": {
-      "_value": "Shield Selector"
+      "_value": "護盾選擇工具"
     },
     "options_announcer_gameplay": {
-      "_value": "Announcer (Game)"
+      "_value": "解說員（遊戲中）"
     },
     "credits_announcer_game": {
-      "_value": "GAME ANNOUNCER VO"
+      "_value": "遊戲解說員"
     },
     "joyConsAttached_title": {
-      "_value": "Joy-Con attached"
+      "_value": "已安裝好 Joy-Con"
     },
     "joyConsAttached_desc": {
-      "_value": "Please detach the Joy-Con from the console to continue playing co-op."
+      "_value": "請將 Joy-Con 從主機上取下，以繼續遊玩合作模式。"
     },
     "options_showHelpers": {
-      "_value": "Show menu helpers"
+      "_value": "顯示選單輔助提示"
     },
     "stageSelection_baseGame": {
-      "_value": "Base Game"
+      "_value": "遊戲本體"
     },
     "stageSelection_expansions": {
-      "_value": "Expansions"
+      "_value": "擴充內容"
+    },
+    "workshopItemDownload_title": {
+      "_value": "Downloading Character"
+    },
+    "workshopItemDownload_desc": {
+      "_value": "Downloading a teammate's custom character from the Steam Workshop. Please wait..."
+    },
+    "workshopItemDownloadFailed_desc": {
+      "_value": "A teammate's custom character couldn't be downloaded from the Steam Workshop. They'll need to pick another character."
+    },
+    "workshopItemSharedFailed_desc": {
+      "_value": "A teammate couldn't download this character. Pick another one."
     }
   },
   "uk": {
@@ -41122,139 +41278,151 @@
       "_value": "Projectiles bounce %0 more time.\\n"
     },
     "options_tab_mods": {
-      "_value": "Mods"
+      "_value": "Модифікатори"
     },
     "mods_workshop_page": {
-      "_value": "Vampire Survivors Steam Workshop"
+      "_value": "Майстерня Steam для Vampire Survivors"
     },
     "mods_active_items": {
-      "_value": "Active Workshop items"
+      "_value": "Активні предмети Майстерні"
     },
     "mods_no_items": {
-      "_value": "No Workshop items are subscribed."
+      "_value": "Немає підписки на жодний предмет із Майстерні."
     },
     "mods_upload_desc": {
-      "_value": "Upload a character to the Workshop"
+      "_value": "Завантажити персонажа до Майстерні"
     },
     "mods_upload": {
-      "_value": "UPLOAD"
+      "_value": "ЗАВАНТАЖИТИ"
     },
     "mods_upload_title": {
-      "_value": "Upload a character to the Workshop"
+      "_value": "Завантажити персонажа до Майстерні"
     },
     "mods_select_file": {
-      "_value": "Select character file (.zip)"
+      "_value": "Виберіть файл персонажа (.zip)"
     },
     "mods_select_preview": {
-      "_value": "Select preview image"
+      "_value": "Виберіть зображення для попереднього перегляду"
     },
     "mods_no_item_id": {
-      "_value": "No workshop ID"
+      "_value": "Ідентифікатор у Майстерні відсутній"
     },
     "mods_terms": {
-      "_value": "By submitting this item, you agree to the"
+      "_value": "Публікуючи цей предмет, ви погоджуєтеся"
     },
     "mods_terms_link": {
-      "_value": "workshop terms of service"
+      "_value": "з умовами сервісу Майстерні"
     },
     "mods_instructions": {
-      "_value": "Instructions"
+      "_value": "Інструкції"
     },
     "mods_instructions_1": {
-      "_value": "1) Select the character you want to upload (a .zip made with a character editor)"
+      "_value": "1) Виберіть персонажа, якого потрібно завантажити (файл із розширенням .zip, створений у редакторі персонажів)"
     },
     "mods_instructions_2": {
-      "_value": "2) Select a preview image (.png or .jpg, up to 1 MB)"
+      "_value": "2) Виберіть зображення для попереднього перегляду (у форматі .png або .jpg, до 1 МБ)"
     },
     "mods_instructions_3": {
-      "_value": "3) Add the character's Workshop ID if you're updating it, leave empty if it's a new character"
+      "_value": "3) Додайте ідентифікатор персонажа в Майстерні, якщо оновлюєте його, або залиште поле порожнім, якщо це новий персонаж"
     },
     "mods_instructions_4": {
-      "_value": "4) Upload it and take note of the Workshop ID if it's a new character. Use it when you want to update it"
+      "_value": "4) Завантажте його й запишіть ідентифікатор у Майстерні, якщо це новий персонаж. Використайте цей ідентифікатор, коли захочете оновити персонажа"
     },
     "mods_instructions_5": {
-      "_value": "5) Check and edit your character in the Steam Workshop, then set it public when it's ready"
+      "_value": "5) Перевірте й відредагуйте свого персонажа в Майстерні Steam, а потім зробіть його відкритим, коли все буде готово"
     },
     "mods_steam_ok": {
-      "_value": "Steam initialization OK!"
+      "_value": "Ініціалізація в Steam УСПІШНА!"
     },
     "mods_steam_missing": {
-      "_value": "Steam is not running, so uploading is not available."
+      "_value": "Клієнт Steam не запущено, тому завантаження неможливе."
     },
     "mods_no_picker": {
-      "_value": "No file dialog is available here. Type or paste the path instead."
+      "_value": "Діалог вибору файлу недоступний. Введіть або вставте шлях вручну."
     },
     "mods_selected": {
-      "_value": "Selected"
+      "_value": "Вибрано"
     },
     "mods_uploading": {
-      "_value": "Uploading"
+      "_value": "Завантаження"
     },
     "mods_item_id_title": {
-      "_value": "Mod ID (optional)"
+      "_value": "Ідентифікатор модифікації (необов’язково)"
     },
     "mods_status_downloading": {
-      "_value": "Downloading {0}%"
+      "_value": "Завантаження {0}%"
     },
     "mods_status_pending": {
-      "_value": "Waiting to download"
+      "_value": "Очікування завантаження"
     },
     "mods_status_not_downloaded": {
-      "_value": "Not downloaded"
+      "_value": "Не завантажено"
     },
     "mods_status_update": {
-      "_value": "Update pending"
+      "_value": "Оновлення в черзі"
     },
     "mods_status_not_loaded": {
-      "_value": "Downloaded, reload to play"
+      "_value": "Завантажено, потрібен перезапуск"
     },
     "mods_status_unsubscribed": {
-      "_value": "Unsubscribed, reload to remove"
+      "_value": "Підписку скасовано, перезавантажте для видалення"
     },
     "mods_load_new": {
-      "_value": "RELOAD"
+      "_value": "ПЕРЕЗАВАНТАЖЕННЯ"
     },
     "mods_loading": {
-      "_value": "Reloading the Workshop characters..."
+      "_value": "Триває перезавантаження персонажів у Майстерні..."
     },
     "mods_status_unsubscribed_done": {
-      "_value": "Unsubscribed"
+      "_value": "Підписку скасовано"
     },
     "mods_reload_changes": {
-      "_value": "Since the characters were loaded: {0} downloaded, {1} unsubscribed"
+      "_value": "Після завантаження персонажів: отримано — {0}, підписок скасовано — {1}"
     },
     "mods_unsubscribe_confirm": {
-      "_value": "Unsubscribe from this item?"
+      "_value": "Скасувати підписку на цей предмет?"
     },
     "options_announcer": {
-      "_value": "Announcer (Menu)"
+      "_value": "Диктор (Меню)"
     },
     "options_announcer_volume": {
-      "_value": "Voice volume"
+      "_value": "Гучність голосу"
     },
     "scutusSelector_title": {
-      "_value": "Shield Selector"
+      "_value": "Вибір щита"
     },
     "options_announcer_gameplay": {
-      "_value": "Announcer (Game)"
+      "_value": "Диктор (Гра)"
     },
     "credits_announcer_game": {
-      "_value": "GAME ANNOUNCER VO"
+      "_value": "ДИКТОР"
     },
     "joyConsAttached_title": {
-      "_value": "Joy-Con attached"
+      "_value": "Joy-Con під’єднано"
     },
     "joyConsAttached_desc": {
-      "_value": "Please detach the Joy-Con from the console to continue playing co-op."
+      "_value": "Від’єднайте Joy-Con від консолі, щоб продовжити гру в кооперативі."
     },
     "options_showHelpers": {
-      "_value": "Show menu helpers"
+      "_value": "Показувати підказки меню"
     },
     "stageSelection_baseGame": {
-      "_value": "Base Game"
+      "_value": "Основна гра"
     },
     "stageSelection_expansions": {
-      "_value": "Expansions"
+      "_value": "Розширення"
+    },
+    "workshopItemDownload_title": {
+      "_value": "Downloading Character"
+    },
+    "workshopItemDownload_desc": {
+      "_value": "Downloading a teammate's custom character from the Steam Workshop. Please wait..."
+    },
+    "workshopItemDownloadFailed_desc": {
+      "_value": "A teammate's custom character couldn't be downloaded from the Steam Workshop. They'll need to pick another character."
+    },
+    "workshopItemSharedFailed_desc": {
+      "_value": "A teammate couldn't download this character. Pick another one."
     }
   }
 }

@@ -7135,7 +7135,7 @@
         "_value": null
       },
       "description": {
-        "_value": "Bumps into everything. When moving, can retaliate by turning enemies bouncy. Vincible: has a luck-based chance to re-trigger the invulnerability window."
+        "_value": "Se cogne partout. Peut riposter en rendant ses adversaires rebondissants lorsqu'il se déplace. Vulnérable : votre chance détermine la probabilité de réactiver la fenêtre d'invulnérabilité."
       }
     },
     "CANNONE": {
@@ -7149,7 +7149,7 @@
         "_value": "Ladonna"
       },
       "description": {
-        "_value": "Gains +1% Fever every 3 levels. Starts with Amimic Apollo. Accumulates explosions while invulnerable and releases them every time the clock strikes a minute."
+        "_value": "Obtient +1 % de fièvre tous les 3 niveaux. Commence avec un Amimic Apollo. Accumule des explosions en étant invulnérable et les libère chaque nouvelle minute."
       }
     },
     "EX_SEFIROTTO": {
@@ -7157,13 +7157,13 @@
         "_value": null
       },
       "charName": {
-        "_value": "Real Trio"
+        "_value": "Véritable trio"
       },
       "surname": {
         "_value": null
       },
       "description": {
-        "_value": "Charge ability affected by Might: ultimate sword sweeps the battlefield."
+        "_value": "La puissance affecte la compétence de charge : l'épée ultime fauche le champ de bataille."
       }
     },
     "EX_BARONHUSKER": {
@@ -7177,7 +7177,7 @@
         "_value": null
       },
       "description": {
-        "_value": "Corn might drop from light sources and defeated enemies. Consuming Corn triggers a random pickup bonus and a stat bonus. XP Crystals heal when injured. Cannot recover HP from food. Has hidden Ebony Wings and Pako Battiliar."
+        "_value": "Les sources de lumière et les ennemis vaincus peuvent lâcher du Maïs. Consommer du Maïs déclenche l'effet d'un boost aléatoire et octroie un bonus de statistique. Lorsque le personnage est blessé, les cristaux d'EXP le soignent. Ne peut pas récupérer de PV via la nourriture. Possède des Ailes d'ébène et un Pako Battiliar cachés."
       }
     }
   },
@@ -10726,7 +10726,7 @@
         "_value": null
       },
       "description": {
-        "_value": "Bumps into everything. When moving, can retaliate by turning enemies bouncy. Vincible: has a luck-based chance to re-trigger the invulnerability window."
+        "_value": "Va sbattere contro qualsiasi cosa. Quando si muove, può contrattaccare rendendo i nemici elastici. Vincibile: ha una probabilità basata su Fortuna di riattivare gli intervalli di invulnerabilità."
       }
     },
     "CANNONE": {
@@ -10740,7 +10740,7 @@
         "_value": "Ladonna"
       },
       "description": {
-        "_value": "Gains +1% Fever every 3 levels. Starts with Amimic Apollo. Accumulates explosions while invulnerable and releases them every time the clock strikes a minute."
+        "_value": "Guadagna +1% di Febbre ogni tre livelli. Comincia con Amimic Apollo. Accumula esplosioni quando invulnerabile e le scatena ogni volta che passa un minuto."
       }
     },
     "EX_SEFIROTTO": {
@@ -10754,12 +10754,12 @@
         "_value": null
       },
       "description": {
-        "_value": "Charge ability affected by Might: ultimate sword sweeps the battlefield."
+        "_value": "Carica abilità influenzate da Potenza: una spada suprema si abbatte sul campo di battaglia."
       }
     },
     "EX_BARONHUSKER": {
       "prefix": {
-        "_value": "Baron"
+        "_value": "Barone"
       },
       "charName": {
         "_value": "Husker"
@@ -10768,7 +10768,7 @@
         "_value": null
       },
       "description": {
-        "_value": "Corn might drop from light sources and defeated enemies. Consuming Corn triggers a random pickup bonus and a stat bonus. XP Crystals heal when injured. Cannot recover HP from food. Has hidden Ebony Wings and Pako Battiliar."
+        "_value": "Le fonti di luce e i nemici sconfitti possono rilasciare Granturco. Consumare il Granturco attiva l'effetto di un collezionabile casuale e conferisce un bonus a una statistica. Quando è ferito, le gemme PE lo curano. Non può recuperare PS consumando il cibo. Ha Ali d'ebano e Pako Battiliar nascosti."
       }
     }
   },
@@ -14317,7 +14317,7 @@
         "_value": null
       },
       "description": {
-        "_value": "Bumps into everything. When moving, can retaliate by turning enemies bouncy. Vincible: has a luck-based chance to re-trigger the invulnerability window."
+        "_value": "Stößt gegen absolut alles. Kann in Bewegung Vergeltung üben, indem sie Gegner abprallen lässt. Verwundbar: Löst mit einer glücksbasierten Chance Unverwundbarkeit erneut aus."
       }
     },
     "CANNONE": {
@@ -14331,7 +14331,7 @@
         "_value": "Ladonna"
       },
       "description": {
-        "_value": "Gains +1% Fever every 3 levels. Starts with Amimic Apollo. Accumulates explosions while invulnerable and releases them every time the clock strikes a minute."
+        "_value": "Erhält alle drei Level +1% Rausch. Beginnt mit Amimic Apollo. Sammelt während Unverwundbarkeit Explosionen an und löst sie jedes Mal aus, wenn die Uhr eine Minute schlägt."
       }
     },
     "EX_SEFIROTTO": {
@@ -14339,13 +14339,13 @@
         "_value": null
       },
       "charName": {
-        "_value": "Real Trio"
+        "_value": "Echtes Trio"
       },
       "surname": {
         "_value": null
       },
       "description": {
-        "_value": "Charge ability affected by Might: ultimate sword sweeps the battlefield."
+        "_value": "Aufladefähigkeit durch Macht beeinflusst: Das ultimative Schwert fegt über das Schlachtfeld."
       }
     },
     "EX_BARONHUSKER": {
@@ -14359,7 +14359,7 @@
         "_value": null
       },
       "description": {
-        "_value": "Corn might drop from light sources and defeated enemies. Consuming Corn triggers a random pickup bonus and a stat bonus. XP Crystals heal when injured. Cannot recover HP from food. Has hidden Ebony Wings and Pako Battiliar."
+        "_value": "Lichtquellen und besiegte Gegner können Körner fallen lassen. Das Verzehren von Körnern löst den Effekt eines zufälligen Pickups aus und gewährt einen Wertebonus. Bei Verletzung heilen Erfahrungsedelsteine. Nahrung heilt keine LP. Besitzt versteckte Ebenholzflügel und einen versteckten Pako Battiliar."
       }
     }
   },
@@ -17902,13 +17902,13 @@
         "_value": null
       },
       "charName": {
-        "_value": "Amberborne"
+        "_value": "Ambarino"
       },
       "surname": {
         "_value": null
       },
       "description": {
-        "_value": "Bumps into everything. When moving, can retaliate by turning enemies bouncy. Vincible: has a luck-based chance to re-trigger the invulnerability window."
+        "_value": "Choca contra todo. Al moverse, puede reflejar daño haciendo que los enemigos reboten. Vencible: tiene una probabilidad según la suerte de volver a activar la ventana de invulnerabilidad."
       }
     },
     "CANNONE": {
@@ -17922,7 +17922,7 @@
         "_value": "Ladonna"
       },
       "description": {
-        "_value": "Gains +1% Fever every 3 levels. Starts with Amimic Apollo. Accumulates explosions while invulnerable and releases them every time the clock strikes a minute."
+        "_value": "Gana +1 % de fiebre cada 3 niveles. Empieza con el amimo Apolo. Acumula explosiones mientras es invulnerable y las libera cada vez que el reloj marca un minuto."
       }
     },
     "EX_SEFIROTTO": {
@@ -17930,18 +17930,18 @@
         "_value": null
       },
       "charName": {
-        "_value": "Real Trio"
+        "_value": "Trío real"
       },
       "surname": {
         "_value": null
       },
       "description": {
-        "_value": "Charge ability affected by Might: ultimate sword sweeps the battlefield."
+        "_value": "La habilidad de carga se ve afectada por el poder: la espada definitiva surca el campo de batalla."
       }
     },
     "EX_BARONHUSKER": {
       "prefix": {
-        "_value": "Baron"
+        "_value": "Barón"
       },
       "charName": {
         "_value": "Husker"
@@ -17950,7 +17950,7 @@
         "_value": null
       },
       "description": {
-        "_value": "Corn might drop from light sources and defeated enemies. Consuming Corn triggers a random pickup bonus and a stat bonus. XP Crystals heal when injured. Cannot recover HP from food. Has hidden Ebony Wings and Pako Battiliar."
+        "_value": "Las fuentes de luz y los enemigos derrotados pueden soltar maíz. Consumir maíz activa el efecto de un objeto aleatorio y otorga una bonificación de atributo. Cuando está herido, las gemas de EXP lo curan. No puede recuperar PS con comida. Tiene unas alas de ébano y una banda damurcie ocultas."
       }
     }
   },
@@ -21499,7 +21499,7 @@
         "_value": null
       },
       "description": {
-        "_value": "Bumps into everything. When moving, can retaliate by turning enemies bouncy. Vincible: has a luck-based chance to re-trigger the invulnerability window."
+        "_value": "Bate em tudo. Ao se mover, pode retaliar fazendo inimigos ricochetearem. Quando a invulnerabilidade acaba, tem uma chance com base na Sorte de reativar a janela de invulnerabilidade."
       }
     },
     "CANNONE": {
@@ -21507,13 +21507,13 @@
         "_value": null
       },
       "charName": {
-        "_value": "Cannone"
+        "_value": "Canhão"
       },
       "surname": {
         "_value": "Ladonna"
       },
       "description": {
-        "_value": "Gains +1% Fever every 3 levels. Starts with Amimic Apollo. Accumulates explosions while invulnerable and releases them every time the clock strikes a minute."
+        "_value": "Ganha +1% de Febre a cada 3 níveis. Começa com Amímigo Apolo. Acumula explosões quando invulnerável e depois as libera a cada minuto fechado pelo relógio."
       }
     },
     "EX_SEFIROTTO": {
@@ -21527,12 +21527,12 @@
         "_value": null
       },
       "description": {
-        "_value": "Charge ability affected by Might: ultimate sword sweeps the battlefield."
+        "_value": "Habilidade de carga afetada pelo Poder: a espada definitiva varre o campo de batalha."
       }
     },
     "EX_BARONHUSKER": {
       "prefix": {
-        "_value": "Baron"
+        "_value": "Barão"
       },
       "charName": {
         "_value": "Husker"
@@ -21541,7 +21541,7 @@
         "_value": null
       },
       "description": {
-        "_value": "Corn might drop from light sources and defeated enemies. Consuming Corn triggers a random pickup bonus and a stat bonus. XP Crystals heal when injured. Cannot recover HP from food. Has hidden Ebony Wings and Pako Battiliar."
+        "_value": "Fontes de luz e inimigos derrotados podem conceder Milho. Consumir Milho ativa o efeito de um coletável aleatório e concede um bônus de atributo. Enquanto estiver ferido, cristais de EXP curam. Não pode recuperar PV com comida. Tem Asas de Ébano e Pako Battiliar ocultos."
       }
     }
   },
@@ -25084,13 +25084,13 @@
         "_value": null
       },
       "charName": {
-        "_value": "Amberborne"
+        "_value": "Amberbone"
       },
       "surname": {
         "_value": null
       },
       "description": {
-        "_value": "Bumps into everything. When moving, can retaliate by turning enemies bouncy. Vincible: has a luck-based chance to re-trigger the invulnerability window."
+        "_value": "Na wszystko wpada. Podczas ruchu może wziąć odwet, sprawiając, że wrogowie zaczynają się odbijać. Zniszczalność: ma zależną od Szczęścia szansę na ponowne wyzwolenie niezniszczalności."
       }
     },
     "CANNONE": {
@@ -25104,7 +25104,7 @@
         "_value": "Ladonna"
       },
       "description": {
-        "_value": "Gains +1% Fever every 3 levels. Starts with Amimic Apollo. Accumulates explosions while invulnerable and releases them every time the clock strikes a minute."
+        "_value": "Otrzymuje +1% Gorączki co 3 poziomy. Zaczyna z Amimikiem Apollo. W trakcie niezniszczalności kumuluje eksplozje i wyzwala je za każdym razem, gdy zegar wybije minutę."
       }
     },
     "EX_SEFIROTTO": {
@@ -25112,13 +25112,13 @@
         "_value": null
       },
       "charName": {
-        "_value": "Real Trio"
+        "_value": "Prawdziwe trio"
       },
       "surname": {
         "_value": null
       },
       "description": {
-        "_value": "Charge ability affected by Might: ultimate sword sweeps the battlefield."
+        "_value": "Ładowana umiejętność zależna od Mocy: potężny miecz przeczesuje pole bitwy."
       }
     },
     "EX_BARONHUSKER": {
@@ -25132,7 +25132,7 @@
         "_value": null
       },
       "description": {
-        "_value": "Corn might drop from light sources and defeated enemies. Consuming Corn triggers a random pickup bonus and a stat bonus. XP Crystals heal when injured. Cannot recover HP from food. Has hidden Ebony Wings and Pako Battiliar."
+        "_value": "Źródła światła i pokonani wrogowie mogą pozostawić Kukurydzę. Zjedzenie Kukurydzy aktywuje efekt losowego łupu i zapewnia premię do parametrów. Po otrzymaniu obrażeń kryształy PD przywracają zdrowie. Jedzenie nie przywraca PZ. Ma ukryte Czarne skrzydła i ukrytego Wielotoperza."
       }
     }
   },
@@ -28675,13 +28675,13 @@
         "_value": null
       },
       "charName": {
-        "_value": "Amberborne"
+        "_value": "Янтарник"
       },
       "surname": {
         "_value": null
       },
       "description": {
-        "_value": "Bumps into everything. When moving, can retaliate by turning enemies bouncy. Vincible: has a luck-based chance to re-trigger the invulnerability window."
+        "_value": "Врезается во всё подряд. При движении может контратаковать, делая врагов отскакивающими. Когда уязвим: есть шанс (зависящий от удачи) повторно активировать окно неуязвимости."
       }
     },
     "CANNONE": {
@@ -28689,13 +28689,13 @@
         "_value": null
       },
       "charName": {
-        "_value": "Cannone"
+        "_value": "Канноне"
       },
       "surname": {
-        "_value": "Ladonna"
+        "_value": "Ладонна"
       },
       "description": {
-        "_value": "Gains +1% Fever every 3 levels. Starts with Amimic Apollo. Accumulates explosions while invulnerable and releases them every time the clock strikes a minute."
+        "_value": "Получает +1% к лихорадке каждые 3 уровня. Начинает с Амимиком-Аполлоном. Накапливает взрывы во время неуязвимости и выпускает их каждый раз, когда стрелка часов отсчитывает минуту."
       }
     },
     "EX_SEFIROTTO": {
@@ -28703,27 +28703,27 @@
         "_value": null
       },
       "charName": {
-        "_value": "Real Trio"
+        "_value": "Настоящее Трио"
       },
       "surname": {
         "_value": null
       },
       "description": {
-        "_value": "Charge ability affected by Might: ultimate sword sweeps the battlefield."
+        "_value": "Способность с зарядами, зависящая от силы: абсолютный клинок сметает всё на поле боя."
       }
     },
     "EX_BARONHUSKER": {
       "prefix": {
-        "_value": "Baron"
+        "_value": "Барон"
       },
       "charName": {
-        "_value": "Husker"
+        "_value": "Хаскер"
       },
       "surname": {
         "_value": null
       },
       "description": {
-        "_value": "Corn might drop from light sources and defeated enemies. Consuming Corn triggers a random pickup bonus and a stat bonus. XP Crystals heal when injured. Cannot recover HP from food. Has hidden Ebony Wings and Pako Battiliar."
+        "_value": "Источники света и побеждённые враги могут оставлять кукурузу. Поедание кукурузы активирует эффект случайной находки и даёт бонус к характеристикам. Пока персонаж ранен, кристаллы опыта восполняют здоровье. Не может восполнять здоровье едой. Имеет скрытые Черные крылья и Пако Бэтильяр."
       }
     }
   },
@@ -32272,7 +32272,7 @@
         "_value": null
       },
       "description": {
-        "_value": "Bumps into everything. When moving, can retaliate by turning enemies bouncy. Vincible: has a luck-based chance to re-trigger the invulnerability window."
+        "_value": "Önüne gelen her şeye toslar. Hareket hâlindeyken düşmanları sektirerek misilleme yapar.\nYenilir: Şansa dayalı bir ihtimalle dokunulmazlığı yeniden tetikler."
       }
     },
     "CANNONE": {
@@ -32286,7 +32286,7 @@
         "_value": "Ladonna"
       },
       "description": {
-        "_value": "Gains +1% Fever every 3 levels. Starts with Amimic Apollo. Accumulates explosions while invulnerable and releases them every time the clock strikes a minute."
+        "_value": "Her 3 seviyede bir +%1 Kasırga kazanır. Amimic Apollo ile başlar. Dokunulmazken patlamaları biriktirir ve 1 dakika geçtiğinde bunları tetikler."
       }
     },
     "EX_SEFIROTTO": {
@@ -32294,13 +32294,13 @@
         "_value": null
       },
       "charName": {
-        "_value": "Real Trio"
+        "_value": "Efsane Üçlü"
       },
       "surname": {
         "_value": null
       },
       "description": {
-        "_value": "Charge ability affected by Might: ultimate sword sweeps the battlefield."
+        "_value": "Hücum yeteneği Kuvvet'ten etkilenir: mükemmel kılıç darbeleriyle savaş alanında kimseyi ayakta bırakmaz."
       }
     },
     "EX_BARONHUSKER": {
@@ -32314,7 +32314,7 @@
         "_value": null
       },
       "description": {
-        "_value": "Corn might drop from light sources and defeated enemies. Consuming Corn triggers a random pickup bonus and a stat bonus. XP Crystals heal when injured. Cannot recover HP from food. Has hidden Ebony Wings and Pako Battiliar."
+        "_value": "Işık kaynaklarından ve öldürülen düşmanlardan mısır düşebilir. Mısır tüketmek rastgele bir toplanabilirin etkisini tetikler ve bir istatistik bonusu verir. Yaralıyken XP Mücevherleri iyileştirir. Yiyecekler iyileştirmez. Gizli Abanoz Kanatları ve Pako Battiliar'ı vardır."
       }
     }
   },
@@ -35857,13 +35857,13 @@
         "_value": null
       },
       "charName": {
-        "_value": "Amberborne"
+        "_value": "安珀博恩"
       },
       "surname": {
         "_value": null
       },
       "description": {
-        "_value": "Bumps into everything. When moving, can retaliate by turning enemies bouncy. Vincible: has a luck-based chance to re-trigger the invulnerability window."
+        "_value": "无所不撞。移动时，可通过让敌人弹跳起来进行反击。无敌结束时：有一定几率（受运气影响）再次触发无敌状态。"
       }
     },
     "CANNONE": {
@@ -35871,13 +35871,13 @@
         "_value": null
       },
       "charName": {
-        "_value": "Cannone"
+        "_value": "加农"
       },
       "surname": {
-        "_value": "Ladonna"
+        "_value": "拉多纳"
       },
       "description": {
-        "_value": "Gains +1% Fever every 3 levels. Starts with Amimic Apollo. Accumulates explosions while invulnerable and releases them every time the clock strikes a minute."
+        "_value": "每3级，狂热+1%。开局自带谜谜怪阿波罗。无敌状态期间累积爆炸，并在整分钟时释放。"
       }
     },
     "EX_SEFIROTTO": {
@@ -35885,27 +35885,27 @@
         "_value": null
       },
       "charName": {
-        "_value": "Real Trio"
+        "_value": "真三人组"
       },
       "surname": {
         "_value": null
       },
       "description": {
-        "_value": "Charge ability affected by Might: ultimate sword sweeps the battlefield."
+        "_value": "充能技能受力量影响：终极之剑横扫战场。"
       }
     },
     "EX_BARONHUSKER": {
       "prefix": {
-        "_value": "Baron"
+        "_value": "男爵"
       },
       "charName": {
-        "_value": "Husker"
+        "_value": "哈斯克"
       },
       "surname": {
         "_value": null
       },
       "description": {
-        "_value": "Corn might drop from light sources and defeated enemies. Consuming Corn triggers a random pickup bonus and a stat bonus. XP Crystals heal when injured. Cannot recover HP from food. Has hidden Ebony Wings and Pako Battiliar."
+        "_value": "光源和落败的敌人可能会掉落玉米。食用玉米会触发一个随机拾取物的效果，并获得一项属性加成。受伤时，经验水晶会恢复生命值。无法通过食物恢复生命值。拥有隐藏的黑翼和蝙蝠群。"
       }
     }
   },
@@ -39448,13 +39448,13 @@
         "_value": null
       },
       "charName": {
-        "_value": "Amberborne"
+        "_value": "アンバーボーン"
       },
       "surname": {
         "_value": null
       },
       "description": {
-        "_value": "Bumps into everything. When moving, can retaliate by turning enemies bouncy. Vincible: has a luck-based chance to re-trigger the invulnerability window."
+        "_value": "何にでもぶつかる。移動中は、敵に跳ね返り効果を付与して報復できる。無敵：運に基づいて無敵状態を再発動する可能性がある。"
       }
     },
     "CANNONE": {
@@ -39462,13 +39462,13 @@
         "_value": null
       },
       "charName": {
-        "_value": "Cannone"
+        "_value": "キャノーネ"
       },
       "surname": {
-        "_value": "Ladonna"
+        "_value": "・ラドンナ"
       },
       "description": {
-        "_value": "Gains +1% Fever every 3 levels. Starts with Amimic Apollo. Accumulates explosions while invulnerable and releases them every time the clock strikes a minute."
+        "_value": "3レベルごとにフィーバーが+1%増加。アミミック・アポロから始まる。無敵状態の間に爆発を蓄積し、時計が1分を刻むたびに爆発を繰り出す。"
       }
     },
     "EX_SEFIROTTO": {
@@ -39476,27 +39476,27 @@
         "_value": null
       },
       "charName": {
-        "_value": "Real Trio"
+        "_value": "リアル・トリオ"
       },
       "surname": {
         "_value": null
       },
       "description": {
-        "_value": "Charge ability affected by Might: ultimate sword sweeps the battlefield."
+        "_value": "究極の剣が戦場を薙ぎ払う。チャージ能力は攻撃力に左右される。"
       }
     },
     "EX_BARONHUSKER": {
       "prefix": {
-        "_value": "Baron"
-      },
-      "charName": {
-        "_value": "Husker"
-      },
-      "surname": {
         "_value": null
       },
+      "charName": {
+        "_value": "ハスカー"
+      },
+      "surname": {
+        "_value": "男爵"
+      },
       "description": {
-        "_value": "Corn might drop from light sources and defeated enemies. Consuming Corn triggers a random pickup bonus and a stat bonus. XP Crystals heal when injured. Cannot recover HP from food. Has hidden Ebony Wings and Pako Battiliar."
+        "_value": "光源や倒した敵がコーンをドロップすることがある。コーンを消費すると、ランダムなピックアップの効果が発動し、ステータスボーナスを獲得する。負傷中はXPクリスタルでHPが回復する。食べ物でHPを回復できない。隠された漆黒の鳩とパコ・バッティリアを持っている。"
       }
     }
   },
@@ -43039,13 +43039,13 @@
         "_value": null
       },
       "charName": {
-        "_value": "Amberborne"
+        "_value": "앰버본"
       },
       "surname": {
         "_value": null
       },
       "description": {
-        "_value": "Bumps into everything. When moving, can retaliate by turning enemies bouncy. Vincible: has a luck-based chance to re-trigger the invulnerability window."
+        "_value": "모든 것에 부딪힙니다. 이동 중 적을 통통 튀게 만들어 반격할 수 있습니다. 빈서블: 운에 따라 무적 시간을 다시 발동할 확률이 있습니다."
       }
     },
     "CANNONE": {
@@ -43053,13 +43053,13 @@
         "_value": null
       },
       "charName": {
-        "_value": "Cannone"
+        "_value": "칸노네"
       },
       "surname": {
-        "_value": "Ladonna"
+        "_value": "라돈나"
       },
       "description": {
-        "_value": "Gains +1% Fever every 3 levels. Starts with Amimic Apollo. Accumulates explosions while invulnerable and releases them every time the clock strikes a minute."
+        "_value": "3 레벨마다 피버가 +1% 증가합니다. 아미믹 아폴로로 시작합니다. 무적 상태일 때 폭발을 축적하고, 매분 시계가 울릴 때마다 방출합니다."
       }
     },
     "EX_SEFIROTTO": {
@@ -43067,27 +43067,27 @@
         "_value": null
       },
       "charName": {
-        "_value": "Real Trio"
+        "_value": "리얼 트리오"
       },
       "surname": {
         "_value": null
       },
       "description": {
-        "_value": "Charge ability affected by Might: ultimate sword sweeps the battlefield."
+        "_value": "피해량의 영향을 받는 충전 능력: 궁극의 검이 전장을 휩쓸어 버립니다."
       }
     },
     "EX_BARONHUSKER": {
       "prefix": {
-        "_value": "Baron"
+        "_value": "바론"
       },
       "charName": {
-        "_value": "Husker"
+        "_value": "허스커"
       },
       "surname": {
         "_value": null
       },
       "description": {
-        "_value": "Corn might drop from light sources and defeated enemies. Consuming Corn triggers a random pickup bonus and a stat bonus. XP Crystals heal when injured. Cannot recover HP from food. Has hidden Ebony Wings and Pako Battiliar."
+        "_value": "광원과 처치한 적이 옥수수를 떨어뜨릴 수 있습니다. 옥수수를 먹으면 무작위 픽업 효과가 발동하고 능력치 보너스를 획득합니다. 부상을 입은 동안 XP 수정이 체력을 회복시킵니다. 음식으로 체력을 회복할 수 없습니다. 숨겨진 검은 비둘기와 파코 바틸리아를 보유합니다."
       }
     }
   },
@@ -46630,13 +46630,13 @@
         "_value": null
       },
       "charName": {
-        "_value": "Amberborne"
+        "_value": "琥珀仔"
       },
       "surname": {
         "_value": null
       },
       "description": {
-        "_value": "Bumps into everything. When moving, can retaliate by turning enemies bouncy. Vincible: has a luck-based chance to re-trigger the invulnerability window."
+        "_value": "會撞上眼前的一切事物。在移動時，能夠進行反擊並讓敵人變成一個跳跳單位。無敵效果結束時：有一定的機率（取決於運氣數值高低）能夠重新觸發無敵狀態。"
       }
     },
     "CANNONE": {
@@ -46644,13 +46644,13 @@
         "_value": null
       },
       "charName": {
-        "_value": "Cannone"
+        "_value": "巨砲"
       },
       "surname": {
-        "_value": "Ladonna"
+        "_value": "女王"
       },
       "description": {
-        "_value": "Gains +1% Fever every 3 levels. Starts with Amimic Apollo. Accumulates explosions while invulnerable and releases them every time the clock strikes a minute."
+        "_value": "每升 3 級，獲得 +1% 的狂潮加成。開場時，寶友箱・阿波羅即會陪伴你。在處於無敵狀態的期間，會持續累積爆炸，並在時間達到整分鐘的時候一次釋放累積起來的爆炸。"
       }
     },
     "EX_SEFIROTTO": {
@@ -46658,27 +46658,27 @@
         "_value": null
       },
       "charName": {
-        "_value": "Real Trio"
+        "_value": "正港三人組"
       },
       "surname": {
         "_value": null
       },
       "description": {
-        "_value": "Charge ability affected by Might: ultimate sword sweeps the battlefield."
+        "_value": "蓄力能力的威力取決於力量值：以究極之劍橫掃整個戰場。"
       }
     },
     "EX_BARONHUSKER": {
       "prefix": {
-        "_value": "Baron"
-      },
-      "charName": {
-        "_value": "Husker"
-      },
-      "surname": {
         "_value": null
       },
+      "charName": {
+        "_value": "哈斯克"
+      },
+      "surname": {
+        "_value": "男爵"
+      },
       "description": {
-        "_value": "Corn might drop from light sources and defeated enemies. Consuming Corn triggers a random pickup bonus and a stat bonus. XP Crystals heal when injured. Cannot recover HP from food. Has hidden Ebony Wings and Pako Battiliar."
+        "_value": "光源和擊敗的敵人可能會掉落玉米。食用玉米會觸發一種隨機拾取物的效果，並獲得一組屬性加成。受傷時，經驗值水晶會恢復生命值。無法透過吃東西來恢復生命值。擁有隱藏的黑翼和湧動蝙蝠。"
       }
     }
   },
@@ -50221,13 +50221,13 @@
         "_value": null
       },
       "charName": {
-        "_value": "Amberborne"
+        "_value": "Янтарнород"
       },
       "surname": {
         "_value": null
       },
       "description": {
-        "_value": "Bumps into everything. When moving, can retaliate by turning enemies bouncy. Vincible: has a luck-based chance to re-trigger the invulnerability window."
+        "_value": "Натикається на все. В русі може відплатити ворогам, зробивши їх стрибучими. Вразливість: може повторно активувати вікно невразливості (залежить від удачі)."
       }
     },
     "CANNONE": {
@@ -50235,13 +50235,13 @@
         "_value": null
       },
       "charName": {
-        "_value": "Cannone"
+        "_value": "Каноне"
       },
       "surname": {
-        "_value": "Ladonna"
+        "_value": "Ладонна"
       },
       "description": {
-        "_value": "Gains +1% Fever every 3 levels. Starts with Amimic Apollo. Accumulates explosions while invulnerable and releases them every time the clock strikes a minute."
+        "_value": "Отримує +1% до лихоманки кожні 3 рівні. Починає з Дружньоміміком-Аполлоном. Накопичує вибухи під час невразливості й вивільняє їх щоразу, коли минає хвилина."
       }
     },
     "EX_SEFIROTTO": {
@@ -50249,27 +50249,27 @@
         "_value": null
       },
       "charName": {
-        "_value": "Real Trio"
+        "_value": "Реальна трійця"
       },
       "surname": {
         "_value": null
       },
       "description": {
-        "_value": "Charge ability affected by Might: ultimate sword sweeps the battlefield."
+        "_value": "На здатність заряджатися впливає сила: нищівний меч змітає все на полі бою."
       }
     },
     "EX_BARONHUSKER": {
       "prefix": {
-        "_value": "Baron"
+        "_value": "Барон"
       },
       "charName": {
-        "_value": "Husker"
+        "_value": "Хаскер"
       },
       "surname": {
         "_value": null
       },
       "description": {
-        "_value": "Corn might drop from light sources and defeated enemies. Consuming Corn triggers a random pickup bonus and a stat bonus. XP Crystals heal when injured. Cannot recover HP from food. Has hidden Ebony Wings and Pako Battiliar."
+        "_value": "Джерела світла й убиті вороги можуть викидати зерно. Поїдання зерна активує ефект випадкової знахідки й дає бонус до характеристики. Поки персонаж поранений, самоцвіти досвіду лікують. Неможливо відновити ОЗ від їжі. Має приховані Ебенові крила та Пако Бетільяр."
       }
     }
   }

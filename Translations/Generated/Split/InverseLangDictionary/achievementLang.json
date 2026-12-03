@@ -2639,7 +2639,7 @@
     },
     "Dark_14Amberborne": {
       "description": {
-        "_value": "Remain invulnerable for 30 seconds with Amberborne."
+        "_value": "Remain invulnerable for 30 seconds with Amberborne"
       }
     },
     "FindAntipyretic": {
@@ -2669,12 +2669,12 @@
     },
     "FindMPShout": {
       "description": {
-        "_value": "Find the MP Shout in Biggus Discus."
+        "_value": "Find the MP Shout in Biggus Discus"
       }
     },
     "Dark_15Challenge": {
       "description": {
-        "_value": "Find the Haunted Treasury in Inverse Moongolow and raid it for 1000000 coins."
+        "_value": "Find the Haunted Treasury in Moongoright and raid it for 1000000 coins."
       }
     }
   },
@@ -5123,7 +5123,7 @@
     },
     "DefeatBatDragons": {
       "description": {
-        "_value": "Éliminez 1 Dragon-souris."
+        "_value": "Éliminez le Dragon-souris dans le Bois dément."
       }
     },
     "EvolveUnearthlyBolt": {
@@ -5298,62 +5298,62 @@
     },
     "FindManyGildedClovers": {
       "description": {
-        "_value": "Find 40 Gilded Clovers."
+        "_value": "Ramassez 40 Trèfles dorés."
       }
     },
     "GetMartHelloToLevel7": {
       "description": {
-        "_value": "Get Mart-Hello to Level 7."
+        "_value": "Améliorez le Mart-Hello jusqu'au niveau 7."
       }
     },
     "EvolveMartHello": {
       "description": {
-        "_value": "Evolve the Mart-Hello."
+        "_value": "Faites évoluer le Mart-Hello."
       }
     },
     "Survive20minutesInScutum": {
       "description": {
-        "_value": "Survive 20 minutes in Biggus Discus."
+        "_value": "Survivez 20 minutes dans Biggus Discus."
       }
     },
     "Dark_14Amberborne": {
       "description": {
-        "_value": "Remain invulnerable for 30 seconds with Amberborne."
+        "_value": "Restez invulnérable pendant 30 secondes avec Amberborne."
       }
     },
     "FindAntipyretic": {
       "description": {
-        "_value": "Deal a lot of damage to the Wall of Greed to find the Antipyretic."
+        "_value": "Infligez des dégâts au Mur de l'avidité pour trouver l'Antipyrétique."
       }
     },
     "FindAmimic": {
       "description": {
-        "_value": "Find an Amimic in Biggus Discus."
+        "_value": "Trouvez un Amimic dans Biggus Discus."
       }
     },
     "Defeat1000SelfDestructEnemies": {
       "description": {
-        "_value": "Defeat 1999 self-destructing enemies."
+        "_value": "Éliminez 1 999 ennemis autodestructeurs."
       }
     },
     "EvolveGarneton": {
       "description": {
-        "_value": "Evolve the Garneton."
+        "_value": "Faites évoluer le Garneton."
       }
     },
     "Dark_07Cannone": {
       "description": {
-        "_value": "Deal a total of 1000000 damage with Cannone Ladonna's timed explosions."
+        "_value": "Infligez un total de 1 000 000 dégâts avec les explosions chronométrées de Cannone Ladonna."
       }
     },
     "FindMPShout": {
       "description": {
-        "_value": "Find the MP Shout in Biggus Discus."
+        "_value": "Trouvez le MP Shout dans Biggus Discus."
       }
     },
     "Dark_15Challenge": {
       "description": {
-        "_value": "Find the Haunted Treasury in Inverse Moongolow and raid it for 1000000 coins."
+        "_value": "Trouvez le Trésor hanté dans Clair de lunadroite et pillez-le pour obtenir 1 000 000 de pièces."
       }
     }
   },
@@ -7802,7 +7802,7 @@
     },
     "DefeatBatDragons": {
       "description": {
-        "_value": "Sconfiggi un Drago pipistrello."
+        "_value": "Sconfiggi il Drago pipistrello nella Foresta folle."
       }
     },
     "EvolveUnearthlyBolt": {
@@ -7977,62 +7977,62 @@
     },
     "FindManyGildedClovers": {
       "description": {
-        "_value": "Find 40 Gilded Clovers."
+        "_value": "Trova 40 Trifogli dorati."
       }
     },
     "GetMartHelloToLevel7": {
       "description": {
-        "_value": "Get Mart-Hello to Level 7."
+        "_value": "Porta il Mart-Hello al livello 7."
       }
     },
     "EvolveMartHello": {
       "description": {
-        "_value": "Evolve the Mart-Hello."
+        "_value": "Migliora il Mart-Hello."
       }
     },
     "Survive20minutesInScutum": {
       "description": {
-        "_value": "Survive 20 minutes in Biggus Discus."
+        "_value": "Sopravvivi per 20 minuti a Biggus Discus."
       }
     },
     "Dark_14Amberborne": {
       "description": {
-        "_value": "Remain invulnerable for 30 seconds with Amberborne."
+        "_value": "Rimani invulnerabile per 30 secondi con Ambeborne."
       }
     },
     "FindAntipyretic": {
       "description": {
-        "_value": "Deal a lot of damage to the Wall of Greed to find the Antipyretic."
+        "_value": "Infliggi molti danni al Muro d'avidità per trovare l'Antipiretico."
       }
     },
     "FindAmimic": {
       "description": {
-        "_value": "Find an Amimic in Biggus Discus."
+        "_value": "Trova un Amimic in Biggus Discus."
       }
     },
     "Defeat1000SelfDestructEnemies": {
       "description": {
-        "_value": "Defeat 1999 self-destructing enemies."
+        "_value": "Sconfiggi 1999 nemici auto-distruttivi."
       }
     },
     "EvolveGarneton": {
       "description": {
-        "_value": "Evolve the Garneton."
+        "_value": "Migliora il Garneton."
       }
     },
     "Dark_07Cannone": {
       "description": {
-        "_value": "Deal a total of 1000000 damage with Cannone Ladonna's timed explosions."
+        "_value": "Infliggi 1.000.000 di danni con le esplosioni a tempo di Cannone Ladonna."
       }
     },
     "FindMPShout": {
       "description": {
-        "_value": "Find the MP Shout in Biggus Discus."
+        "_value": "Trova il Grido MP a Biggus Discus."
       }
     },
     "Dark_15Challenge": {
       "description": {
-        "_value": "Find the Haunted Treasury in Inverse Moongolow and raid it for 1000000 coins."
+        "_value": "Trova la Tesoreria infestata in Moongoright e ruba 1.000.000 di monete."
       }
     }
   },
@@ -10481,7 +10481,7 @@
     },
     "DefeatBatDragons": {
       "description": {
-        "_value": "Besiege 1 Drachula."
+        "_value": "Besiege den Drachula im Verrückten Wald."
       }
     },
     "EvolveUnearthlyBolt": {
@@ -10656,62 +10656,62 @@
     },
     "FindManyGildedClovers": {
       "description": {
-        "_value": "Find 40 Gilded Clovers."
+        "_value": "Finde 40 vergoldete Kleeblätter."
       }
     },
     "GetMartHelloToLevel7": {
       "description": {
-        "_value": "Get Mart-Hello to Level 7."
+        "_value": "Bringe Mart-Hello auf Level 7."
       }
     },
     "EvolveMartHello": {
       "description": {
-        "_value": "Evolve the Mart-Hello."
+        "_value": "Verbessere die Mart-Hello."
       }
     },
     "Survive20minutesInScutum": {
       "description": {
-        "_value": "Survive 20 minutes in Biggus Discus."
+        "_value": "Überlebe 20 Minuten in Biggus Discus."
       }
     },
     "Dark_14Amberborne": {
       "description": {
-        "_value": "Remain invulnerable for 30 seconds with Amberborne."
+        "_value": "Bleib mit Amberborne 30 Sekunden unverwundbar"
       }
     },
     "FindAntipyretic": {
       "description": {
-        "_value": "Deal a lot of damage to the Wall of Greed to find the Antipyretic."
+        "_value": "Füge der Wand der Gier eine Menge Schaden zu, um den Fiebersenker zu finden."
       }
     },
     "FindAmimic": {
       "description": {
-        "_value": "Find an Amimic in Biggus Discus."
+        "_value": "Finde eine Amimic in Biggus Discus."
       }
     },
     "Defeat1000SelfDestructEnemies": {
       "description": {
-        "_value": "Defeat 1999 self-destructing enemies."
+        "_value": "Besiege 1.999 Gegner, die sich selbst zerstören."
       }
     },
     "EvolveGarneton": {
       "description": {
-        "_value": "Evolve the Garneton."
+        "_value": "Verbessere den Garneton."
       }
     },
     "Dark_07Cannone": {
       "description": {
-        "_value": "Deal a total of 1000000 damage with Cannone Ladonna's timed explosions."
+        "_value": "Verursache insgesamt 1.000.000 Schaden mit den Zeitschaltexplosionen von Cannone Ladonna."
       }
     },
     "FindMPShout": {
       "description": {
-        "_value": "Find the MP Shout in Biggus Discus."
+        "_value": "Finde in Biggus Discus den MP Shout."
       }
     },
     "Dark_15Challenge": {
       "description": {
-        "_value": "Find the Haunted Treasury in Inverse Moongolow and raid it for 1000000 coins."
+        "_value": "Finde die verfluchte Schatzkammer in Moongoright und plündere 1.000.000 Münzen aus ihr."
       }
     }
   },
@@ -13160,7 +13160,7 @@
     },
     "DefeatBatDragons": {
       "description": {
-        "_value": "Derrota a un dragón murciélago."
+        "_value": "Derrota al dragón murciélago en el Bosque demente."
       }
     },
     "EvolveUnearthlyBolt": {
@@ -13335,62 +13335,62 @@
     },
     "FindManyGildedClovers": {
       "description": {
-        "_value": "Find 40 Gilded Clovers."
+        "_value": "Encuentra 40 tréboles dorados."
       }
     },
     "GetMartHelloToLevel7": {
       "description": {
-        "_value": "Get Mart-Hello to Level 7."
+        "_value": "Mejora el mart-hello al nivel 7."
       }
     },
     "EvolveMartHello": {
       "description": {
-        "_value": "Evolve the Mart-Hello."
+        "_value": "Haz evolucionar el mart-hello."
       }
     },
     "Survive20minutesInScutum": {
       "description": {
-        "_value": "Survive 20 minutes in Biggus Discus."
+        "_value": "Sobrevive 20 minutos en Biggus Discus."
       }
     },
     "Dark_14Amberborne": {
       "description": {
-        "_value": "Remain invulnerable for 30 seconds with Amberborne."
+        "_value": "Permanece invulnerable durante 30 segundos con Ambarino."
       }
     },
     "FindAntipyretic": {
       "description": {
-        "_value": "Deal a lot of damage to the Wall of Greed to find the Antipyretic."
+        "_value": "Causa mucho daño al Muro de la Avaricia para encontrar el Antipirético."
       }
     },
     "FindAmimic": {
       "description": {
-        "_value": "Find an Amimic in Biggus Discus."
+        "_value": "Encuentra un amimo en Biggus Discus."
       }
     },
     "Defeat1000SelfDestructEnemies": {
       "description": {
-        "_value": "Defeat 1999 self-destructing enemies."
+        "_value": "Derrota a 1999 enemigos autodestructivos."
       }
     },
     "EvolveGarneton": {
       "description": {
-        "_value": "Evolve the Garneton."
+        "_value": "Haz evolucionar el garneton."
       }
     },
     "Dark_07Cannone": {
       "description": {
-        "_value": "Deal a total of 1000000 damage with Cannone Ladonna's timed explosions."
+        "_value": "Causa un total de 1 000 000 de daño con las explosiones temporizadas de Cannone Ladonna."
       }
     },
     "FindMPShout": {
       "description": {
-        "_value": "Find the MP Shout in Biggus Discus."
+        "_value": "Encuentra el grito MP en Biggus Discus."
       }
     },
     "Dark_15Challenge": {
       "description": {
-        "_value": "Find the Haunted Treasury in Inverse Moongolow and raid it for 1000000 coins."
+        "_value": "Encuentra la Tesorería embrujada en Ciudad lunar derecha y saquéala para conseguir 1 000 000 monedas."
       }
     }
   },
@@ -15839,7 +15839,7 @@
     },
     "DefeatBatDragons": {
       "description": {
-        "_value": "Derrote 1 Morcego Dragão."
+        "_value": "Derrote o Morcego Dragão na Floresta Insana."
       }
     },
     "EvolveUnearthlyBolt": {
@@ -16014,62 +16014,62 @@
     },
     "FindManyGildedClovers": {
       "description": {
-        "_value": "Find 40 Gilded Clovers."
+        "_value": "Encontre 40 Trevos Dourados."
       }
     },
     "GetMartHelloToLevel7": {
       "description": {
-        "_value": "Get Mart-Hello to Level 7."
+        "_value": "Eleve o Mart-Hello para o nível 7."
       }
     },
     "EvolveMartHello": {
       "description": {
-        "_value": "Evolve the Mart-Hello."
+        "_value": "Evolua o Mart-Hello."
       }
     },
     "Survive20minutesInScutum": {
       "description": {
-        "_value": "Survive 20 minutes in Biggus Discus."
+        "_value": "Sobreviva por 20 minutos no Biggus Discus."
       }
     },
     "Dark_14Amberborne": {
       "description": {
-        "_value": "Remain invulnerable for 30 seconds with Amberborne."
+        "_value": "Fique invulnerável por 30 segundos com Amberborne"
       }
     },
     "FindAntipyretic": {
       "description": {
-        "_value": "Deal a lot of damage to the Wall of Greed to find the Antipyretic."
+        "_value": "Cause muito dano à Muralha da Ganância para encontrar o Antipirético."
       }
     },
     "FindAmimic": {
       "description": {
-        "_value": "Find an Amimic in Biggus Discus."
+        "_value": "Encontre um Amímigo no Biggus Discus."
       }
     },
     "Defeat1000SelfDestructEnemies": {
       "description": {
-        "_value": "Defeat 1999 self-destructing enemies."
+        "_value": "Derrote 1.999 inimigos autodestrutíveis."
       }
     },
     "EvolveGarneton": {
       "description": {
-        "_value": "Evolve the Garneton."
+        "_value": "Evolua o Garneton."
       }
     },
     "Dark_07Cannone": {
       "description": {
-        "_value": "Deal a total of 1000000 damage with Cannone Ladonna's timed explosions."
+        "_value": "Cause um total de 1.000.000 de dano com as explosões temporizadas da Canhão Ladonna."
       }
     },
     "FindMPShout": {
       "description": {
-        "_value": "Find the MP Shout in Biggus Discus."
+        "_value": "Encontre o MP Shout no Biggus Discus"
       }
     },
     "Dark_15Challenge": {
       "description": {
-        "_value": "Find the Haunted Treasury in Inverse Moongolow and raid it for 1000000 coins."
+        "_value": "Encontre o Tesouro Terrível em Moongoright e saqueie 1.000.000 moedas dele."
       }
     }
   },
@@ -18518,7 +18518,7 @@
     },
     "DefeatBatDragons": {
       "description": {
-        "_value": "Pokonaj 1 Nietoperzosmoka."
+        "_value": "Pokonaj Nietoperzosmoka w Szalonym lesie."
       }
     },
     "EvolveUnearthlyBolt": {
@@ -18693,62 +18693,62 @@
     },
     "FindManyGildedClovers": {
       "description": {
-        "_value": "Find 40 Gilded Clovers."
+        "_value": "Znajdź 40 Pozłacanych koniczyn."
       }
     },
     "GetMartHelloToLevel7": {
       "description": {
-        "_value": "Get Mart-Hello to Level 7."
+        "_value": "Doprowadź Mart-hello do 7. poziomu."
       }
     },
     "EvolveMartHello": {
       "description": {
-        "_value": "Evolve the Mart-Hello."
+        "_value": "Ulepsz Mart-hello."
       }
     },
     "Survive20minutesInScutum": {
       "description": {
-        "_value": "Survive 20 minutes in Biggus Discus."
+        "_value": "Przeżyj 20 minut w Biggus Discus."
       }
     },
     "Dark_14Amberborne": {
       "description": {
-        "_value": "Remain invulnerable for 30 seconds with Amberborne."
+        "_value": "Zachowaj niezniszczalność na 30 sekund jako Amberbone."
       }
     },
     "FindAntipyretic": {
       "description": {
-        "_value": "Deal a lot of damage to the Wall of Greed to find the Antipyretic."
+        "_value": "Zadaj duże obrażenia Murowi chciwości, aby znaleźć Paracetamol."
       }
     },
     "FindAmimic": {
       "description": {
-        "_value": "Find an Amimic in Biggus Discus."
+        "_value": "Znajdź Skrzyniowtóra w Biggus Discus."
       }
     },
     "Defeat1000SelfDestructEnemies": {
       "description": {
-        "_value": "Defeat 1999 self-destructing enemies."
+        "_value": "Pokonaj 1999 samounicestwiających się wrogów."
       }
     },
     "EvolveGarneton": {
       "description": {
-        "_value": "Evolve the Garneton."
+        "_value": "Ulepsz Garneton."
       }
     },
     "Dark_07Cannone": {
       "description": {
-        "_value": "Deal a total of 1000000 damage with Cannone Ladonna's timed explosions."
+        "_value": "Zadaj 1 000 000 obrażeń za pomocą cyklicznych eksplozji Canonne Ladonny."
       }
     },
     "FindMPShout": {
       "description": {
-        "_value": "Find the MP Shout in Biggus Discus."
+        "_value": "Znajdź MP Shout w Biggus Discus."
       }
     },
     "Dark_15Challenge": {
       "description": {
-        "_value": "Find the Haunted Treasury in Inverse Moongolow and raid it for 1000000 coins."
+        "_value": "Znajdź Nawiedzony skarbiec w Moongoprawo i zrabuj z niego 1 000 000 monet."
       }
     }
   },
@@ -21197,7 +21197,7 @@
     },
     "DefeatBatDragons": {
       "description": {
-        "_value": "Победите 1 дракона-нетопыря."
+        "_value": "Победите Дракона-нетопыря в Безумном лесу."
       }
     },
     "EvolveUnearthlyBolt": {
@@ -21372,62 +21372,62 @@
     },
     "FindManyGildedClovers": {
       "description": {
-        "_value": "Find 40 Gilded Clovers."
+        "_value": "Найдите 40 позолоченных клеверов."
       }
     },
     "GetMartHelloToLevel7": {
       "description": {
-        "_value": "Get Mart-Hello to Level 7."
+        "_value": "Повысьте Март-Прив до 7-го уровня."
       }
     },
     "EvolveMartHello": {
       "description": {
-        "_value": "Evolve the Mart-Hello."
+        "_value": "Улучшите Март-Прив."
       }
     },
     "Survive20minutesInScutum": {
       "description": {
-        "_value": "Survive 20 minutes in Biggus Discus."
+        "_value": "Продержитесь 20 минут в Биггус-Дискусе."
       }
     },
     "Dark_14Amberborne": {
       "description": {
-        "_value": "Remain invulnerable for 30 seconds with Amberborne."
+        "_value": "Оставайтесь неуязвимыми 30 секунд за Янтарника."
       }
     },
     "FindAntipyretic": {
       "description": {
-        "_value": "Deal a lot of damage to the Wall of Greed to find the Antipyretic."
+        "_value": "Нанесите много урона Стене Алчности, чтобы найти Жаропонижающее."
       }
     },
     "FindAmimic": {
       "description": {
-        "_value": "Find an Amimic in Biggus Discus."
+        "_value": "Найдите амимика в Биггус-Дискусе."
       }
     },
     "Defeat1000SelfDestructEnemies": {
       "description": {
-        "_value": "Defeat 1999 self-destructing enemies."
+        "_value": "Победите 1999 самоуничтожающихся врагов."
       }
     },
     "EvolveGarneton": {
       "description": {
-        "_value": "Evolve the Garneton."
+        "_value": "Улучшите Гарнетон."
       }
     },
     "Dark_07Cannone": {
       "description": {
-        "_value": "Deal a total of 1000000 damage with Cannone Ladonna's timed explosions."
+        "_value": "Нанесите 1 000 000 урона отсчитываемыми взрывами Канноне Ладонны."
       }
     },
     "FindMPShout": {
       "description": {
-        "_value": "Find the MP Shout in Biggus Discus."
+        "_value": "Найдите Мегакрик в Биггус-Дискусе."
       }
     },
     "Dark_15Challenge": {
       "description": {
-        "_value": "Find the Haunted Treasury in Inverse Moongolow and raid it for 1000000 coins."
+        "_value": "Найди Призрачный клад в Лунаправии и ограбьте его на 1 млн монет."
       }
     }
   },
@@ -23876,7 +23876,7 @@
     },
     "DefeatBatDragons": {
       "description": {
-        "_value": "1 Yarasa Ejderhası öldür."
+        "_value": "Deli Orman'daki Yarasa Ejderhası'nı öldür."
       }
     },
     "EvolveUnearthlyBolt": {
@@ -24051,62 +24051,62 @@
     },
     "FindManyGildedClovers": {
       "description": {
-        "_value": "Find 40 Gilded Clovers."
+        "_value": "40 Yaldızlı Yonca bul."
       }
     },
     "GetMartHelloToLevel7": {
       "description": {
-        "_value": "Get Mart-Hello to Level 7."
+        "_value": "Mart-Hello'yu Seviye 7'ye çıkar."
       }
     },
     "EvolveMartHello": {
       "description": {
-        "_value": "Evolve the Mart-Hello."
+        "_value": "Mart-Hello'yu evrilt."
       }
     },
     "Survive20minutesInScutum": {
       "description": {
-        "_value": "Survive 20 minutes in Biggus Discus."
+        "_value": "Biggus Discus'ta 20 dakika hayatta kal."
       }
     },
     "Dark_14Amberborne": {
       "description": {
-        "_value": "Remain invulnerable for 30 seconds with Amberborne."
+        "_value": "Amberborne ile 30 saniye dokunulmaz ol."
       }
     },
     "FindAntipyretic": {
       "description": {
-        "_value": "Deal a lot of damage to the Wall of Greed to find the Antipyretic."
+        "_value": "Açgözlülük Duvarı'na büyük hasar vererek Antipiretik'i bul."
       }
     },
     "FindAmimic": {
       "description": {
-        "_value": "Find an Amimic in Biggus Discus."
+        "_value": "Biggus Diggus'da bir Amimic bul."
       }
     },
     "Defeat1000SelfDestructEnemies": {
       "description": {
-        "_value": "Defeat 1999 self-destructing enemies."
+        "_value": "1999 kendini yok eden düşman öldür."
       }
     },
     "EvolveGarneton": {
       "description": {
-        "_value": "Evolve the Garneton."
+        "_value": "Garneton'u evrilt."
       }
     },
     "Dark_07Cannone": {
       "description": {
-        "_value": "Deal a total of 1000000 damage with Cannone Ladonna's timed explosions."
+        "_value": "Cannone Ladonna'nın saatli patlamalarıyla toplam 1000000 hasar ver."
       }
     },
     "FindMPShout": {
       "description": {
-        "_value": "Find the MP Shout in Biggus Discus."
+        "_value": "Biggus Discus'taki MP Shout'u bul."
       }
     },
     "Dark_15Challenge": {
       "description": {
-        "_value": "Find the Haunted Treasury in Inverse Moongolow and raid it for 1000000 coins."
+        "_value": "Ay Sağaltısı'ndaki Lanetli Hazine'yi bulup yağmalayarak 1000000 akçe kazan."
       }
     }
   },
@@ -26555,7 +26555,7 @@
     },
     "DefeatBatDragons": {
       "description": {
-        "_value": "击败1个蝙蝠龙。"
+        "_value": "在疯狂森林击败蝙蝠龙。"
       }
     },
     "EvolveUnearthlyBolt": {
@@ -26730,62 +26730,62 @@
     },
     "FindManyGildedClovers": {
       "description": {
-        "_value": "Find 40 Gilded Clovers."
+        "_value": "找到40株镶金三叶草。"
       }
     },
     "GetMartHelloToLevel7": {
       "description": {
-        "_value": "Get Mart-Hello to Level 7."
+        "_value": "将玛特-哈喽升到7级。"
       }
     },
     "EvolveMartHello": {
       "description": {
-        "_value": "Evolve the Mart-Hello."
+        "_value": "进化玛特-哈喽。"
       }
     },
     "Survive20minutesInScutum": {
       "description": {
-        "_value": "Survive 20 minutes in Biggus Discus."
+        "_value": "在比格迪克斯存活20分钟。"
       }
     },
     "Dark_14Amberborne": {
       "description": {
-        "_value": "Remain invulnerable for 30 seconds with Amberborne."
+        "_value": "使用安珀博恩保持无敌状态30秒。"
       }
     },
     "FindAntipyretic": {
       "description": {
-        "_value": "Deal a lot of damage to the Wall of Greed to find the Antipyretic."
+        "_value": "对贪欲之壁造成大量伤害以找到退烧药。"
       }
     },
     "FindAmimic": {
       "description": {
-        "_value": "Find an Amimic in Biggus Discus."
+        "_value": "在比格迪克斯中找到谜谜怪。"
       }
     },
     "Defeat1000SelfDestructEnemies": {
       "description": {
-        "_value": "Defeat 1999 self-destructing enemies."
+        "_value": "打败1999个自杀攻击式敌人。"
       }
     },
     "EvolveGarneton": {
       "description": {
-        "_value": "Evolve the Garneton."
+        "_value": "进化加内顿。"
       }
     },
     "Dark_07Cannone": {
       "description": {
-        "_value": "Deal a total of 1000000 damage with Cannone Ladonna's timed explosions."
+        "_value": "使用加农·拉多纳的定时爆炸造成总共1000000点伤害。"
       }
     },
     "FindMPShout": {
       "description": {
-        "_value": "Find the MP Shout in Biggus Discus."
+        "_value": "在比格迪克斯找到MP啸啸。"
       }
     },
     "Dark_15Challenge": {
       "description": {
-        "_value": "Find the Haunted Treasury in Inverse Moongolow and raid it for 1000000 coins."
+        "_value": "在右月城中找到闹鬼宝库并从中劫掠1000000枚金币。"
       }
     }
   },
@@ -29234,7 +29234,7 @@
     },
     "DefeatBatDragons": {
       "description": {
-        "_value": "バットドラゴンを１体倒す。"
+        "_value": "狂乱の森でバットドラゴンを倒す。"
       }
     },
     "EvolveUnearthlyBolt": {
@@ -29409,62 +29409,62 @@
     },
     "FindManyGildedClovers": {
       "description": {
-        "_value": "Find 40 Gilded Clovers."
+        "_value": "金箔のクローバーを40個見つける。"
       }
     },
     "GetMartHelloToLevel7": {
       "description": {
-        "_value": "Get Mart-Hello to Level 7."
+        "_value": "マルト・ハローをレベル7に上げる。"
       }
     },
     "EvolveMartHello": {
       "description": {
-        "_value": "Evolve the Mart-Hello."
+        "_value": "マルト・ハローを進化させる。"
       }
     },
     "Survive20minutesInScutum": {
       "description": {
-        "_value": "Survive 20 minutes in Biggus Discus."
+        "_value": "大円盤で20分間生き残る。"
       }
     },
     "Dark_14Amberborne": {
       "description": {
-        "_value": "Remain invulnerable for 30 seconds with Amberborne."
+        "_value": "アンバーボーンで30秒間無敵状態を維持する。"
       }
     },
     "FindAntipyretic": {
       "description": {
-        "_value": "Deal a lot of damage to the Wall of Greed to find the Antipyretic."
+        "_value": "強欲の壁に大ダメージを与え、解熱剤を見つける。"
       }
     },
     "FindAmimic": {
       "description": {
-        "_value": "Find an Amimic in Biggus Discus."
+        "_value": "大円盤でアミミックを見つける。"
       }
     },
     "Defeat1000SelfDestructEnemies": {
       "description": {
-        "_value": "Defeat 1999 self-destructing enemies."
+        "_value": "自爆型の敵を1999体倒す。"
       }
     },
     "EvolveGarneton": {
       "description": {
-        "_value": "Evolve the Garneton."
+        "_value": "ガルネトンを進化させる。"
       }
     },
     "Dark_07Cannone": {
       "description": {
-        "_value": "Deal a total of 1000000 damage with Cannone Ladonna's timed explosions."
+        "_value": "キャノーネ・ラドンナの時限式爆破で合計100万ダメージを与える。"
       }
     },
     "FindMPShout": {
       "description": {
-        "_value": "Find the MP Shout in Biggus Discus."
+        "_value": "大円盤でMPシャウトを見つける。"
       }
     },
     "Dark_15Challenge": {
       "description": {
-        "_value": "Find the Haunted Treasury in Inverse Moongolow and raid it for 1000000 coins."
+        "_value": "ムーンゴライトで呪われた宝物庫を見つけ、金貨を100万枚奪う。"
       }
     }
   },
@@ -32088,62 +32088,62 @@
     },
     "FindManyGildedClovers": {
       "description": {
-        "_value": "Find 40 Gilded Clovers."
+        "_value": "금박 클로버 40개를 찾으세요."
       }
     },
     "GetMartHelloToLevel7": {
       "description": {
-        "_value": "Get Mart-Hello to Level 7."
+        "_value": "마트-헬로를 레벨 7까지 올리세요."
       }
     },
     "EvolveMartHello": {
       "description": {
-        "_value": "Evolve the Mart-Hello."
+        "_value": "마트-헬로를 진화시키세요."
       }
     },
     "Survive20minutesInScutum": {
       "description": {
-        "_value": "Survive 20 minutes in Biggus Discus."
+        "_value": "비거스 디스커스에서 20분 동안 생존하세요."
       }
     },
     "Dark_14Amberborne": {
       "description": {
-        "_value": "Remain invulnerable for 30 seconds with Amberborne."
+        "_value": "앰버본으로 30초 동안 무적 상태를 유지하세요."
       }
     },
     "FindAntipyretic": {
       "description": {
-        "_value": "Deal a lot of damage to the Wall of Greed to find the Antipyretic."
+        "_value": "탐욕의 벽에 큰 피해를 입혀 안티파이레틱을 찾으세요."
       }
     },
     "FindAmimic": {
       "description": {
-        "_value": "Find an Amimic in Biggus Discus."
+        "_value": "비거스 디스커스에서 아미믹을 찾으세요."
       }
     },
     "Defeat1000SelfDestructEnemies": {
       "description": {
-        "_value": "Defeat 1999 self-destructing enemies."
+        "_value": "자폭하는 적 1999마리를 처치하세요."
       }
     },
     "EvolveGarneton": {
       "description": {
-        "_value": "Evolve the Garneton."
+        "_value": "가네톤을 진화시키세요."
       }
     },
     "Dark_07Cannone": {
       "description": {
-        "_value": "Deal a total of 1000000 damage with Cannone Ladonna's timed explosions."
+        "_value": "캐노네 라도나의 시간차 폭발로 누적 1000000 피해를 입히세요."
       }
     },
     "FindMPShout": {
       "description": {
-        "_value": "Find the MP Shout in Biggus Discus."
+        "_value": "비거스 디스커스에서 MP 샤우트를 찾으세요."
       }
     },
     "Dark_15Challenge": {
       "description": {
-        "_value": "Find the Haunted Treasury in Inverse Moongolow and raid it for 1000000 coins."
+        "_value": "문고라이트에서 유령의 보물고를 찾아 1000000코인을 털어내세요."
       }
     }
   },
@@ -34592,7 +34592,7 @@
     },
     "DefeatBatDragons": {
       "description": {
-        "_value": "擊敗 1 隻蝙蝠魔龍。"
+        "_value": "在瘋狂森林中擊敗蝠翼魔龍。"
       }
     },
     "EvolveUnearthlyBolt": {
@@ -34767,62 +34767,62 @@
     },
     "FindManyGildedClovers": {
       "description": {
-        "_value": "Find 40 Gilded Clovers."
+        "_value": "找到 40 個鑲金三葉草。"
       }
     },
     "GetMartHelloToLevel7": {
       "description": {
-        "_value": "Get Mart-Hello to Level 7."
+        "_value": "將哈囉鎚升到 7 級。"
       }
     },
     "EvolveMartHello": {
       "description": {
-        "_value": "Evolve the Mart-Hello."
+        "_value": "解放哈囉鎚。"
       }
     },
     "Survive20minutesInScutum": {
       "description": {
-        "_value": "Survive 20 minutes in Biggus Discus."
+        "_value": "在巨碟舞廳中存活 20 分鐘。"
       }
     },
     "Dark_14Amberborne": {
       "description": {
-        "_value": "Remain invulnerable for 30 seconds with Amberborne."
+        "_value": "讓琥珀仔保持無敵的狀態達 30 秒"
       }
     },
     "FindAntipyretic": {
       "description": {
-        "_value": "Deal a lot of damage to the Wall of Greed to find the Antipyretic."
+        "_value": "對貪婪之牆造成大量的傷害，好藉此找到退燒藥。"
       }
     },
     "FindAmimic": {
       "description": {
-        "_value": "Find an Amimic in Biggus Discus."
+        "_value": "在巨碟舞廳找到寶友箱。"
       }
     },
     "Defeat1000SelfDestructEnemies": {
       "description": {
-        "_value": "Defeat 1999 self-destructing enemies."
+        "_value": "擊敗 1,999 個會自爆的敵人。"
       }
     },
     "EvolveGarneton": {
       "description": {
-        "_value": "Evolve the Garneton."
+        "_value": "解放石榴巨砲。"
       }
     },
     "Dark_07Cannone": {
       "description": {
-        "_value": "Deal a total of 1000000 damage with Cannone Ladonna's timed explosions."
+        "_value": "以巨砲女王的定時爆炸累計造成 1,000,000 點傷害。"
       }
     },
     "FindMPShout": {
       "description": {
-        "_value": "Find the MP Shout in Biggus Discus."
+        "_value": "在巨碟舞廳找到尬廣大聲公"
       }
     },
     "Dark_15Challenge": {
       "description": {
-        "_value": "Find the Haunted Treasury in Inverse Moongolow and raid it for 1000000 coins."
+        "_value": "在昇月城右境找到鬧鬼寶庫，並洗劫 1,000,000 枚金幣。"
       }
     }
   },
@@ -37271,7 +37271,7 @@
     },
     "DefeatBatDragons": {
       "description": {
-        "_value": "Здолайте 1 кажанодракона."
+        "_value": "Здолайте Кажанодракона у Скажених Хащах."
       }
     },
     "EvolveUnearthlyBolt": {
@@ -37446,62 +37446,62 @@
     },
     "FindManyGildedClovers": {
       "description": {
-        "_value": "Find 40 Gilded Clovers."
+        "_value": "Знайдіть 40 позолочених конюшин."
       }
     },
     "GetMartHelloToLevel7": {
       "description": {
-        "_value": "Get Mart-Hello to Level 7."
+        "_value": "Отримайте Молотело 7-го рівня."
       }
     },
     "EvolveMartHello": {
       "description": {
-        "_value": "Evolve the Mart-Hello."
+        "_value": "Еволюціонуйте Молотело."
       }
     },
     "Survive20minutesInScutum": {
       "description": {
-        "_value": "Survive 20 minutes in Biggus Discus."
+        "_value": "Протримайтеся 20 хвилин у Великому Дискачі."
       }
     },
     "Dark_14Amberborne": {
       "description": {
-        "_value": "Remain invulnerable for 30 seconds with Amberborne."
+        "_value": "Протримайтеся 30 секунд без ушкоджень, граючи за Янтарнорода."
       }
     },
     "FindAntipyretic": {
       "description": {
-        "_value": "Deal a lot of damage to the Wall of Greed to find the Antipyretic."
+        "_value": "Завдайте багато шкоди Стіні жадоби, щоб знайти Жарознижувальне."
       }
     },
     "FindAmimic": {
       "description": {
-        "_value": "Find an Amimic in Biggus Discus."
+        "_value": "Знайдіть Дружньоміміка у Великому Дискачі."
       }
     },
     "Defeat1000SelfDestructEnemies": {
       "description": {
-        "_value": "Defeat 1999 self-destructing enemies."
+        "_value": "Здолайте 1999 ворогів-самогубців."
       }
     },
     "EvolveGarneton": {
       "description": {
-        "_value": "Evolve the Garneton."
+        "_value": "Еволюціонуйте Гранатон."
       }
     },
     "Dark_07Cannone": {
       "description": {
-        "_value": "Deal a total of 1000000 damage with Cannone Ladonna's timed explosions."
+        "_value": "Завдайте 1 000 000 шкоди вибухами з таймером за Каноне Ладонну."
       }
     },
     "FindMPShout": {
       "description": {
-        "_value": "Find the MP Shout in Biggus Discus."
+        "_value": "Знайдіть Крик МП у Великому Дискачі"
       }
     },
     "Dark_15Challenge": {
       "description": {
-        "_value": "Find the Haunted Treasury in Inverse Moongolow and raid it for 1000000 coins."
+        "_value": "Знайти Примарносхов у Місячному Правосяйві. Вкрадіть 1 млн монет."
       }
     }
   }

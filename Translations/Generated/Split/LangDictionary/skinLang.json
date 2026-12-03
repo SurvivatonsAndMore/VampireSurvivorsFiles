@@ -1619,19 +1619,19 @@
     "description": {
       "_value": {
         "en": "Might consume coin pickups to gain Might.",
-        "fr": "Might consume coin pickups to gain Might.",
-        "it": "Might consume coin pickups to gain Might.",
-        "de": "Might consume coin pickups to gain Might.",
-        "es": "Might consume coin pickups to gain Might.",
-        "pt-BR": "Might consume coin pickups to gain Might.",
-        "pl": "Might consume coin pickups to gain Might.",
-        "ru": "Might consume coin pickups to gain Might.",
-        "tr": "Might consume coin pickups to gain Might.",
-        "zh-CN": "Might consume coin pickups to gain Might.",
-        "ja": "Might consume coin pickups to gain Might.",
-        "ko": "Might consume coin pickups to gain Might.",
-        "zh-TW": "Might consume coin pickups to gain Might.",
-        "uk": "Might consume coin pickups to gain Might."
+        "fr": "Peut consommer des pièces pour gagne de la puissance.",
+        "it": "Potrebbe consumare monete d'oro collezionabili per guadagnare Potenza.",
+        "de": "Kann Münzen aufsammeln, um Macht zu erhalten.",
+        "es": "Puede que consuma monedas recogidas para ganar poder.",
+        "pt-BR": "Pode consumir coletáveis de moedas para ganhar Poder.",
+        "pl": "Może zużyć podniesione monety, aby zyskać Moc.",
+        "ru": "Может поглощать подобранные монеты для увеличения силы.",
+        "tr": "Toplanan akçeleri hiç ederek Kuvvet kazanır.",
+        "zh-CN": "可能会消耗金币拾取物来获得力量。",
+        "ja": "攻撃力は拾った金貨を消費して、攻撃力を獲得する。",
+        "ko": "금화 픽업을 소모해 피해량을 얻을 수도 있습니다.",
+        "zh-TW": "有機率透過消耗拾取到的金幣來獲得力量加成。",
+        "uk": "Може поглинати підібрані монети, щоб отримати силу."
       }
     },
     "charName": {
@@ -1642,14 +1642,14 @@
         "de": "Chest'Ello",
         "es": "Chest'Ello",
         "pt-BR": "Chest'Ello",
-        "pl": "Chest'Ello",
-        "ru": "Chest'Ello",
+        "pl": "Skrzynello",
+        "ru": "Чест'Элло",
         "tr": "Chest'Ello",
-        "zh-CN": "Chest'Ello",
-        "ja": "Chest'Ello",
-        "ko": "Chest'Ello",
-        "zh-TW": "Chest'Ello",
-        "uk": "Chest'Ello"
+        "zh-CN": "宝箱饿啰",
+        "ja": "チェステッロ",
+        "ko": "체스텔로",
+        "zh-TW": "香茲哈羅",
+        "uk": "Скринело"
       }
     }
   },
@@ -1657,19 +1657,19 @@
     "description": {
       "_value": {
         "en": "Gains an incremental Cooldown bonus while standing still (Max -20%).",
-        "fr": "Gains an incremental Cooldown bonus while standing still (Max -20%).",
-        "it": "Gains an incremental Cooldown bonus while standing still (Max -20%).",
-        "de": "Gains an incremental Cooldown bonus while standing still (Max -20%).",
-        "es": "Gains an incremental Cooldown bonus while standing still (Max -20%).",
-        "pt-BR": "Gains an incremental Cooldown bonus while standing still (Max -20%).",
-        "pl": "Gains an incremental Cooldown bonus while standing still (Max -20%).",
-        "ru": "Gains an incremental Cooldown bonus while standing still (Max -20%).",
-        "tr": "Gains an incremental Cooldown bonus while standing still (Max -20%).",
-        "zh-CN": "Gains an incremental Cooldown bonus while standing still (Max -20%).",
-        "ja": "Gains an incremental Cooldown bonus while standing still (Max -20%).",
-        "ko": "Gains an incremental Cooldown bonus while standing still (Max -20%).",
-        "zh-TW": "Gains an incremental Cooldown bonus while standing still (Max -20%).",
-        "uk": "Gains an incremental Cooldown bonus while standing still (Max -20%)."
+        "fr": "Obtient un bonus de recharge en restant immobile (-20 % max).",
+        "it": "Guadagna un bonus incrementale al Tempo di ricarica quando immobile (massimo -20%).",
+        "de": "Erhält einen inkrementellen Abklingzeit-Bonus, während du stillstehst (max. -20%).",
+        "es": "Gana una bonificación progresiva de recarga al permanecer inmóvil (máx.: -20 %).",
+        "pt-BR": "Ganha uma Recarga bônus progressiva enquanto estiver imóvel (máx. de -20%).",
+        "pl": "Podczas stania w miejscu otrzymuje stopniową premię do Odnawiania (maks. -20%).",
+        "ru": "Пока вы стоите на месте, постепенно снижает перезарядку (макс. -20%).",
+        "tr": "Hareketsiz dururken, artan bir Bekleme Süresi bonusu kazanır (Maks -%20).",
+        "zh-CN": "静止不动时，获得逐渐增加的冷却时间加成，最多-20%。",
+        "ja": "止まっている間、クールダウンボーナスが徐々に増加する（最大-20%）。",
+        "ko": "가만히 서 있으면 재사용 대기시간 감소 보너스를 점진적으로 얻습니다(최대 -20%).",
+        "zh-TW": "在你靜止不動的時候，你可以逐步獲得冷卻時間加成（最多 -20% 的冷卻時間加成）。",
+        "uk": "Поступово зменшує бонус відновлення, коли стоїть на місці (макс. -20%)."
       }
     },
     "charName": {
@@ -1681,13 +1681,13 @@
         "es": "Cicova",
         "pt-BR": "Cicova",
         "pl": "Cicova",
-        "ru": "Cicova",
+        "ru": "Чикова",
         "tr": "Cicova",
-        "zh-CN": "Cicova",
-        "ja": "Cicova",
-        "ko": "Cicova",
-        "zh-TW": "Cicova",
-        "uk": "Cicova"
+        "zh-CN": "奇卡哇",
+        "ja": "チコーヴァ",
+        "ko": "치코바",
+        "zh-TW": "奇嬌娃",
+        "uk": "Чікова"
       }
     }
   },
@@ -1719,13 +1719,13 @@
         "es": "Sefi Rotto",
         "pt-BR": "Sefi Rotto",
         "pl": "Sefi Rotto",
-        "ru": "Sefi Rotto",
+        "ru": "Сефи Ротто",
         "tr": "Sefi Rotto",
-        "zh-CN": "Sefi Rotto",
-        "ja": "Sefi Rotto",
-        "ko": "Sefi Rotto",
-        "zh-TW": "Sefi Rotto",
-        "uk": "Sefi Rotto"
+        "zh-CN": "塞菲·罗托",
+        "ja": "セフィ・ロット",
+        "ko": "세피 로토",
+        "zh-TW": "賽菲羅托",
+        "uk": "Сефі Ротто"
       }
     }
   },
@@ -1733,37 +1733,37 @@
     "suffix": {
       "_value": {
         "en": "(Ebony)",
-        "fr": "(Ebony)",
-        "it": "(Ebony)",
-        "de": "(Ebony)",
-        "es": "(Ebony)",
-        "pt-BR": "(Ebony)",
-        "pl": "(Ebony)",
-        "ru": "(Ebony)",
-        "tr": "(Ebony)",
-        "zh-CN": "(Ebony)",
-        "ja": "(Ebony)",
-        "ko": "(Ebony)",
-        "zh-TW": "(Ebony)",
-        "uk": "(Ebony)"
+        "fr": "(Ébène)",
+        "it": "(Ebano)",
+        "de": "(Ebenholz)",
+        "es": "(Ébano)",
+        "pt-BR": "(Ébano)",
+        "pl": "(Heban)",
+        "ru": "(Чёрные крылья)",
+        "tr": "(Abanoz)",
+        "zh-CN": "（黑翼）",
+        "ja": "（エボニー）",
+        "ko": "(에보니)",
+        "zh-TW": "（黑翼）",
+        "uk": "(Ебеновий)"
       }
     },
     "description": {
       "_value": {
         "en": "Has only a hidden Ebony Wings.",
-        "fr": "Has only a hidden Ebony Wings.",
-        "it": "Has only a hidden Ebony Wings.",
-        "de": "Has only a hidden Ebony Wings.",
-        "es": "Has only a hidden Ebony Wings.",
-        "pt-BR": "Has only a hidden Ebony Wings.",
-        "pl": "Has only a hidden Ebony Wings.",
-        "ru": "Has only a hidden Ebony Wings.",
-        "tr": "Has only a hidden Ebony Wings.",
-        "zh-CN": "Has only a hidden Ebony Wings.",
-        "ja": "Has only a hidden Ebony Wings.",
-        "ko": "Has only a hidden Ebony Wings.",
-        "zh-TW": "Has only a hidden Ebony Wings.",
-        "uk": "Has only a hidden Ebony Wings."
+        "fr": "Possède uniquement des Ailes d'ébène cachées.",
+        "it": "Ha solo una Ali d'ebano nascosta.",
+        "de": "Hat nur einen versteckten Ebenholzflügel.",
+        "es": "Solo tiene unas alas de ébano ocultas.",
+        "pt-BR": "Tem apenas Asas de Ébano ocultas.",
+        "pl": "Ma tylko ukryte Czarne skrzydła.",
+        "ru": "Имеет только скрытые Чёрные крылья.",
+        "tr": "Sadece gizli Abanoz Kanatlar'ı vardır.",
+        "zh-CN": "只有一个隐藏黑翼。",
+        "ja": "隠された漆黒の鳩のみ持っている。",
+        "ko": "숨겨진 검은 비둘기만 보유합니다.",
+        "zh-TW": "只會有隱藏的黑翼。",
+        "uk": "Має лише приховані Ебенові крила."
       }
     }
   },
@@ -1776,32 +1776,32 @@
         "de": "(Pako)",
         "es": "(Pako)",
         "pt-BR": "(Pako)",
-        "pl": "(Pako)",
-        "ru": "(Pako)",
+        "pl": "(Wielo)",
+        "ru": "(Пако)",
         "tr": "(Pako)",
-        "zh-CN": "(Pako)",
-        "ja": "(Pako)",
-        "ko": "(Pako)",
-        "zh-TW": "(Pako)",
-        "uk": "(Pako)"
+        "zh-CN": "（蝙蝠群）",
+        "ja": "（パコ）",
+        "ko": "(파코)",
+        "zh-TW": "（湧動蝙蝠）",
+        "uk": "(Пако)"
       }
     },
     "description": {
       "_value": {
         "en": "Has only a hidden Pako Battiliar.",
-        "fr": "Has only a hidden Pako Battiliar.",
-        "it": "Has only a hidden Pako Battiliar.",
-        "de": "Has only a hidden Pako Battiliar.",
-        "es": "Has only a hidden Pako Battiliar.",
-        "pt-BR": "Has only a hidden Pako Battiliar.",
-        "pl": "Has only a hidden Pako Battiliar.",
-        "ru": "Has only a hidden Pako Battiliar.",
-        "tr": "Has only a hidden Pako Battiliar.",
-        "zh-CN": "Has only a hidden Pako Battiliar.",
-        "ja": "Has only a hidden Pako Battiliar.",
-        "ko": "Has only a hidden Pako Battiliar.",
-        "zh-TW": "Has only a hidden Pako Battiliar.",
-        "uk": "Has only a hidden Pako Battiliar."
+        "fr": "Possède uniquement un Pako Battiliar caché.",
+        "it": "Ha solo una Pako Battiliar nascosta.",
+        "de": "Hat nur einen versteckten Pako Battiliar.",
+        "es": "Solo tiene una banda damurcie oculta.",
+        "pt-BR": "Tem apenas Pako Battiliar oculto.",
+        "pl": "Ma tylko ukrytego Wielotoperza.",
+        "ru": "Имеет только скрытый Пако Бэтильяр.",
+        "tr": "Sadece gizli Pako Battiliar'ı vardır.",
+        "zh-CN": "只有一个隐藏蝙蝠群。",
+        "ja": "隠されたパコ・バッティリアのみ持っている。",
+        "ko": "숨겨진 파코 바틸리아만 보유합니다.",
+        "zh-TW": "只會有隱藏的湧動蝙蝠。",
+        "uk": "Має лише прихований Пако Бетільяр."
       }
     }
   }

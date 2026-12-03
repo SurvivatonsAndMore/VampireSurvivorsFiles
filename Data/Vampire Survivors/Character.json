@@ -7156,7 +7156,7 @@
       "level": 1,
       "startingWeapon": "VOID",
       "cooldown": 1,
-      "prefix": "Baron",
+      "prefix": "",
       "charName": "Husker",
       "textureName": "character_baronhusker",
       "spriteName": "player_baronhusker_walk01.png",

@@ -3369,11 +3369,8 @@
       }
     },
     "EX_BOSS_MIDASMEDUSAS": {
-      "bName": {
-        "_value": "Wall of Greed"
-      },
       "bDesc": {
-        "_value": "It's the golden toe, it's the midas medusas, it's the wall of greed."
+        "_value": "The road that takes you from rags to riches doesn’t run forever, and neither can you with what waits at the end. Every coin to have passed through your grasping fingers added another layer of unflinching stone, the first check you ever cashed was in truth a death warrant. When it inevitably crushes your flesh and bones and hair and stuff, it will add your mangled corpse to the horrible squishy green bit in its center. \nBest of luck with all that!"
       },
       "bDefeatedAt": {
         "_value": "Defeated at %0 Hax Health."
@@ -6790,11 +6787,8 @@
       }
     },
     "EX_BOSS_MIDASMEDUSAS": {
-      "bName": {
-        "_value": "Wall of Greed"
-      },
       "bDesc": {
-        "_value": "It's the golden toe, it's the midas medusas, it's the wall of greed."
+        "_value": null
       },
       "bDefeatedAt": {
         "_value": "Defeated at %0 Hax Health."
@@ -6810,7 +6804,7 @@
     },
     "EX_KRABBIT": {
       "bName": {
-        "_value": "Killed Killer Rabbit"
+        "_value": "Lapin tueur tué"
       },
       "bDesc": {
         "_value": "..."
@@ -6818,7 +6812,7 @@
     },
     "EX_ARMLESS": {
       "bName": {
-        "_value": "Barely Scratched Black Knight"
+        "_value": "Chevalier noir en pleine forme"
       },
       "bDesc": {
         "_value": "..."
@@ -6826,7 +6820,7 @@
     },
     "EX_SHADEYELLOW": {
       "bName": {
-        "_value": "Sig.ra Giallo"
+        "_value": "Dame jaunâtre"
       },
       "bDesc": {
         "_value": "..."
@@ -6834,7 +6828,7 @@
     },
     "EX_SKELEBEAN_O": {
       "bName": {
-        "_value": "Skelebean"
+        "_value": "Harisquelette"
       },
       "bDesc": {
         "_value": "..."
@@ -10211,11 +10205,8 @@
       }
     },
     "EX_BOSS_MIDASMEDUSAS": {
-      "bName": {
-        "_value": "Wall of Greed"
-      },
       "bDesc": {
-        "_value": "It's the golden toe, it's the midas medusas, it's the wall of greed."
+        "_value": null
       },
       "bDefeatedAt": {
         "_value": "Defeated at %0 Hax Health."
@@ -10231,7 +10222,7 @@
     },
     "EX_KRABBIT": {
       "bName": {
-        "_value": "Killed Killer Rabbit"
+        "_value": "Coniglio assassino assassinato"
       },
       "bDesc": {
         "_value": "..."
@@ -10239,7 +10230,7 @@
     },
     "EX_ARMLESS": {
       "bName": {
-        "_value": "Barely Scratched Black Knight"
+        "_value": "Cavaliere nero con solo un graffio"
       },
       "bDesc": {
         "_value": "..."
@@ -10255,7 +10246,7 @@
     },
     "EX_SKELEBEAN_O": {
       "bName": {
-        "_value": "Skelebean"
+        "_value": "Schelefagiolo"
       },
       "bDesc": {
         "_value": "..."
@@ -13632,11 +13623,8 @@
       }
     },
     "EX_BOSS_MIDASMEDUSAS": {
-      "bName": {
-        "_value": "Wall of Greed"
-      },
       "bDesc": {
-        "_value": "It's the golden toe, it's the midas medusas, it's the wall of greed."
+        "_value": null
       },
       "bDefeatedAt": {
         "_value": "Defeated at %0 Hax Health."
@@ -13652,7 +13640,7 @@
     },
     "EX_KRABBIT": {
       "bName": {
-        "_value": "Killed Killer Rabbit"
+        "_value": "Gekillter Killerhase"
       },
       "bDesc": {
         "_value": "..."
@@ -13660,7 +13648,7 @@
     },
     "EX_ARMLESS": {
       "bName": {
-        "_value": "Barely Scratched Black Knight"
+        "_value": "Schwarzer Ritter mit nur einem Kratzer"
       },
       "bDesc": {
         "_value": "..."
@@ -13676,7 +13664,7 @@
     },
     "EX_SKELEBEAN_O": {
       "bName": {
-        "_value": "Skelebean"
+        "_value": "Skellibohne"
       },
       "bDesc": {
         "_value": "..."
@@ -17053,11 +17041,8 @@
       }
     },
     "EX_BOSS_MIDASMEDUSAS": {
-      "bName": {
-        "_value": "Wall of Greed"
-      },
       "bDesc": {
-        "_value": "It's the golden toe, it's the midas medusas, it's the wall of greed."
+        "_value": null
       },
       "bDefeatedAt": {
         "_value": "Defeated at %0 Hax Health."
@@ -17073,7 +17058,7 @@
     },
     "EX_KRABBIT": {
       "bName": {
-        "_value": "Killed Killer Rabbit"
+        "_value": "Conejo asesino abatido"
       },
       "bDesc": {
         "_value": "..."
@@ -17081,7 +17066,7 @@
     },
     "EX_ARMLESS": {
       "bName": {
-        "_value": "Barely Scratched Black Knight"
+        "_value": "Caballero negro sin un rasguño"
       },
       "bDesc": {
         "_value": "..."
@@ -17089,7 +17074,7 @@
     },
     "EX_SHADEYELLOW": {
       "bName": {
-        "_value": "Sig.ra Giallo"
+        "_value": "Sra. amarilla"
       },
       "bDesc": {
         "_value": "..."
@@ -20474,11 +20459,8 @@
       }
     },
     "EX_BOSS_MIDASMEDUSAS": {
-      "bName": {
-        "_value": "Wall of Greed"
-      },
       "bDesc": {
-        "_value": "It's the golden toe, it's the midas medusas, it's the wall of greed."
+        "_value": null
       },
       "bDefeatedAt": {
         "_value": "Defeated at %0 Hax Health."
@@ -20486,7 +20468,7 @@
     },
     "EX_GORGONZOLA": {
       "bName": {
-        "_value": "Gorgonzola"
+        "_value": "Gorgonazola"
       },
       "bDesc": {
         "_value": "..."
@@ -20494,7 +20476,7 @@
     },
     "EX_KRABBIT": {
       "bName": {
-        "_value": "Killed Killer Rabbit"
+        "_value": "Coelho Assassino Zumbi"
       },
       "bDesc": {
         "_value": "..."
@@ -20502,7 +20484,7 @@
     },
     "EX_ARMLESS": {
       "bName": {
-        "_value": "Barely Scratched Black Knight"
+        "_value": "Cavaleiro Negro Quase Ileso"
       },
       "bDesc": {
         "_value": "..."
@@ -20518,7 +20500,7 @@
     },
     "EX_SKELEBEAN_O": {
       "bName": {
-        "_value": "Skelebean"
+        "_value": "Esquelebobo"
       },
       "bDesc": {
         "_value": "..."
@@ -23895,11 +23877,8 @@
       }
     },
     "EX_BOSS_MIDASMEDUSAS": {
-      "bName": {
-        "_value": "Wall of Greed"
-      },
       "bDesc": {
-        "_value": "It's the golden toe, it's the midas medusas, it's the wall of greed."
+        "_value": null
       },
       "bDefeatedAt": {
         "_value": "Defeated at %0 Hax Health."
@@ -23915,7 +23894,7 @@
     },
     "EX_KRABBIT": {
       "bName": {
-        "_value": "Killed Killer Rabbit"
+        "_value": "Martwy morderczy królik"
       },
       "bDesc": {
         "_value": "..."
@@ -23923,7 +23902,7 @@
     },
     "EX_ARMLESS": {
       "bName": {
-        "_value": "Barely Scratched Black Knight"
+        "_value": "Ledwo draśnięty czarny rycerz"
       },
       "bDesc": {
         "_value": "..."
@@ -23931,7 +23910,7 @@
     },
     "EX_SHADEYELLOW": {
       "bName": {
-        "_value": "Sig.ra Giallo"
+        "_value": "Signora Giallo"
       },
       "bDesc": {
         "_value": "..."
@@ -23939,7 +23918,7 @@
     },
     "EX_SKELEBEAN_O": {
       "bName": {
-        "_value": "Skelebean"
+        "_value": "Fasolkoszkielet"
       },
       "bDesc": {
         "_value": "..."
@@ -27316,11 +27295,8 @@
       }
     },
     "EX_BOSS_MIDASMEDUSAS": {
-      "bName": {
-        "_value": "Wall of Greed"
-      },
       "bDesc": {
-        "_value": "It's the golden toe, it's the midas medusas, it's the wall of greed."
+        "_value": null
       },
       "bDefeatedAt": {
         "_value": "Defeated at %0 Hax Health."
@@ -27328,7 +27304,7 @@
     },
     "EX_GORGONZOLA": {
       "bName": {
-        "_value": "Gorgonzola"
+        "_value": "Горгонзола"
       },
       "bDesc": {
         "_value": "..."
@@ -27336,7 +27312,7 @@
     },
     "EX_KRABBIT": {
       "bName": {
-        "_value": "Killed Killer Rabbit"
+        "_value": "Убитый кролик-убийца"
       },
       "bDesc": {
         "_value": "..."
@@ -27344,7 +27320,7 @@
     },
     "EX_ARMLESS": {
       "bName": {
-        "_value": "Barely Scratched Black Knight"
+        "_value": "Чёрный рыцарь с царапинкой"
       },
       "bDesc": {
         "_value": "..."
@@ -27352,7 +27328,7 @@
     },
     "EX_SHADEYELLOW": {
       "bName": {
-        "_value": "Sig.ra Giallo"
+        "_value": "Синьора Джалло"
       },
       "bDesc": {
         "_value": "..."
@@ -27360,7 +27336,7 @@
     },
     "EX_SKELEBEAN_O": {
       "bName": {
-        "_value": "Skelebean"
+        "_value": "Скелебоб"
       },
       "bDesc": {
         "_value": "..."
@@ -30737,11 +30713,8 @@
       }
     },
     "EX_BOSS_MIDASMEDUSAS": {
-      "bName": {
-        "_value": "Wall of Greed"
-      },
       "bDesc": {
-        "_value": "It's the golden toe, it's the midas medusas, it's the wall of greed."
+        "_value": null
       },
       "bDefeatedAt": {
         "_value": "Defeated at %0 Hax Health."
@@ -30757,7 +30730,7 @@
     },
     "EX_KRABBIT": {
       "bName": {
-        "_value": "Killed Killer Rabbit"
+        "_value": "Katledilen Katil Tavşan"
       },
       "bDesc": {
         "_value": "..."
@@ -30765,7 +30738,7 @@
     },
     "EX_ARMLESS": {
       "bName": {
-        "_value": "Barely Scratched Black Knight"
+        "_value": "Hafif Sıyrıkla Atlatan Kara Şövalye"
       },
       "bDesc": {
         "_value": "..."
@@ -30781,7 +30754,7 @@
     },
     "EX_SKELEBEAN_O": {
       "bName": {
-        "_value": "Skelebean"
+        "_value": "İskelefasulye"
       },
       "bDesc": {
         "_value": "..."
@@ -34158,11 +34131,8 @@
       }
     },
     "EX_BOSS_MIDASMEDUSAS": {
-      "bName": {
-        "_value": "Wall of Greed"
-      },
       "bDesc": {
-        "_value": "It's the golden toe, it's the midas medusas, it's the wall of greed."
+        "_value": null
       },
       "bDefeatedAt": {
         "_value": "Defeated at %0 Hax Health."
@@ -34170,7 +34140,7 @@
     },
     "EX_GORGONZOLA": {
       "bName": {
-        "_value": "Gorgonzola"
+        "_value": "戈尔贡佐拉"
       },
       "bDesc": {
         "_value": "..."
@@ -34178,7 +34148,7 @@
     },
     "EX_KRABBIT": {
       "bName": {
-        "_value": "Killed Killer Rabbit"
+        "_value": "被杀的杀手兔"
       },
       "bDesc": {
         "_value": "..."
@@ -34186,7 +34156,7 @@
     },
     "EX_ARMLESS": {
       "bName": {
-        "_value": "Barely Scratched Black Knight"
+        "_value": "不痛不痒黑骑士"
       },
       "bDesc": {
         "_value": "..."
@@ -34194,7 +34164,7 @@
     },
     "EX_SHADEYELLOW": {
       "bName": {
-        "_value": "Sig.ra Giallo"
+        "_value": "黄女士"
       },
       "bDesc": {
         "_value": "..."
@@ -34202,7 +34172,7 @@
     },
     "EX_SKELEBEAN_O": {
       "bName": {
-        "_value": "Skelebean"
+        "_value": "骷髅豆人"
       },
       "bDesc": {
         "_value": "..."
@@ -37579,11 +37549,8 @@
       }
     },
     "EX_BOSS_MIDASMEDUSAS": {
-      "bName": {
-        "_value": "Wall of Greed"
-      },
       "bDesc": {
-        "_value": "It's the golden toe, it's the midas medusas, it's the wall of greed."
+        "_value": null
       },
       "bDefeatedAt": {
         "_value": "Defeated at %0 Hax Health."
@@ -37591,7 +37558,7 @@
     },
     "EX_GORGONZOLA": {
       "bName": {
-        "_value": "Gorgonzola"
+        "_value": "ゴルゴンゾーラ"
       },
       "bDesc": {
         "_value": "..."
@@ -37599,7 +37566,7 @@
     },
     "EX_KRABBIT": {
       "bName": {
-        "_value": "Killed Killer Rabbit"
+        "_value": "倒された殺人ウサギ"
       },
       "bDesc": {
         "_value": "..."
@@ -37607,7 +37574,7 @@
     },
     "EX_ARMLESS": {
       "bName": {
-        "_value": "Barely Scratched Black Knight"
+        "_value": "ほぼ無傷の黒騎士"
       },
       "bDesc": {
         "_value": "..."
@@ -37615,7 +37582,7 @@
     },
     "EX_SHADEYELLOW": {
       "bName": {
-        "_value": "Sig.ra Giallo"
+        "_value": "シニョーラ・ジャッロ"
       },
       "bDesc": {
         "_value": "..."
@@ -37623,7 +37590,7 @@
     },
     "EX_SKELEBEAN_O": {
       "bName": {
-        "_value": "Skelebean"
+        "_value": "スケルビーン"
       },
       "bDesc": {
         "_value": "..."
@@ -41000,11 +40967,8 @@
       }
     },
     "EX_BOSS_MIDASMEDUSAS": {
-      "bName": {
-        "_value": "Wall of Greed"
-      },
       "bDesc": {
-        "_value": "It's the golden toe, it's the midas medusas, it's the wall of greed."
+        "_value": null
       },
       "bDefeatedAt": {
         "_value": "Defeated at %0 Hax Health."
@@ -41012,7 +40976,7 @@
     },
     "EX_GORGONZOLA": {
       "bName": {
-        "_value": "Gorgonzola"
+        "_value": "고르곤졸라"
       },
       "bDesc": {
         "_value": "..."
@@ -41020,7 +40984,7 @@
     },
     "EX_KRABBIT": {
       "bName": {
-        "_value": "Killed Killer Rabbit"
+        "_value": "처치된 킬러 래빗"
       },
       "bDesc": {
         "_value": "..."
@@ -41028,7 +40992,7 @@
     },
     "EX_ARMLESS": {
       "bName": {
-        "_value": "Barely Scratched Black Knight"
+        "_value": "간신히 긁힌 흑기사"
       },
       "bDesc": {
         "_value": "..."
@@ -41036,7 +41000,7 @@
     },
     "EX_SHADEYELLOW": {
       "bName": {
-        "_value": "Sig.ra Giallo"
+        "_value": "시뇨라 지알로"
       },
       "bDesc": {
         "_value": "..."
@@ -41044,7 +41008,7 @@
     },
     "EX_SKELEBEAN_O": {
       "bName": {
-        "_value": "Skelebean"
+        "_value": "스켈레빈"
       },
       "bDesc": {
         "_value": "..."
@@ -44421,11 +44385,8 @@
       }
     },
     "EX_BOSS_MIDASMEDUSAS": {
-      "bName": {
-        "_value": "Wall of Greed"
-      },
       "bDesc": {
-        "_value": "It's the golden toe, it's the midas medusas, it's the wall of greed."
+        "_value": null
       },
       "bDefeatedAt": {
         "_value": "Defeated at %0 Hax Health."
@@ -44433,7 +44394,7 @@
     },
     "EX_GORGONZOLA": {
       "bName": {
-        "_value": "Gorgonzola"
+        "_value": "戈爾貢卓拉"
       },
       "bDesc": {
         "_value": "..."
@@ -44441,7 +44402,7 @@
     },
     "EX_KRABBIT": {
       "bName": {
-        "_value": "Killed Killer Rabbit"
+        "_value": "已死去的嗜血兔"
       },
       "bDesc": {
         "_value": "..."
@@ -44449,7 +44410,7 @@
     },
     "EX_ARMLESS": {
       "bName": {
-        "_value": "Barely Scratched Black Knight"
+        "_value": "聲稱「只是一點小傷」的黑騎士"
       },
       "bDesc": {
         "_value": "..."
@@ -44457,7 +44418,7 @@
     },
     "EX_SHADEYELLOW": {
       "bName": {
-        "_value": "Sig.ra Giallo"
+        "_value": "懸疑黃衣夫人"
       },
       "bDesc": {
         "_value": "..."
@@ -44465,7 +44426,7 @@
     },
     "EX_SKELEBEAN_O": {
       "bName": {
-        "_value": "Skelebean"
+        "_value": "骷髏逗寶"
       },
       "bDesc": {
         "_value": "..."
@@ -47842,11 +47803,8 @@
       }
     },
     "EX_BOSS_MIDASMEDUSAS": {
-      "bName": {
-        "_value": "Wall of Greed"
-      },
       "bDesc": {
-        "_value": "It's the golden toe, it's the midas medusas, it's the wall of greed."
+        "_value": null
       },
       "bDefeatedAt": {
         "_value": "Defeated at %0 Hax Health."
@@ -47854,7 +47812,7 @@
     },
     "EX_GORGONZOLA": {
       "bName": {
-        "_value": "Gorgonzola"
+        "_value": "Горгонзола"
       },
       "bDesc": {
         "_value": "..."
@@ -47862,7 +47820,7 @@
     },
     "EX_KRABBIT": {
       "bName": {
-        "_value": "Killed Killer Rabbit"
+        "_value": "Убитий кріль-убивця"
       },
       "bDesc": {
         "_value": "..."
@@ -47870,7 +47828,7 @@
     },
     "EX_ARMLESS": {
       "bName": {
-        "_value": "Barely Scratched Black Knight"
+        "_value": "Майже не подряпаний Чорний Лицар"
       },
       "bDesc": {
         "_value": "..."
@@ -47878,7 +47836,7 @@
     },
     "EX_SHADEYELLOW": {
       "bName": {
-        "_value": "Sig.ra Giallo"
+        "_value": "Сіґра Джалло"
       },
       "bDesc": {
         "_value": "..."
@@ -47886,7 +47844,7 @@
     },
     "EX_SKELEBEAN_O": {
       "bName": {
-        "_value": "Skelebean"
+        "_value": "Скелебоб"
       },
       "bDesc": {
         "_value": "..."

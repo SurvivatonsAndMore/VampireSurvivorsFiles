@@ -10788,10 +10788,10 @@
         "_value": "Mart-Hello"
       },
       "tips": {
-        "_value": "Best with: Luck."
+        "_value": "Efficace avec : chance."
       },
       "description": {
-        "_value": "Has a Luck-based chance to fire many projectiles and to turn enemies bouncy."
+        "_value": "Votre chance détermine la probabilité de lancer de nombreux projectiles et de rendre les ennemis rebondissants. Les dégâts critiques dépendent également de votre chance."
       }
     },
     "EX_HAMMER2": {
@@ -10799,10 +10799,10 @@
         "_value": "Hammer-Dah"
       },
       "tips": {
-        "_value": "Requires Max: Parm Aegis."
+        "_value": "Requiert : Égide Parm au max."
       },
       "description": {
-        "_value": "Evolved Mart-Hello. Chance of Luck-based effects are highly increased while invulnerable."
+        "_value": "Évolution du Mart-Hello. La probabilité de déclenchement des effets affectés par la chance est considérablement augmentée lorsque vous êtes invulnérable."
       }
     },
     "EX_CANNON1": {
@@ -10810,21 +10810,21 @@
         "_value": "Garneton"
       },
       "tips": {
-        "_value": "Best with: Duration, Amount."
+        "_value": "Efficace avec : durée, quantité."
       },
       "description": {
-        "_value": "Fires a volley of bouncy cannonballs."
+        "_value": "Tire une salve de boulets de canon rebondissants."
       }
     },
     "EX_CANNON2": {
       "name": {
-        "_value": "Carnagon Heart"
+        "_value": "Cœur de Carnagon"
       },
       "tips": {
-        "_value": "Requires Max: Spinach."
+        "_value": "Requiert : Épinard au max."
       },
       "description": {
-        "_value": "Evolved Garneton. Cannonballs pierce enemies and explode."
+        "_value": "Évolution de Garneton. Les boulets de canon transpercent les ennemis et explosent."
       }
     },
     "EX_VERGAMENA1": {
@@ -10835,18 +10835,18 @@
         "_value": null
       },
       "description": {
-        "_value": "Fires venomous projectiles depending on the highest character's base stats between Might, Speed, or Duration."
+        "_value": "Lance des projectiles venimeux en fonction de la statistique de personnage la plus élevée entre puissance, vitesse et durée."
       }
     },
     "EX_VERGAMENA2": {
       "name": {
-        "_value": "One Disserting Angel"
+        "_value": "Un ange rebelle"
       },
       "tips": {
-        "_value": "Requires: Tetraforce."
+        "_value": "Requiert : Tétraforce."
       },
       "description": {
-        "_value": "Evolved Vergamena. Generates absolutely terrifying damaging zones."
+        "_value": "Évolution de Vergamena. Génère des zones de dégâts absolument terrifiantes."
       }
     },
     "EX_AMIMIC1": {
@@ -10857,13 +10857,13 @@
         "_value": null
       },
       "description": {
-        "_value": "[Gift] Friendly treasure chest mimic provides moral support."
+        "_value": "[Cadeau] Un mimique coffre au trésor amical qui apporte un soutien moral."
       },
       "description2": {
-        "_value": "Prevents loss of gold coins from weapon effects."
+        "_value": "Empêche les effets des armes d'entraîner la perte de pièces d'or."
       },
       "description3": {
-        "_value": "Allows exotic Amimics to show up as level up options."
+        "_value": "Permet aux Amimics exotiques d'apparaître parmi les options de gain de niveau."
       }
     },
     "EX_AMIMIC2": {
@@ -10871,33 +10871,33 @@
         "_value": "Amimic Apollo"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Uniquement disponible via les Amimics."
       },
       "description": {
-        "_value": "[Gift] Its charm entices enemies, friends, and treasures. Receives a 50% discount at merchants."
+        "_value": "[Cadeau] Son charme attire les ennemis, les amis et les trésors. Vous bénéficiez d'une réduction de 50 % chez les marchands."
       },
       "description2": {
-        "_value": "Makes Treasure Chests follow you if you walk away from them."
+        "_value": "Les coffres au trésor vous suivent lorsque vous vous en éloignez."
       },
       "description3": {
-        "_value": "Makes you invulnerable during Gold Fever."
+        "_value": "Vous rend invulnérable pendant Pluie d'or."
       }
     },
     "EX_AMIMIC3": {
       "name": {
-        "_value": "Amimic Omega"
+        "_value": "Amimic Oméga"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Uniquement disponible via les Amimics."
       },
       "description": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[Cadeau] Sa vigilance vous octroie une gamme de boucliers temporaires."
       },
       "description2": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[Cadeau] Sa vigilance vous octroie une gamme de boucliers temporaires."
       },
       "description3": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[Cadeau] Sa vigilance vous octroie une gamme de boucliers temporaires."
       }
     },
     "EX_AMIMIC4": {
@@ -10905,33 +10905,33 @@
         "_value": "Amimic Valkyrie"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Uniquement disponible via les Amimics."
       },
       "description": {
-        "_value": "[Gift] Its large mouth carries an extra passive weapon slot for you."
+        "_value": "[Cadeau] Sa grande bouche transporte un emplacement d'arme passive supplémentaire rien que pour vous."
       },
       "description2": {
-        "_value": "Earn 100 gold coins to gain an extra passive slot."
+        "_value": "Obtenez 100 pièces d'or pour gagner un emplacement d'arme passive supplémentaire."
       },
       "description3": {
-        "_value": "Earn 1000 gold coins to gain an extra passive slot."
+        "_value": "Obtenez 1 000 pièces d'or pour gagner un emplacement d'arme passive supplémentaire."
       }
     },
     "EX_AMIMIC5": {
       "name": {
-        "_value": "Amimic Hephaestus"
+        "_value": "Amimic Héphaïstos"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Uniquement disponible via les Amimics."
       },
       "description": {
-        "_value": "[Gift] Its passion melts enemies down. Doubles the damage of Nduja Fritta."
+        "_value": "[Cadeau] Sa passion fait fondre les ennemis. Double les dégâts infligés par Nduja Fritta."
       },
       "description2": {
-        "_value": "Doubles the duration of Nduja Fritta."
+        "_value": "La durée de Nduja Fritta est doublée."
       },
       "description3": {
-        "_value": "Defeated enemies might drop gold coins. Enemies always drop gold coins if defeated by a FIRE-type weapon."
+        "_value": "Les ennemis vaincus peuvent lâcher des pièces d'or. Les ennemis lâchent toujours des pièces d'or s'ils sont vaincus par une arme de type FEU."
       }
     },
     "EX_BOMBAROLO": {
@@ -10947,7 +10947,7 @@
     },
     "D15_COINCANNON": {
       "name": {
-        "_value": "Everything to lose"
+        "_value": "Tout à perdre"
       },
       "tips": {
         "_value": null
@@ -16267,10 +16267,10 @@
         "_value": "Mart-Hello"
       },
       "tips": {
-        "_value": "Best with: Luck."
+        "_value": "Ideale con: Fortuna"
       },
       "description": {
-        "_value": "Has a Luck-based chance to fire many projectiles and to turn enemies bouncy."
+        "_value": "Ha una probabilità basata su Fortuna di sparare numerosi proiettili e di rendere elastici i nemici. Può infliggere danni critici basati sulla Fortuna."
       }
     },
     "EX_HAMMER2": {
@@ -16278,10 +16278,10 @@
         "_value": "Hammer-Dah"
       },
       "tips": {
-        "_value": "Requires Max: Parm Aegis."
+        "_value": "Necessita del massimo di: Parm Aegis."
       },
       "description": {
-        "_value": "Evolved Mart-Hello. Chance of Luck-based effects are highly increased while invulnerable."
+        "_value": "Evoluzione di Mart-Hello. Probabilità notevolmente aumentata di ottenere effetti basati sulla Fortuna quando sei invulnerabile."
       }
     },
     "EX_CANNON1": {
@@ -16289,21 +16289,21 @@
         "_value": "Garneton"
       },
       "tips": {
-        "_value": "Best with: Duration, Amount."
+        "_value": "Ideale con: Durata, Quantità."
       },
       "description": {
-        "_value": "Fires a volley of bouncy cannonballs."
+        "_value": "Spara una raffica di palle di cannone elastiche."
       }
     },
     "EX_CANNON2": {
       "name": {
-        "_value": "Carnagon Heart"
+        "_value": "Cuore Carnagon"
       },
       "tips": {
-        "_value": "Requires Max: Spinach."
+        "_value": "Necessita del massimo di: Spinaci."
       },
       "description": {
-        "_value": "Evolved Garneton. Cannonballs pierce enemies and explode."
+        "_value": "Evoluzione di Garneton. Le palle di cannone trafiggono i nemici ed esplodono."
       }
     },
     "EX_VERGAMENA1": {
@@ -16314,18 +16314,18 @@
         "_value": null
       },
       "description": {
-        "_value": "Fires venomous projectiles depending on the highest character's base stats between Might, Speed, or Duration."
+        "_value": "Spara proiettili velenosi basati sulla statistica di base più alta del personaggio tra Potenza, Velocità o Durata."
       }
     },
     "EX_VERGAMENA2": {
       "name": {
-        "_value": "One Disserting Angel"
+        "_value": "Un angelo dissertatore"
       },
       "tips": {
-        "_value": "Requires: Tetraforce."
+        "_value": "Requisito: Tetraforza."
       },
       "description": {
-        "_value": "Evolved Vergamena. Generates absolutely terrifying damaging zones."
+        "_value": "Evoluzione di Vergamena. Genera zone di danno assolutamente terrificanti."
       }
     },
     "EX_AMIMIC1": {
@@ -16336,13 +16336,13 @@
         "_value": null
       },
       "description": {
-        "_value": "[Gift] Friendly treasure chest mimic provides moral support."
+        "_value": "[Dono] Copie di amichevoli forzieri forniscono supporto morale."
       },
       "description2": {
-        "_value": "Prevents loss of gold coins from weapon effects."
+        "_value": "Impedisce la perdita di monete d'oro causata dagli effetti delle armi."
       },
       "description3": {
-        "_value": "Allows exotic Amimics to show up as level up options."
+        "_value": "Permette agli Amimic esotici di apparire come scelta quando sali di livello."
       }
     },
     "EX_AMIMIC2": {
@@ -16350,16 +16350,16 @@
         "_value": "Amimic Apollo"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Disponibile solo con gli Amimic."
       },
       "description": {
-        "_value": "[Gift] Its charm entices enemies, friends, and treasures. Receives a 50% discount at merchants."
+        "_value": "[Dono] Il suo fascino ammalia nemici, amici e tesori. Riceve uno sconto del 50% dai mercanti."
       },
       "description2": {
-        "_value": "Makes Treasure Chests follow you if you walk away from them."
+        "_value": "Fa sì che i Forzieri del tesoro ti seguano se di allontani da essi."
       },
       "description3": {
-        "_value": "Makes you invulnerable during Gold Fever."
+        "_value": "Ti rende invulnerabile durante la Febbre dell'oro."
       }
     },
     "EX_AMIMIC3": {
@@ -16367,50 +16367,50 @@
         "_value": "Amimic Omega"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Disponibile solo con gli Amimic."
       },
       "description": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[Dono] La sua vigilanza dona una selezione di scudi temporanei."
       },
       "description2": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[Dono] La sua vigilanza dona una selezione di scudi temporanei."
       },
       "description3": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[Dono] La sua vigilanza dona una selezione di scudi temporanei."
       }
     },
     "EX_AMIMIC4": {
       "name": {
-        "_value": "Amimic Valkyrie"
+        "_value": "Amimic Valchiria"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Disponibile solo con gli Amimic."
       },
       "description": {
-        "_value": "[Gift] Its large mouth carries an extra passive weapon slot for you."
+        "_value": "[Dono] La sua grossa bocca può alloggiare un'arma passiva in più per te."
       },
       "description2": {
-        "_value": "Earn 100 gold coins to gain an extra passive slot."
+        "_value": "Guadagna 100 monete d'oro per ottenere uno slot passivo in più."
       },
       "description3": {
-        "_value": "Earn 1000 gold coins to gain an extra passive slot."
+        "_value": "Guadagna 1.000 monete d'oro per ottenere uno slot passivo in più."
       }
     },
     "EX_AMIMIC5": {
       "name": {
-        "_value": "Amimic Hephaestus"
+        "_value": "Amimic Efesto"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Disponibile solo con gli Amimic."
       },
       "description": {
-        "_value": "[Gift] Its passion melts enemies down. Doubles the damage of Nduja Fritta."
+        "_value": "[Dono] La sua passione scioglie i nemici. Raddoppia il danno di Nduja Fritta."
       },
       "description2": {
-        "_value": "Doubles the duration of Nduja Fritta."
+        "_value": "Raddoppia la durata di Nduja Fritta."
       },
       "description3": {
-        "_value": "Defeated enemies might drop gold coins. Enemies always drop gold coins if defeated by a FIRE-type weapon."
+        "_value": "I nemici sconfitti possono rilasciare delle monete d'oro. Se uccisi con un'arma di tipo Fuoco, la probabilità è del 100%."
       }
     },
     "EX_BOMBAROLO": {
@@ -16426,7 +16426,7 @@
     },
     "D15_COINCANNON": {
       "name": {
-        "_value": "Everything to lose"
+        "_value": "Tutto da perdere"
       },
       "tips": {
         "_value": null
@@ -21746,10 +21746,10 @@
         "_value": "Mart-Hello"
       },
       "tips": {
-        "_value": "Best with: Luck."
+        "_value": "Am besten mit: Glück."
       },
       "description": {
-        "_value": "Has a Luck-based chance to fire many projectiles and to turn enemies bouncy."
+        "_value": "Hat eine glücksbasierte Chance, viele Geschosse abzufeuern und Gegner abprallen zu lassen. Kann glücksbasierten kritischen Schaden verursachen."
       }
     },
     "EX_HAMMER2": {
@@ -21757,10 +21757,10 @@
         "_value": "Hammer-Dah"
       },
       "tips": {
-        "_value": "Requires Max: Parm Aegis."
+        "_value": "Max. erforderlich: Parm Aegis."
       },
       "description": {
-        "_value": "Evolved Mart-Hello. Chance of Luck-based effects are highly increased while invulnerable."
+        "_value": "Verbesserter Mart-Hello: Die Chance auf glücksbasierte Effekte ist während Unverwundbarkeit stark erhöht."
       }
     },
     "EX_CANNON1": {
@@ -21768,21 +21768,21 @@
         "_value": "Garneton"
       },
       "tips": {
-        "_value": "Best with: Duration, Amount."
+        "_value": "Am besten mit: Dauer, Menge."
       },
       "description": {
-        "_value": "Fires a volley of bouncy cannonballs."
+        "_value": "Schießt eine Salve abprallender Kanonenkugeln."
       }
     },
     "EX_CANNON2": {
       "name": {
-        "_value": "Carnagon Heart"
+        "_value": "Herz der Carnagon"
       },
       "tips": {
-        "_value": "Requires Max: Spinach."
+        "_value": "Max. erforderlich: Spinat."
       },
       "description": {
-        "_value": "Evolved Garneton. Cannonballs pierce enemies and explode."
+        "_value": "Verbesserte Garneton. Kanonenkugeln durchdringen Gegner und explodieren."
       }
     },
     "EX_VERGAMENA1": {
@@ -21793,18 +21793,18 @@
         "_value": null
       },
       "description": {
-        "_value": "Fires venomous projectiles depending on the highest character's base stats between Might, Speed, or Duration."
+        "_value": "Feuert Giftgeschosse abhängig von dem höchsten Grundwert des Charakters ab (Macht, Schnelligkeit oder Dauer)."
       }
     },
     "EX_VERGAMENA2": {
       "name": {
-        "_value": "One Disserting Angel"
+        "_value": "Eingeflügelter Engel"
       },
       "tips": {
-        "_value": "Requires: Tetraforce."
+        "_value": "Benötigt: Tetrakraft."
       },
       "description": {
-        "_value": "Evolved Vergamena. Generates absolutely terrifying damaging zones."
+        "_value": "Verbesserte Vergamena. Erzeugt extrem furchterregende Schadenszonen."
       }
     },
     "EX_AMIMIC1": {
@@ -21815,13 +21815,13 @@
         "_value": null
       },
       "description": {
-        "_value": "[Gift] Friendly treasure chest mimic provides moral support."
+        "_value": "[Geschenk] Eine freundliche Schatztruhen-Mimic, die moralische Unterstützung bietet."
       },
       "description2": {
-        "_value": "Prevents loss of gold coins from weapon effects."
+        "_value": "Verhindert Goldverlust durch Waffeneffekte."
       },
       "description3": {
-        "_value": "Allows exotic Amimics to show up as level up options."
+        "_value": "Unter den Auflevel-Optionen können sich exotische Amimics befinden."
       }
     },
     "EX_AMIMIC2": {
@@ -21829,16 +21829,16 @@
         "_value": "Amimic Apollo"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Nur durch Amimic verfügbar."
       },
       "description": {
-        "_value": "[Gift] Its charm entices enemies, friends, and treasures. Receives a 50% discount at merchants."
+        "_value": "[Geschenk] Ihr Charme bezaubert Gegner, Freunde und Schätze zugleich. Erhält einen 50%-Rabatt bei Händlern."
       },
       "description2": {
-        "_value": "Makes Treasure Chests follow you if you walk away from them."
+        "_value": "Schatztruhen folgen dir, wenn du dich von ihnen wegbewegst."
       },
       "description3": {
-        "_value": "Makes you invulnerable during Gold Fever."
+        "_value": "Macht dich während eines Goldrauschs unverwundbar."
       }
     },
     "EX_AMIMIC3": {
@@ -21846,33 +21846,33 @@
         "_value": "Amimic Omega"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Nur durch Amimic verfügbar."
       },
       "description": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[Geschenk] Ihre Wachsamkeit verleiht dir verschiedene temporäre Schilde."
       },
       "description2": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[Geschenk] Ihre Wachsamkeit verleiht dir verschiedene temporäre Schilde."
       },
       "description3": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[Geschenk] Ihre Wachsamkeit verleiht dir verschiedene temporäre Schilde."
       }
     },
     "EX_AMIMIC4": {
       "name": {
-        "_value": "Amimic Valkyrie"
+        "_value": "Amimic Walküre"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Nur durch Amimic verfügbar."
       },
       "description": {
-        "_value": "[Gift] Its large mouth carries an extra passive weapon slot for you."
+        "_value": "[Geschenk] In ihrem riesigen Maul kannst du eine zusätzliche passive Waffe aufbewahren."
       },
       "description2": {
-        "_value": "Earn 100 gold coins to gain an extra passive slot."
+        "_value": "Verdiene 100 Goldmünzen, um einen zusätzlichen passiven Waffenslot zu erhalten."
       },
       "description3": {
-        "_value": "Earn 1000 gold coins to gain an extra passive slot."
+        "_value": "Verdiene 1.000 Goldmünzen, um einen zusätzlichen passiven Waffenslot zu erhalten."
       }
     },
     "EX_AMIMIC5": {
@@ -21880,16 +21880,16 @@
         "_value": "Amimic Hephaestus"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Nur durch Amimic verfügbar."
       },
       "description": {
-        "_value": "[Gift] Its passion melts enemies down. Doubles the damage of Nduja Fritta."
+        "_value": "[Geschenk] Ihre Leidenschaft lässt Gegner dahinschmelzen. Nduja Fritta verursacht doppelten Schaden."
       },
       "description2": {
-        "_value": "Doubles the duration of Nduja Fritta."
+        "_value": "Verdoppelt die Dauer von Nduja Fritta."
       },
       "description3": {
-        "_value": "Defeated enemies might drop gold coins. Enemies always drop gold coins if defeated by a FIRE-type weapon."
+        "_value": "Besiegte Gegner können Goldmünzen fallen lassen. Gegner lassen immer Goldmünzen fallen, wenn sie von einer FEUERbasierten Waffe besiegt wurden."
       }
     },
     "EX_BOMBAROLO": {
@@ -21905,7 +21905,7 @@
     },
     "D15_COINCANNON": {
       "name": {
-        "_value": "Everything to lose"
+        "_value": "Alles oder nichts"
       },
       "tips": {
         "_value": null
@@ -27222,24 +27222,24 @@
     },
     "EX_HAMMER1": {
       "name": {
-        "_value": "Mart-Hello"
+        "_value": "Mart-hello"
       },
       "tips": {
-        "_value": "Best with: Luck."
+        "_value": "Mejor con: suerte."
       },
       "description": {
-        "_value": "Has a Luck-based chance to fire many projectiles and to turn enemies bouncy."
+        "_value": "Tiene una probabilidad según la suerte de disparar muchos proyectiles y de hacer que los enemigos reboten. Puede causar daño crítico según la suerte."
       }
     },
     "EX_HAMMER2": {
       "name": {
-        "_value": "Hammer-Dah"
+        "_value": "Martillo-dah"
       },
       "tips": {
-        "_value": "Requires Max: Parm Aegis."
+        "_value": "Requiere: Parm Aegis al máximo."
       },
       "description": {
-        "_value": "Evolved Mart-Hello. Chance of Luck-based effects are highly increased while invulnerable."
+        "_value": "Evolución del mart-hello. La probabilidad de los efectos según la suerte aumenta considerablemente mientras eres invulnerable."
       }
     },
     "EX_CANNON1": {
@@ -27247,128 +27247,128 @@
         "_value": "Garneton"
       },
       "tips": {
-        "_value": "Best with: Duration, Amount."
+        "_value": "Mejor con: duración, cantidad."
       },
       "description": {
-        "_value": "Fires a volley of bouncy cannonballs."
+        "_value": "Dispara una salva de balas de cañón que rebotan."
       }
     },
     "EX_CANNON2": {
       "name": {
-        "_value": "Carnagon Heart"
+        "_value": "Corazón de carnagon"
       },
       "tips": {
-        "_value": "Requires Max: Spinach."
+        "_value": "Requiere: espinaca al máximo."
       },
       "description": {
-        "_value": "Evolved Garneton. Cannonballs pierce enemies and explode."
+        "_value": "Evolución del garneton. Las balas de cañón atraviesan a los enemigos y explotan."
       }
     },
     "EX_VERGAMENA1": {
       "name": {
-        "_value": "Vergamena"
+        "_value": "Vergamino"
       },
       "tips": {
         "_value": null
       },
       "description": {
-        "_value": "Fires venomous projectiles depending on the highest character's base stats between Might, Speed, or Duration."
+        "_value": "Dispara proyectiles venenosos según el atributo base más alto del personaje entre poder, velocidad o duración."
       }
     },
     "EX_VERGAMENA2": {
       "name": {
-        "_value": "One Disserting Angel"
+        "_value": "Ángel de una sola disertación"
       },
       "tips": {
-        "_value": "Requires: Tetraforce."
+        "_value": "Requiere: tetrafuerza."
       },
       "description": {
-        "_value": "Evolved Vergamena. Generates absolutely terrifying damaging zones."
+        "_value": "Evolución del vergamino. Genera zonas de daño absolutamente terroríficas."
       }
     },
     "EX_AMIMIC1": {
       "name": {
-        "_value": "Amimic"
+        "_value": "Amimo"
       },
       "tips": {
         "_value": null
       },
       "description": {
-        "_value": "[Gift] Friendly treasure chest mimic provides moral support."
+        "_value": "[Don] Un simpático mimo del cofre del tesoro ofrece apoyo moral."
       },
       "description2": {
-        "_value": "Prevents loss of gold coins from weapon effects."
+        "_value": "Evita la pérdida de monedas de oro por efectos de armas."
       },
       "description3": {
-        "_value": "Allows exotic Amimics to show up as level up options."
+        "_value": "Permite que aparezcan amimos exóticos como opciones al subir de nivel."
       }
     },
     "EX_AMIMIC2": {
       "name": {
-        "_value": "Amimic Apollo"
+        "_value": "Amimo Apolo"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Solo disponible a través de amimo."
       },
       "description": {
-        "_value": "[Gift] Its charm entices enemies, friends, and treasures. Receives a 50% discount at merchants."
+        "_value": "[Don] Su encanto atrae a enemigos, amigos y tesoros. Recibe un 50 % de descuento con los mercaderes."
       },
       "description2": {
-        "_value": "Makes Treasure Chests follow you if you walk away from them."
+        "_value": "Hace que los cofres del tesoro te sigan si te alejas de ellos."
       },
       "description3": {
-        "_value": "Makes you invulnerable during Gold Fever."
+        "_value": "Te vuelve invulnerable durante la fiebre del oro."
       }
     },
     "EX_AMIMIC3": {
       "name": {
-        "_value": "Amimic Omega"
+        "_value": "Amimo Omega"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Solo disponible a través de amimo."
       },
       "description": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[Don] Su vigilancia otorga una selección de escudos temporales."
       },
       "description2": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[Don] Su vigilancia otorga una selección de escudos temporales."
       },
       "description3": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[Don] Su vigilancia otorga una selección de escudos temporales."
       }
     },
     "EX_AMIMIC4": {
       "name": {
-        "_value": "Amimic Valkyrie"
+        "_value": "Amimo Valquiria"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Solo disponible a través de amimo."
       },
       "description": {
-        "_value": "[Gift] Its large mouth carries an extra passive weapon slot for you."
+        "_value": "[Don] Su gran bocaza lleva un espacio adicional para armas pasivas que puedes usar."
       },
       "description2": {
-        "_value": "Earn 100 gold coins to gain an extra passive slot."
+        "_value": "Gana 100 monedas de oro para obtener un espacio pasivo adicional."
       },
       "description3": {
-        "_value": "Earn 1000 gold coins to gain an extra passive slot."
+        "_value": "Gana 1000 monedas de oro para obtener un espacio pasivo adicional."
       }
     },
     "EX_AMIMIC5": {
       "name": {
-        "_value": "Amimic Hephaestus"
+        "_value": "Amimo Hefesto"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Solo disponible a través de amimo."
       },
       "description": {
-        "_value": "[Gift] Its passion melts enemies down. Doubles the damage of Nduja Fritta."
+        "_value": "[Don] Su pasión derrite a los enemigos. Duplica el daño de la Nduja Fritta."
       },
       "description2": {
-        "_value": "Doubles the duration of Nduja Fritta."
+        "_value": "Duplica la duración de la Nduja Fritta."
       },
       "description3": {
-        "_value": "Defeated enemies might drop gold coins. Enemies always drop gold coins if defeated by a FIRE-type weapon."
+        "_value": "Puede que los enemigos derrotados suelten monedas de oro. Los enemigos siempre sueltan monedas de oro si los derrotas con un arma de FUEGO."
       }
     },
     "EX_BOMBAROLO": {
@@ -27384,7 +27384,7 @@
     },
     "D15_COINCANNON": {
       "name": {
-        "_value": "Everything to lose"
+        "_value": "Todo que perder"
       },
       "tips": {
         "_value": null
@@ -32704,21 +32704,21 @@
         "_value": "Mart-Hello"
       },
       "tips": {
-        "_value": "Best with: Luck."
+        "_value": "Melhor com: Sorte."
       },
       "description": {
-        "_value": "Has a Luck-based chance to fire many projectiles and to turn enemies bouncy."
+        "_value": "Tem uma chance com base na Sorte de disparar vários projéteis e fazer com que os inimigos ricocheteiem. Pode causar dano crítico com base na Sorte."
       }
     },
     "EX_HAMMER2": {
       "name": {
-        "_value": "Hammer-Dah"
+        "_value": "Mertadelo"
       },
       "tips": {
-        "_value": "Requires Max: Parm Aegis."
+        "_value": "Requer máx. de: Parmégide."
       },
       "description": {
-        "_value": "Evolved Mart-Hello. Chance of Luck-based effects are highly increased while invulnerable."
+        "_value": "Evolução do Mart-Hello. Chances de efeitos com base em Sorte aumentam bastante quando invulnerável."
       }
     },
     "EX_CANNON1": {
@@ -32726,128 +32726,128 @@
         "_value": "Garneton"
       },
       "tips": {
-        "_value": "Best with: Duration, Amount."
+        "_value": "Melhor com: Duração, Quantidade."
       },
       "description": {
-        "_value": "Fires a volley of bouncy cannonballs."
+        "_value": "Atira uma saraivada de bolas de canhão ricocheteantes."
       }
     },
     "EX_CANNON2": {
       "name": {
-        "_value": "Carnagon Heart"
+        "_value": "Coracanhão"
       },
       "tips": {
-        "_value": "Requires Max: Spinach."
+        "_value": "Requer máx. de: Espinafre."
       },
       "description": {
-        "_value": "Evolved Garneton. Cannonballs pierce enemies and explode."
+        "_value": "Evolução do Garneton. As bolas de canhão perfuram inimigos e explodem."
       }
     },
     "EX_VERGAMENA1": {
       "name": {
-        "_value": "Vergamena"
+        "_value": "Pergamaligno"
       },
       "tips": {
         "_value": null
       },
       "description": {
-        "_value": "Fires venomous projectiles depending on the highest character's base stats between Might, Speed, or Duration."
+        "_value": "Atira projéteis venenosos conforme o atributo básico de maior valor do personagem entre Poder, Velocidade ou Duração."
       }
     },
     "EX_VERGAMENA2": {
       "name": {
-        "_value": "One Disserting Angel"
+        "_value": "Palavra Dissidente"
       },
       "tips": {
-        "_value": "Requires: Tetraforce."
+        "_value": "Requer: Tetraforça."
       },
       "description": {
-        "_value": "Evolved Vergamena. Generates absolutely terrifying damaging zones."
+        "_value": "Evolução do Pergamaligno. Gera zonas de dano absolutamente aterrorizantes."
       }
     },
     "EX_AMIMIC1": {
       "name": {
-        "_value": "Amimic"
+        "_value": "Amímigo"
       },
       "tips": {
         "_value": null
       },
       "description": {
-        "_value": "[Gift] Friendly treasure chest mimic provides moral support."
+        "_value": "[Presente] Baú do Tesouro mímico e amigável que oferece um apoio moral."
       },
       "description2": {
-        "_value": "Prevents loss of gold coins from weapon effects."
+        "_value": "Impede a perda de moedas de ouro causada por efeitos de arma."
       },
       "description3": {
-        "_value": "Allows exotic Amimics to show up as level up options."
+        "_value": "Permite que Amímigos exóticos apareçam como opções ao subir de nível."
       }
     },
     "EX_AMIMIC2": {
       "name": {
-        "_value": "Amimic Apollo"
+        "_value": "Amímigo Apolo"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Disponível apenas por meio do Amímigo."
       },
       "description": {
-        "_value": "[Gift] Its charm entices enemies, friends, and treasures. Receives a 50% discount at merchants."
+        "_value": "[Presente] Seu charme encanta inimigos, amigos e tesouros. Recebe desconto de 50% com os Mercadores."
       },
       "description2": {
-        "_value": "Makes Treasure Chests follow you if you walk away from them."
+        "_value": "Faz Baús do Tesouro seguirem você ao se afastar deles."
       },
       "description3": {
-        "_value": "Makes you invulnerable during Gold Fever."
+        "_value": "Torna você invulnerável durante a Febre de Ouro."
       }
     },
     "EX_AMIMIC3": {
       "name": {
-        "_value": "Amimic Omega"
+        "_value": "Amímigo Ômega"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Disponível apenas por meio do Amímigo."
       },
       "description": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[Presente] Sua vigilância concede uma seleção de escudos temporários."
       },
       "description2": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[Presente] Sua vigilância concede uma seleção de escudos temporários."
       },
       "description3": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[Presente] Sua vigilância concede uma seleção de escudos temporários."
       }
     },
     "EX_AMIMIC4": {
       "name": {
-        "_value": "Amimic Valkyrie"
+        "_value": "Amímigo Valquíria"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Disponível apenas por meio do Amímigo."
       },
       "description": {
-        "_value": "[Gift] Its large mouth carries an extra passive weapon slot for you."
+        "_value": "[Presente] Carrega um espaço de arma passiva extra para você dentro da bocarra dele."
       },
       "description2": {
-        "_value": "Earn 100 gold coins to gain an extra passive slot."
+        "_value": "Obtenha 100 moedas de ouro para ganhar um espaço de arma passiva extra."
       },
       "description3": {
-        "_value": "Earn 1000 gold coins to gain an extra passive slot."
+        "_value": "Obtenha 1.000 moedas de ouro para ganhar um espaço de arma passiva extra."
       }
     },
     "EX_AMIMIC5": {
       "name": {
-        "_value": "Amimic Hephaestus"
+        "_value": "Amímigo Hefesto"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Disponível apenas por meio do Amímigo."
       },
       "description": {
-        "_value": "[Gift] Its passion melts enemies down. Doubles the damage of Nduja Fritta."
+        "_value": "[Presente] Sua paixão derrete inimigos. Dobra o dano da Nduja Fritta."
       },
       "description2": {
-        "_value": "Doubles the duration of Nduja Fritta."
+        "_value": "Dobra a Duração da Nduja Fritta."
       },
       "description3": {
-        "_value": "Defeated enemies might drop gold coins. Enemies always drop gold coins if defeated by a FIRE-type weapon."
+        "_value": "Inimigos derrotados podem conceder moedas de ouro. Inimigos sempre concedem moedas de ouro se derrotados por uma arma de tipo fogo."
       }
     },
     "EX_BOMBAROLO": {
@@ -32863,7 +32863,7 @@
     },
     "D15_COINCANNON": {
       "name": {
-        "_value": "Everything to lose"
+        "_value": "Tudo a Perder"
       },
       "tips": {
         "_value": null
@@ -38180,24 +38180,24 @@
     },
     "EX_HAMMER1": {
       "name": {
-        "_value": "Mart-Hello"
+        "_value": "Mart-hello"
       },
       "tips": {
-        "_value": "Best with: Luck."
+        "_value": "Działa najlepiej z: Szczęście."
       },
       "description": {
-        "_value": "Has a Luck-based chance to fire many projectiles and to turn enemies bouncy."
+        "_value": "Ma zależną od Szczęścia szansę na wystrzelenie wielu pocisków i sprawienie, że wrogowie zaczną się odbijać. Może zadać obrażenia krytyczne zależne od Szczęścia."
       }
     },
     "EX_HAMMER2": {
       "name": {
-        "_value": "Hammer-Dah"
+        "_value": "Młot-bum"
       },
       "tips": {
-        "_value": "Requires Max: Parm Aegis."
+        "_value": "Wymagany maks. poziom: Parmezjan."
       },
       "description": {
-        "_value": "Evolved Mart-Hello. Chance of Luck-based effects are highly increased while invulnerable."
+        "_value": "Ulepszony Mart-hello. Szansa na efekty zależne od Szczęścia znacząco rośnie podczas niezniszczalności."
       }
     },
     "EX_CANNON1": {
@@ -38205,21 +38205,21 @@
         "_value": "Garneton"
       },
       "tips": {
-        "_value": "Best with: Duration, Amount."
+        "_value": "Działa najlepiej z: Czas trwania, Ilość."
       },
       "description": {
-        "_value": "Fires a volley of bouncy cannonballs."
+        "_value": "Wystrzeliwuje salwę odbijających się kul armatnich."
       }
     },
     "EX_CANNON2": {
       "name": {
-        "_value": "Carnagon Heart"
+        "_value": "Serce zagłady"
       },
       "tips": {
-        "_value": "Requires Max: Spinach."
+        "_value": "Wymagany maks. poziom: Szpinak."
       },
       "description": {
-        "_value": "Evolved Garneton. Cannonballs pierce enemies and explode."
+        "_value": "Ulepszony Garneton. Kule armatnie przebijają się przez wrogów i wybuchają."
       }
     },
     "EX_VERGAMENA1": {
@@ -38230,103 +38230,103 @@
         "_value": null
       },
       "description": {
-        "_value": "Fires venomous projectiles depending on the highest character's base stats between Might, Speed, or Duration."
+        "_value": "Wystrzeliwuje zatrute pociski, których działanie zależy od najwyższego podstawowego parametru bohatera spośród Mocy, Prędkości i Czasu trwania."
       }
     },
     "EX_VERGAMENA2": {
       "name": {
-        "_value": "One Disserting Angel"
+        "_value": "Jeden anioł niezgody"
       },
       "tips": {
-        "_value": "Requires: Tetraforce."
+        "_value": "Wymagania: Czwórmoc."
       },
       "description": {
-        "_value": "Evolved Vergamena. Generates absolutely terrifying damaging zones."
+        "_value": "Ulepszona Vergamena. Wytwarza absolutnie przerażające strefy obrażeń."
       }
     },
     "EX_AMIMIC1": {
       "name": {
-        "_value": "Amimic"
+        "_value": "Amimik"
       },
       "tips": {
         "_value": null
       },
       "description": {
-        "_value": "[Gift] Friendly treasure chest mimic provides moral support."
+        "_value": "[Podarunek] Przyjazny potwór udający skrzynię ze skarbami dodaje ci otuchy."
       },
       "description2": {
-        "_value": "Prevents loss of gold coins from weapon effects."
+        "_value": "Zapobiega utracie złotych monet na skutek efektów broni."
       },
       "description3": {
-        "_value": "Allows exotic Amimics to show up as level up options."
+        "_value": "Umożliwia pojawienie się egzotycznych Amimików jako opcji przy awansie na wyższy poziom."
       }
     },
     "EX_AMIMIC2": {
       "name": {
-        "_value": "Amimic Apollo"
+        "_value": "Amimik Apollo"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Dostępny tylko poprzez Amimika."
       },
       "description": {
-        "_value": "[Gift] Its charm entices enemies, friends, and treasures. Receives a 50% discount at merchants."
+        "_value": "[Podarunek] Jego urok wabi wrogów, przyjaciół i skarby. Otrzymuje 50% zniżki u kupców."
       },
       "description2": {
-        "_value": "Makes Treasure Chests follow you if you walk away from them."
+        "_value": "Sprawia, że skrzynie skarbów podążają za tobą, jeśli się od nich oddalasz."
       },
       "description3": {
-        "_value": "Makes you invulnerable during Gold Fever."
+        "_value": "Przyznaje niezniszczalność podczas Gorączki Złota."
       }
     },
     "EX_AMIMIC3": {
       "name": {
-        "_value": "Amimic Omega"
+        "_value": "Amimik Omega"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Dostępny tylko poprzez Amimika."
       },
       "description": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[Podarunek] Jego czujność zapewnia wybór tymczasowych tarcz."
       },
       "description2": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[Podarunek] Jego czujność zapewnia wybór tymczasowych tarcz."
       },
       "description3": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[Podarunek] Jego czujność zapewnia wybór tymczasowych tarcz."
       }
     },
     "EX_AMIMIC4": {
       "name": {
-        "_value": "Amimic Valkyrie"
+        "_value": "Amimik Walkiria"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Dostępny tylko poprzez Amimika."
       },
       "description": {
-        "_value": "[Gift] Its large mouth carries an extra passive weapon slot for you."
+        "_value": "[Podarunek] W jego dużych ustach jest dodatkowe miejsce na twoją broń pasywną."
       },
       "description2": {
-        "_value": "Earn 100 gold coins to gain an extra passive slot."
+        "_value": "Zdobądź 100 złotych monet, aby zyskać dodatkowe miejsce na broń pasywną."
       },
       "description3": {
-        "_value": "Earn 1000 gold coins to gain an extra passive slot."
+        "_value": "Zdobądź 1000 złotych monet, aby zyskać dodatkowe miejsce na broń pasywną."
       }
     },
     "EX_AMIMIC5": {
       "name": {
-        "_value": "Amimic Hephaestus"
+        "_value": "Amimik Hefajstos"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Dostępny tylko poprzez Amimika."
       },
       "description": {
-        "_value": "[Gift] Its passion melts enemies down. Doubles the damage of Nduja Fritta."
+        "_value": "[Podarunek] Jego pasja stapia wrogów. Podwaja obrażenia Nduji Fritti."
       },
       "description2": {
-        "_value": "Doubles the duration of Nduja Fritta."
+        "_value": "Podwaja Czas trwania Nduji Fritti."
       },
       "description3": {
-        "_value": "Defeated enemies might drop gold coins. Enemies always drop gold coins if defeated by a FIRE-type weapon."
+        "_value": "Pokonani wrogowie mogą pozostawić złote monety. Wrogowie pozostawiają złote monety zawsze, gdy zostaną pokonani przy użyciu broni ognistego typu."
       }
     },
     "EX_BOMBAROLO": {
@@ -38342,7 +38342,7 @@
     },
     "D15_COINCANNON": {
       "name": {
-        "_value": "Everything to lose"
+        "_value": "Wysoka stawka"
       },
       "tips": {
         "_value": null
@@ -39173,7 +39173,7 @@
         "_value": "Пламя оговорки"
       },
       "description": {
-        "_value": "Выделяет конусы пламени."
+        "_value": "Выпускает конусы пламени."
       },
       "tips": {
         "_value": null
@@ -43659,158 +43659,158 @@
     },
     "EX_HAMMER1": {
       "name": {
-        "_value": "Mart-Hello"
+        "_value": "Март-Прив"
       },
       "tips": {
-        "_value": "Best with: Luck."
+        "_value": "Для лучшего эффекта требуется: удача."
       },
       "description": {
-        "_value": "Has a Luck-based chance to fire many projectiles and to turn enemies bouncy."
+        "_value": "Имеет шанс, зависящий от удачи, выпустить множество снарядов и сделать врагов отскакивающими. Может наносить критический урон, зависящий от удачи."
       }
     },
     "EX_HAMMER2": {
       "name": {
-        "_value": "Hammer-Dah"
+        "_value": "Да-Молот"
       },
       "tips": {
-        "_value": "Requires Max: Parm Aegis."
+        "_value": "Требуется макс.: Парм Эзан."
       },
       "description": {
-        "_value": "Evolved Mart-Hello. Chance of Luck-based effects are highly increased while invulnerable."
+        "_value": "Улучшенная версия Март-Прива. Шанс эффектов, зависящих от удачи, сильно возрастает во время неуязвимости."
       }
     },
     "EX_CANNON1": {
       "name": {
-        "_value": "Garneton"
+        "_value": "Гарнетон"
       },
       "tips": {
-        "_value": "Best with: Duration, Amount."
+        "_value": "Для лучшего эффекта требуются: продолжительность, боезапас."
       },
       "description": {
-        "_value": "Fires a volley of bouncy cannonballs."
+        "_value": "Выпускает залп рикошетящих пушечных ядер."
       }
     },
     "EX_CANNON2": {
       "name": {
-        "_value": "Carnagon Heart"
+        "_value": "Карнагонское сердце"
       },
       "tips": {
-        "_value": "Requires Max: Spinach."
+        "_value": "Требуется макс.: Шпинат."
       },
       "description": {
-        "_value": "Evolved Garneton. Cannonballs pierce enemies and explode."
+        "_value": "Улучшенная версия Гарнетона. Пушечные ядра пробивают врагов насквозь и взрываются."
       }
     },
     "EX_VERGAMENA1": {
       "name": {
-        "_value": "Vergamena"
+        "_value": "Вергамена"
       },
       "tips": {
         "_value": null
       },
       "description": {
-        "_value": "Fires venomous projectiles depending on the highest character's base stats between Might, Speed, or Duration."
+        "_value": "Выпускает ядовитые снаряды в зависимости от наивысшей базовой характеристики персонажа среди силы, скорости и продолжительности."
       }
     },
     "EX_VERGAMENA2": {
       "name": {
-        "_value": "One Disserting Angel"
+        "_value": "Ангел-диссидент"
       },
       "tips": {
-        "_value": "Requires: Tetraforce."
+        "_value": "Требуется: Сила четырёх."
       },
       "description": {
-        "_value": "Evolved Vergamena. Generates absolutely terrifying damaging zones."
+        "_value": "Улучшенная версия Вергамены. Создаёт зоны, наносящие ужасающий урон."
       }
     },
     "EX_AMIMIC1": {
       "name": {
-        "_value": "Amimic"
+        "_value": "Амимик"
       },
       "tips": {
         "_value": null
       },
       "description": {
-        "_value": "[Gift] Friendly treasure chest mimic provides moral support."
+        "_value": "[Подарок] Дружелюбный мимик-сундук, который даёт моральную поддержку."
       },
       "description2": {
-        "_value": "Prevents loss of gold coins from weapon effects."
+        "_value": "Предотвращает потерю золотых монет от эффектов оружия."
       },
       "description3": {
-        "_value": "Allows exotic Amimics to show up as level up options."
+        "_value": "Позволяет экзотическим амимикам появляться среди вариантов при повышении уровня."
       }
     },
     "EX_AMIMIC2": {
       "name": {
-        "_value": "Amimic Apollo"
+        "_value": "Амимик-Аполлон"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Доступен только через амимика."
       },
       "description": {
-        "_value": "[Gift] Its charm entices enemies, friends, and treasures. Receives a 50% discount at merchants."
+        "_value": "[Подарок] Его обаяние притягивает врагов, друзей и сокровища. Даёт скидку 50% у торговцев."
       },
       "description2": {
-        "_value": "Makes Treasure Chests follow you if you walk away from them."
+        "_value": "Заставляет сундуки с сокровищами следовать за вами, если вы отходите от них."
       },
       "description3": {
-        "_value": "Makes you invulnerable during Gold Fever."
+        "_value": "Делает вас неуязвимыми во время Золотой лихорадки."
       }
     },
     "EX_AMIMIC3": {
       "name": {
-        "_value": "Amimic Omega"
+        "_value": "Амимик-Омега"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Доступен только через амимика."
       },
       "description": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[Подарок] Своей бдительностью он обеспечивает вам набор временных щитов."
       },
       "description2": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[Подарок] Своей бдительностью он обеспечивает вам набор временных щитов."
       },
       "description3": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[Подарок] Своей бдительностью он обеспечивает вам набор временных щитов."
       }
     },
     "EX_AMIMIC4": {
       "name": {
-        "_value": "Amimic Valkyrie"
+        "_value": "Амимик-Валькирия"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Доступен только через амимика."
       },
       "description": {
-        "_value": "[Gift] Its large mouth carries an extra passive weapon slot for you."
+        "_value": "[Подарок] В его широкой пасти помещается дополнительная ячейка для пассивок."
       },
       "description2": {
-        "_value": "Earn 100 gold coins to gain an extra passive slot."
+        "_value": "Заработайте 100 золотых монет, чтобы получить дополнительную ячейку для пассивок."
       },
       "description3": {
-        "_value": "Earn 1000 gold coins to gain an extra passive slot."
+        "_value": "Заработайте 1000 золотых монет, чтобы получить дополнительную ячейку для пассивок."
       }
     },
     "EX_AMIMIC5": {
       "name": {
-        "_value": "Amimic Hephaestus"
+        "_value": "Амимик-Гефест"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Доступен только через амимика."
       },
       "description": {
-        "_value": "[Gift] Its passion melts enemies down. Doubles the damage of Nduja Fritta."
+        "_value": "[Подарок] Своей страстью он расплавляет сердца врагов. Удваивает урон от Ндуи фритты."
       },
       "description2": {
-        "_value": "Doubles the duration of Nduja Fritta."
+        "_value": "Удваивает продолжительность Ндуи фритты."
       },
       "description3": {
-        "_value": "Defeated enemies might drop gold coins. Enemies always drop gold coins if defeated by a FIRE-type weapon."
+        "_value": "Побеждённые враги могут оставлять золотые монеты. Враги всегда оставляют золотые монеты при гибели от огненного оружия."
       }
     },
     "EX_BOMBAROLO": {
       "name": {
-        "_value": "Bombarolo"
+        "_value": "Бомбароло"
       },
       "tips": {
         "_value": null
@@ -43821,7 +43821,7 @@
     },
     "D15_COINCANNON": {
       "name": {
-        "_value": "Everything to lose"
+        "_value": "Всё на кону"
       },
       "tips": {
         "_value": null
@@ -49141,21 +49141,21 @@
         "_value": "Mart-Hello"
       },
       "tips": {
-        "_value": "Best with: Luck."
+        "_value": "İyi gider: Şans."
       },
       "description": {
-        "_value": "Has a Luck-based chance to fire many projectiles and to turn enemies bouncy."
+        "_value": "Şansa dayalı bir ihtimalle çok sayıda fırlatılabilir atar ve düşmanları sektirir. Şansa dayalı kritik hasar verebilir."
       }
     },
     "EX_HAMMER2": {
       "name": {
-        "_value": "Hammer-Dah"
+        "_value": "Çekiç-Dah"
       },
       "tips": {
-        "_value": "Requires Max: Parm Aegis."
+        "_value": "Maks Gerektirir: Parm Aegis."
       },
       "description": {
-        "_value": "Evolved Mart-Hello. Chance of Luck-based effects are highly increased while invulnerable."
+        "_value": "Evrimleşmiş Mart-Hello: Dokunulmazken şansa dayalı etkilerin tetiklenme şansı büyük ölçüde artar."
       }
     },
     "EX_CANNON1": {
@@ -49163,21 +49163,21 @@
         "_value": "Garneton"
       },
       "tips": {
-        "_value": "Best with: Duration, Amount."
+        "_value": "İyi gider: Tesir Süresi, Miktar."
       },
       "description": {
-        "_value": "Fires a volley of bouncy cannonballs."
+        "_value": "Seken toplardan bir salvo yollar."
       }
     },
     "EX_CANNON2": {
       "name": {
-        "_value": "Carnagon Heart"
+        "_value": "Carnagon Kalbi"
       },
       "tips": {
-        "_value": "Requires Max: Spinach."
+        "_value": "Maks Gerektirir: Ispanak."
       },
       "description": {
-        "_value": "Evolved Garneton. Cannonballs pierce enemies and explode."
+        "_value": "Evrimleşmiş Garneton: Toplar düşmanları delip patlar."
       }
     },
     "EX_VERGAMENA1": {
@@ -49188,18 +49188,18 @@
         "_value": null
       },
       "description": {
-        "_value": "Fires venomous projectiles depending on the highest character's base stats between Might, Speed, or Duration."
+        "_value": "Kuvvet, Hız ve Tesir Süresi arasından en yüksek olan karakter istatistiğine bağlı olarak zehirli fırlatılabilirler atar."
       }
     },
     "EX_VERGAMENA2": {
       "name": {
-        "_value": "One Disserting Angel"
+        "_value": "Bir Nutukçu Melek"
       },
       "tips": {
-        "_value": "Requires: Tetraforce."
+        "_value": "Gerektirir: Tetraforce."
       },
       "description": {
-        "_value": "Evolved Vergamena. Generates absolutely terrifying damaging zones."
+        "_value": "Evrimleşmiş Vergamena. Fena dehşet derecede hasar veren alanlar oluşturur."
       }
     },
     "EX_AMIMIC1": {
@@ -49210,13 +49210,13 @@
         "_value": null
       },
       "description": {
-        "_value": "[Gift] Friendly treasure chest mimic provides moral support."
+        "_value": "[Hediye] Dostane taklitçi hazine sandığı moral desteği verir."
       },
       "description2": {
-        "_value": "Prevents loss of gold coins from weapon effects."
+        "_value": "Silah etkileri nedeniyle altın kaybı yaşamanı engeller."
       },
       "description3": {
-        "_value": "Allows exotic Amimics to show up as level up options."
+        "_value": "Amimiclerin seviye atlama seçeneği olarak çıkmasını sağlar."
       }
     },
     "EX_AMIMIC2": {
@@ -49224,16 +49224,16 @@
         "_value": "Amimic Apollo"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Sadece Amimic ile elde edilebilir."
       },
       "description": {
-        "_value": "[Gift] Its charm entices enemies, friends, and treasures. Receives a 50% discount at merchants."
+        "_value": "[Hediye] Cazibesi dost, düşman ve hazineleri baştan çıkarır. Tüccarlardan %50 indirim alır."
       },
       "description2": {
-        "_value": "Makes Treasure Chests follow you if you walk away from them."
+        "_value": "Hazine Sandıklarından uzaklaştığında peşinden gelmelerini sağlar."
       },
       "description3": {
-        "_value": "Makes you invulnerable during Gold Fever."
+        "_value": "Altın Kasırgası'nda seni dokunulmaz yapar."
       }
     },
     "EX_AMIMIC3": {
@@ -49241,50 +49241,50 @@
         "_value": "Amimic Omega"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Sadece Amimic ile elde edilebilir."
       },
       "description": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[Hediye] Teyakkuz hâlinde olmasından dolayı bir dizi geçici kalkan verir."
       },
       "description2": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[Hediye] Teyakkuz hâlinde olmasından dolayı bir dizi geçici kalkan verir."
       },
       "description3": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[Hediye] Teyakkuz hâlinde olmasından dolayı bir dizi geçici kalkan verir."
       }
     },
     "EX_AMIMIC4": {
       "name": {
-        "_value": "Amimic Valkyrie"
+        "_value": "Amimic Valkür"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Sadece Amimic ile elde edilebilir."
       },
       "description": {
-        "_value": "[Gift] Its large mouth carries an extra passive weapon slot for you."
+        "_value": "[Hediye] Büyük ağzında senin için ekstradan bir pasif silah yuvası bulunur."
       },
       "description2": {
-        "_value": "Earn 100 gold coins to gain an extra passive slot."
+        "_value": "100 altın akçe kazanarak ekstradan bir pasif yuvası elde edebilirsin."
       },
       "description3": {
-        "_value": "Earn 1000 gold coins to gain an extra passive slot."
+        "_value": "1000 altın akçe kazanarak ekstradan bir pasif yuvası elde edebilirsin."
       }
     },
     "EX_AMIMIC5": {
       "name": {
-        "_value": "Amimic Hephaestus"
+        "_value": "Amimic Hephaestos"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Sadece Amimic ile elde edilebilir."
       },
       "description": {
-        "_value": "[Gift] Its passion melts enemies down. Doubles the damage of Nduja Fritta."
+        "_value": "[Hediye] Hırsıyla düşmanları eritir. Nduja Fritta'nın hasarını ikiye katlar."
       },
       "description2": {
-        "_value": "Doubles the duration of Nduja Fritta."
+        "_value": "Nduja Fritta'nın süresini ikiye katlar."
       },
       "description3": {
-        "_value": "Defeated enemies might drop gold coins. Enemies always drop gold coins if defeated by a FIRE-type weapon."
+        "_value": "Öldürülen düşmanlar altın akçe düşürebilir. Düşmanlar, ATEŞ tipi silahlarla öldürüldüğünde her zaman altın akçe düşürür."
       }
     },
     "EX_BOMBAROLO": {
@@ -49300,7 +49300,7 @@
     },
     "D15_COINCANNON": {
       "name": {
-        "_value": "Everything to lose"
+        "_value": "Kaybedilecek her şey"
       },
       "tips": {
         "_value": null
@@ -54617,158 +54617,158 @@
     },
     "EX_HAMMER1": {
       "name": {
-        "_value": "Mart-Hello"
+        "_value": "玛特-哈喽"
       },
       "tips": {
-        "_value": "Best with: Luck."
+        "_value": "最佳搭配：运气。"
       },
       "description": {
-        "_value": "Has a Luck-based chance to fire many projectiles and to turn enemies bouncy."
+        "_value": "有一定几率（受运气影响）发射众多飞射物并让敌人弹跳起来。可基于运气造成暴击伤害。"
       }
     },
     "EX_HAMMER2": {
       "name": {
-        "_value": "Hammer-Dah"
+        "_value": "锤子-哒"
       },
       "tips": {
-        "_value": "Requires Max: Parm Aegis."
+        "_value": "需要：帕尔姆神盾（最高级）。"
       },
       "description": {
-        "_value": "Evolved Mart-Hello. Chance of Luck-based effects are highly increased while invulnerable."
+        "_value": "进化后的玛特-哈喽。受运气影响的效果在无敌状态下的触发几率大幅提升。"
       }
     },
     "EX_CANNON1": {
       "name": {
-        "_value": "Garneton"
+        "_value": "加内顿"
       },
       "tips": {
-        "_value": "Best with: Duration, Amount."
+        "_value": "最佳搭配：持续时间、发射数量。"
       },
       "description": {
-        "_value": "Fires a volley of bouncy cannonballs."
+        "_value": "发射一连串可弹跳的炮弹。"
       }
     },
     "EX_CANNON2": {
       "name": {
-        "_value": "Carnagon Heart"
+        "_value": "加内顿之心"
       },
       "tips": {
-        "_value": "Requires Max: Spinach."
+        "_value": "需要：菠菜（最高级）。"
       },
       "description": {
-        "_value": "Evolved Garneton. Cannonballs pierce enemies and explode."
+        "_value": "进化后的加内顿。炮弹会穿透敌人并爆炸。"
       }
     },
     "EX_VERGAMENA1": {
       "name": {
-        "_value": "Vergamena"
+        "_value": "维尔加梅娜"
       },
       "tips": {
         "_value": null
       },
       "description": {
-        "_value": "Fires venomous projectiles depending on the highest character's base stats between Might, Speed, or Duration."
+        "_value": "发射有毒的飞射物，以角色的力量、飞射速度和持续时间这三项基础属性中的最高者为准。"
       }
     },
     "EX_VERGAMENA2": {
       "name": {
-        "_value": "One Disserting Angel"
+        "_value": "一言天使"
       },
       "tips": {
-        "_value": "Requires: Tetraforce."
+        "_value": "需要：泰特拉部队。"
       },
       "description": {
-        "_value": "Evolved Vergamena. Generates absolutely terrifying damaging zones."
+        "_value": "进化后的维尔加梅娜。生成极其可怕的伤害区域。"
       }
     },
     "EX_AMIMIC1": {
       "name": {
-        "_value": "Amimic"
+        "_value": "谜谜怪"
       },
       "tips": {
         "_value": null
       },
       "description": {
-        "_value": "[Gift] Friendly treasure chest mimic provides moral support."
+        "_value": "[礼物]友好的宝箱变形怪，会提供精神支持。"
       },
       "description2": {
-        "_value": "Prevents loss of gold coins from weapon effects."
+        "_value": "防止武器效果引发的金币损失。"
       },
       "description3": {
-        "_value": "Allows exotic Amimics to show up as level up options."
+        "_value": "异域谜谜怪可作为升级选项出现。"
       }
     },
     "EX_AMIMIC2": {
       "name": {
-        "_value": "Amimic Apollo"
+        "_value": "谜谜怪阿波罗"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "仅可通过谜谜怪获得。"
       },
       "description": {
-        "_value": "[Gift] Its charm entices enemies, friends, and treasures. Receives a 50% discount at merchants."
+        "_value": "[礼物]它的魅力会吸引到敌人、朋友和宝藏。在商人处可享受五折优惠。"
       },
       "description2": {
-        "_value": "Makes Treasure Chests follow you if you walk away from them."
+        "_value": "若你从宝箱身边走开，宝箱会跟随你。"
       },
       "description3": {
-        "_value": "Makes you invulnerable during Gold Fever."
+        "_value": "你在淘金狂潮期间会获得无敌状态。"
       }
     },
     "EX_AMIMIC3": {
       "name": {
-        "_value": "Amimic Omega"
+        "_value": "谜谜怪欧米伽"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "仅可通过谜谜怪获得。"
       },
       "description": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[礼物]它的警觉会提供一系列临时护盾。"
       },
       "description2": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[礼物]它的警觉会提供一系列临时护盾。"
       },
       "description3": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[礼物]它的警觉会提供一系列临时护盾。"
       }
     },
     "EX_AMIMIC4": {
       "name": {
-        "_value": "Amimic Valkyrie"
+        "_value": "谜谜怪瓦尔基里"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "仅可通过谜谜怪获得。"
       },
       "description": {
-        "_value": "[Gift] Its large mouth carries an extra passive weapon slot for you."
+        "_value": "[礼物]它的大嘴为你提供一个额外的被动武器栏位。"
       },
       "description2": {
-        "_value": "Earn 100 gold coins to gain an extra passive slot."
+        "_value": "赚取100枚金币以获得一个额外的被动栏位。"
       },
       "description3": {
-        "_value": "Earn 1000 gold coins to gain an extra passive slot."
+        "_value": "赚取1000枚金币以获得一个额外的被动栏位。"
       }
     },
     "EX_AMIMIC5": {
       "name": {
-        "_value": "Amimic Hephaestus"
+        "_value": "谜谜怪赫菲斯托斯"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "仅可通过谜谜怪获得。"
       },
       "description": {
-        "_value": "[Gift] Its passion melts enemies down. Doubles the damage of Nduja Fritta."
+        "_value": "[礼物]它的热情可以熔化敌人。辣香肠酱的伤害翻倍。"
       },
       "description2": {
-        "_value": "Doubles the duration of Nduja Fritta."
+        "_value": "辣香肠酱的持续时间翻倍。"
       },
       "description3": {
-        "_value": "Defeated enemies might drop gold coins. Enemies always drop gold coins if defeated by a FIRE-type weapon."
+        "_value": "落败的敌人可能会掉落金币。被火焰类型武器击败的敌人必定掉落金币。"
       }
     },
     "EX_BOMBAROLO": {
       "name": {
-        "_value": "Bombarolo"
+        "_value": "投弹者"
       },
       "tips": {
         "_value": null
@@ -54779,7 +54779,7 @@
     },
     "D15_COINCANNON": {
       "name": {
-        "_value": "Everything to lose"
+        "_value": "倾家荡产"
       },
       "tips": {
         "_value": null
@@ -60096,158 +60096,158 @@
     },
     "EX_HAMMER1": {
       "name": {
-        "_value": "Mart-Hello"
+        "_value": "マルト・ハロー"
       },
       "tips": {
-        "_value": "Best with: Luck."
+        "_value": "運との相性抜群。"
       },
       "description": {
-        "_value": "Has a Luck-based chance to fire many projectiles and to turn enemies bouncy."
+        "_value": "運によって発射物を多数放ち、敵に跳ね返り状態を付与する可能性あり。運に基づくクリティカルダメージを付与することができる。"
       }
     },
     "EX_HAMMER2": {
       "name": {
-        "_value": "Hammer-Dah"
+        "_value": "ハンマー・ダー"
       },
       "tips": {
-        "_value": "Requires Max: Parm Aegis."
+        "_value": "最大限が必要：パル・ミジャーノ。"
       },
       "description": {
-        "_value": "Evolved Mart-Hello. Chance of Luck-based effects are highly increased while invulnerable."
+        "_value": "進化したマルト・ハロー。無敵状態の間大幅に増加する、運に基づいた効果を獲得する可能性あり。"
       }
     },
     "EX_CANNON1": {
       "name": {
-        "_value": "Garneton"
+        "_value": "ガルネトン"
       },
       "tips": {
-        "_value": "Best with: Duration, Amount."
+        "_value": "効果時間、発射弾数との相性抜群。"
       },
       "description": {
-        "_value": "Fires a volley of bouncy cannonballs."
+        "_value": "跳ね返る砲弾を一斉に発射する。"
       }
     },
     "EX_CANNON2": {
       "name": {
-        "_value": "Carnagon Heart"
+        "_value": "カルナゴン・ハート"
       },
       "tips": {
-        "_value": "Requires Max: Spinach."
+        "_value": "最大限が必要：ほうれん草。"
       },
       "description": {
-        "_value": "Evolved Garneton. Cannonballs pierce enemies and explode."
+        "_value": "進化したガルネトン。砲弾は敵を貫通し、爆発する。"
       }
     },
     "EX_VERGAMENA1": {
       "name": {
-        "_value": "Vergamena"
+        "_value": "ヴェルガメナ"
       },
       "tips": {
         "_value": null
       },
       "description": {
-        "_value": "Fires venomous projectiles depending on the highest character's base stats between Might, Speed, or Duration."
+        "_value": "攻撃力、弾速、効果時間のいずれかのステータスが最も高いキャラクターの基本ステータスに応じて、有毒な発射物を放つ。"
       }
     },
     "EX_VERGAMENA2": {
       "name": {
-        "_value": "One Disserting Angel"
+        "_value": "孤独な論争の天使"
       },
       "tips": {
-        "_value": "Requires: Tetraforce."
+        "_value": "テトラフォースが必要。"
       },
       "description": {
-        "_value": "Evolved Vergamena. Generates absolutely terrifying damaging zones."
+        "_value": "進化したヴェルガメナ。 非常に恐ろしいダメージ範囲を発生させる。"
       }
     },
     "EX_AMIMIC1": {
       "name": {
-        "_value": "Amimic"
+        "_value": "アミミック"
       },
       "tips": {
         "_value": null
       },
       "description": {
-        "_value": "[Gift] Friendly treasure chest mimic provides moral support."
+        "_value": "[ギフト]フレンドリーな宝箱のミミックが応援してくれる。"
       },
       "description2": {
-        "_value": "Prevents loss of gold coins from weapon effects."
+        "_value": "武器効果による金貨の損失を防ぐ。"
       },
       "description3": {
-        "_value": "Allows exotic Amimics to show up as level up options."
+        "_value": "エキゾチックなアミミックがレベルアップの選択肢として表示されるようになる。"
       }
     },
     "EX_AMIMIC2": {
       "name": {
-        "_value": "Amimic Apollo"
+        "_value": "アミミック・アポロ"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "アミミックでのみ入手可能。"
       },
       "description": {
-        "_value": "[Gift] Its charm entices enemies, friends, and treasures. Receives a 50% discount at merchants."
+        "_value": "[ギフト]この魅力は敵と味方、そして宝物をも惹きつける。商人から50%の割引を受けることができる。"
       },
       "description2": {
-        "_value": "Makes Treasure Chests follow you if you walk away from them."
+        "_value": "宝箱から離れると、後ろをついてくるようになる。"
       },
       "description3": {
-        "_value": "Makes you invulnerable during Gold Fever."
+        "_value": "ゴールドフィーバー中無敵状態になる。"
       }
     },
     "EX_AMIMIC3": {
       "name": {
-        "_value": "Amimic Omega"
+        "_value": "アミミック・オメガ"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "アミミックでのみ入手可能。"
       },
       "description": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[ギフト]持ち前の警戒心によって、一時的なシールドを複数付与してくれる。"
       },
       "description2": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[ギフト]持ち前の警戒心によって、一時的なシールドを複数付与してくれる。"
       },
       "description3": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[ギフト]持ち前の警戒心によって、一時的なシールドを複数付与してくれる。"
       }
     },
     "EX_AMIMIC4": {
       "name": {
-        "_value": "Amimic Valkyrie"
+        "_value": "アミミック・ヴァルキリー"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "アミミックでのみ入手可能。"
       },
       "description": {
-        "_value": "[Gift] Its large mouth carries an extra passive weapon slot for you."
+        "_value": "[ギフト]その大きな口が追加の武器スロット代わりになる。"
       },
       "description2": {
-        "_value": "Earn 100 gold coins to gain an extra passive slot."
+        "_value": "金貨を100枚獲得すると、追加のパッシブスロットを得る。"
       },
       "description3": {
-        "_value": "Earn 1000 gold coins to gain an extra passive slot."
+        "_value": "金貨を100枚獲得すると、追加のパッシブスロットを得る。"
       }
     },
     "EX_AMIMIC5": {
       "name": {
-        "_value": "Amimic Hephaestus"
+        "_value": "アミミック・ヘーパイストス"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "アミミックでのみ入手可能。"
       },
       "description": {
-        "_value": "[Gift] Its passion melts enemies down. Doubles the damage of Nduja Fritta."
+        "_value": "[ギフト]持ち前の情熱で、敵を溶かしてしまう。ンドゥヤ・フリッタのダメージが2倍になる。"
       },
       "description2": {
-        "_value": "Doubles the duration of Nduja Fritta."
+        "_value": "ンドゥヤ・フリッタの効果時間が2倍になる。"
       },
       "description3": {
-        "_value": "Defeated enemies might drop gold coins. Enemies always drop gold coins if defeated by a FIRE-type weapon."
+        "_value": "敵を倒すと、金貨をドロップする可能性がある。敵を炎系の武器で倒すと、確実に金貨をドロップする。"
       }
     },
     "EX_BOMBAROLO": {
       "name": {
-        "_value": "Bombarolo"
+        "_value": "ボムバローロ"
       },
       "tips": {
         "_value": null
@@ -60258,7 +60258,7 @@
     },
     "D15_COINCANNON": {
       "name": {
-        "_value": "Everything to lose"
+        "_value": "失うものすべて"
       },
       "tips": {
         "_value": null
@@ -65575,158 +65575,158 @@
     },
     "EX_HAMMER1": {
       "name": {
-        "_value": "Mart-Hello"
+        "_value": "마트-헬로"
       },
       "tips": {
-        "_value": "Best with: Luck."
+        "_value": "추천 조합: 행운"
       },
       "description": {
-        "_value": "Has a Luck-based chance to fire many projectiles and to turn enemies bouncy."
+        "_value": "행운에 따라 많은 투사체를 발사하고 적에게 탄성 효과를 부여할 확률이 결정됩니다. 행운에 따라 치명타 피해를 입힐 수 있습니다."
       }
     },
     "EX_HAMMER2": {
       "name": {
-        "_value": "Hammer-Dah"
+        "_value": "해머-다"
       },
       "tips": {
-        "_value": "Requires Max: Parm Aegis."
+        "_value": "최대치 필요: 파마산 보호구"
       },
       "description": {
-        "_value": "Evolved Mart-Hello. Chance of Luck-based effects are highly increased while invulnerable."
+        "_value": "진화한 마트-헬로입니다. 무적 상태일 때 행운에 따른 효과의 발동 확률이 크게 증가합니다."
       }
     },
     "EX_CANNON1": {
       "name": {
-        "_value": "Garneton"
+        "_value": "가네톤"
       },
       "tips": {
-        "_value": "Best with: Duration, Amount."
+        "_value": "최상의 조합: 지속시간, 수량."
       },
       "description": {
-        "_value": "Fires a volley of bouncy cannonballs."
+        "_value": "탄력 있는 포탄을 일제 사격합니다."
       }
     },
     "EX_CANNON2": {
       "name": {
-        "_value": "Carnagon Heart"
+        "_value": "카나곤 하트"
       },
       "tips": {
-        "_value": "Requires Max: Spinach."
+        "_value": "최대치 필요: 시금치."
       },
       "description": {
-        "_value": "Evolved Garneton. Cannonballs pierce enemies and explode."
+        "_value": "진화한 가네톤입니다. 포탄이 적을 관통한 후 폭발합니다."
       }
     },
     "EX_VERGAMENA1": {
       "name": {
-        "_value": "Vergamena"
+        "_value": "베르가메나"
       },
       "tips": {
         "_value": null
       },
       "description": {
-        "_value": "Fires venomous projectiles depending on the highest character's base stats between Might, Speed, or Duration."
+        "_value": "공격력, 속도, 지속시간 중 캐릭터의 기본 능력치가 가장 높은 항목에 따라 독성 발사체를 발사합니다."
       }
     },
     "EX_VERGAMENA2": {
       "name": {
-        "_value": "One Disserting Angel"
+        "_value": "논쟁하는 천사 하나"
       },
       "tips": {
-        "_value": "Requires: Tetraforce."
+        "_value": "요구 사항: 테트라포스"
       },
       "description": {
-        "_value": "Evolved Vergamena. Generates absolutely terrifying damaging zones."
+        "_value": "베르가메나의 진화형입니다. 무시무시하기 짝이 없는 피해 구역을 생성합니다."
       }
     },
     "EX_AMIMIC1": {
       "name": {
-        "_value": "Amimic"
+        "_value": "아미믹"
       },
       "tips": {
         "_value": null
       },
       "description": {
-        "_value": "[Gift] Friendly treasure chest mimic provides moral support."
+        "_value": "[선물] 친근한 보물 상자 모방체가 마음의 버팀목이 되어 줍니다."
       },
       "description2": {
-        "_value": "Prevents loss of gold coins from weapon effects."
+        "_value": "무기 효과로 금화를 잃지 않게 합니다."
       },
       "description3": {
-        "_value": "Allows exotic Amimics to show up as level up options."
+        "_value": "이색적인 아미믹이 레벨 업 선택지에 등장할 수 있게 합니다."
       }
     },
     "EX_AMIMIC2": {
       "name": {
-        "_value": "Amimic Apollo"
+        "_value": "아미믹 아폴로"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "아미믹을 통해서만 획득할 수 있습니다."
       },
       "description": {
-        "_value": "[Gift] Its charm entices enemies, friends, and treasures. Receives a 50% discount at merchants."
+        "_value": "[선물] 그 매력이 적과 친구, 보물을 유혹합니다. 상점에서 50% 할인받습니다."
       },
       "description2": {
-        "_value": "Makes Treasure Chests follow you if you walk away from them."
+        "_value": "멀어지면 보물 상자가 따라옵니다."
       },
       "description3": {
-        "_value": "Makes you invulnerable during Gold Fever."
+        "_value": "골드 피버 동안 무적 상태가 됩니다."
       }
     },
     "EX_AMIMIC3": {
       "name": {
-        "_value": "Amimic Omega"
+        "_value": "아미믹 오메가"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "아미믹을 통해서만 획득할 수 있습니다."
       },
       "description": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[선물] 경계심으로 다양한 임시 방패 중에서 선택할 수 있습니다."
       },
       "description2": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[선물] 경계심으로 다양한 임시 방패 중에서 선택할 수 있습니다."
       },
       "description3": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[선물] 경계심으로 다양한 임시 방패 중에서 선택할 수 있습니다."
       }
     },
     "EX_AMIMIC4": {
       "name": {
-        "_value": "Amimic Valkyrie"
+        "_value": "아미믹 발키리"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "아미믹을 통해서만 획득할 수 있습니다."
       },
       "description": {
-        "_value": "[Gift] Its large mouth carries an extra passive weapon slot for you."
+        "_value": "[선물] 커다란 입이 패시브 무기 슬롯을 하나 추가로 제공합니다."
       },
       "description2": {
-        "_value": "Earn 100 gold coins to gain an extra passive slot."
+        "_value": "금화 100개를 획득하면 패시브 슬롯이 하나 추가됩니다."
       },
       "description3": {
-        "_value": "Earn 1000 gold coins to gain an extra passive slot."
+        "_value": "금화 1000개를 획득하면 패시브 슬롯이 하나 추가됩니다."
       }
     },
     "EX_AMIMIC5": {
       "name": {
-        "_value": "Amimic Hephaestus"
+        "_value": "아미믹 헤파이스토스"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "아미믹을 통해서만 획득할 수 있습니다."
       },
       "description": {
-        "_value": "[Gift] Its passion melts enemies down. Doubles the damage of Nduja Fritta."
+        "_value": "[선물] 그 열정으로 적을 녹여 버립니다. 은두자 프리타의 피해량이 2배가 됩니다."
       },
       "description2": {
-        "_value": "Doubles the duration of Nduja Fritta."
+        "_value": "은두자 프리타의 지속시간이 2배가 됩니다."
       },
       "description3": {
-        "_value": "Defeated enemies might drop gold coins. Enemies always drop gold coins if defeated by a FIRE-type weapon."
+        "_value": "처치한 적이 금화를 떨어뜨릴 수도 있습니다. 적을 화염 속성 무기로 처치하면 적이 항상 금화를 떨어뜨립니다."
       }
     },
     "EX_BOMBAROLO": {
       "name": {
-        "_value": "Bombarolo"
+        "_value": "봄바롤로"
       },
       "tips": {
         "_value": null
@@ -65737,7 +65737,7 @@
     },
     "D15_COINCANNON": {
       "name": {
-        "_value": "Everything to lose"
+        "_value": "죄다 잃을 것들"
       },
       "tips": {
         "_value": null
@@ -71054,158 +71054,158 @@
     },
     "EX_HAMMER1": {
       "name": {
-        "_value": "Mart-Hello"
+        "_value": "哈囉鎚"
       },
       "tips": {
-        "_value": "Best with: Luck."
+        "_value": "最佳搭配：運氣。"
       },
       "description": {
-        "_value": "Has a Luck-based chance to fire many projectiles and to turn enemies bouncy."
+        "_value": "有一定的機率（取決於運氣數值高低）能夠發射大量的投射物並將敵人變成一個跳跳單位。可以根據運氣數值高低來造成暴擊。"
       }
     },
     "EX_HAMMER2": {
       "name": {
-        "_value": "Hammer-Dah"
+        "_value": "鏘鏘鎚"
       },
       "tips": {
-        "_value": "Requires Max: Parm Aegis."
+        "_value": "需要（最高級）：帕爾馬神盾。"
       },
       "description": {
-        "_value": "Evolved Mart-Hello. Chance of Luck-based effects are highly increased while invulnerable."
+        "_value": "解放版的哈囉鎚。在處於無敵狀態的期間，運氣相關效果的發動機率會大幅提升。"
       }
     },
     "EX_CANNON1": {
       "name": {
-        "_value": "Garneton"
+        "_value": "石榴巨砲"
       },
       "tips": {
-        "_value": "Best with: Duration, Amount."
+        "_value": "最佳搭配：效果持續時間、投射物數量。"
       },
       "description": {
-        "_value": "Fires a volley of bouncy cannonballs."
+        "_value": "發射一波會彈跳的砲彈。"
       }
     },
     "EX_CANNON2": {
       "name": {
-        "_value": "Carnagon Heart"
+        "_value": "殺戮榴心"
       },
       "tips": {
-        "_value": "Requires Max: Spinach."
+        "_value": "需要（最高級）：菠菜。"
       },
       "description": {
-        "_value": "Evolved Garneton. Cannonballs pierce enemies and explode."
+        "_value": "解放版的石榴巨砲。砲彈會貫穿敵人並爆炸。"
       }
     },
     "EX_VERGAMENA1": {
       "name": {
-        "_value": "Vergamena"
+        "_value": "有毒羊皮卷"
       },
       "tips": {
         "_value": null
       },
       "description": {
-        "_value": "Fires venomous projectiles depending on the highest character's base stats between Might, Speed, or Duration."
+        "_value": "根據角色最高的基礎屬性數值（力量、速度或是效果持續時間），來發射相應數量的有毒投射物。"
       }
     },
     "EX_VERGAMENA2": {
       "name": {
-        "_value": "One Disserting Angel"
+        "_value": "論證天使。"
       },
       "tips": {
-        "_value": "Requires: Tetraforce."
+        "_value": "需要：泰特拉部隊。"
       },
       "description": {
-        "_value": "Evolved Vergamena. Generates absolutely terrifying damaging zones."
+        "_value": "解放版的有毒羊皮卷。生成恐怖至極的傷害性區域。"
       }
     },
     "EX_AMIMIC1": {
       "name": {
-        "_value": "Amimic"
+        "_value": "寶友箱"
       },
       "tips": {
         "_value": null
       },
       "description": {
-        "_value": "[Gift] Friendly treasure chest mimic provides moral support."
+        "_value": "[贈禮] 友善的寶箱怪，能夠為你提供精神上的支持。"
       },
       "description2": {
-        "_value": "Prevents loss of gold coins from weapon effects."
+        "_value": "消除武器的金幣損失效果。"
       },
       "description3": {
-        "_value": "Allows exotic Amimics to show up as level up options."
+        "_value": "讓異種寶友箱有機率以升級選項的形式登場。"
       }
     },
     "EX_AMIMIC2": {
       "name": {
-        "_value": "Amimic Apollo"
+        "_value": "寶友箱・阿波羅"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "僅能透過寶友箱取得。"
       },
       "description": {
-        "_value": "[Gift] Its charm entices enemies, friends, and treasures. Receives a 50% discount at merchants."
+        "_value": "[贈禮] 牠會透過自己的魅力來吸引敵人、好夥伴與寶藏。可以在商人那邊享有半價優惠。"
       },
       "description2": {
-        "_value": "Makes Treasure Chests follow you if you walk away from them."
+        "_value": "如果你走開的話，寶箱會跟著你移動。"
       },
       "description3": {
-        "_value": "Makes you invulnerable during Gold Fever."
+        "_value": "在淘金狂潮期間，獲得無敵效果。"
       }
     },
     "EX_AMIMIC3": {
       "name": {
-        "_value": "Amimic Omega"
+        "_value": "寶友箱・歐米茄"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "僅能透過寶友箱取得。"
       },
       "description": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[贈禮] 牠會提高警戒，並提供你一系列的暫時性護盾。"
       },
       "description2": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[贈禮] 牠會提高警戒，並提供你一系列的暫時性護盾。"
       },
       "description3": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[贈禮] 牠會提高警戒，並提供你一系列的暫時性護盾。"
       }
     },
     "EX_AMIMIC4": {
       "name": {
-        "_value": "Amimic Valkyrie"
+        "_value": "寶友箱・瓦爾基麗"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "僅能透過寶友箱取得。"
       },
       "description": {
-        "_value": "[Gift] Its large mouth carries an extra passive weapon slot for you."
+        "_value": "[贈禮] 牠的大嘴能夠讓你多獲得一個被動武器欄位。"
       },
       "description2": {
-        "_value": "Earn 100 gold coins to gain an extra passive slot."
+        "_value": "在累積賺取了 100 枚金幣過後，可以多獲得一個被動欄位。"
       },
       "description3": {
-        "_value": "Earn 1000 gold coins to gain an extra passive slot."
+        "_value": "在累積賺取了 1,000 枚金幣過後，可以多獲得一個被動欄位。"
       }
     },
     "EX_AMIMIC5": {
       "name": {
-        "_value": "Amimic Hephaestus"
+        "_value": "寶友箱・赫菲斯托斯"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "僅能透過寶友箱取得。"
       },
       "description": {
-        "_value": "[Gift] Its passion melts enemies down. Doubles the damage of Nduja Fritta."
+        "_value": "[贈禮] 牠的熱情能夠將敵人融化。義式辣香腸薄餅的傷害加倍。"
       },
       "description2": {
-        "_value": "Doubles the duration of Nduja Fritta."
+        "_value": "義式辣香腸薄餅的效果持續時間加倍。"
       },
       "description3": {
-        "_value": "Defeated enemies might drop gold coins. Enemies always drop gold coins if defeated by a FIRE-type weapon."
+        "_value": "被擊敗的敵人有機率會掉落金幣。以火屬性武器擊敗的敵人必定會掉落金幣。"
       }
     },
     "EX_BOMBAROLO": {
       "name": {
-        "_value": "Bombarolo"
+        "_value": "炸彈客"
       },
       "tips": {
         "_value": null
@@ -71216,7 +71216,7 @@
     },
     "D15_COINCANNON": {
       "name": {
-        "_value": "Everything to lose"
+        "_value": "傾家蕩產"
       },
       "tips": {
         "_value": null
@@ -76533,158 +76533,158 @@
     },
     "EX_HAMMER1": {
       "name": {
-        "_value": "Mart-Hello"
+        "_value": "Молотело"
       },
       "tips": {
-        "_value": "Best with: Luck."
+        "_value": "Найкраще з: удача."
       },
       "description": {
-        "_value": "Has a Luck-based chance to fire many projectiles and to turn enemies bouncy."
+        "_value": "Може випустити багато снарядів і зробити ворогів стрибучими. Завдає критичної шкоди. Усе це залежить від удачі."
       }
     },
     "EX_HAMMER2": {
       "name": {
-        "_value": "Hammer-Dah"
+        "_value": "Моло-Так"
       },
       "tips": {
-        "_value": "Requires Max: Parm Aegis."
+        "_value": "Потребує макс.: Парм-Езан."
       },
       "description": {
-        "_value": "Evolved Mart-Hello. Chance of Luck-based effects are highly increased while invulnerable."
+        "_value": "Еволюція Молотело. Шанс ефектів, які залежать від удачі, значно зростає під час невразливості."
       }
     },
     "EX_CANNON1": {
       "name": {
-        "_value": "Garneton"
+        "_value": "Гранатон"
       },
       "tips": {
-        "_value": "Best with: Duration, Amount."
+        "_value": "Найкраще з: тривалість, кількість."
       },
       "description": {
-        "_value": "Fires a volley of bouncy cannonballs."
+        "_value": "Стріляє залпом ядер із рикошетом."
       }
     },
     "EX_CANNON2": {
       "name": {
-        "_value": "Carnagon Heart"
+        "_value": "Серце Карнагона"
       },
       "tips": {
-        "_value": "Requires Max: Spinach."
+        "_value": "Потребує макс.: Шпинат."
       },
       "description": {
-        "_value": "Evolved Garneton. Cannonballs pierce enemies and explode."
+        "_value": "Еволюція Гранатона. Ядра пробивають ворогів і вибухають."
       }
     },
     "EX_VERGAMENA1": {
       "name": {
-        "_value": "Vergamena"
+        "_value": "Вергамент"
       },
       "tips": {
         "_value": null
       },
       "description": {
-        "_value": "Fires venomous projectiles depending on the highest character's base stats between Might, Speed, or Duration."
+        "_value": "Стріляє отруйними снарядами залежно від найвищої базової характеристики персонажа, як-от сили, швидкості або тривалості."
       }
     },
     "EX_VERGAMENA2": {
       "name": {
-        "_value": "One Disserting Angel"
+        "_value": "Один янгол-філософ"
       },
       "tips": {
-        "_value": "Requires: Tetraforce."
+        "_value": "Потребує: Тетрафорс."
       },
       "description": {
-        "_value": "Evolved Vergamena. Generates absolutely terrifying damaging zones."
+        "_value": "Еволюція Вергаменту. Створює суцільно жахливі області ураження."
       }
     },
     "EX_AMIMIC1": {
       "name": {
-        "_value": "Amimic"
+        "_value": "Дружньомімік"
       },
       "tips": {
         "_value": null
       },
       "description": {
-        "_value": "[Gift] Friendly treasure chest mimic provides moral support."
+        "_value": "[Дар] Дружня скринька-мімік зі скарбами залюбки підтримає вас... морально."
       },
       "description2": {
-        "_value": "Prevents loss of gold coins from weapon effects."
+        "_value": "Запобігає втраті золотих монет від ефектів зброї."
       },
       "description3": {
-        "_value": "Allows exotic Amimics to show up as level up options."
+        "_value": "Дозволяє екзотичному Дружньоміміку з’явитися як опції підвищення рівня."
       }
     },
     "EX_AMIMIC2": {
       "name": {
-        "_value": "Amimic Apollo"
+        "_value": "Дружньомімік-Аполлон"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Доступний тільки через Дружньоміміка."
       },
       "description": {
-        "_value": "[Gift] Its charm entices enemies, friends, and treasures. Receives a 50% discount at merchants."
+        "_value": "[Дар] Його шарм вабить ворогів, друзів і скарби. Отримує 50% знижки у торговців."
       },
       "description2": {
-        "_value": "Makes Treasure Chests follow you if you walk away from them."
+        "_value": "Змушує скрині скарбів рухатися за вами, якщо ви відходите."
       },
       "description3": {
-        "_value": "Makes you invulnerable during Gold Fever."
+        "_value": "Дає невразливість під час Золотої лихоманки."
       }
     },
     "EX_AMIMIC3": {
       "name": {
-        "_value": "Amimic Omega"
+        "_value": "Дружньомімік-Омега"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Доступний тільки через Дружньоміміка."
       },
       "description": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[Дар] Його пильність дозволяє вибирати тимчасові щити."
       },
       "description2": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[Дар] Його пильність дозволяє вибирати тимчасові щити."
       },
       "description3": {
-        "_value": "[Gift] Its vigilance grants a selection of temporary shields."
+        "_value": "[Дар] Його пильність дозволяє вибирати тимчасові щити."
       }
     },
     "EX_AMIMIC4": {
       "name": {
-        "_value": "Amimic Valkyrie"
+        "_value": "Дружньомімік-Валькірія"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Доступний тільки через Дружньоміміка."
       },
       "description": {
-        "_value": "[Gift] Its large mouth carries an extra passive weapon slot for you."
+        "_value": "[Дар] Його великий рот має додаткову комірку для пасивної зброї."
       },
       "description2": {
-        "_value": "Earn 100 gold coins to gain an extra passive slot."
+        "_value": "Заробіть 100 золотих, щоб отримати додаткову комірку для пасивної зброї."
       },
       "description3": {
-        "_value": "Earn 1000 gold coins to gain an extra passive slot."
+        "_value": "Заробіть 1000 золотих, щоб отримати додаткову комірку для пасивної зброї."
       }
     },
     "EX_AMIMIC5": {
       "name": {
-        "_value": "Amimic Hephaestus"
+        "_value": "Дружньомімік-Гефест"
       },
       "tips": {
-        "_value": "Only available through Amimic."
+        "_value": "Доступний тільки через Дружньоміміка."
       },
       "description": {
-        "_value": "[Gift] Its passion melts enemies down. Doubles the damage of Nduja Fritta."
+        "_value": "[Дар] Вороги буквально тануть від його пристрасті. Подвоює шкоду від Ндуї Фрітти."
       },
       "description2": {
-        "_value": "Doubles the duration of Nduja Fritta."
+        "_value": "Подвоює тривалість Ндуї Фрітти."
       },
       "description3": {
-        "_value": "Defeated enemies might drop gold coins. Enemies always drop gold coins if defeated by a FIRE-type weapon."
+        "_value": "Знищені вороги можуть викидати золоті монети. Вони завжди залишають монети, якщо знищити їх ВОГНЕПАЛОМ."
       }
     },
     "EX_BOMBAROLO": {
       "name": {
-        "_value": "Bombarolo"
+        "_value": "Бомбароло"
       },
       "tips": {
         "_value": null
@@ -76695,7 +76695,7 @@
     },
     "D15_COINCANNON": {
       "name": {
-        "_value": "Everything to lose"
+        "_value": "Усе програти"
       },
       "tips": {
         "_value": null

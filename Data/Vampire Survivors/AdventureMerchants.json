@@ -82,7 +82,9 @@
     "merchantInventory": [
       "GARLIC",
       "CANDYBOX",
-	  "EX_PENSHIN"
+	  "EX_PENSHIN",
+      "EX_HAMMER1",
+      "EX_AMIMIC1"
     ]
   },
   "SANTA": {
@@ -115,7 +117,8 @@
       "GUNS2",
       "AXE",
       "TRAPANO",
-      "EX_AMMO1"
+      "EX_AMMO1",
+      "EX_CANNON1"
     ]
   },
   "POPPEA": {
@@ -162,7 +165,8 @@
       "CHERRY",
       "CART2",
       "FLOWER",
-      "ROBBA"
+      "ROBBA",
+      "EX_VERGAMENA1"
     ]
   },
   "AVATAR": {
