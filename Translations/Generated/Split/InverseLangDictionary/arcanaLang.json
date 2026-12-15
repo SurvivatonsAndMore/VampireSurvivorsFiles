@@ -831,6 +831,418 @@
       "name": {
         "_value": "E18 - Cosmic Egg"
       }
+    },
+    "29": {
+      "name": {
+        "_value": "VII - Colorful Wall"
+      },
+      "description": {
+        "_value": "Bouncy projectiles gain an extra bounce or Duration. Projectiles might duplicate after bouncing. Hitting enemies with bouncing projectiles might make them bouncy."
+      }
+    },
+    "26": {
+      "name": {
+        "_value": "IV - Towering Dolls"
+      },
+      "description": {
+        "_value": "Splits the character in two halves. Clones all weapons. Halves XP gain."
+      }
+    },
+    "36": {
+      "name": {
+        "_value": "XIV - Jaws of a Golden Sky"
+      },
+      "description": {
+        "_value": "Defeating enemies with listed weapons, or touching them while invincible, has a Luck-based chance to turn them into gold coins. Fever also affects Might."
+      }
+    },
+    "37": {
+      "name": {
+        "_value": "XV - Everything to Lose"
+      },
+      "description": {
+        "_value": "Halts gold gain. Gold coins turn into exploding projectiles that can deal gold count-based critical damage. Killing enemies increases the gold multiplier at the end of the run."
+      }
+    },
+    "1109": {
+      "description": {
+        "_value": "Gains +0.01HP/s Recovery every level."
+      }
+    },
+    "1110": {
+      "description": {
+        "_value": "Gains +1% Curse every level."
+      }
+    },
+    "1111": {
+      "description": {
+        "_value": "Gains +1% Luck every level."
+      }
+    },
+    "1112": {
+      "description": {
+        "_value": "Gains +1% Greed every level."
+      }
+    },
+    "1113": {
+      "description": {
+        "_value": "Gains +0.1% Revivals every level."
+      }
+    },
+    "1204": {
+      "description": {
+        "_value": "Gains +5% Might when Skipping a Level Up."
+      }
+    },
+    "1205": {
+      "description": {
+        "_value": "Gains +5% Area when Skipping a Level Up."
+      }
+    },
+    "1206": {
+      "description": {
+        "_value": "Gains +5% Projectile Speed when Skipping a Level Up."
+      }
+    },
+    "1207": {
+      "description": {
+        "_value": "Gains +5% Duration when Skipping a Level Up."
+      }
+    },
+    "1208": {
+      "description": {
+        "_value": "Gains +5% Growth when Skipping a Level Up."
+      }
+    },
+    "1209": {
+      "description": {
+        "_value": "Gains +5% Luck when Skipping a Level Up."
+      }
+    },
+    "1210": {
+      "description": {
+        "_value": "Gains +5% Greed when Skipping a Level Up."
+      }
+    },
+    "1211": {
+      "description": {
+        "_value": "Gains +5% Curse when Skipping a Level Up."
+      }
+    },
+    "3004": {
+      "description": {
+        "_value": "Fires all weapons when taking damage."
+      }
+    },
+    "3005": {
+      "description": {
+        "_value": "Retaliates with a Fire Nova when taking damage."
+      }
+    },
+    "3006": {
+      "description": {
+        "_value": "Retaliates with an Ice Nova when taking damage."
+      }
+    },
+    "3007": {
+      "description": {
+        "_value": "Retaliates with a Fear Nova when taking damage."
+      }
+    },
+    "4005": {
+      "description": {
+        "_value": "The character is bouncy and slippery."
+      }
+    },
+    "4006": {
+      "description": {
+        "_value": "Light sources have a 2% chance to drop Corn."
+      }
+    },
+    "4007": {
+      "description": {
+        "_value": "Defeated enemies have a 0.2% chance to drop Corn."
+      }
+    },
+    "4008": {
+      "description": {
+        "_value": "While injured XP Crystals heal for 20% of their value instead of granting XP."
+      }
+    },
+    "4009": {
+      "description": {
+        "_value": "You cannot recover HP from food."
+      }
+    },
+    "4010": {
+      "description": {
+        "_value": "Gains an incremental Cooldown bonus while standing still (Max -20%)."
+      }
+    },
+    "4011": {
+      "description": {
+        "_value": "Gold is not lost except when you spend it."
+      }
+    },
+    "4012": {
+      "description": {
+        "_value": "Exotic Amimics can appear as level-up choices."
+      }
+    },
+    "4013": {
+      "description": {
+        "_value": "Merchant prices are halved."
+      }
+    },
+    "4014": {
+      "description": {
+        "_value": "Treasure Chests follow behind you."
+      }
+    },
+    "4015": {
+      "description": {
+        "_value": "Lets you choose a temporary shield."
+      }
+    },
+    "4016": {
+      "description": {
+        "_value": "Nduja Fritta lasts twice as long."
+      }
+    },
+    "4017": {
+      "description": {
+        "_value": "Dramatically named shield temporarily blocks enemy projectiles."
+      }
+    },
+    "4018": {
+      "description": {
+        "_value": "Scientific shield temporarily repels alleged ghostly enemies."
+      }
+    },
+    "4019": {
+      "description": {
+        "_value": "Relaxing shield temporarily slows enemies down."
+      }
+    },
+    "4020": {
+      "description": {
+        "_value": "Traumatic shield temporarily pushes enemies away at fixed intervals."
+      }
+    },
+    "4021": {
+      "description": {
+        "_value": "Damage of 1 or more is paid with gold coins before HP. 1 coin blocks 1 damage."
+      }
+    },
+    "4022": {
+      "description": {
+        "_value": "Touching a destructible destroys it."
+      }
+    },
+    "4023": {
+      "description": {
+        "_value": "Amount increases by your current Revivals."
+      }
+    },
+    "4024": {
+      "description": {
+        "_value": "All weapons fire an extra time at a fixed interval."
+      }
+    },
+    "4025": {
+      "description": {
+        "_value": "Nduja Fritta deals double damage."
+      }
+    },
+    "4026": {
+      "description": {
+        "_value": "You can walk through walls."
+      }
+    },
+    "6003": {
+      "description": {
+        "_value": "HP-Critical: triggers a Sorbetto."
+      }
+    },
+    "6004": {
+      "description": {
+        "_value": "HP-Critical: triggers a Rosary."
+      }
+    },
+    "6005": {
+      "description": {
+        "_value": "HP-Critical: triggers an Orologion."
+      }
+    },
+    "6006": {
+      "description": {
+        "_value": "HP-Critical: triggers a Vacuum."
+      }
+    },
+    "7004": {
+      "description": {
+        "_value": "Overheal +16: triggers an Nduja Fritta."
+      }
+    },
+    "7005": {
+      "description": {
+        "_value": "Overheal +16: fires your starting weapon."
+      }
+    },
+    "7006": {
+      "description": {
+        "_value": "Overheal +32: gains a random stat bonus."
+      }
+    },
+    "7007": {
+      "description": {
+        "_value": "Overheal +16: gains +30% MoveSpeed for 10 to 100 seconds based on the overheal."
+      }
+    },
+    "9000": {
+      "description": {
+        "_value": "Summons an invulnerable Brownie follower with a random behavior."
+      }
+    },
+    "10000": {
+      "description": {
+        "_value": "LastBreath: triggers a Rosary."
+      }
+    },
+    "11000": {
+      "description": {
+        "_value": "When invulnerability ends there is a Luck-based chance to repeat it for the same duration."
+      }
+    },
+    "11001": {
+      "description": {
+        "_value": "When invulnerability ends you lose 2% of current HP and explode for that damage."
+      }
+    },
+    "12000": {
+      "description": {
+        "_value": "Touching enemies has a Luck-based chance to turn them bouncy."
+      }
+    },
+    "12001": {
+      "description": {
+        "_value": "While invulnerable enemies you touch turn into gold."
+      }
+    },
+    "13000": {
+      "description": {
+        "_value": "Each gold gained has a 2% chance per gold to buy +1% Might."
+      }
+    },
+    "14000": {
+      "description": {
+        "_value": "While invulnerable Recovery is doubled."
+      }
+    },
+    "15000": {
+      "description": {
+        "_value": "Grants invulnerability during Gold Fever."
+      }
+    },
+    "16000": {
+      "description": {
+        "_value": "Defeated enemies might drop gold coins. Enemies always drop gold coins if defeated by a FIRE-type weapon."
+      }
+    },
+    "17000": {
+      "description": {
+        "_value": "Every 5 levels each hidden weapon gains 1 level up."
+      }
+    },
+    "18000": {
+      "description": {
+        "_value": "Any Treasure Chest might allow Evolutions."
+      }
+    },
+    "19000": {
+      "description": {
+        "_value": "Triggers a Rosary when a weapon evolves."
+      }
+    },
+    "19001": {
+      "description": {
+        "_value": "Triggers a Vacuum when a weapon evolves."
+      }
+    },
+    "20000": {
+      "description": {
+        "_value": "Picking up gold triggers the main weapon."
+      }
+    },
+    "23000": {
+      "description": {
+        "_value": "OnMinute: triggers a Rosary."
+      }
+    },
+    "23001": {
+      "description": {
+        "_value": "OnMinute: triggers a Vacuum."
+      }
+    },
+    "23002": {
+      "description": {
+        "_value": "OnMinute: triggers a Nduja Fritta."
+      }
+    },
+    "23003": {
+      "description": {
+        "_value": "OnMinute: triggers a Sorbetto."
+      }
+    },
+    "23004": {
+      "description": {
+        "_value": "OnMinute: triggers an Orologion."
+      }
+    },
+    "100000": {
+      "description": {
+        "_value": "Overheal: gains +0.2 MaxHP."
+      }
+    },
+    "100001": {
+      "description": {
+        "_value": "Becomes invulnerable and gets a stats bonus for 30 seconds after a set amount of kills."
+      }
+    },
+    "100003": {
+      "description": {
+        "_value": "Overheal +16: Blood-type weapons gain +5% Might."
+      }
+    },
+    "101000": {
+      "description": {
+        "_value": "Retaliation, HP-Critical, LastBreath, and OnRevival: triggers a wide area blood hex."
+      }
+    },
+    "101001": {
+      "description": {
+        "_value": "Retaliation: gains a temporary stat bonus."
+      }
+    },
+    "101002": {
+      "description": {
+        "_value": "LastBreath: MaxHP increases by 50%."
+      }
+    },
+    "101003": {
+      "description": {
+        "_value": "HP-Critical: gains +1 Revival."
+      }
+    },
+    "101004": {
+      "description": {
+        "_value": "Defeated enemies have a Curse-based chance to store a skeleton. OnMinute: summons stored skeletons."
+      }
+    },
+    "1114": {
+      "description": {
+        "_value": "Gains +1% Fever every 3 levels."
+      }
     }
   },
   "fr": {
@@ -1664,6 +2076,418 @@
     "218": {
       "name": {
         "_value": "E18 - Œuf cosmique"
+      }
+    },
+    "29": {
+      "name": {
+        "_value": "VII - Mur coloré"
+      },
+      "description": {
+        "_value": "Les projectiles rebondissants gagnent un rebond ou de la durée supplémentaire. Les projectiles peuvent se dupliquer après leur rebond. Peut rendre les ennemis rebondissants lorsqu'ils se font toucher."
+      }
+    },
+    "26": {
+      "name": {
+        "_value": "IV - Poupées géantes"
+      },
+      "description": {
+        "_value": "Divise le personnage en deux moitiés. Duplique toutes les armes. Réduit de moitié le gain d'EXP."
+      }
+    },
+    "36": {
+      "name": {
+        "_value": "XIV - Mâchoires d'un ciel doré"
+      },
+      "description": {
+        "_value": "Si vous éliminez des ennemis avec les armes indiquées ou que vous les touchez en étant invulnérable, vous avez une chance de les transformer en pièces d'or. La fièvre affecte également la puissance."
+      }
+    },
+    "37": {
+      "name": {
+        "_value": "XV - Tout à perdre"
+      },
+      "description": {
+        "_value": "Met fin au gain d'or. Les pièces d'or se transforment en projectiles explosifs capables d'infliger des dégâts critiques proportionnels à la quantité d'or. Tuer des ennemis augmente le multiplicateur d'or à la fin de la partie."
+      }
+    },
+    "1109": {
+      "description": {
+        "_value": "Obtient +0,01 PV/s de guérison à chaque niveau."
+      }
+    },
+    "1110": {
+      "description": {
+        "_value": "Obtient +1 malédiction à chaque niveau."
+      }
+    },
+    "1111": {
+      "description": {
+        "_value": "Obtient +1 % de chance à chaque niveau."
+      }
+    },
+    "1112": {
+      "description": {
+        "_value": "Obtient +1 % d'avidité à chaque niveau."
+      }
+    },
+    "1113": {
+      "description": {
+        "_value": "Obtient +0,1 % de résurrection à chaque niveau."
+      }
+    },
+    "1204": {
+      "description": {
+        "_value": "Obtient +5 % de puissance lorsque vous passez un niveau."
+      }
+    },
+    "1205": {
+      "description": {
+        "_value": "Obtient +5 % de portée lorsque vous passez un niveau."
+      }
+    },
+    "1206": {
+      "description": {
+        "_value": "Obtient +5 % de vitesse des projectiles lorsque vous passez un niveau."
+      }
+    },
+    "1207": {
+      "description": {
+        "_value": "Obtient +5 % de durée lorsque vous passez un niveau."
+      }
+    },
+    "1208": {
+      "description": {
+        "_value": "Obtient +5 % d'expertise lorsque vous passez un niveau."
+      }
+    },
+    "1209": {
+      "description": {
+        "_value": "Obtient +5 % de chance lorsque vous passez un niveau."
+      }
+    },
+    "1210": {
+      "description": {
+        "_value": "Obtient +5 % d'avidité lorsque vous passez un niveau."
+      }
+    },
+    "1211": {
+      "description": {
+        "_value": "Obtient +5 % de malédiction lorsque vous passez un niveau."
+      }
+    },
+    "3004": {
+      "description": {
+        "_value": "Active toutes les armes lorsque vous subissez des dégâts."
+      }
+    },
+    "3005": {
+      "description": {
+        "_value": "Riposte avec Nova de feu lorsque vous subissez des dégâts."
+      }
+    },
+    "3006": {
+      "description": {
+        "_value": "Riposte avec Nova de glace lorsque vous subissez des dégâts."
+      }
+    },
+    "3007": {
+      "description": {
+        "_value": "Riposte avec Nova de peur lorsque vous subissez des dégâts."
+      }
+    },
+    "4005": {
+      "description": {
+        "_value": "Le personnage rebondit et glisse."
+      }
+    },
+    "4006": {
+      "description": {
+        "_value": "Les sources de lumières ont 2 % de chance de lâcher du Maïs."
+      }
+    },
+    "4007": {
+      "description": {
+        "_value": "Les ennemis vaincus ont 0,2 % de chance de lâcher du Maïs."
+      }
+    },
+    "4008": {
+      "description": {
+        "_value": "Lorsque votre personnage est blessé, les cristaux d'EXP soignent à hauteur de 20 % de leur valeur au lieu d'octroyer de l'EXP."
+      }
+    },
+    "4009": {
+      "description": {
+        "_value": "Vous ne pouvez plus récupérer de PV via la nourriture."
+      }
+    },
+    "4010": {
+      "description": {
+        "_value": "Obtient un bonus de recharge en restant immobile (-20 % max)."
+      }
+    },
+    "4011": {
+      "description": {
+        "_value": "Les pièces d'or ne se perdent que lorsque vous les dépensez."
+      }
+    },
+    "4012": {
+      "description": {
+        "_value": "Les Amimics exotiques peuvent apparaître en tant que choix de passage au niveau supérieur."
+      }
+    },
+    "4013": {
+      "description": {
+        "_value": "Les prix des marchands sont réduits de moitié."
+      }
+    },
+    "4014": {
+      "description": {
+        "_value": "Les coffres au trésor vous suivent."
+      }
+    },
+    "4015": {
+      "description": {
+        "_value": "Vous permet de choisir un bouclier temporaire."
+      }
+    },
+    "4016": {
+      "description": {
+        "_value": "La durée de Nduja Fritta est doublée."
+      }
+    },
+    "4017": {
+      "description": {
+        "_value": "Bouclier au nom dramatique qui bloque temporairement les projectiles ennemis."
+      }
+    },
+    "4018": {
+      "description": {
+        "_value": "Bouclier scientifique qui repousse temporairement les ennemis fantomatiques."
+      }
+    },
+    "4019": {
+      "description": {
+        "_value": "Bouclier relaxant qui ralentit temporairement les ennemis."
+      }
+    },
+    "4020": {
+      "description": {
+        "_value": "Bouclier traumatique qui repousse temporairement les ennemis à intervalles réguliers."
+      }
+    },
+    "4021": {
+      "description": {
+        "_value": "Les dégâts subis sont absorbés par vos pièces d'or avant d'affecter vos PV. 1 pièce d'or bloque 1 dégât."
+      }
+    },
+    "4022": {
+      "description": {
+        "_value": "Les éléments destructibles se détruisent lorsque vous les touchez."
+      }
+    },
+    "4023": {
+      "description": {
+        "_value": "La quantité augmente en fonction de vos résurrections."
+      }
+    },
+    "4024": {
+      "description": {
+        "_value": "Toutes les armes s'activent une fois supplémentaire à intervalles réguliers."
+      }
+    },
+    "4025": {
+      "description": {
+        "_value": "Nduja Fritta inflige des dégâts doublés."
+      }
+    },
+    "4026": {
+      "description": {
+        "_value": "Vous pouvez traverser les murs."
+      }
+    },
+    "6003": {
+      "description": {
+        "_value": "Résilience : déclenche un Sorbetto."
+      }
+    },
+    "6004": {
+      "description": {
+        "_value": "Résilience : déclenche un Chapelet."
+      }
+    },
+    "6005": {
+      "description": {
+        "_value": "Résilience : déclenche un Orologion."
+      }
+    },
+    "6006": {
+      "description": {
+        "_value": "Résilience : déclenche un Vortex."
+      }
+    },
+    "7004": {
+      "description": {
+        "_value": "Surguérison +16 : déclenche un Nduja Fritta."
+      }
+    },
+    "7005": {
+      "description": {
+        "_value": "Surguérison +16 : active votre arme de départ."
+      }
+    },
+    "7006": {
+      "description": {
+        "_value": "Surguérison +32 : obtient un bonus de statistique aléatoire."
+      }
+    },
+    "7007": {
+      "description": {
+        "_value": "Surguérison +16 : obtient +30 % de vitesse de déplacement pendant 10 à 100 secondes en fonction de la surguérison."
+      }
+    },
+    "9000": {
+      "description": {
+        "_value": "Invoque un disciple Brownie invulnérable au comportement aléatoire."
+      }
+    },
+    "10000": {
+      "description": {
+        "_value": "Dernier souffle : déclenche un Chapelet."
+      }
+    },
+    "11000": {
+      "description": {
+        "_value": "Lorsque la période d'invulnérabilité prend fin, une nouvelle période de même durée peut se déclencher en fonction de votre chance."
+      }
+    },
+    "11001": {
+      "description": {
+        "_value": "Lorsque la fenêtre d'invulnérabilité se termine, vous perdez 2 % de vos PV actuels et provoquez une explosion de valeur égale."
+      }
+    },
+    "12000": {
+      "description": {
+        "_value": "Votre chance détermine la probabilité de rendre les ennemis rebondissants au contact."
+      }
+    },
+    "12001": {
+      "description": {
+        "_value": "Les ennemis que vous touchez en étant invulnérable se transforment en pièces d'or."
+      }
+    },
+    "13000": {
+      "description": {
+        "_value": "Chaque pièce d'or obtenue a 2 % de chance d'acheter +1 % de puissance."
+      }
+    },
+    "14000": {
+      "description": {
+        "_value": "La guérison est doublée lorsque vous êtes invulnérable."
+      }
+    },
+    "15000": {
+      "description": {
+        "_value": "Octroie invulnérabilité pendant Pluie d'or."
+      }
+    },
+    "16000": {
+      "description": {
+        "_value": "Les ennemis vaincus peuvent lâcher des pièces d'or. Les ennemis lâchent toujours des pièces d'or s'ils sont vaincus par une arme de type FEU."
+      }
+    },
+    "17000": {
+      "description": {
+        "_value": "Chaque arme cachée gagne 1 niveau tous les 5 niveaux."
+      }
+    },
+    "18000": {
+      "description": {
+        "_value": "Les coffres au trésor peuvent permettre des évolutions."
+      }
+    },
+    "19000": {
+      "description": {
+        "_value": "Déclenche un Chapelet lorsqu'une arme évolue."
+      }
+    },
+    "19001": {
+      "description": {
+        "_value": "Déclenche un Vortex lorsqu'une arme évolue."
+      }
+    },
+    "20000": {
+      "description": {
+        "_value": "L'arme principale s'active lorsque vous ramassez des pièces d'or."
+      }
+    },
+    "23000": {
+      "description": {
+        "_value": "À la minute : déclenche un Chapelet."
+      }
+    },
+    "23001": {
+      "description": {
+        "_value": "À la minute : déclenche un Vortex."
+      }
+    },
+    "23002": {
+      "description": {
+        "_value": "À la minute : déclenche un Nduja Fritta."
+      }
+    },
+    "23003": {
+      "description": {
+        "_value": "À la minute : déclenche un Sorbetto."
+      }
+    },
+    "23004": {
+      "description": {
+        "_value": "À la minute : déclenche un Orologion."
+      }
+    },
+    "100000": {
+      "description": {
+        "_value": "Obtient +0,2 % de PV max lors d'une surguérison."
+      }
+    },
+    "100001": {
+      "description": {
+        "_value": "Devient invulnérable et obtient un bonus statistique pendant 30 secondes après une certaine quantité d'éliminations."
+      }
+    },
+    "100003": {
+      "description": {
+        "_value": "Surguérison +16 : les armes de type SANG obtiennent +5 % de puissance."
+      }
+    },
+    "101000": {
+      "description": {
+        "_value": "Riposte, Résilience, Dernier souffle, et Résurgence : déclenchent un sort de sang à large portée."
+      }
+    },
+    "101001": {
+      "description": {
+        "_value": "Riposte : obtient un bonus statistique temporaire."
+      }
+    },
+    "101002": {
+      "description": {
+        "_value": "Dernier souffle : les PV max augmentent de +50 %."
+      }
+    },
+    "101003": {
+      "description": {
+        "_value": "Résilience : obtient +1 résurrection."
+      }
+    },
+    "101004": {
+      "description": {
+        "_value": "Les ennemis vaincus ont une chance de stocker un squelette en fonction de la malédiction. À la minute : invoque les squelettes stockés."
+      }
+    },
+    "1114": {
+      "description": {
+        "_value": "Obtient +1 % de fièvre tous les 3 niveaux."
       }
     }
   },
@@ -2499,6 +3323,418 @@
       "name": {
         "_value": "E18 - Uovo cosmico"
       }
+    },
+    "29": {
+      "name": {
+        "_value": "VII – Muro variopinto"
+      },
+      "description": {
+        "_value": "I proiettili rimbalzanti guadagnano Durata o un rimbalzo in più. Inoltre, potrebbero duplicarsi dopo un rimbalzo. I nemici colpiti coi proiettili rimbalzanti diventano elastici a loro volta."
+      }
+    },
+    "26": {
+      "name": {
+        "_value": "IV – Dimezzoska"
+      },
+      "description": {
+        "_value": "Divide i personaggi a metà. Clona tutte le armi. Dimezza il guadagno di PE."
+      }
+    },
+    "36": {
+      "name": {
+        "_value": "XIV – Fauci di un cielo dorato"
+      },
+      "description": {
+        "_value": "Sconfiggere i nemici con le armi elencate o toccarli mentre sei invincibile ha una probabilità basata su Fortuna di trasformarli in monete d'oro. Febbre influenza anche la Potenza."
+      }
+    },
+    "37": {
+      "name": {
+        "_value": "XV – Tutto da perdere"
+      },
+      "description": {
+        "_value": "Non guadagni più monete d'oro. Queste si trasformano in proiettili esplosivi che possono infliggere danni critici in base al gruzzolo in tuo possesso. Uccidere i nemici aumenta il moltiplicatore delle monete a fine partita."
+      }
+    },
+    "1109": {
+      "description": {
+        "_value": "Guadagna +0,01 PS/s di Recupero ogni livello."
+      }
+    },
+    "1110": {
+      "description": {
+        "_value": "Guadagna +1% di Maledizione ogni livello."
+      }
+    },
+    "1111": {
+      "description": {
+        "_value": "Guadagna +1% di Fortuna ogni livello."
+      }
+    },
+    "1112": {
+      "description": {
+        "_value": "Guadagna +1% di Avidità ogni livello."
+      }
+    },
+    "1113": {
+      "description": {
+        "_value": "Guadagna +0,1% di Resurrezione ogni livello."
+      }
+    },
+    "1204": {
+      "description": {
+        "_value": "Guadagna +5% di Potenza all'Esenzione di un nuovo livello."
+      }
+    },
+    "1205": {
+      "description": {
+        "_value": "Guadagna +5% di Area all'Esenzione di un nuovo livello."
+      }
+    },
+    "1206": {
+      "description": {
+        "_value": "Guadagna +5% di Velocità dei proiettili all'Esenzione di un nuovo livello."
+      }
+    },
+    "1207": {
+      "description": {
+        "_value": "Guadagna +5% di Durata all'Esenzione di un nuovo livello."
+      }
+    },
+    "1208": {
+      "description": {
+        "_value": "Guadagna +5% di Crescita all'Esenzione di un nuovo livello."
+      }
+    },
+    "1209": {
+      "description": {
+        "_value": "Guadagna +5% di Fortuna all'Esenzione di un nuovo livello."
+      }
+    },
+    "1210": {
+      "description": {
+        "_value": "Guadagna +5% di Avidità all'Esenzione di un nuovo livello."
+      }
+    },
+    "1211": {
+      "description": {
+        "_value": "Guadagna +5% di Maledizione all'Esenzione di un nuovo livello."
+      }
+    },
+    "3004": {
+      "description": {
+        "_value": "Attiva tutte le armi quando subisci danni."
+      }
+    },
+    "3005": {
+      "description": {
+        "_value": "Contrattacca con una Nova di fuoco quando subisci danni."
+      }
+    },
+    "3006": {
+      "description": {
+        "_value": "Contrattacca con una Nova di ghiaccio quando subisci danni."
+      }
+    },
+    "3007": {
+      "description": {
+        "_value": "Contrattacca con una Nova di paura quando subisci danni."
+      }
+    },
+    "4005": {
+      "description": {
+        "_value": "Il personaggio è elastico e scivoloso."
+      }
+    },
+    "4006": {
+      "description": {
+        "_value": "Le fonti di luce hanno il 2% di possibilità di rilasciare Granturco."
+      }
+    },
+    "4007": {
+      "description": {
+        "_value": "I nemici sconfitti hanno lo 0,2% di possibilità di rilasciare Granturco."
+      }
+    },
+    "4008": {
+      "description": {
+        "_value": "Se si subiscono danni, le gemme PE curano del 20% del loro valore anziché fornire PE."
+      }
+    },
+    "4009": {
+      "description": {
+        "_value": "Non puoi recuperare PS consumando il cibo."
+      }
+    },
+    "4010": {
+      "description": {
+        "_value": "Guadagna un bonus incrementale al Tempo di ricarica restando immobile sul posto (massimo -20%)."
+      }
+    },
+    "4011": {
+      "description": {
+        "_value": "Non perdi oro, a meno che tu non lo spenda."
+      }
+    },
+    "4012": {
+      "description": {
+        "_value": "Possono apparire degli Amimic esotici come scelta quando sali di livello."
+      }
+    },
+    "4013": {
+      "description": {
+        "_value": "I prezzi del mercante sono dimezzati."
+      }
+    },
+    "4014": {
+      "description": {
+        "_value": "I Forzieri del tesoro ti seguono."
+      }
+    },
+    "4015": {
+      "description": {
+        "_value": "Ti consente di scegliere uno scudo temporaneo."
+      }
+    },
+    "4016": {
+      "description": {
+        "_value": "Nduja Fritta dura il doppio."
+      }
+    },
+    "4017": {
+      "description": {
+        "_value": "Scudo con un nome altisonante che blocca i proiettili nemici."
+      }
+    },
+    "4018": {
+      "description": {
+        "_value": "Scudo scientifico che blocca temporaneamente i presunti nemici spettrali."
+      }
+    },
+    "4019": {
+      "description": {
+        "_value": "Scudo rilassante che rallenta temporaneamente i nemici."
+      }
+    },
+    "4020": {
+      "description": {
+        "_value": "Scudo traumatico che respinge temporaneamente i nemici a intervalli regolari."
+      }
+    },
+    "4021": {
+      "description": {
+        "_value": "I danni pari a 1 o più costano monete d'oro prima di costare PS. Una moneta blocca un danno."
+      }
+    },
+    "4022": {
+      "description": {
+        "_value": "Toccare un oggetto distruttibile basta a distruggerlo."
+      }
+    },
+    "4023": {
+      "description": {
+        "_value": "La Quantità aumenta del valore delle tue Resurrezioni."
+      }
+    },
+    "4024": {
+      "description": {
+        "_value": "Tutte le armi sparano una volta in più a intervalli regolari."
+      }
+    },
+    "4025": {
+      "description": {
+        "_value": "Nduja Fritta infligge il doppio dei danni."
+      }
+    },
+    "4026": {
+      "description": {
+        "_value": "Puoi attraversare i muri."
+      }
+    },
+    "6003": {
+      "description": {
+        "_value": "PS critici: attiva un Sorbetto."
+      }
+    },
+    "6004": {
+      "description": {
+        "_value": "PS critici: attiva un Rosario."
+      }
+    },
+    "6005": {
+      "description": {
+        "_value": "PS critici: attiva un Orologion."
+      }
+    },
+    "6006": {
+      "description": {
+        "_value": "PS critici: attiva un Risucchio."
+      }
+    },
+    "7004": {
+      "description": {
+        "_value": "=+16 oltre la salute massima: attiva una Nduja Fritta."
+      }
+    },
+    "7005": {
+      "description": {
+        "_value": "=+16 oltre la salute massima: attiva la tua arma iniziale."
+      }
+    },
+    "7006": {
+      "description": {
+        "_value": "=+32 oltre la salute massima: guadagni un bonus per una statistica casuale."
+      }
+    },
+    "7007": {
+      "description": {
+        "_value": "=+16 oltre la salute massima: +30% alla Velocità di movimento da 10 a 100 secondi in base alla salute in eccesso."
+      }
+    },
+    "9000": {
+      "description": {
+        "_value": "Invoca un seguace Brownie invulnerabile con un comportamento casuale."
+      }
+    },
+    "10000": {
+      "description": {
+        "_value": "Ultima esalazione: attiva un Rosario."
+      }
+    },
+    "11000": {
+      "description": {
+        "_value": "Quando l'invulnerabilità si esaurisce, c'è una probabilità basata sulla fortuna di riattivarla con la stessa durata."
+      }
+    },
+    "11001": {
+      "description": {
+        "_value": "Quando l'invulnerabilità si esaurisce, perdi il 2% dei tuoi PS attuali. Viene generata un'esplosione dello stesso valore."
+      }
+    },
+    "12000": {
+      "description": {
+        "_value": "Toccare i nemici ha una probabilità basata sulla Fortuna di rendere i nemici elastici."
+      }
+    },
+    "12001": {
+      "description": {
+        "_value": "Quando sei invulnerabile, i nemici che tocchi si trasformano in monete d'oro."
+      }
+    },
+    "13000": {
+      "description": {
+        "_value": "Ogni moneta d'oro guadagnata ha il 2% di possibilità di acquistare +1% di Potenza."
+      }
+    },
+    "14000": {
+      "description": {
+        "_value": "Quando sei invulnerabile, Recupero è raddoppiato."
+      }
+    },
+    "15000": {
+      "description": {
+        "_value": "Dona invulnerabilità durante la Febbre dell'oro."
+      }
+    },
+    "16000": {
+      "description": {
+        "_value": "I nemici sconfitti possono rilasciare monete d'oro. Se uccisi con un'arma di tipo Fuoco, la probabilità è del 100%."
+      }
+    },
+    "17000": {
+      "description": {
+        "_value": "Ogni cinque livelli, ogni arma nascosta guadagna un livello."
+      }
+    },
+    "18000": {
+      "description": {
+        "_value": "Ogni Forziere del tesoro potrebbe custodire Evoluzioni."
+      }
+    },
+    "19000": {
+      "description": {
+        "_value": "Attiva un Rosario quando migliori un'arma."
+      }
+    },
+    "19001": {
+      "description": {
+        "_value": "Attiva un Risucchio quando migliori un'arma."
+      }
+    },
+    "20000": {
+      "description": {
+        "_value": "Raccogliere monete attiva l'arma principale."
+      }
+    },
+    "23000": {
+      "description": {
+        "_value": "Al minuto: attiva un Rosario."
+      }
+    },
+    "23001": {
+      "description": {
+        "_value": "Al minuto: attiva un Risucchio."
+      }
+    },
+    "23002": {
+      "description": {
+        "_value": "Al minuto: attiva una Nduja Fritta."
+      }
+    },
+    "23003": {
+      "description": {
+        "_value": "Al minuto: attiva un Sorbetto."
+      }
+    },
+    "23004": {
+      "description": {
+        "_value": "Al minuto: attiva un Orologion."
+      }
+    },
+    "100000": {
+      "description": {
+        "_value": "Cura oltre la salute massima: Salute massima aumentata di +0,2."
+      }
+    },
+    "100001": {
+      "description": {
+        "_value": "Diventa invulnerabile e guadagna un bonus alle statistiche per 30 secondi oltre un tot di nemici uccisi."
+      }
+    },
+    "100003": {
+      "description": {
+        "_value": "=+16 oltre la salute massima: +5% di Potenza alle armi di tipo Sangue."
+      }
+    },
+    "101000": {
+      "description": {
+        "_value": "Contrattacco, PS critici, Ultima esalazione e Alla resurrezione: attiva una maledizione di sangue ad ampio raggio."
+      }
+    },
+    "101001": {
+      "description": {
+        "_value": "Contrattacco: guadagna un bonus temporaneo a una statistica."
+      }
+    },
+    "101002": {
+      "description": {
+        "_value": "Ultima esalazione: Salute massima aumentata del 50%."
+      }
+    },
+    "101003": {
+      "description": {
+        "_value": "PS critici: +1 Resurrezione."
+      }
+    },
+    "101004": {
+      "description": {
+        "_value": "I nemici sconfitti hanno una probabilità basata sulla Maledizione di conservare uno scheletro. Al minuto: evoca gli scheletri conservati."
+      }
+    },
+    "1114": {
+      "description": {
+        "_value": "Guadagna +1% Febbre ogni tre livelli."
+      }
     }
   },
   "de": {
@@ -3332,6 +4568,418 @@
     "218": {
       "name": {
         "_value": "G18 - Kosmisches Ei"
+      }
+    },
+    "29": {
+      "name": {
+        "_value": "VII - Farbenfrohe Wand"
+      },
+      "description": {
+        "_value": "Abprall-Geschosse erhalten einen zusätzlichen Abprall oder Dauer. Geschosse vervielfältigen sich manchmal nach dem Abprallen. Von diesen Geschossen getroffene Gegner prallen ebenfalls manchmal ab."
+      }
+    },
+    "26": {
+      "name": {
+        "_value": "IV - Gewaltige Puppen"
+      },
+      "description": {
+        "_value": "Teilt den Charakter in zwei Hälften. Klont alle Waffen. Halbiert EP-Gewinn."
+      }
+    },
+    "36": {
+      "name": {
+        "_value": "XIV - Schlund des Goldhimmels"
+      },
+      "description": {
+        "_value": "Werden Gegner mit gelisteten Waffen besiegt oder während Unbesiegbarkeit berührt, verwandeln sie sich mit einer glücksbasierten Chance in Goldmünzen. Rausch wirkt sich außerdem auf Macht aus."
+      }
+    },
+    "37": {
+      "name": {
+        "_value": "XV - Alles oder nichts"
+      },
+      "description": {
+        "_value": "Stoppt den Goldgewinn. Goldmünzen verwandeln sich in explodierende Geschosse, die kritischen Schaden abhängig von der Goldmenge verursachen. Das Töten von Gegnern erhöht den Goldmultiplikator am Ende des Durchlaufs."
+      }
+    },
+    "1109": {
+      "description": {
+        "_value": "Erhält pro Level +0,01 HP/s Erholung."
+      }
+    },
+    "1110": {
+      "description": {
+        "_value": "Erhält pro Level +1% Fluch."
+      }
+    },
+    "1111": {
+      "description": {
+        "_value": "Erhält pro Level +1% Glück."
+      }
+    },
+    "1112": {
+      "description": {
+        "_value": "Erhält pro Level +1% Gier."
+      }
+    },
+    "1113": {
+      "description": {
+        "_value": "Erhält pro Level +0,1% Wiederbelebungen."
+      }
+    },
+    "1204": {
+      "description": {
+        "_value": "Erhält +5% Macht, wenn du einen Levelaufstieg überspringst."
+      }
+    },
+    "1205": {
+      "description": {
+        "_value": "Erhält +5% Bereich, wenn du einen Levelaufstieg überspringst."
+      }
+    },
+    "1206": {
+      "description": {
+        "_value": "Erhält +5% Geschossschnelligkeit, wenn du einen Levelaufstieg überspringst."
+      }
+    },
+    "1207": {
+      "description": {
+        "_value": "Erhält +5% Dauer, wenn du einen Levelaufstieg überspringst."
+      }
+    },
+    "1208": {
+      "description": {
+        "_value": "Erhält +5% Entwicklung, wenn du einen Levelaufstieg überspringst."
+      }
+    },
+    "1209": {
+      "description": {
+        "_value": "Erhält +5% Glück, wenn du einen Levelaufstieg überspringst."
+      }
+    },
+    "1210": {
+      "description": {
+        "_value": "Erhält +5% Gier, wenn du einen Levelaufstieg überspringst."
+      }
+    },
+    "1211": {
+      "description": {
+        "_value": "Erhält +5% Fluch, wenn du einen Levelaufstieg überspringst."
+      }
+    },
+    "3004": {
+      "description": {
+        "_value": "Wenn du Schaden erleidest, feuerst du alle Waffen ab."
+      }
+    },
+    "3005": {
+      "description": {
+        "_value": "Wenn du Schaden erleidest, übst du mit einer Feuer-Nova Vergeltung."
+      }
+    },
+    "3006": {
+      "description": {
+        "_value": "Wenn du Schaden erleidest, übst du mit einer Eis-Nova Vergeltung."
+      }
+    },
+    "3007": {
+      "description": {
+        "_value": "Wenn du Schaden erleidest, übst du mit einer Angst-Nova Vergeltung."
+      }
+    },
+    "4005": {
+      "description": {
+        "_value": "Der Charakter prallt ab und ist rutschig."
+      }
+    },
+    "4006": {
+      "description": {
+        "_value": "Lichtquellen können mit einer Chance von 2% Körner fallen lassen."
+      }
+    },
+    "4007": {
+      "description": {
+        "_value": "Besiegte Gegner können mit einer Chance von 0,2% Körner fallen lassen."
+      }
+    },
+    "4008": {
+      "description": {
+        "_value": "Bist du verletzt, heilen Erfahrungsedelsteine um 20% ihres Werts, statt EP zu verleihen."
+      }
+    },
+    "4009": {
+      "description": {
+        "_value": "Nahrung heilt deine LP nicht."
+      }
+    },
+    "4010": {
+      "description": {
+        "_value": "Erhält einen inkrementellen Abklingzeit-Bonus, während du stillstehst (max. -20%)."
+      }
+    },
+    "4011": {
+      "description": {
+        "_value": "Du verlierst kein Geld, außer, du gibst es aus."
+      }
+    },
+    "4012": {
+      "description": {
+        "_value": "Beim Levelaufstieg können exotische Amimics als Wahlmöglichkeiten erscheinen."
+      }
+    },
+    "4013": {
+      "description": {
+        "_value": "Händlerpreise werden halbiert."
+      }
+    },
+    "4014": {
+      "description": {
+        "_value": "Schatztruhen folgen dir."
+      }
+    },
+    "4015": {
+      "description": {
+        "_value": "Ermöglicht es dir, einen temporären Schild auszuwählen."
+      }
+    },
+    "4016": {
+      "description": {
+        "_value": "Nduja Fritta hält zweimal so lang an."
+      }
+    },
+    "4017": {
+      "description": {
+        "_value": "Ein Schild mit dramatischem Namen, der vorübergehend gegnerische Geschosse blockt."
+      }
+    },
+    "4018": {
+      "description": {
+        "_value": "Hochwissenschaftlicher Schild, der angebliche gegnerische Geister vorübergehend abstößt."
+      }
+    },
+    "4019": {
+      "description": {
+        "_value": "Ein entspannender Schild, der Gegner vorübergehend verlangsamt."
+      }
+    },
+    "4020": {
+      "description": {
+        "_value": "Traumaverursachender Schild, der Gegner vorübergehend in bestimmten Abständen zurückstößt."
+      }
+    },
+    "4021": {
+      "description": {
+        "_value": "Schaden, der 1 oder höher beträgt, wird zuerst mit Goldmünzen, dann mit LP beglichen. 1 Münze blockt 1 Schaden."
+      }
+    },
+    "4022": {
+      "description": {
+        "_value": "Zerstörbare Objekte können durch Berührung zerstört werden."
+      }
+    },
+    "4023": {
+      "description": {
+        "_value": "Menge erhöht sich je nach deinen aktuellen Wiederbelebungen."
+      }
+    },
+    "4024": {
+      "description": {
+        "_value": "Alle Waffen feuern ein zusätzliches Mal in bestimmten Abständen."
+      }
+    },
+    "4025": {
+      "description": {
+        "_value": "Nduja Fritta verursacht doppelten Schaden."
+      }
+    },
+    "4026": {
+      "description": {
+        "_value": "Du kannst durch Wände gehen."
+      }
+    },
+    "6003": {
+      "description": {
+        "_value": "Kritischer LP-Wert: Ein Sorbetto wird ausgelöst."
+      }
+    },
+    "6004": {
+      "description": {
+        "_value": "Kritischer LP-Wert: Ein Rosenkranz wird ausgelöst."
+      }
+    },
+    "6005": {
+      "description": {
+        "_value": "Kritischer LP-Wert: Ein Orologion wird ausgelöst."
+      }
+    },
+    "6006": {
+      "description": {
+        "_value": "Kritischer LP-Wert: Ein Vakuum wird ausgelöst."
+      }
+    },
+    "7004": {
+      "description": {
+        "_value": "Überheilung um +16: Eine Nduja Fritta wird ausgelöst."
+      }
+    },
+    "7005": {
+      "description": {
+        "_value": "Überheilung um +16: Feuert deine Startwaffe."
+      }
+    },
+    "7006": {
+      "description": {
+        "_value": "Überheilung um +32: Erhält einen zufälligen Wertebonus."
+      }
+    },
+    "7007": {
+      "description": {
+        "_value": "Überheilung um +16: +30% Bewegungstempo für 10 bis 100 Sek., basierend auf der Überheilung."
+      }
+    },
+    "9000": {
+      "description": {
+        "_value": "Beschwört einen unverwundbaren Topasi mit zufälligem Verhalten."
+      }
+    },
+    "10000": {
+      "description": {
+        "_value": "Letzter Atem: Ein Rosenkranz wird ausgelöst."
+      }
+    },
+    "11000": {
+      "description": {
+        "_value": "Wenn Unverwundbarkeit endet, besteht eine glücksbasierte Chance, dass sie noch einmal für die gleiche Dauer ausgelöst wird."
+      }
+    },
+    "11001": {
+      "description": {
+        "_value": "Wenn Unverwundbarkeit endet, verlierst du 2% deiner aktuellen LP, explodierst und verursachst Schaden in der Höhe."
+      }
+    },
+    "12000": {
+      "description": {
+        "_value": "Beim Berühren von Gegnern besteht eine glücksbasierte Chance, dass sie anfangen abzuprallen."
+      }
+    },
+    "12001": {
+      "description": {
+        "_value": "Du verwandelst Gegner durch Berühren in Gold, während du unverwundbar bist."
+      }
+    },
+    "13000": {
+      "description": {
+        "_value": "Pro erhaltenem Gold besteht eine 2%ige Chance pro Gold, +1% Macht zu kaufen."
+      }
+    },
+    "14000": {
+      "description": {
+        "_value": "Erholung ist verdoppelt, während du unverwundbar bist."
+      }
+    },
+    "15000": {
+      "description": {
+        "_value": "Verleiht Unverwundbarkeit während Goldrausch."
+      }
+    },
+    "16000": {
+      "description": {
+        "_value": "Besiegte Gegner können Goldmünzen fallen lassen. Gegner lassen immer Goldmünzen fallen, wenn sie von einer FEUERbasierten Waffe besiegt wurden."
+      }
+    },
+    "17000": {
+      "description": {
+        "_value": "Versteckte Waffen erhalten alle 5 Levelaufstiege einen Levelaufstieg."
+      }
+    },
+    "18000": {
+      "description": {
+        "_value": "Jede Schatztruhe kann Waffenverbesserungen auslösen."
+      }
+    },
+    "19000": {
+      "description": {
+        "_value": "Ein Rosenkranz wird ausgelöst, wenn eine Waffe verbessert wird."
+      }
+    },
+    "19001": {
+      "description": {
+        "_value": "Ein Vakuum wird ausgelöst, wenn eine Waffe verbessert wird."
+      }
+    },
+    "20000": {
+      "description": {
+        "_value": "Das Aufsammeln von Gold löst die Hauptwaffe aus."
+      }
+    },
+    "23000": {
+      "description": {
+        "_value": "Jede Minute: Ein Rosenkranz wird ausgelöst."
+      }
+    },
+    "23001": {
+      "description": {
+        "_value": "Jede Minute: Ein Vakuum wird ausgelöst."
+      }
+    },
+    "23002": {
+      "description": {
+        "_value": "Jede Minute: Eine Nduja Fritta wird ausgelöst."
+      }
+    },
+    "23003": {
+      "description": {
+        "_value": "Jede Minute: Ein Sorbetto wird ausgelöst."
+      }
+    },
+    "23004": {
+      "description": {
+        "_value": "Jede Minute: Ein Orologion wird ausgelöst."
+      }
+    },
+    "100000": {
+      "description": {
+        "_value": "Überheilung: Du erhältst +0,2 max. LP."
+      }
+    },
+    "100001": {
+      "description": {
+        "_value": "Wird unverwundbar und erhält 30 Sek. nach Töten einer bestimmten Gegneranzahl einen Wertebonus."
+      }
+    },
+    "100003": {
+      "description": {
+        "_value": "Überheilung um +16: Blutbasierte Waffen erhalten +5% Macht."
+      }
+    },
+    "101000": {
+      "description": {
+        "_value": "Vergeltung, Kritische LP, Letzter Atem und Bei Wiederbelebung: löst einen Blut-Hex in großem Bereich aus."
+      }
+    },
+    "101001": {
+      "description": {
+        "_value": "Vergeltung: Du erhältst einen temporären Wertebonus."
+      }
+    },
+    "101002": {
+      "description": {
+        "_value": "Letzter Atem: Deine max. LP erhöhen sich um 50%."
+      }
+    },
+    "101003": {
+      "description": {
+        "_value": "Kritischer LP-Wert: Du erhältst +1 Wiederbelebung."
+      }
+    },
+    "101004": {
+      "description": {
+        "_value": "Besiegte Gegner haben eine fluchbasierte Chance, Skelette zu speichern. Jede Minute: Beschwört gespeicherte Skelette."
+      }
+    },
+    "1114": {
+      "description": {
+        "_value": "Erhält alle drei Level +1% Rausch."
       }
     }
   },
@@ -4167,6 +5815,418 @@
       "name": {
         "_value": "E18: Huevo cósmico"
       }
+    },
+    "29": {
+      "name": {
+        "_value": "VII: Muro colorido"
+      },
+      "description": {
+        "_value": "Los proyectiles que rebotan obtienen un rebote adicional o más duración. Los proyectiles pueden duplicarse tras rebotar. Golpear a los enemigos con proyectiles que rebotan puede hacer que reboten."
+      }
+    },
+    "26": {
+      "name": {
+        "_value": "IV: Muñecas imponentes"
+      },
+      "description": {
+        "_value": "Divide al personaje en dos mitades. Clona todas las armas. Reduce a la mitad la experiencia obtenida."
+      }
+    },
+    "36": {
+      "name": {
+        "_value": "XIV: Fauces de un cielo dorado"
+      },
+      "description": {
+        "_value": "Derrotar enemigos con las armas indicadas o tocarlos mientras eres invencible tiene una probabilidad según la suerte de convertirlos en monedas de oro. La fiebre también afecta al poder."
+      }
+    },
+    "37": {
+      "name": {
+        "_value": "XV: Todo que perder"
+      },
+      "description": {
+        "_value": "Detiene la obtención de oro. Las monedas de oro se convierten en proyectiles explosivos que pueden causar daño crítico según la cantidad de oro. Matar enemigos aumenta el multiplicador de oro al final de la partida."
+      }
+    },
+    "1109": {
+      "description": {
+        "_value": "Gana +0,01 PS/s de recuperación cada nivel."
+      }
+    },
+    "1110": {
+      "description": {
+        "_value": "Gana +1 % de maldición cada nivel."
+      }
+    },
+    "1111": {
+      "description": {
+        "_value": "Gana +1% de suerte cada nivel."
+      }
+    },
+    "1112": {
+      "description": {
+        "_value": "Gana +1% de avaricia cada nivel."
+      }
+    },
+    "1113": {
+      "description": {
+        "_value": "Gana +0,1 % de resurrecciones cada nivel."
+      }
+    },
+    "1204": {
+      "description": {
+        "_value": "Gana +5 % de poder al omitir una subida de nivel."
+      }
+    },
+    "1205": {
+      "description": {
+        "_value": "Gana +5 % de área de efecto al omitir una subida de nivel."
+      }
+    },
+    "1206": {
+      "description": {
+        "_value": "Gana +5 % de velocidad de proyectil al omitir una subida de nivel."
+      }
+    },
+    "1207": {
+      "description": {
+        "_value": "Gana +5 % de duración al omitir una subida de nivel."
+      }
+    },
+    "1208": {
+      "description": {
+        "_value": "Gana +5 % de crecimiento al omitir una subida de nivel."
+      }
+    },
+    "1209": {
+      "description": {
+        "_value": "Gana +5 % de suerte al omitir una subida de nivel."
+      }
+    },
+    "1210": {
+      "description": {
+        "_value": "Gana +5 % de avaricia al omitir una subida de nivel."
+      }
+    },
+    "1211": {
+      "description": {
+        "_value": "Gana +5 % de maldición al omitir una subida de nivel."
+      }
+    },
+    "3004": {
+      "description": {
+        "_value": "Dispara todas las armas al recibir daño."
+      }
+    },
+    "3005": {
+      "description": {
+        "_value": "Refleja el daño con una nova ígnea al recibir daño."
+      }
+    },
+    "3006": {
+      "description": {
+        "_value": "Refleja el daño con una nova escarchada al recibir daño."
+      }
+    },
+    "3007": {
+      "description": {
+        "_value": "Refleja el daño con una nova escalofriante al recibir daño."
+      }
+    },
+    "4005": {
+      "description": {
+        "_value": "El personaje rebota y resbala."
+      }
+    },
+    "4006": {
+      "description": {
+        "_value": "Las fuentes de luz tienen un 2 % de probabilidad de soltar maíz."
+      }
+    },
+    "4007": {
+      "description": {
+        "_value": "Los enemigos derrotados tienen un 0,2 % de probabilidad de soltar maíz."
+      }
+    },
+    "4008": {
+      "description": {
+        "_value": "Cuando te faltan PS, las gemas de EXP te curan un 20 % de su valor en lugar de otorgar experiencia."
+      }
+    },
+    "4009": {
+      "description": {
+        "_value": "No puedes recuperar PS con comida."
+      }
+    },
+    "4010": {
+      "description": {
+        "_value": "Gana una bonificación progresiva de recarga al permanecer inmóvil (máx.: -20 %)."
+      }
+    },
+    "4011": {
+      "description": {
+        "_value": "El oro solo se pierde al gastarlo."
+      }
+    },
+    "4012": {
+      "description": {
+        "_value": "Pueden aparecer amimos exóticos como opciones al subir de nivel."
+      }
+    },
+    "4013": {
+      "description": {
+        "_value": "Los precios de los mercaderes se reducen a la mitad."
+      }
+    },
+    "4014": {
+      "description": {
+        "_value": "Los cofres del tesoro te siguen."
+      }
+    },
+    "4015": {
+      "description": {
+        "_value": "Te permite elegir un escudo temporal."
+      }
+    },
+    "4016": {
+      "description": {
+        "_value": "La Nduja Fritta dura el doble."
+      }
+    },
+    "4017": {
+      "description": {
+        "_value": "Escudo de nombre dramático que bloquea temporalmente los proyectiles enemigos."
+      }
+    },
+    "4018": {
+      "description": {
+        "_value": "Escudo científico que repele temporalmente a los supuestos enemigos fantasmales."
+      }
+    },
+    "4019": {
+      "description": {
+        "_value": "Escudo relajante que ralentiza temporalmente a los enemigos."
+      }
+    },
+    "4020": {
+      "description": {
+        "_value": "Escudo traumático que empuja temporalmente a los enemigos a intervalos fijos."
+      }
+    },
+    "4021": {
+      "description": {
+        "_value": "El daño de 1 o más se paga con monedas de oro antes que con PS. 1 moneda bloquea 1 de daño."
+      }
+    },
+    "4022": {
+      "description": {
+        "_value": "Tocar un objeto destruible lo destruye."
+      }
+    },
+    "4023": {
+      "description": {
+        "_value": "La cantidad aumenta según tus resurrecciones actuales."
+      }
+    },
+    "4024": {
+      "description": {
+        "_value": "Todas las armas disparan una vez más a intervalos fijos."
+      }
+    },
+    "4025": {
+      "description": {
+        "_value": "La Nduja Fritta causa el doble de daño."
+      }
+    },
+    "4026": {
+      "description": {
+        "_value": "Puedes atravesar muros."
+      }
+    },
+    "6003": {
+      "description": {
+        "_value": "PS en punto crítico: activa un sorbetto."
+      }
+    },
+    "6004": {
+      "description": {
+        "_value": "PS en punto crítico: activa un rosario."
+      }
+    },
+    "6005": {
+      "description": {
+        "_value": "PS en punto crítico: activa un reloj mágico."
+      }
+    },
+    "6006": {
+      "description": {
+        "_value": "PS en punto crítico: activa un aspiragemas."
+      }
+    },
+    "7004": {
+      "description": {
+        "_value": "Curación +16 de más: activa una Nduja Fritta."
+      }
+    },
+    "7005": {
+      "description": {
+        "_value": "Curación +16 de más: dispara tu arma inicial."
+      }
+    },
+    "7006": {
+      "description": {
+        "_value": "Curación +32 de más: gana una bonificación de atributo aleatoria."
+      }
+    },
+    "7007": {
+      "description": {
+        "_value": "Curación +16 de más: gana +30 % de velocidad de movimiento de 10 a 100 segundos según la curación de más."
+      }
+    },
+    "9000": {
+      "description": {
+        "_value": "Invoca un seguidor brownie invulnerable con un comportamiento aleatorio."
+      }
+    },
+    "10000": {
+      "description": {
+        "_value": "Último aliento: activa un rosario."
+      }
+    },
+    "11000": {
+      "description": {
+        "_value": "Cuando termina el estado de invulnerabilidad, hay una probabilidad según la suerte de repetirla con la misma duración."
+      }
+    },
+    "11001": {
+      "description": {
+        "_value": "Cuando termina el estado de invulnerabilidad, pierdes el 2 % de tus PS actuales y explotas para causar ese daño."
+      }
+    },
+    "12000": {
+      "description": {
+        "_value": "Tocar a los enemigos tiene una probabilidad según la suerte de hacer que reboten."
+      }
+    },
+    "12001": {
+      "description": {
+        "_value": "Mientras eres invulnerable, los enemigos que tocas se convierten en oro."
+      }
+    },
+    "13000": {
+      "description": {
+        "_value": "Cada vez que se obtiene oro, hay un 2 % de probabilidad por moneda de comprar +1 % de poder."
+      }
+    },
+    "14000": {
+      "description": {
+        "_value": "Mientras eres invulnerable, la recuperación se duplica."
+      }
+    },
+    "15000": {
+      "description": {
+        "_value": "Otorga invulnerabilidad durante la fiebre del oro."
+      }
+    },
+    "16000": {
+      "description": {
+        "_value": "Puede que los enemigos derrotados suelten monedas de oro. Los enemigos siempre sueltan monedas de oro si los derrotas con un arma de FUEGO."
+      }
+    },
+    "17000": {
+      "description": {
+        "_value": "Cada 5 niveles, cada arma oculta sube 1 nivel."
+      }
+    },
+    "18000": {
+      "description": {
+        "_value": "Cualquier cofre del tesoro puede permitir las evoluciones."
+      }
+    },
+    "19000": {
+      "description": {
+        "_value": "Activa un rosario al hacer evolucionar un arma."
+      }
+    },
+    "19001": {
+      "description": {
+        "_value": "Activa un aspiragemas al hacer evolucionar un arma."
+      }
+    },
+    "20000": {
+      "description": {
+        "_value": "El arma principal se activa al recoger oro."
+      }
+    },
+    "23000": {
+      "description": {
+        "_value": "Cada minuto: activa un rosario."
+      }
+    },
+    "23001": {
+      "description": {
+        "_value": "Cada minuto: activa un aspiragemas."
+      }
+    },
+    "23002": {
+      "description": {
+        "_value": "Cada minuto: activa una Nduja Fritta."
+      }
+    },
+    "23003": {
+      "description": {
+        "_value": "Cada minuto: activa un sorbetto."
+      }
+    },
+    "23004": {
+      "description": {
+        "_value": "Cada minuto: activa un reloj mágico."
+      }
+    },
+    "100000": {
+      "description": {
+        "_value": "Curación de más: gana +0,2 de PS máx."
+      }
+    },
+    "100001": {
+      "description": {
+        "_value": "Se vuelve invulnerable y obtiene una bonificación de atributo durante 30 segundos tras una cantidad determinada de víctimas."
+      }
+    },
+    "100003": {
+      "description": {
+        "_value": "Curación +16 de más: las armas de sangre ganan +5 % de poder."
+      }
+    },
+    "101000": {
+      "description": {
+        "_value": "Reflejar daño, PS en punto crítico, Último aliento y Al revivir: activa un hechizo de sangre de zona amplia."
+      }
+    },
+    "101001": {
+      "description": {
+        "_value": "Reflejar daño: gana una bonificación temporal de atributo."
+      }
+    },
+    "101002": {
+      "description": {
+        "_value": "Último aliento: los PS máx. aumentan un 50 %."
+      }
+    },
+    "101003": {
+      "description": {
+        "_value": "PS en punto crítico: gana +1 resurrección."
+      }
+    },
+    "101004": {
+      "description": {
+        "_value": "Los enemigos derrotados tienen una probabilidad según la maldición de almacenar un esqueleto. Cada minuto: invoca los esqueletos almacenados."
+      }
+    },
+    "1114": {
+      "description": {
+        "_value": "Gana +1 % de fiebre cada 3 niveles."
+      }
     }
   },
   "pt-BR": {
@@ -5000,6 +7060,418 @@
     "218": {
       "name": {
         "_value": "E18 - Ovo Cósmico"
+      }
+    },
+    "29": {
+      "name": {
+        "_value": "VII - Muralha Colorida"
+      },
+      "description": {
+        "_value": "Projéteis que ricocheteiam ganham Duração ou um ricochete a mais. Os projéteis podem se duplicar após ricochetear. Acertar inimigos com projéteis que ricocheteiam pode fazer com que eles também ricocheteiem."
+      }
+    },
+    "26": {
+      "name": {
+        "_value": "IV - Figuras Imponentes"
+      },
+      "description": {
+        "_value": "Divide o personagem em duas metades. Clona todas as armas. Corta o ganho de EXP pela metade."
+      }
+    },
+    "36": {
+      "name": {
+        "_value": "XIV - Confins de um Céu Dourado"
+      },
+      "description": {
+        "_value": "Derrotar inimigos com as armas listadas, ou tocá-los enquanto estiver invencível, oferece uma chance com base na Sorte de transformá-los em moedas de ouro. A Febre também afeta o Poder."
+      }
+    },
+    "37": {
+      "name": {
+        "_value": "XV - Tudo a Perder"
+      },
+      "description": {
+        "_value": "Interrompe o ganho de ouro. As moedas de ouro se transformam em projéteis explosivos capazes de causar dano crítico com base na quantidade de ouro. Matar inimigos aumenta o multiplicador de ouro no fim da partida."
+      }
+    },
+    "1109": {
+      "description": {
+        "_value": "Ganha +0,01 PV/s de Recuperação a cada nível."
+      }
+    },
+    "1110": {
+      "description": {
+        "_value": "Ganha +1% de Maldição a cada nível."
+      }
+    },
+    "1111": {
+      "description": {
+        "_value": "Ganha +1% de Sorte a cada nível."
+      }
+    },
+    "1112": {
+      "description": {
+        "_value": "Ganha +1% de Ganância a cada nível."
+      }
+    },
+    "1113": {
+      "description": {
+        "_value": "Ganha +0,1% de Ressurreições a cada nível."
+      }
+    },
+    "1204": {
+      "description": {
+        "_value": "Ganha +5% de Poder ao adiar subir de nível."
+      }
+    },
+    "1205": {
+      "description": {
+        "_value": "Ganha +5% de Área ao adiar subir de nível."
+      }
+    },
+    "1206": {
+      "description": {
+        "_value": "Ganha +5% de Velocidade de Projéteis ao adiar subir de nível."
+      }
+    },
+    "1207": {
+      "description": {
+        "_value": "Ganha +5% de Duração ao adiar subir de nível."
+      }
+    },
+    "1208": {
+      "description": {
+        "_value": "Ganha +5% de Crescimento ao adiar subir de nível."
+      }
+    },
+    "1209": {
+      "description": {
+        "_value": "Ganha +5% de Sorte ao adiar subir de nível."
+      }
+    },
+    "1210": {
+      "description": {
+        "_value": "Ganha +5% de Ganância ao adiar subir de nível."
+      }
+    },
+    "1211": {
+      "description": {
+        "_value": "Ganha +5% de Maldição ao adiar subir de nível."
+      }
+    },
+    "3004": {
+      "description": {
+        "_value": "Ativa todas as armas ao sofrer dano."
+      }
+    },
+    "3005": {
+      "description": {
+        "_value": "Retalia com Fogo Nova ao sofrer dano."
+      }
+    },
+    "3006": {
+      "description": {
+        "_value": "Retalia com Gelo Nova ao sofrer dano."
+      }
+    },
+    "3007": {
+      "description": {
+        "_value": "Retalia com Medo Nova ao sofrer dano."
+      }
+    },
+    "4005": {
+      "description": {
+        "_value": "O personagem ricocheteia e escorrega."
+      }
+    },
+    "4006": {
+      "description": {
+        "_value": "Fontes de luz têm 2% de chance de conceder Milho."
+      }
+    },
+    "4007": {
+      "description": {
+        "_value": "Inimigos derrotados têm 0,2% de chance de conceder Milho."
+      }
+    },
+    "4008": {
+      "description": {
+        "_value": "Enquanto estiver ferido, cristais de EXP curam 20% do seu valor em vez de conceder EXP."
+      }
+    },
+    "4009": {
+      "description": {
+        "_value": "Você não pode recuperar PV com comida."
+      }
+    },
+    "4010": {
+      "description": {
+        "_value": "Ganha uma Recarga bônus progressiva enquanto estiver imóvel (máx. de -20%)."
+      }
+    },
+    "4011": {
+      "description": {
+        "_value": "O ouro não é perdido (exceto quando gasto)."
+      }
+    },
+    "4012": {
+      "description": {
+        "_value": "Amímigos exóticos podem aparecer como escolhas ao subir de nível."
+      }
+    },
+    "4013": {
+      "description": {
+        "_value": "Os preços dos Mercadores são cortados pela metade."
+      }
+    },
+    "4014": {
+      "description": {
+        "_value": "Baús do Tesouro seguem você."
+      }
+    },
+    "4015": {
+      "description": {
+        "_value": "Permite que você escolha um escudo temporário."
+      }
+    },
+    "4016": {
+      "description": {
+        "_value": "Nduja Fritta tem o dobro de Duração."
+      }
+    },
+    "4017": {
+      "description": {
+        "_value": "Escudo com nome dramático que bloqueia temporariamente projéteis de inimigos."
+      }
+    },
+    "4018": {
+      "description": {
+        "_value": "Escudo com nome científico que repele temporariamente supostos inimigos fantasmas."
+      }
+    },
+    "4019": {
+      "description": {
+        "_value": "Escudo relaxante que causa lentidão temporária em inimigos."
+      }
+    },
+    "4020": {
+      "description": {
+        "_value": "Escudo traumático que afasta inimigos temporariamente em intervalos fixos."
+      }
+    },
+    "4021": {
+      "description": {
+        "_value": "Dano de 1 ou mais é pago com moedas de ouro antes de PV. 1 moeda bloqueia 1 de dano."
+      }
+    },
+    "4022": {
+      "description": {
+        "_value": "Tocar um item destrutível o destrói."
+      }
+    },
+    "4023": {
+      "description": {
+        "_value": "Quantidade aumenta conforme o seu número atual de Ressurreições."
+      }
+    },
+    "4024": {
+      "description": {
+        "_value": "Todas as armas ganham um disparo extra a um intervalo fixo."
+      }
+    },
+    "4025": {
+      "description": {
+        "_value": "Nduja Fritta causa o dobro de dano."
+      }
+    },
+    "4026": {
+      "description": {
+        "_value": "Você pode atravessar paredes."
+      }
+    },
+    "6003": {
+      "description": {
+        "_value": "PV/Crítico: ativa um Sorbetto."
+      }
+    },
+    "6004": {
+      "description": {
+        "_value": "PV/Crítico: ativa um Rosário."
+      }
+    },
+    "6005": {
+      "description": {
+        "_value": "PV/Crítico: ativa um Orologion."
+      }
+    },
+    "6006": {
+      "description": {
+        "_value": "PV/Crítico: ativa um Aspirador."
+      }
+    },
+    "7004": {
+      "description": {
+        "_value": "Vida excessiva +16: ativa uma Nduja Fritta."
+      }
+    },
+    "7005": {
+      "description": {
+        "_value": "Vida excessiva +16: dispara sua arma inicial."
+      }
+    },
+    "7006": {
+      "description": {
+        "_value": "Vida excessiva +32: concede um bônus de atributo aleatório."
+      }
+    },
+    "7007": {
+      "description": {
+        "_value": "Vida excessiva +16: concede +30% de Velocidade de Movimento por 10 a 100 segundos com base na vida excessiva."
+      }
+    },
+    "9000": {
+      "description": {
+        "_value": "Invoca um Brownie invulnerável de comportamento aleatório para seguir você."
+      }
+    },
+    "10000": {
+      "description": {
+        "_value": "Último Suspiro: ativa um Rosário."
+      }
+    },
+    "11000": {
+      "description": {
+        "_value": "Quando a invulnerabilidade acaba, há uma chance com base na Sorte de repeti-la pela mesma duração."
+      }
+    },
+    "11001": {
+      "description": {
+        "_value": "Quando a invulnerabilidade acaba, você perde 2% dos PV atuais e explode por esse dano."
+      }
+    },
+    "12000": {
+      "description": {
+        "_value": "Ao tocar nos inimigos, há uma chance com base na Sorte de torná-los ricocheteantes."
+      }
+    },
+    "12001": {
+      "description": {
+        "_value": "Quando invulnerável, inimigos tocados se transformam em ouro."
+      }
+    },
+    "13000": {
+      "description": {
+        "_value": "Cada ouro recebido tem 2% de chance por ouro de comprar +1% de Poder."
+      }
+    },
+    "14000": {
+      "description": {
+        "_value": "Enquanto invulnerável, a Recuperação é dobrada."
+      }
+    },
+    "15000": {
+      "description": {
+        "_value": "Concede invulnerabilidade durante a Febre de Ouro."
+      }
+    },
+    "16000": {
+      "description": {
+        "_value": "Inimigos derrotados podem conceder moedas de ouro. Inimigos sempre concedem moedas de ouro se derrotados por uma arma de tipo fogo."
+      }
+    },
+    "17000": {
+      "description": {
+        "_value": "A cada 5 níveis, cada arma oculta sobe 1 nível."
+      }
+    },
+    "18000": {
+      "description": {
+        "_value": "Qualquer Baú do Tesouro pode permitir Evoluções."
+      }
+    },
+    "19000": {
+      "description": {
+        "_value": "Ativa um Rosário quando uma arma é evoluída."
+      }
+    },
+    "19001": {
+      "description": {
+        "_value": "Ativa um Aspirador quando uma arma é evoluída."
+      }
+    },
+    "20000": {
+      "description": {
+        "_value": "Coletar ouro ativa a arma principal."
+      }
+    },
+    "23000": {
+      "description": {
+        "_value": "A cada minuto: ativa um Rosário."
+      }
+    },
+    "23001": {
+      "description": {
+        "_value": "A cada minuto: ativa um Aspirador."
+      }
+    },
+    "23002": {
+      "description": {
+        "_value": "A cada minuto: ativa uma Nduja Fritta."
+      }
+    },
+    "23003": {
+      "description": {
+        "_value": "A cada minuto: ativa um Sorbetto."
+      }
+    },
+    "23004": {
+      "description": {
+        "_value": "A cada minuto: ativa um Orologion."
+      }
+    },
+    "100000": {
+      "description": {
+        "_value": "Vida excessiva: ganha +0,2 de Vida Máx."
+      }
+    },
+    "100001": {
+      "description": {
+        "_value": "Se torna invulnerável e recebe um bônus de atributo por 30 segundos após um número específico de inimigos mortos."
+      }
+    },
+    "100003": {
+      "description": {
+        "_value": "Vida excessiva +16: armas de tipo sangue ganham +5% de Poder."
+      }
+    },
+    "101000": {
+      "description": {
+        "_value": "Retaliação, PV/Crítico, Último Suspiro e Ao Ressuscitar: ativam uma maldição sangrenta de área ampla."
+      }
+    },
+    "101001": {
+      "description": {
+        "_value": "Retaliação: concede um bônus de atributo temporário."
+      }
+    },
+    "101002": {
+      "description": {
+        "_value": "Último Suspiro: aumenta em 50% a Vida Máx."
+      }
+    },
+    "101003": {
+      "description": {
+        "_value": "PV/Crítico: concede +1 Ressurreição."
+      }
+    },
+    "101004": {
+      "description": {
+        "_value": "Inimigos derrotados têm uma chance com base na Maldição de armazenar um esqueleto. A cada minuto: invoca os esqueletos armazenados."
+      }
+    },
+    "1114": {
+      "description": {
+        "_value": "Ganha +1% de Febre a cada 3 níveis."
       }
     }
   },
@@ -5835,6 +8307,418 @@
       "name": {
         "_value": "L18 – Kosmiczne jajo"
       }
+    },
+    "29": {
+      "name": {
+        "_value": "VII – Ściana kolorów"
+      },
+      "description": {
+        "_value": "Odbijające się pociski otrzymują dodatkowe odbicie albo Czas trwania. Pociski mogą powielić się po odbiciu. Trafienie wrogów odbijającymi się pociskami może sprawić, że zaczną się odbijać."
+      }
+    },
+    "26": {
+      "name": {
+        "_value": "IV – Monumentalne lalki"
+      },
+      "description": {
+        "_value": "Rozdziela bohatera na dwie połowy. Klonuje wszystkie bronie. Zmniejsza zdobywane PD o połowę."
+      }
+    },
+    "36": {
+      "name": {
+        "_value": "XIV – Szczęki Złotego Nieba"
+      },
+      "description": {
+        "_value": "Pokonywanie wrogów przy użyciu wymienionych broni lub dotknięcie ich w stanie niezniszczalności daje zależną od Szczęścia szansę na zamienienie ich w złote monety. Gorączka wpływa też na Moc."
+      }
+    },
+    "37": {
+      "name": {
+        "_value": "XV – Wysoka stawka"
+      },
+      "description": {
+        "_value": "Wstrzymuje zdobywanie złota. Złote monety zamieniają się w eksplodujące pociski, które mogą zadawać obrażenia krytyczne zależne od złota. Zabijanie wrogów zwiększa mnożnik złota na koniec rozgrywki."
+      }
+    },
+    "1109": {
+      "description": {
+        "_value": "Otrzymuje +0,01PZ/s do Odzyskiwania co poziom."
+      }
+    },
+    "1110": {
+      "description": {
+        "_value": "Otrzymuje +1% Klątwy co poziom."
+      }
+    },
+    "1111": {
+      "description": {
+        "_value": "Otrzymuje +1% Szczęścia co poziom."
+      }
+    },
+    "1112": {
+      "description": {
+        "_value": "Otrzymuje +1% Chciwości co poziom."
+      }
+    },
+    "1113": {
+      "description": {
+        "_value": "Otrzymuje +0,1% Wskrzeszenia co poziom."
+      }
+    },
+    "1204": {
+      "description": {
+        "_value": "Po pominięciu awansu na kolejny poziom otrzymuje +5% Mocy."
+      }
+    },
+    "1205": {
+      "description": {
+        "_value": "Po pominięciu awansu na kolejny poziom otrzymuje +5% Obszaru."
+      }
+    },
+    "1206": {
+      "description": {
+        "_value": "Po pominięciu awansu na kolejny poziom otrzymuje +5% Prędkości pocisków."
+      }
+    },
+    "1207": {
+      "description": {
+        "_value": "Po pominięciu awansu na kolejny poziom otrzymuje +5% Czasu trwania."
+      }
+    },
+    "1208": {
+      "description": {
+        "_value": "Po pominięciu awansu na kolejny poziom otrzymuje +5% Rozwoju."
+      }
+    },
+    "1209": {
+      "description": {
+        "_value": "Po pominięciu awansu na kolejny poziom otrzymuje +5% Szczęścia."
+      }
+    },
+    "1210": {
+      "description": {
+        "_value": "Po pominięciu awansu na kolejny poziom otrzymuje +5% Chciwości."
+      }
+    },
+    "1211": {
+      "description": {
+        "_value": "Po pominięciu awansu na kolejny poziom otrzymuje +5% Klątwy."
+      }
+    },
+    "3004": {
+      "description": {
+        "_value": "Po otrzymaniu obrażeń wystrzeliwuje ze wszystkich broni."
+      }
+    },
+    "3005": {
+      "description": {
+        "_value": "Po otrzymaniu obrażeń bierze odwet za pomocą Nowej ognia."
+      }
+    },
+    "3006": {
+      "description": {
+        "_value": "Po otrzymaniu obrażeń bierze odwet za pomocą Nowej lodu."
+      }
+    },
+    "3007": {
+      "description": {
+        "_value": "Po otrzymaniu obrażeń bierze odwet za pomocą Nowej strachu."
+      }
+    },
+    "4005": {
+      "description": {
+        "_value": "Bohater odbija się i ślizga."
+      }
+    },
+    "4006": {
+      "description": {
+        "_value": "2% szansy na znalezienie Kukurydzy w źródłach światła."
+      }
+    },
+    "4007": {
+      "description": {
+        "_value": "Pokonani wrogowie mają 0,2% szansy na pozostawienie Kukurydzy."
+      }
+    },
+    "4008": {
+      "description": {
+        "_value": "Po otrzymaniu obrażeń kryształy PD przywracają zdrowie równe 20% ich wartości, zamiast przyznawać PD."
+      }
+    },
+    "4009": {
+      "description": {
+        "_value": "Jedzenie nie przywraca PZ."
+      }
+    },
+    "4010": {
+      "description": {
+        "_value": "Podczas stania w miejscu otrzymuje stopniową premię do Odnawiania (maks. -20%)."
+      }
+    },
+    "4011": {
+      "description": {
+        "_value": "Złoto można stracić jedynie poprzez wydawanie go."
+      }
+    },
+    "4012": {
+      "description": {
+        "_value": "Egzotyczne Skrzyniowtóry mogą pojawić się w wyborze przy awansie na wyższy poziom."
+      }
+    },
+    "4013": {
+      "description": {
+        "_value": "Ceny u kupca są niższe o połowę."
+      }
+    },
+    "4014": {
+      "description": {
+        "_value": "Skrzynie skarbów podążają za tobą."
+      }
+    },
+    "4015": {
+      "description": {
+        "_value": "Pozwala na wybór tymczasowej tarczy."
+      }
+    },
+    "4016": {
+      "description": {
+        "_value": "Nduja Fritta trwa dwa razy dłużej."
+      }
+    },
+    "4017": {
+      "description": {
+        "_value": "Tarcza o dramatycznej nazwie tymczasowo blokuje pociski wroga."
+      }
+    },
+    "4018": {
+      "description": {
+        "_value": "Naukowa tarcza tymczasowo odstrasza rzekomo upiornych wrogów."
+      }
+    },
+    "4019": {
+      "description": {
+        "_value": "Relaksująca tarcza tymczasowo spowalnia wrogów."
+      }
+    },
+    "4020": {
+      "description": {
+        "_value": "Traumatyczna tarcza tymczasowo odpycha wrogów w stałych odstępach czasu."
+      }
+    },
+    "4021": {
+      "description": {
+        "_value": "Za obrażenia wynoszące 1 lub więcej płaci się złotymi monetami przed PZ. 1 złota moneta blokuje obrażenia 1."
+      }
+    },
+    "4022": {
+      "description": {
+        "_value": "Dotknięcie obiektu zniszczalnego powoduje jego zniszczenie."
+      }
+    },
+    "4023": {
+      "description": {
+        "_value": "Ilość zwiększona o bieżącą liczbę Wskrzeszeń."
+      }
+    },
+    "4024": {
+      "description": {
+        "_value": "Wszystkie bronie wystrzeliwują dodatkowy raz w stałych odstępach czasu."
+      }
+    },
+    "4025": {
+      "description": {
+        "_value": "Nduja Fritta zadaje podwójne obrażenia."
+      }
+    },
+    "4026": {
+      "description": {
+        "_value": "Możesz przechodzić przez ściany."
+      }
+    },
+    "6003": {
+      "description": {
+        "_value": "Krytyczny poziom zdrowia: wyzwala Sorbetto."
+      }
+    },
+    "6004": {
+      "description": {
+        "_value": "Krytyczny poziom zdrowia: wyzwala Różaniec."
+      }
+    },
+    "6005": {
+      "description": {
+        "_value": "Krytyczny poziom zdrowia: wyzwala Orologion."
+      }
+    },
+    "6006": {
+      "description": {
+        "_value": "Krytyczny poziom zdrowia: wyzwala Próżnię."
+      }
+    },
+    "7004": {
+      "description": {
+        "_value": "Nadmierne uleczenie +16: wyzwala Nduja Frittę."
+      }
+    },
+    "7005": {
+      "description": {
+        "_value": "Nadmierne uleczenie +16: aktywuje broń początkową."
+      }
+    },
+    "7006": {
+      "description": {
+        "_value": "Nadmierne uleczenie +32: otrzymuje losową premię do parametrów."
+      }
+    },
+    "7007": {
+      "description": {
+        "_value": "Nadmierne uleczenie +16: otrzymuje +30% Prędkości ruchu na 10 do 100 sekund w zależności od nadwyżki uleczenia."
+      }
+    },
+    "9000": {
+      "description": {
+        "_value": "Wzywa niezniszczalnego wyznawcę Skrzata o losowym zachowaniu."
+      }
+    },
+    "10000": {
+      "description": {
+        "_value": "Ostatnie tchnienie: wyzwala Różaniec."
+      }
+    },
+    "11000": {
+      "description": {
+        "_value": "Gdy niezniszczalność dobiegnie końca, istnieje zależna od Szczęścia szansa, że zostanie powtórzona na taki sam czas."
+      }
+    },
+    "11001": {
+      "description": {
+        "_value": "Gdy niezniszczalność dobiegnie końca, tracisz 2% obecnych PZ w wyniku eksplozji."
+      }
+    },
+    "12000": {
+      "description": {
+        "_value": "Istnieje zależna od Szczęścia szansa, że dotknięci wrogowie zaczną się odbijać."
+      }
+    },
+    "12001": {
+      "description": {
+        "_value": "Podczas niezniszczalności dotknięci wrogowie zamieniają się w złoto."
+      }
+    },
+    "13000": {
+      "description": {
+        "_value": "Każda zdobyta sztuka złota ma 2% na zakup +1% Mocy."
+      }
+    },
+    "14000": {
+      "description": {
+        "_value": "Podczas niezniszczalności Odzyskiwanie wzrasta dwukrotnie."
+      }
+    },
+    "15000": {
+      "description": {
+        "_value": "Przyznaje niezniszczalność podczas Gorączki Złota."
+      }
+    },
+    "16000": {
+      "description": {
+        "_value": "Pokonani wrogowie mogą pozostawić złote monety. Wrogowie pozostawiają złote monety zawsze, gdy zostaną pokonani przy użyciu broni ognistego typu."
+      }
+    },
+    "17000": {
+      "description": {
+        "_value": "Co 5 poziomów każda ukryta broń awansuje o 1 poziom."
+      }
+    },
+    "18000": {
+      "description": {
+        "_value": "Wszystkie skrzynie skarbów mogą zawierać ulepszenia."
+      }
+    },
+    "19000": {
+      "description": {
+        "_value": "Po ulepszeniu broni wyzwala Różaniec."
+      }
+    },
+    "19001": {
+      "description": {
+        "_value": "Po ulepszeniu broni wyzwala Próżnię."
+      }
+    },
+    "20000": {
+      "description": {
+        "_value": "Zbieranie złota uruchamia broń główną."
+      }
+    },
+    "23000": {
+      "description": {
+        "_value": "Co minutę: wyzwala Różaniec."
+      }
+    },
+    "23001": {
+      "description": {
+        "_value": "Co minutę: wyzwala Próżnię."
+      }
+    },
+    "23002": {
+      "description": {
+        "_value": "Co minutę: wyzwala Nduję Frittę."
+      }
+    },
+    "23003": {
+      "description": {
+        "_value": "Co minutę: wyzwala Sorbetto."
+      }
+    },
+    "23004": {
+      "description": {
+        "_value": "Co minutę: wyzwala Orologion."
+      }
+    },
+    "100000": {
+      "description": {
+        "_value": "Nadmierne uleczenie: otrzymuje +0,2 Maks. zdrowia."
+      }
+    },
+    "100001": {
+      "description": {
+        "_value": "Po pokonaniu określonej liczby wrogów otrzymuje niezniszczalność i premię do parametrów na 30 sekund."
+      }
+    },
+    "100003": {
+      "description": {
+        "_value": "Nadmierne uleczenie +16: bronie krwistego typu otrzymują +5% Mocy."
+      }
+    },
+    "101000": {
+      "description": {
+        "_value": "Odwet, Krytyczny poziom zdrowia, Ostatnie tchnienie i Wskrzeszenie: rzuca klątwę krwi na szeroki obszar."
+      }
+    },
+    "101001": {
+      "description": {
+        "_value": "Odwet: otrzymuje tymczasową premię do parametrów."
+      }
+    },
+    "101002": {
+      "description": {
+        "_value": "Ostatnie tchnienie: Maks. zdrowie wzrasta o 50%."
+      }
+    },
+    "101003": {
+      "description": {
+        "_value": "Krytycznie niskie PZ: otrzymuje +1 Wskrzeszenie."
+      }
+    },
+    "101004": {
+      "description": {
+        "_value": "Istnieje zależna od Klątwy szansa, że szkielety pokonanych wrogów zostaną zachowane. Co minutę: przywołuje zachowane szkielety."
+      }
+    },
+    "1114": {
+      "description": {
+        "_value": "Otrzymuje +1% Gorączki co 3 poziomy."
+      }
     }
   },
   "ru": {
@@ -6668,6 +9552,418 @@
     "218": {
       "name": {
         "_value": "Е18 — Космическое яйцо"
+      }
+    },
+    "29": {
+      "name": {
+        "_value": "VII — Пёстрая стена"
+      },
+      "description": {
+        "_value": "Рикошетящие снаряды получают дополнительный отскок или продолжительность. Снаряды могут клонироваться после отскока. Попадание рикошетящими снарядами по врагам может сделать врагов отскакивающими."
+      }
+    },
+    "26": {
+      "name": {
+        "_value": "IV — Высоченные куклы"
+      },
+      "description": {
+        "_value": "Разделяет персонажа на две половины. Клонирует всё оружие. Уменьшает получение опыта вдвое."
+      }
+    },
+    "36": {
+      "name": {
+        "_value": "XIV — Жерло золотого неба"
+      },
+      "description": {
+        "_value": "Победа над врагами указанным оружием или касание их в состоянии неуязвимости даёт шанс (зависящий от удачи) превратить их в золотые монеты. Лихорадка также влияет на силу."
+      }
+    },
+    "37": {
+      "name": {
+        "_value": "XV — Всё на кону"
+      },
+      "description": {
+        "_value": "Останавливает получение золота. Золотые монеты превращаются во взрывающиеся снаряды, способные наносить критический урон, зависящий от количества золота. Победа над врагами увеличивает множитель золота в конце забега."
+      }
+    },
+    "1109": {
+      "description": {
+        "_value": "Даёт +0,01 к регенерации здоровья в секунду каждый уровень."
+      }
+    },
+    "1110": {
+      "description": {
+        "_value": "Даёт +1% к проклятию каждый уровень."
+      }
+    },
+    "1111": {
+      "description": {
+        "_value": "Даёт +1% к удаче каждый уровень."
+      }
+    },
+    "1112": {
+      "description": {
+        "_value": "Даёт +1% к жадности каждый уровень."
+      }
+    },
+    "1113": {
+      "description": {
+        "_value": "Даёт +0,1% к оживлениям каждый уровень."
+      }
+    },
+    "1204": {
+      "description": {
+        "_value": "Даёт +5% к силе за пропуск при повышении уровня."
+      }
+    },
+    "1205": {
+      "description": {
+        "_value": "Даёт +5% к области за пропуск при повышении уровня."
+      }
+    },
+    "1206": {
+      "description": {
+        "_value": "Даёт +5% к скорости снарядов за пропуск при повышении уровня."
+      }
+    },
+    "1207": {
+      "description": {
+        "_value": "Даёт +5% к продолжительности за пропуск при повышении уровня."
+      }
+    },
+    "1208": {
+      "description": {
+        "_value": "Даёт +5% к развитию за пропуск при повышении уровня."
+      }
+    },
+    "1209": {
+      "description": {
+        "_value": "Даёт +5% к удаче за пропуск при повышении уровня."
+      }
+    },
+    "1210": {
+      "description": {
+        "_value": "Даёт +5% к жадности за пропуск при повышении уровня."
+      }
+    },
+    "1211": {
+      "description": {
+        "_value": "Дает +5% к проклятию за пропуск при повышении уровня."
+      }
+    },
+    "3004": {
+      "description": {
+        "_value": "Стреляет из всего оружия при получении урона."
+      }
+    },
+    "3005": {
+      "description": {
+        "_value": "Отвечает Новой «Огненной» при получении урона."
+      }
+    },
+    "3006": {
+      "description": {
+        "_value": "Отвечает Новой «Ледяной» при получении урона."
+      }
+    },
+    "3007": {
+      "description": {
+        "_value": "Отвечает Новой «Страшной» при получении урона."
+      }
+    },
+    "4005": {
+      "description": {
+        "_value": "Персонаж отскакивает и скользит."
+      }
+    },
+    "4006": {
+      "description": {
+        "_value": "Источники света с шансом 2% оставляют кукурузу."
+      }
+    },
+    "4007": {
+      "description": {
+        "_value": "Побеждённые враги с шансом 0,2% оставляют кукурузу."
+      }
+    },
+    "4008": {
+      "description": {
+        "_value": "Пока вы ранены, кристаллы опыта восполняют здоровье на 20% от своего значения вместо выдачи опыта."
+      }
+    },
+    "4009": {
+      "description": {
+        "_value": "Вы не можете восполнять здоровье едой."
+      }
+    },
+    "4010": {
+      "description": {
+        "_value": "Пока вы стоите на месте, постепенно снижает перезарядку (макс. -20%)."
+      }
+    },
+    "4011": {
+      "description": {
+        "_value": "Золото не теряется, но вы по-прежнему можете его тратить."
+      }
+    },
+    "4012": {
+      "description": {
+        "_value": "Редкие амимики могут появляться среди вариантов при повышении уровня."
+      }
+    },
+    "4013": {
+      "description": {
+        "_value": "Цены у торговца снижены вдвое."
+      }
+    },
+    "4014": {
+      "description": {
+        "_value": "Сундуки с сокровищами следуют за вами."
+      }
+    },
+    "4015": {
+      "description": {
+        "_value": "Позволяет выбрать временный щит."
+      }
+    },
+    "4016": {
+      "description": {
+        "_value": "Ндуя фритта действует в два раза дольше."
+      }
+    },
+    "4017": {
+      "description": {
+        "_value": "Щит с пафосным названием, который временно блокирует вражеские снаряды."
+      }
+    },
+    "4018": {
+      "description": {
+        "_value": "Научный щит, который временно отгоняет возможных призрачных врагов."
+      }
+    },
+    "4019": {
+      "description": {
+        "_value": "Успокаивающий щит, который временно замедляет врагов."
+      }
+    },
+    "4020": {
+      "description": {
+        "_value": "Травмирующий щит, который временно отталкивает врагов через равные промежутки времени."
+      }
+    },
+    "4021": {
+      "description": {
+        "_value": "Урон от 1 единицы и выше расходует золотые монеты вместо здоровья. 1 монета блокирует 1 единицу урона."
+      }
+    },
+    "4022": {
+      "description": {
+        "_value": "Касание разрушаемых объектов уничтожает их."
+      }
+    },
+    "4023": {
+      "description": {
+        "_value": "Боезапас увеличивается на текущее значение оживлений."
+      }
+    },
+    "4024": {
+      "description": {
+        "_value": "Всё оружие стреляет ещё один раз через фиксированный промежуток времени."
+      }
+    },
+    "4025": {
+      "description": {
+        "_value": "Ндуя фритта наносит двойной урон."
+      }
+    },
+    "4026": {
+      "description": {
+        "_value": "Вы можете проходить сквозь стены."
+      }
+    },
+    "6003": {
+      "description": {
+        "_value": "Крит. уровень здоровья: активирует Сорбетто."
+      }
+    },
+    "6004": {
+      "description": {
+        "_value": "Крит. уровень здоровья: активирует Чётки."
+      }
+    },
+    "6005": {
+      "description": {
+        "_value": "Крит. уровень здоровья: активирует Часослов."
+      }
+    },
+    "6006": {
+      "description": {
+        "_value": "Крит. уровень здоровья: активирует Вакуум."
+      }
+    },
+    "7004": {
+      "description": {
+        "_value": "Избыточное лечение +16: активирует Ндую фритту."
+      }
+    },
+    "7005": {
+      "description": {
+        "_value": "Избыточное лечение +16: стреляет из вашего стартового оружия."
+      }
+    },
+    "7006": {
+      "description": {
+        "_value": "Избыточное лечение +32: даёт случайный бонус к характеристикам."
+      }
+    },
+    "7007": {
+      "description": {
+        "_value": "Избыточное лечение +16: даёт +30% к скорости движения на 10–100 секунд в зависимости от величины избыточного лечения."
+      }
+    },
+    "9000": {
+      "description": {
+        "_value": "Призывает неуязвимого спутника-брауни со случайным поведением."
+      }
+    },
+    "10000": {
+      "description": {
+        "_value": "Последний вздох: активирует Чётки."
+      }
+    },
+    "11000": {
+      "description": {
+        "_value": "Когда неуязвимость заканчивается, есть шанс (зависящий от удачи) продлить её на то же время."
+      }
+    },
+    "11001": {
+      "description": {
+        "_value": "Когда неуязвимость заканчивается, вы теряете 2% от текущего здоровья и взрываетесь, нанося этот урон."
+      }
+    },
+    "12000": {
+      "description": {
+        "_value": "Касание врагов с шансом, зависящим от удачи, делает их отскакивающими."
+      }
+    },
+    "12001": {
+      "description": {
+        "_value": "Пока вы неуязвимы, враги, которых вы касаетесь, превращаются в золото."
+      }
+    },
+    "13000": {
+      "description": {
+        "_value": "Каждая полученная монета даёт шанс 2% за единицу золота купить +1% к силе."
+      }
+    },
+    "14000": {
+      "description": {
+        "_value": "Пока вы неуязвимы, регенерация удваивается."
+      }
+    },
+    "15000": {
+      "description": {
+        "_value": "Дарует неуязвимость во время Золотой лихорадки."
+      }
+    },
+    "16000": {
+      "description": {
+        "_value": "Побеждённые враги могут оставлять золотые монеты. Враги всегда оставляют золотые монеты при гибели от огненного оружия."
+      }
+    },
+    "17000": {
+      "description": {
+        "_value": "Каждые 5 уровней каждое скрытое оружие получает повышение на 1 уровень."
+      }
+    },
+    "18000": {
+      "description": {
+        "_value": "Любой сундук с сокровищами может дать улучшения."
+      }
+    },
+    "19000": {
+      "description": {
+        "_value": "Активирует Чётки при улучшении оружия."
+      }
+    },
+    "19001": {
+      "description": {
+        "_value": "Активирует Вакуум при улучшении оружия."
+      }
+    },
+    "20000": {
+      "description": {
+        "_value": "Сбор золота активирует основное оружие."
+      }
+    },
+    "23000": {
+      "description": {
+        "_value": "Каждую минуту: активирует Чётки."
+      }
+    },
+    "23001": {
+      "description": {
+        "_value": "Каждую минуту: активирует Вакуум."
+      }
+    },
+    "23002": {
+      "description": {
+        "_value": "Каждую минуту: активирует Ндую фритту."
+      }
+    },
+    "23003": {
+      "description": {
+        "_value": "Каждую минуту: активирует Сорбетто."
+      }
+    },
+    "23004": {
+      "description": {
+        "_value": "Каждую минуту: активирует Часослов."
+      }
+    },
+    "100000": {
+      "description": {
+        "_value": "Избыточное лечение: даёт +0,2 к макс. здоровью."
+      }
+    },
+    "100001": {
+      "description": {
+        "_value": "Вы становитесь неуязвимыми и получаете бонус к характеристикам на 30 секунд после определённого числа побед над врагами."
+      }
+    },
+    "100003": {
+      "description": {
+        "_value": "Избыточное лечение +16: кровавое оружие получает +5% к силе."
+      }
+    },
+    "101000": {
+      "description": {
+        "_value": "«Ответный удар», «Крит. уровень здоровья», «Последний вздох» и «При оживлении»: накладывают кровавое проклятие по большой области."
+      }
+    },
+    "101001": {
+      "description": {
+        "_value": "Ответный удар: даёт временный бонус к характеристикам."
+      }
+    },
+    "101002": {
+      "description": {
+        "_value": "Последний вздох: макс. здоровье увеличивается на 50%."
+      }
+    },
+    "101003": {
+      "description": {
+        "_value": "Крит. уровень здоровья: даёт +1 к оживлению."
+      }
+    },
+    "101004": {
+      "description": {
+        "_value": "Побеждённые враги с шансом, зависящим от проклятия, оставляют скелет. Каждую минуту: призывает накопленные скелеты."
+      }
+    },
+    "1114": {
+      "description": {
+        "_value": "Даёт +1% к лихорадке каждые 3 уровня."
       }
     }
   },
@@ -7503,6 +10799,418 @@
       "name": {
         "_value": "D18 - Kozmik Yumurta"
       }
+    },
+    "29": {
+      "name": {
+        "_value": "VII - Rengârenk Duvar"
+      },
+      "description": {
+        "_value": "Seken fırlatılabilirler ekstradan bir sekme hakkı veya Tesir Süresi kazanır. Fırlatılabilirler sektikten sonra çoğalabilir. Seken fırlatılabilirler düşmanlara isabet ettiğinde onları sektirir."
+      }
+    },
+    "26": {
+      "name": {
+        "_value": "IV - Dev Bebekler"
+      },
+      "description": {
+        "_value": "Karakteri ortadan ikiye böler. Tüm silahları kopyalar. XP kazancını yarıya düşürür."
+      }
+    },
+    "36": {
+      "name": {
+        "_value": "XIV - Altın Gökün Dişleri"
+      },
+      "description": {
+        "_value": "Listelenen silahlarla düşmanları öldürmek ya da yenilmezken onlara dokunmak Şansa dayalı bir ihtimalle onları akçeye dönüştürür. Kasırga, Kuvveti de etkiler."
+      }
+    },
+    "37": {
+      "name": {
+        "_value": "XV - Kaybedilecek Her Şey"
+      },
+      "description": {
+        "_value": "Altın kazancını durdurur. Altın akçeler, altın sayısına dayalı kritik hasar veren patlayan fırlatılabilirlere dönüşür. Düşman öldürdükçe oyun sonundaki altın çarpanı artar."
+      }
+    },
+    "1109": {
+      "description": {
+        "_value": "Her seviyede +0.01 HP/sn İyileşme kazanır."
+      }
+    },
+    "1110": {
+      "description": {
+        "_value": "Her seviyede +%1 Lanet kazanır."
+      }
+    },
+    "1111": {
+      "description": {
+        "_value": "Her seviyede +%1 Şans kazanır."
+      }
+    },
+    "1112": {
+      "description": {
+        "_value": "Her seviyede +%1 Açgözlülük kazanır."
+      }
+    },
+    "1113": {
+      "description": {
+        "_value": "Her seviyede +%0.1 Canlanma kazanır."
+      }
+    },
+    "1204": {
+      "description": {
+        "_value": "Bir Seviye Atlama Atlandığında +%5 Kuvvet kazanır."
+      }
+    },
+    "1205": {
+      "description": {
+        "_value": "Bir Seviye Atlama Atlandığında +%5 Alan kazanır."
+      }
+    },
+    "1206": {
+      "description": {
+        "_value": "Bir Seviye Atlama Atlandığında +%5 Fırlatılabilir Hızı kazanır."
+      }
+    },
+    "1207": {
+      "description": {
+        "_value": "Bir Seviye Atlama Atlandığında +%5 Tesir Süresi kazanır."
+      }
+    },
+    "1208": {
+      "description": {
+        "_value": "Bir Seviye Atlama Atlandığında +%5 Büyüme kazanır."
+      }
+    },
+    "1209": {
+      "description": {
+        "_value": "Bir Seviye Atlama Atlandığında +%5 Şans kazanır."
+      }
+    },
+    "1210": {
+      "description": {
+        "_value": "Bir Seviye Atlama Atlandığında +%5 Açgözlülük kazanır."
+      }
+    },
+    "1211": {
+      "description": {
+        "_value": "Bir Seviye Atlama Atlandığında +%5 Lanet kazanır."
+      }
+    },
+    "3004": {
+      "description": {
+        "_value": "Hasar alındığında tüm silahları ateşler."
+      }
+    },
+    "3005": {
+      "description": {
+        "_value": "Hasar alındığında Ateş Novası ile misilleme yapar."
+      }
+    },
+    "3006": {
+      "description": {
+        "_value": "Hasar alındığında Buz Novası ile misilleme yapar."
+      }
+    },
+    "3007": {
+      "description": {
+        "_value": "Hasar alındığında Korku Novası ile misilleme yapar."
+      }
+    },
+    "4005": {
+      "description": {
+        "_value": "Karakter seker ve kayar."
+      }
+    },
+    "4006": {
+      "description": {
+        "_value": "Işık kaynaklarından %2 şansla mısır düşer."
+      }
+    },
+    "4007": {
+      "description": {
+        "_value": "Öldürülen düşmanlar %0.2 şansla mısır düşürür."
+      }
+    },
+    "4008": {
+      "description": {
+        "_value": "Yaralıyken, XP Mücevherleri XP vermek yerine değerlerinin %20'si kadar iyileştirir."
+      }
+    },
+    "4009": {
+      "description": {
+        "_value": "Yiyecekler iyileştirmez."
+      }
+    },
+    "4010": {
+      "description": {
+        "_value": "Hareketsiz dururken, artan bir Bekleme Süresi bonusu kazanır (Maks. -%20)"
+      }
+    },
+    "4011": {
+      "description": {
+        "_value": "Harcamadığın sürece altın kaybın olmaz."
+      }
+    },
+    "4012": {
+      "description": {
+        "_value": "Egzotik Amimicler, seviye atlama seçeneği olarak çıkabilir."
+      }
+    },
+    "4013": {
+      "description": {
+        "_value": "Tüccarın fiyatları yarıya düşer."
+      }
+    },
+    "4014": {
+      "description": {
+        "_value": "Hazine Sandıkları arkandan gelir."
+      }
+    },
+    "4015": {
+      "description": {
+        "_value": "Geçici bir kalkan seçmeni sağlar."
+      }
+    },
+    "4016": {
+      "description": {
+        "_value": "Nduja Fritta iki kat daha uzun sürer."
+      }
+    },
+    "4017": {
+      "description": {
+        "_value": "Etkileyici bir ismi olan bu kalkan düşmanların attığı fırlatılabilirleri geçici olarak engeller."
+      }
+    },
+    "4018": {
+      "description": {
+        "_value": "Bu bilimsel kalkan, sözde hayalet düşmanları geçici olarak püskürtür."
+      }
+    },
+    "4019": {
+      "description": {
+        "_value": "Bu iç ferahlatan kalkan geçici olarak düşmanları yavaşlatır."
+      }
+    },
+    "4020": {
+      "description": {
+        "_value": "Bu travmatik kalkan, düşmanları belirli aralıklarla geçici olarak iter."
+      }
+    },
+    "4021": {
+      "description": {
+        "_value": "1 veya daha fazla hasar aldığında HP yerine altın akçe kaybedersin. 1 akçe 1 hasar engeller."
+      }
+    },
+    "4022": {
+      "description": {
+        "_value": "Bir parçalanabilire dokunmak onu yok eder."
+      }
+    },
+    "4023": {
+      "description": {
+        "_value": "Mevcut Canlanmalar Miktar'ı artırır."
+      }
+    },
+    "4024": {
+      "description": {
+        "_value": "Tüm silahlar belli aralıklarla bir kez daha ateşlenir."
+      }
+    },
+    "4025": {
+      "description": {
+        "_value": "Nduja Fritta iki kat hasar verir."
+      }
+    },
+    "4026": {
+      "description": {
+        "_value": "Duvarların içinden geçebilirsin."
+      }
+    },
+    "6003": {
+      "description": {
+        "_value": "Kritik HP: bir Sorbetto tetikler."
+      }
+    },
+    "6004": {
+      "description": {
+        "_value": "Kritik HP: bir Tespih tetikler."
+      }
+    },
+    "6005": {
+      "description": {
+        "_value": "Kritik HP: bir Zamantutan tetikler."
+      }
+    },
+    "6006": {
+      "description": {
+        "_value": "Kritik HP: bir Vakum tetikler."
+      }
+    },
+    "7004": {
+      "description": {
+        "_value": "Aşırı İyileşme +16: bir Nduja Fritta tetikler."
+      }
+    },
+    "7005": {
+      "description": {
+        "_value": "Aşırı İyileşme +16: başlangıç silahını ateşler."
+      }
+    },
+    "7006": {
+      "description": {
+        "_value": "Aşırı İyileşme +32: rastgele bir istatistik bonusu kazanır."
+      }
+    },
+    "7007": {
+      "description": {
+        "_value": "Aşırı İyileşme +16: aşırı iyileşmeye bağlı olarak 10 ila 100 saniye arası +%30 Hareket Hızı kazanır."
+      }
+    },
+    "9000": {
+      "description": {
+        "_value": "Rastgele davranan dokunulmaz bir Brownie takipçi çağırır."
+      }
+    },
+    "10000": {
+      "description": {
+        "_value": "Son Nefes: bir Tespih tetikler."
+      }
+    },
+    "11000": {
+      "description": {
+        "_value": "Dokunulmazlık bittiğinde Şansa dayalı bir ihtimalle aynı süreyle tekrar başlar."
+      }
+    },
+    "11001": {
+      "description": {
+        "_value": "Dokunulmazlık bittiğinde mevcut HP'nin %2'sini kaybedip patlayarak bu kadar hasar verirsin."
+      }
+    },
+    "12000": {
+      "description": {
+        "_value": "Düşmanlara dokunmak Şansa dayalı bir ihtimalle onları sektirir."
+      }
+    },
+    "12001": {
+      "description": {
+        "_value": "Dokunulmazken dokunduğun düşmanlar altına dönüşür."
+      }
+    },
+    "13000": {
+      "description": {
+        "_value": "Kazandığın her altınla, altın başına %2 şansla +%1 Kuvvet satın alırsın."
+      }
+    },
+    "14000": {
+      "description": {
+        "_value": "Dokunulmazken İyileşme iki katına çıkar."
+      }
+    },
+    "15000": {
+      "description": {
+        "_value": "Altın Kasırgası sırasında dokunulmazlık verir."
+      }
+    },
+    "16000": {
+      "description": {
+        "_value": "Öldürülen düşmanlar altın akçe düşürebilir. Düşmanlar, ATEŞ tipi silahlarla öldürüldüğünde her zaman altın akçe düşürür."
+      }
+    },
+    "17000": {
+      "description": {
+        "_value": "Her 5 seviyede bir, her gizli silah 1 seviye atlar."
+      }
+    },
+    "18000": {
+      "description": {
+        "_value": "Her Hazine Sandığı'ndan da Evrim çıkabilir."
+      }
+    },
+    "19000": {
+      "description": {
+        "_value": "Bir silah evriltildiğinde bir Tespih tetikler."
+      }
+    },
+    "19001": {
+      "description": {
+        "_value": "Bir silah evriltildiğinde bir Vakum tetikler."
+      }
+    },
+    "20000": {
+      "description": {
+        "_value": "Altın toplamak ana silahı tetikler."
+      }
+    },
+    "23000": {
+      "description": {
+        "_value": "O Dakika: bir Tespih tetikler."
+      }
+    },
+    "23001": {
+      "description": {
+        "_value": "O Dakika: bir Vakum tetikler."
+      }
+    },
+    "23002": {
+      "description": {
+        "_value": "O Dakika: bir Nduja Fritta tetikler."
+      }
+    },
+    "23003": {
+      "description": {
+        "_value": "O Dakika: bir Sorbetto tetikler."
+      }
+    },
+    "23004": {
+      "description": {
+        "_value": "O Dakika: bir Zamantutan tetikler."
+      }
+    },
+    "100000": {
+      "description": {
+        "_value": "Aşırı İyileşme: +0.2 Maks HP kazanır."
+      }
+    },
+    "100001": {
+      "description": {
+        "_value": "Belli sayıda düşman öldürdükten sonra 30 saniyeliğine dokunulmaz olur ve bir istatistik bonusu kazanır."
+      }
+    },
+    "100003": {
+      "description": {
+        "_value": "Aşırı İyileşme +16: Kan tipi silahlar +%5 Kuvvet kazanır."
+      }
+    },
+    "101000": {
+      "description": {
+        "_value": "Misilleme, Kritik HP, Son Nefes ve Canlanma Vakti: geniş bir alanda kan büyüsü tetikler."
+      }
+    },
+    "101001": {
+      "description": {
+        "_value": "Misilleme: geçici bir istatistik bonusu kazanır."
+      }
+    },
+    "101002": {
+      "description": {
+        "_value": "Son Nefes: Maks HP %50 artar."
+      }
+    },
+    "101003": {
+      "description": {
+        "_value": "Kritik HP: +1 Canlanma kazanır."
+      }
+    },
+    "101004": {
+      "description": {
+        "_value": "Öldürülen düşmanların, Lanet'e dayalı bir şansla iskeleti olur. O Dakika: bu iskeletleri çağırır."
+      }
+    },
+    "1114": {
+      "description": {
+        "_value": "Her 3 seviyede bir +%1 Kasırga kazanır."
+      }
     }
   },
   "zh-CN": {
@@ -8336,6 +12044,418 @@
     "218": {
       "name": {
         "_value": "E18 - 宇宙之元"
+      }
+    },
+    "29": {
+      "name": {
+        "_value": "VII - 多彩墙壁"
+      },
+      "description": {
+        "_value": "可弹跳的飞射物获得额外弹跳次数或持续时间。飞射物在弹跳后可能会复制。敌人被弹跳飞射物击中后，可能也会弹跳起来。"
+      }
+    },
+    "26": {
+      "name": {
+        "_value": "IV - 耸立娃娃"
+      },
+      "description": {
+        "_value": "将角色一分为二，克隆所有武器，所获经验值减半。"
+      }
+    },
+    "36": {
+      "name": {
+        "_value": "XIV - 金色苍穹之颚"
+      },
+      "description": {
+        "_value": "使用所列武器击败敌人，或在无敌状态下触碰敌人，有一定几率（受运气影响）将敌人变成金币。狂热也会影响力量。"
+      }
+    },
+    "37": {
+      "name": {
+        "_value": "XV - 倾家荡产"
+      },
+      "description": {
+        "_value": "不再获得金币。金币变成会爆炸的飞射物，可基于金币数量造成暴击伤害。击杀敌人可提升本局结束时的金币倍率。"
+      }
+    },
+    "1109": {
+      "description": {
+        "_value": "每一级，恢复值+0.01HP/秒。"
+      }
+    },
+    "1110": {
+      "description": {
+        "_value": "每一级，诅咒+1%。"
+      }
+    },
+    "1111": {
+      "description": {
+        "_value": "每一级，运气+1%。"
+      }
+    },
+    "1112": {
+      "description": {
+        "_value": "每一级，贪欲+1%。"
+      }
+    },
+    "1113": {
+      "description": {
+        "_value": "每一级，复活机会+0.1%。"
+      }
+    },
+    "1204": {
+      "description": {
+        "_value": "跳过一次升级时，力量+5%。"
+      }
+    },
+    "1205": {
+      "description": {
+        "_value": "跳过一次升级时，攻击范围+5%。"
+      }
+    },
+    "1206": {
+      "description": {
+        "_value": "跳过一次升级时，飞射速度+5%。"
+      }
+    },
+    "1207": {
+      "description": {
+        "_value": "跳过一次升级时，持续时间+5%。"
+      }
+    },
+    "1208": {
+      "description": {
+        "_value": "跳过一次升级时，成长+5%。"
+      }
+    },
+    "1209": {
+      "description": {
+        "_value": "跳过一次升级时，运气+5%。"
+      }
+    },
+    "1210": {
+      "description": {
+        "_value": "跳过一次升级时，贪欲+5%。"
+      }
+    },
+    "1211": {
+      "description": {
+        "_value": "跳过一次升级时，诅咒+5%。"
+      }
+    },
+    "3004": {
+      "description": {
+        "_value": "受到伤害时，发射所有武器。"
+      }
+    },
+    "3005": {
+      "description": {
+        "_value": "受到伤害时，使用火焰新星进行反击。"
+      }
+    },
+    "3006": {
+      "description": {
+        "_value": "受到伤害时，使用冰霜新星进行反击。"
+      }
+    },
+    "3007": {
+      "description": {
+        "_value": "受到伤害时，使用恐惧新星进行反击。"
+      }
+    },
+    "4005": {
+      "description": {
+        "_value": "角色具有弹跳和滑溜特征。"
+      }
+    },
+    "4006": {
+      "description": {
+        "_value": "光源有2%的几率会掉落玉米。"
+      }
+    },
+    "4007": {
+      "description": {
+        "_value": "落败的敌人有0.2%的几率会掉落玉米。"
+      }
+    },
+    "4008": {
+      "description": {
+        "_value": "受伤时，经验水晶将本该提供的经验值转化为20%的治疗值。"
+      }
+    },
+    "4009": {
+      "description": {
+        "_value": "无法通过食物恢复生命值。"
+      }
+    },
+    "4010": {
+      "description": {
+        "_value": "静止不动时，获得逐渐增加的冷却时间加成，最多-20%。"
+      }
+    },
+    "4011": {
+      "description": {
+        "_value": "除非主动花费，否则不会失去金币。"
+      }
+    },
+    "4012": {
+      "description": {
+        "_value": "异域谜谜怪可作为升级选项出现。"
+      }
+    },
+    "4013": {
+      "description": {
+        "_value": "商人售价减半。"
+      }
+    },
+    "4014": {
+      "description": {
+        "_value": "宝箱跟在你身后。"
+      }
+    },
+    "4015": {
+      "description": {
+        "_value": "你可以选择一种临时护盾。"
+      }
+    },
+    "4016": {
+      "description": {
+        "_value": "辣香肠酱持续时间翻倍。"
+      }
+    },
+    "4017": {
+      "description": {
+        "_value": "名字响亮的护盾，可暂时格挡敌方飞射物。"
+      }
+    },
+    "4018": {
+      "description": {
+        "_value": "相信科学的护盾，可暂时击退所谓的幽灵敌人。"
+      }
+    },
+    "4019": {
+      "description": {
+        "_value": "令人放松的护盾，可暂时使敌人减速。"
+      }
+    },
+    "4020": {
+      "description": {
+        "_value": "激发创伤的护盾，每隔一段时间可暂时推开敌人。"
+      }
+    },
+    "4021": {
+      "description": {
+        "_value": "不低于1的伤害在扣除生命值前，先用金币抵扣。1枚金币抵扣1点伤害。"
+      }
+    },
+    "4022": {
+      "description": {
+        "_value": "触碰可破坏物品时，会将其摧毁。"
+      }
+    },
+    "4023": {
+      "description": {
+        "_value": "发射数量会随着当前的复活机会而增加。"
+      }
+    },
+    "4024": {
+      "description": {
+        "_value": "每隔一段时间，所有武器额外发射一次。"
+      }
+    },
+    "4025": {
+      "description": {
+        "_value": "辣香肠酱造成双倍伤害。"
+      }
+    },
+    "4026": {
+      "description": {
+        "_value": "你可以穿墙行走。"
+      }
+    },
+    "6003": {
+      "description": {
+        "_value": "濒死时：触发雪芭。"
+      }
+    },
+    "6004": {
+      "description": {
+        "_value": "濒死时：触发玫瑰念珠。"
+      }
+    },
+    "6005": {
+      "description": {
+        "_value": "濒死时：触发时祷怀表。"
+      }
+    },
+    "6006": {
+      "description": {
+        "_value": "濒死时：触发聚星宝珠。"
+      }
+    },
+    "7004": {
+      "description": {
+        "_value": "过度治疗+16时：触发辣香肠酱。"
+      }
+    },
+    "7005": {
+      "description": {
+        "_value": "过度治疗+16时：发射你的初始武器。"
+      }
+    },
+    "7006": {
+      "description": {
+        "_value": "过度治疗+32时：获得一项随机属性加成。"
+      }
+    },
+    "7007": {
+      "description": {
+        "_value": "过度治疗+16时：移动速度+30%，持续10到100秒，具体取决于过度治疗量。"
+      }
+    },
+    "9000": {
+      "description": {
+        "_value": "召唤一个具有一种随机行为的无敌棕精灵随从。"
+      }
+    },
+    "10000": {
+      "description": {
+        "_value": "最后一息时：触发玫瑰念珠。"
+      }
+    },
+    "11000": {
+      "description": {
+        "_value": "无敌状态结束时，有一定几率（受运气影响）再次进入相同时长的无敌状态。"
+      }
+    },
+    "11001": {
+      "description": {
+        "_value": "无敌状态结束时，当前生命值损失2%，并引发等量伤害值的爆炸。"
+      }
+    },
+    "12000": {
+      "description": {
+        "_value": "触碰敌人有一定几率（受运气影响）让敌人弹跳起来。"
+      }
+    },
+    "12001": {
+      "description": {
+        "_value": "无敌状态下，你触碰的敌人变成金币。"
+      }
+    },
+    "13000": {
+      "description": {
+        "_value": "每当获得金币时，每枚金币有2%的几率购买+1%力量。"
+      }
+    },
+    "14000": {
+      "description": {
+        "_value": "无敌状态下，恢复量翻倍。"
+      }
+    },
+    "15000": {
+      "description": {
+        "_value": "淘金狂潮期间，获得无敌状态。"
+      }
+    },
+    "16000": {
+      "description": {
+        "_value": "落败的敌人可能会掉落金币。被火焰类型武器击败的敌人必定掉落金币。"
+      }
+    },
+    "17000": {
+      "description": {
+        "_value": "每5级，每件隐藏武器升1级。"
+      }
+    },
+    "18000": {
+      "description": {
+        "_value": "任何宝箱都可能带来进化。"
+      }
+    },
+    "19000": {
+      "description": {
+        "_value": "进化武器时，触发玫瑰念珠。"
+      }
+    },
+    "19001": {
+      "description": {
+        "_value": "进化武器时，触发聚星宝珠。"
+      }
+    },
+    "20000": {
+      "description": {
+        "_value": "拾取金币时，触发主武器。"
+      }
+    },
+    "23000": {
+      "description": {
+        "_value": "整分钟时：触发玫瑰念珠。"
+      }
+    },
+    "23001": {
+      "description": {
+        "_value": "整分钟时：触发聚星宝珠。"
+      }
+    },
+    "23002": {
+      "description": {
+        "_value": "整分钟时：触发辣香肠酱。"
+      }
+    },
+    "23003": {
+      "description": {
+        "_value": "整分钟时：触发雪芭。"
+      }
+    },
+    "23004": {
+      "description": {
+        "_value": "整分钟时：触发时祷怀表。"
+      }
+    },
+    "100000": {
+      "description": {
+        "_value": "过度治疗时：生命值上限+0.2。"
+      }
+    },
+    "100001": {
+      "description": {
+        "_value": "击杀一定数量的敌人后，进入无敌状态并获得一项属性加成，持续30秒。"
+      }
+    },
+    "100003": {
+      "description": {
+        "_value": "过度治疗+16时：鲜血类型武器的力量+5%。"
+      }
+    },
+    "101000": {
+      "description": {
+        "_value": "反伤/濒死/最后一息/复活时：触发大范围的血咒。"
+      }
+    },
+    "101001": {
+      "description": {
+        "_value": "反伤时：获得一项临时属性加成。"
+      }
+    },
+    "101002": {
+      "description": {
+        "_value": "最后一息时：生命值上限+50%。"
+      }
+    },
+    "101003": {
+      "description": {
+        "_value": "濒死时：复活机会+1。"
+      }
+    },
+    "101004": {
+      "description": {
+        "_value": "击败敌人时，有一定几率（受诅咒影响）将其转化为骷髅囤积起来。整分钟时：召唤已囤积的骷髅。"
+      }
+    },
+    "1114": {
+      "description": {
+        "_value": "每3级，狂热+1%。"
       }
     }
   },
@@ -9171,6 +13291,418 @@
       "name": {
         "_value": "E18 - コズミック・エッグ"
       }
+    },
+    "29": {
+      "name": {
+        "_value": "VII - 多彩な壁"
+      },
+      "description": {
+        "_value": "跳ね返る発射物は、追加の跳ね返りあるいは持続時間を獲得する。発射物は、跳ね返った後に増えることがある。跳ね返る発射物が敵に当たると、相手も跳ね返るようになる可能性あり。"
+      }
+    },
+    "26": {
+      "name": {
+        "_value": "IV - そびえ立つ人形たち"
+      },
+      "description": {
+        "_value": "キャラクターを2体に分裂させる。すべての武器を複製する。XP獲得量が半減する。"
+      }
+    },
+    "36": {
+      "name": {
+        "_value": "XIV - 大口開く黄金の空"
+      },
+      "description": {
+        "_value": "一覧にある武器で敵を倒す、あるいは無敵状態で敵に触れると、運によって相手を金貨に変える。フィーバーは攻撃力にも影響を与える。"
+      }
+    },
+    "37": {
+      "name": {
+        "_value": "XV - 失うものすべて"
+      },
+      "description": {
+        "_value": "金貨を獲得できなくなる。金貨は爆発型の発射物に変化し、金貨の枚数に基づいたクリティカルダメージを与える。敵を倒すと、ラン終了時に金貨倍増が増加する。"
+      }
+    },
+    "1109": {
+      "description": {
+        "_value": "レベルごとに回復力が1秒につき0.01HP増加する。"
+      }
+    },
+    "1110": {
+      "description": {
+        "_value": "レベルごとに呪いが+1%増加。"
+      }
+    },
+    "1111": {
+      "description": {
+        "_value": "レベルごとに運を+1%獲得。"
+      }
+    },
+    "1112": {
+      "description": {
+        "_value": "レベルごとに欲深さが+1%増加。"
+      }
+    },
+    "1113": {
+      "description": {
+        "_value": "レベルごとに復活が+0.1%増加。"
+      }
+    },
+    "1204": {
+      "description": {
+        "_value": "レベルアップをスキップすると、攻撃力が+5%増加。"
+      }
+    },
+    "1205": {
+      "description": {
+        "_value": "レベルアップをスキップすると、攻撃範囲が+5%増加。"
+      }
+    },
+    "1206": {
+      "description": {
+        "_value": "レベルアップをスキップすると、弾速が+5%増加。"
+      }
+    },
+    "1207": {
+      "description": {
+        "_value": "レベルアップをスキップすると、効果時間が+5%延長。"
+      }
+    },
+    "1208": {
+      "description": {
+        "_value": "レベルアップをスキップすると、成長効率が+5%増加。"
+      }
+    },
+    "1209": {
+      "description": {
+        "_value": "レベルアップをスキップすると、運が+5%増加。"
+      }
+    },
+    "1210": {
+      "description": {
+        "_value": "レベルアップをスキップすると、欲深さが+5%増加。"
+      }
+    },
+    "1211": {
+      "description": {
+        "_value": "レベルアップをスキップすると、呪いが+5%増加。"
+      }
+    },
+    "3004": {
+      "description": {
+        "_value": "ダメージを受けるとすべての武器を発射する。"
+      }
+    },
+    "3005": {
+      "description": {
+        "_value": "ダメージを受けると、ファイヤー・ノヴァで報復する。"
+      }
+    },
+    "3006": {
+      "description": {
+        "_value": "ダメージを受けると、アイス・ノヴァで報復する。"
+      }
+    },
+    "3007": {
+      "description": {
+        "_value": "ダメージを受けると、フィアー・ノヴァで報復する。"
+      }
+    },
+    "4005": {
+      "description": {
+        "_value": "キャラクターが跳ね返りやすく、滑りやすい状態になる。"
+      }
+    },
+    "4006": {
+      "description": {
+        "_value": "光源は2%の確率でコーンをドロップする。"
+      }
+    },
+    "4007": {
+      "description": {
+        "_value": "敵を倒すと0.2%の確率でコーンをドロップする。"
+      }
+    },
+    "4008": {
+      "description": {
+        "_value": "負傷中、XPクリスタルはXPを付与する代わりに、その価値の20%分を回復する。"
+      }
+    },
+    "4009": {
+      "description": {
+        "_value": "食べ物でHPを回復できない。"
+      }
+    },
+    "4010": {
+      "description": {
+        "_value": "止まっている間、クールダウンボーナスが徐々に増加する（最大-20%）。"
+      }
+    },
+    "4011": {
+      "description": {
+        "_value": "自分が使う時を除いて、金貨を失うことはない。"
+      }
+    },
+    "4012": {
+      "description": {
+        "_value": "エキゾチック・アミミックがレベルアップの選択肢として表示されることがある。"
+      }
+    },
+    "4013": {
+      "description": {
+        "_value": "商人のコストが半減する。"
+      }
+    },
+    "4014": {
+      "description": {
+        "_value": "宝箱が自分の後をついてくる。"
+      }
+    },
+    "4015": {
+      "description": {
+        "_value": "一時的なシールドを選択できる。"
+      }
+    },
+    "4016": {
+      "description": {
+        "_value": "ンドゥヤ・フリッタの効果時間が2倍になる。"
+      }
+    },
+    "4017": {
+      "description": {
+        "_value": "敵の発射物を一時的に防ぐことができる、仰々しい名前のシールド。"
+      }
+    },
+    "4018": {
+      "description": {
+        "_value": "ゴースト系とされる敵を一時的に撃退できる、科学のシールド。"
+      }
+    },
+    "4019": {
+      "description": {
+        "_value": "敵の動きを一時的に遅くしてくれる、リラックス系シールド。"
+      }
+    },
+    "4020": {
+      "description": {
+        "_value": "一定の間隔で敵を一時的に押し返す、トラウマ系シールド。"
+      }
+    },
+    "4021": {
+      "description": {
+        "_value": "HPを失う前に、1以上のダメージを金貨で支払う。金貨1枚につき1ダメージ防ぐことができる。"
+      }
+    },
+    "4022": {
+      "description": {
+        "_value": "破壊可能アイテムに触れると破壊する。"
+      }
+    },
+    "4023": {
+      "description": {
+        "_value": "現在持っている復活に応じて量が増加する。"
+      }
+    },
+    "4024": {
+      "description": {
+        "_value": "すべての武器が一定の間隔で追加射撃を放つ。"
+      }
+    },
+    "4025": {
+      "description": {
+        "_value": "ンドゥヤ・フリッタのダメージが2倍になる。"
+      }
+    },
+    "4026": {
+      "description": {
+        "_value": "壁を通り抜けることができる。"
+      }
+    },
+    "6003": {
+      "description": {
+        "_value": "HP-クリティカル：ソルベットを発動。"
+      }
+    },
+    "6004": {
+      "description": {
+        "_value": "HP-クリティカル：ロザリオを発動。"
+      }
+    },
+    "6005": {
+      "description": {
+        "_value": "HP-クリティカル：懐中時計を発動。"
+      }
+    },
+    "6006": {
+      "description": {
+        "_value": "HP-クリティカル：吸引のオーブを発動。"
+      }
+    },
+    "7004": {
+      "description": {
+        "_value": "オーバーヒール+16：ンドゥヤ・フリッタを発動。"
+      }
+    },
+    "7005": {
+      "description": {
+        "_value": "オーバーヒール+16：開始時武器を発射する。"
+      }
+    },
+    "7006": {
+      "description": {
+        "_value": "オーバーヒール+32：ランダムなステータスボーナスを獲得。"
+      }
+    },
+    "7007": {
+      "description": {
+        "_value": "オーバーヒール+16：オーバーヒールに応じて、10〜100秒間素早さが+30%増加する。"
+      }
+    },
+    "9000": {
+      "description": {
+        "_value": "ランダムな行動を取る無敵のブラウニーのフォロワーを召喚する。"
+      }
+    },
+    "10000": {
+      "description": {
+        "_value": "最後の吐息：ロザリオを発動。"
+      }
+    },
+    "11000": {
+      "description": {
+        "_value": "無敵状態が終了すると、運に基づいて同じ持続時間で無敵状態を繰り返す可能性がある。"
+      }
+    },
+    "11001": {
+      "description": {
+        "_value": "無敵状態が終了すると、現在のHPを2%失い、そのダメージ分爆発する。"
+      }
+    },
+    "12000": {
+      "description": {
+        "_value": "敵に触れると、運によって跳ね返り状態を付与する可能性あり。"
+      }
+    },
+    "12001": {
+      "description": {
+        "_value": "無敵状態の間敵に触れると、相手が金貨に変わる。"
+      }
+    },
+    "13000": {
+      "description": {
+        "_value": "金貨を獲得するごとに、金貨1枚につき2%の確率で攻撃力を+1%購入できる。"
+      }
+    },
+    "14000": {
+      "description": {
+        "_value": "無敵状態の間は回復力が2倍になる。"
+      }
+    },
+    "15000": {
+      "description": {
+        "_value": "ゴールドフィーバー中は無敵状態になる。"
+      }
+    },
+    "16000": {
+      "description": {
+        "_value": "敵を倒すと、金貨をドロップする可能性がある。敵を炎系の武器で倒すと、確実に金貨をドロップする。"
+      }
+    },
+    "17000": {
+      "description": {
+        "_value": "5レベルごとに、それぞれの隠し武器が1レベルアップする。"
+      }
+    },
+    "18000": {
+      "description": {
+        "_value": "どの宝箱でも進化を獲得できる可能性がある。"
+      }
+    },
+    "19000": {
+      "description": {
+        "_value": "武器が進化するとロザリオを発動。"
+      }
+    },
+    "19001": {
+      "description": {
+        "_value": "武器が進化すると、吸引のオーブを発動。"
+      }
+    },
+    "20000": {
+      "description": {
+        "_value": "金貨を拾うとメインの武器を発動する。"
+      }
+    },
+    "23000": {
+      "description": {
+        "_value": "1分経過時：ロザリオを発動。"
+      }
+    },
+    "23001": {
+      "description": {
+        "_value": "1分経過時：吸引のオーブを発動。"
+      }
+    },
+    "23002": {
+      "description": {
+        "_value": "1分経過時：ンドゥヤ・フリッタを発動。"
+      }
+    },
+    "23003": {
+      "description": {
+        "_value": "1分経過時：ソルベットを発動。"
+      }
+    },
+    "23004": {
+      "description": {
+        "_value": "1分経過時：懐中時計を発動。"
+      }
+    },
+    "100000": {
+      "description": {
+        "_value": "オーバーヒール：最大HPが+0.2増加。"
+      }
+    },
+    "100001": {
+      "description": {
+        "_value": "一定数のキルを達成すると、30秒間無敵状態になりステータスボーナスを獲得。"
+      }
+    },
+    "100003": {
+      "description": {
+        "_value": "オーバーヒール+16：ブラッド系の武器の攻撃力が+5%増加。"
+      }
+    },
+    "101000": {
+      "description": {
+        "_value": "報復、HP-クリティカル、最後の吐息、そして復活時：広範囲に及ぶ血のまじないを発動する。"
+      }
+    },
+    "101001": {
+      "description": {
+        "_value": "報復：一時的なステータスボーナスを獲得。"
+      }
+    },
+    "101002": {
+      "description": {
+        "_value": "最後の吐息：最大HPが50%増加。"
+      }
+    },
+    "101003": {
+      "description": {
+        "_value": "HP-クリティカル：復活を+1獲得。"
+      }
+    },
+    "101004": {
+      "description": {
+        "_value": "敵を倒すと、呪いに基づいた確率でスケルトンを蓄積する。\n1分経過時：蓄積されたスケルトンを召喚する。"
+      }
+    },
+    "1114": {
+      "description": {
+        "_value": "3レベルごとにフィーバーが+1%増加。"
+      }
     }
   },
   "ko": {
@@ -10004,6 +14536,418 @@
     "218": {
       "name": {
         "_value": "E18 - 우주의 알"
+      }
+    },
+    "29": {
+      "name": {
+        "_value": "VII - 다채로운 벽"
+      },
+      "description": {
+        "_value": "튕기는 투사체는 추가로 한 번 튕기거나 지속 시간이 증가합니다. 투사체가 튕긴 후 복제될 수 있습니다. 튕기는 투사체로 적을 공격하면 적이 통통 튀게 될 수 있습니다."
+      }
+    },
+    "26": {
+      "name": {
+        "_value": "IV - 거대한 인형"
+      },
+      "description": {
+        "_value": "캐릭터를 둘로 나눕니다. 모든 무기를 복제합니다. XP 획득량이 절반으로 감소합니다."
+      }
+    },
+    "36": {
+      "name": {
+        "_value": "XIV - 황금 하늘의 주둥이"
+      },
+      "description": {
+        "_value": "목록에 있는 무기로 적을 처치하거나 무적 상태에서 적과 접촉하면, 행운에 따라 일정 확률로 적이 금화로 변합니다. 피버가 피해량에도 영향을 줍니다."
+      }
+    },
+    "37": {
+      "name": {
+        "_value": "XV - 모든 것을 잃다"
+      },
+      "description": {
+        "_value": "골드 획득을 중단합니다. 금화가 폭발하는 투사체로 변해 금화 개수에 비례한 치명타 피해를 줄 수 있습니다. 적을 처치하면 런 종료 시 골드 배율이 증가합니다."
+      }
+    },
+    "1109": {
+      "description": {
+        "_value": "레벨마다 회복력이 +0.01HP/s 증가합니다."
+      }
+    },
+    "1110": {
+      "description": {
+        "_value": "각 레벨에서 저주를 +1% 획득합니다."
+      }
+    },
+    "1111": {
+      "description": {
+        "_value": "각 레벨에서 +1%의 행운을 획득합니다."
+      }
+    },
+    "1112": {
+      "description": {
+        "_value": "레벨마다 탐욕이 +1% 증가합니다."
+      }
+    },
+    "1113": {
+      "description": {
+        "_value": "레벨마다 부활 횟수가 +0.1% 증가합니다."
+      }
+    },
+    "1204": {
+      "description": {
+        "_value": "레벨 업을 건너뛸 때 피해량이 +5% 증가합니다."
+      }
+    },
+    "1205": {
+      "description": {
+        "_value": "레벨 업을 건너뛸 때 공격 범위가 +5% 증가합니다."
+      }
+    },
+    "1206": {
+      "description": {
+        "_value": "레벨 업을 건너뛸 때 투사체 속도가 +5% 증가합니다."
+      }
+    },
+    "1207": {
+      "description": {
+        "_value": "레벨 업을 건너뛸 때 지속 시간이 +5% 증가합니다."
+      }
+    },
+    "1208": {
+      "description": {
+        "_value": "레벨 업을 건너뛸 때 성장이 +5% 증가합니다."
+      }
+    },
+    "1209": {
+      "description": {
+        "_value": "레벨 업을 건너뛸 때 행운이 +5% 증가합니다."
+      }
+    },
+    "1210": {
+      "description": {
+        "_value": "레벨 업을 건너뛸 때 탐욕이 +5% 증가합니다."
+      }
+    },
+    "1211": {
+      "description": {
+        "_value": "레벨 업을 건너뛸 때 저주가 +5% 증가합니다."
+      }
+    },
+    "3004": {
+      "description": {
+        "_value": "피해를 입으면 모든 무기를 발사합니다."
+      }
+    },
+    "3005": {
+      "description": {
+        "_value": "피해를 입으면 화염 노바로 반격합니다."
+      }
+    },
+    "3006": {
+      "description": {
+        "_value": "피해를 입으면 얼음 노바로 반격합니다."
+      }
+    },
+    "3007": {
+      "description": {
+        "_value": "피해를 입으면 공포 노바로 반격합니다."
+      }
+    },
+    "4005": {
+      "description": {
+        "_value": "캐릭터가 탄력 있고 미끄럽습니다."
+      }
+    },
+    "4006": {
+      "description": {
+        "_value": "광원이 2% 확률로 옥수수를 떨어뜨립니다."
+      }
+    },
+    "4007": {
+      "description": {
+        "_value": "처치한 적이 0.2% 확률로 옥수수를 떨어뜨립니다."
+      }
+    },
+    "4008": {
+      "description": {
+        "_value": "부상을 입은 동안 XP 수정이 경험치를 주는 대신 가치의 20%만큼 체력을 회복시킵니다."
+      }
+    },
+    "4009": {
+      "description": {
+        "_value": "음식으로 HP를 회복할 수 없습니다."
+      }
+    },
+    "4010": {
+      "description": {
+        "_value": "가만히 서 있으면 재사용 대기시간 보너스가 점진적으로 증가합니다(최대 -20%)."
+      }
+    },
+    "4011": {
+      "description": {
+        "_value": "사용할 때를 제외하면 금화를 잃지 않습니다."
+      }
+    },
+    "4012": {
+      "description": {
+        "_value": "이색 아미믹이 레벨 업 선택지로 등장할 수 있습니다."
+      }
+    },
+    "4013": {
+      "description": {
+        "_value": "상점 가격이 절반이 됩니다."
+      }
+    },
+    "4014": {
+      "description": {
+        "_value": "보물상자가 뒤를 따라옵니다."
+      }
+    },
+    "4015": {
+      "description": {
+        "_value": "일시적인 방패를 선택할 수 있습니다."
+      }
+    },
+    "4016": {
+      "description": {
+        "_value": "은두자 프리타가 2배 오래 지속됩니다."
+      }
+    },
+    "4017": {
+      "description": {
+        "_value": "거창한 이름의 방패가 일시적으로 적 투사체를 막습니다."
+      }
+    },
+    "4018": {
+      "description": {
+        "_value": "과학 방패가 유령으로 추정되는 적을 일시적으로 밀어냅니다."
+      }
+    },
+    "4019": {
+      "description": {
+        "_value": "안락한 방패가 적의 이동 속도를 일시적으로 늦춥니다."
+      }
+    },
+    "4020": {
+      "description": {
+        "_value": "충격적인 방패가 일정한 간격으로 적을 일시적으로 밀어냅니다."
+      }
+    },
+    "4021": {
+      "description": {
+        "_value": "피해를 1 이상 받으면 HP보다 금화가 먼저 차감됩니다. 금화 1개는 피해 1을 막습니다."
+      }
+    },
+    "4022": {
+      "description": {
+        "_value": "파괴 가능한 물체에 닿으면 파괴합니다."
+      }
+    },
+    "4023": {
+      "description": {
+        "_value": "현재 부활 횟수만큼 수량이 증가합니다."
+      }
+    },
+    "4024": {
+      "description": {
+        "_value": "모든 무기가 일정한 간격으로 한 번 더 발사합니다."
+      }
+    },
+    "4025": {
+      "description": {
+        "_value": "은두자 프리타가 피해를 2배로 줍니다."
+      }
+    },
+    "4026": {
+      "description": {
+        "_value": "벽을 통과해 이동할 수 있습니다."
+      }
+    },
+    "6003": {
+      "description": {
+        "_value": "HP 위기: 소르베토를 발동합니다."
+      }
+    },
+    "6004": {
+      "description": {
+        "_value": "HP 위기: 묵주를 발동합니다."
+      }
+    },
+    "6005": {
+      "description": {
+        "_value": "HP 위기: 회중시계를 발동합니다."
+      }
+    },
+    "6006": {
+      "description": {
+        "_value": "HP 위기: 흡입기를 발동합니다."
+      }
+    },
+    "7004": {
+      "description": {
+        "_value": "=+16 과잉 치유: 은두자 프리타를 발동합니다."
+      }
+    },
+    "7005": {
+      "description": {
+        "_value": "=+16 과잉 치유: 시작 무기를 발사합니다."
+      }
+    },
+    "7006": {
+      "description": {
+        "_value": "=+32 과잉 치유: 무작위 능력치 보너스를 획득합니다."
+      }
+    },
+    "7007": {
+      "description": {
+        "_value": "16 과잉 치유: 과잉 치유량에 따라 10~100초 동안 이동 속도가 +30% 증가합니다."
+      }
+    },
+    "9000": {
+      "description": {
+        "_value": "무작위 행동을 하는 무적 브라우니 사역마를 소환합니다."
+      }
+    },
+    "10000": {
+      "description": {
+        "_value": "최후의 숨결: 묵주를 발동합니다."
+      }
+    },
+    "11000": {
+      "description": {
+        "_value": "무적 상태가 끝나면 행운에 따라 같은 지속 시간 동안 무적 상태를 다시 발동할 확률이 있습니다."
+      }
+    },
+    "11001": {
+      "description": {
+        "_value": "무적 상태가 끝나면 현재 HP의 2%를 잃고, 그 피해량만큼 폭발합니다."
+      }
+    },
+    "12000": {
+      "description": {
+        "_value": "적과 접촉하면 행운에 따라 적이 튕기는 상태가 될 확률이 있습니다."
+      }
+    },
+    "12001": {
+      "description": {
+        "_value": "무적 상태에서 접촉한 적을 금으로 바꿉니다."
+      }
+    },
+    "13000": {
+      "description": {
+        "_value": "골드를 획득하면 골드 1당 2% 확률로 공격력 +1%를 구매합니다."
+      }
+    },
+    "14000": {
+      "description": {
+        "_value": "무적 상태일 때 회복력이 2배로 증가합니다."
+      }
+    },
+    "15000": {
+      "description": {
+        "_value": "황금의 피버타임 동안 무적 상태가 됩니다."
+      }
+    },
+    "16000": {
+      "description": {
+        "_value": "처치한 적이 금화를 떨어뜨릴 수도 있습니다. 적을 화염 속성 무기로 처치하면 적이 항상 금화를 떨어뜨립니다."
+      }
+    },
+    "17000": {
+      "description": {
+        "_value": "5레벨마다 각 숨겨진 무기의 레벨이 1씩 증가합니다."
+      }
+    },
+    "18000": {
+      "description": {
+        "_value": "모든 보물상자에서 진화가 가능할 수도 있습니다."
+      }
+    },
+    "19000": {
+      "description": {
+        "_value": "무기가 진화하면 묵주를 발동합니다."
+      }
+    },
+    "19001": {
+      "description": {
+        "_value": "무기가 진화하면 흡입기를 발동합니다."
+      }
+    },
+    "20000": {
+      "description": {
+        "_value": "금화 획득 시 주 무기를 발동합니다."
+      }
+    },
+    "23000": {
+      "description": {
+        "_value": "매분: 묵주를 발동합니다."
+      }
+    },
+    "23001": {
+      "description": {
+        "_value": "매분: 흡입기를 발동합니다."
+      }
+    },
+    "23002": {
+      "description": {
+        "_value": "매분: 은두자 프리타를 발동합니다."
+      }
+    },
+    "23003": {
+      "description": {
+        "_value": "매분: 소르베토를 발동합니다."
+      }
+    },
+    "23004": {
+      "description": {
+        "_value": "매분: 회중시계를 발동합니다."
+      }
+    },
+    "100000": {
+      "description": {
+        "_value": "과잉 치유: 최대 HP가 +0.2 증가합니다."
+      }
+    },
+    "100001": {
+      "description": {
+        "_value": "일정 수의 적을 처치한 후 30초 동안 무적이 되고 능력치 보너스를 얻습니다."
+      }
+    },
+    "100003": {
+      "description": {
+        "_value": "과잉 치유 +16: 블러드 무기의 피해량이 +5% 증가합니다."
+      }
+    },
+    "101000": {
+      "description": {
+        "_value": "보복, HP 위기, 최후의 숨결, 부활 시점: 넓은 범위의 블러드 헥스를 발동합니다."
+      }
+    },
+    "101001": {
+      "description": {
+        "_value": "반격: 일시적인 능력치 보너스를 얻습니다."
+      }
+    },
+    "101002": {
+      "description": {
+        "_value": "최후의 숨결: 최대 HP가 50% 증가합니다."
+      }
+    },
+    "101003": {
+      "description": {
+        "_value": "HP 위기: 부활 횟수가 +1 증가합니다."
+      }
+    },
+    "101004": {
+      "description": {
+        "_value": "처치한 적이 저주에 따른 확률로 해골을 저장합니다. 매분: 저장된 해골을 소환합니다."
+      }
+    },
+    "1114": {
+      "description": {
+        "_value": "3레벨마다 피버가 1% 증가합니다."
       }
     }
   },
@@ -10839,6 +15783,418 @@
       "name": {
         "_value": "E18 - 宇宙之元"
       }
+    },
+    "29": {
+      "name": {
+        "_value": "VII－繽紛之牆"
+      },
+      "description": {
+        "_value": "會彈跳的投射物會獲得額外一次彈跳機會或是更長的效果持續時間。在觸發彈跳過後，投射物有機率會自我複製。在以彈跳中的投射物擊中敵人之後，有機率讓敵人也跟著「彈跳」起來。"
+      }
+    },
+    "26": {
+      "name": {
+        "_value": "IV－聳立人偶"
+      },
+      "description": {
+        "_value": "將角色一分為二。複製所有的武器。經驗值的獲得量減半。"
+      }
+    },
+    "36": {
+      "name": {
+        "_value": "XIV－黃金蒼穹之顎"
+      },
+      "description": {
+        "_value": "以列出的武器擊敗敵人，或是在處於無敵狀態的時候觸碰敵人，就有一定的機率（取決於運氣數值高低）能夠將其化為金幣。狂潮的數值也會對力量數值造成影響。"
+      }
+    },
+    "37": {
+      "name": {
+        "_value": "XV－傾家蕩產"
+      },
+      "description": {
+        "_value": "停止獲得金幣。金幣變成會爆炸的投射物，還能夠根據金幣數量的多寡來造成暴擊傷害。擊殺敵人可以提高遊戲結算時的金幣獲得倍率。"
+      }
+    },
+    "1109": {
+      "description": {
+        "_value": "每升 1 級，生命恢復量 +0.01HP/秒。"
+      }
+    },
+    "1110": {
+      "description": {
+        "_value": "每升 1 級，詛咒 +1%。"
+      }
+    },
+    "1111": {
+      "description": {
+        "_value": "每升 1 級，運氣 +1%。"
+      }
+    },
+    "1112": {
+      "description": {
+        "_value": "每升 1 級，貪欲 +1%。"
+      }
+    },
+    "1113": {
+      "description": {
+        "_value": "每升 1 級，復活 +0.1%。"
+      }
+    },
+    "1204": {
+      "description": {
+        "_value": "在你升級並「跳過」了強化選項的挑選環節以後，力量 +5%。"
+      }
+    },
+    "1205": {
+      "description": {
+        "_value": "在你升級並「跳過」了強化選項的挑選環節以後，效果範圍 +5%。"
+      }
+    },
+    "1206": {
+      "description": {
+        "_value": "在你升級並「跳過」了強化選項的挑選環節以後，投射物飛行速度 +5%。"
+      }
+    },
+    "1207": {
+      "description": {
+        "_value": "在你升級並「跳過」了強化選項的挑選環節以後，效果持續時間 +5%。"
+      }
+    },
+    "1208": {
+      "description": {
+        "_value": "在你升級並「跳過」了強化選項的挑選環節以後，成長 +5%。"
+      }
+    },
+    "1209": {
+      "description": {
+        "_value": "在你升級並「跳過」了強化選項的挑選環節以後，運氣 +5%。"
+      }
+    },
+    "1210": {
+      "description": {
+        "_value": "在你升級並「跳過」了強化選項的挑選環節以後，貪欲 +5%。"
+      }
+    },
+    "1211": {
+      "description": {
+        "_value": "在你升級並「跳過」了強化選項的挑選環節以後，詛咒 +5%。"
+      }
+    },
+    "3004": {
+      "description": {
+        "_value": "受到傷害時，發動所有的武器。"
+      }
+    },
+    "3005": {
+      "description": {
+        "_value": "受到傷害時，以火焰新星展開反擊。"
+      }
+    },
+    "3006": {
+      "description": {
+        "_value": "受到傷害時，以寒冰新星展開反擊。"
+      }
+    },
+    "3007": {
+      "description": {
+        "_value": "受到傷害時，以恐懼新星展開反擊。"
+      }
+    },
+    "4005": {
+      "description": {
+        "_value": "這個角色是一個很咕溜的跳跳單位。"
+      }
+    },
+    "4006": {
+      "description": {
+        "_value": "光源有 2% 的機率會掉落玉米。"
+      }
+    },
+    "4007": {
+      "description": {
+        "_value": "擊敗的敵人有 0.2% 機率會掉落玉米。"
+      }
+    },
+    "4008": {
+      "description": {
+        "_value": "生命值如果不是全滿的話，那麼在你取得經驗值水晶的時候，你不會獲得經驗值，而是會改為恢復其數值 20% 的生命值。"
+      }
+    },
+    "4009": {
+      "description": {
+        "_value": "無法透過吃東西來恢復生命值。"
+      }
+    },
+    "4010": {
+      "description": {
+        "_value": "在你靜止不動的時候，你可以逐步獲得冷卻時間加成（最多 -20% 的冷卻時間加成）。"
+      }
+    },
+    "4011": {
+      "description": {
+        "_value": "除非你出手花費金幣，不然的話，你的金幣不會減少。"
+      }
+    },
+    "4012": {
+      "description": {
+        "_value": "異種寶友箱有機率會作為升級選項出現。"
+      }
+    },
+    "4013": {
+      "description": {
+        "_value": "商人的商品售價減半。"
+      }
+    },
+    "4014": {
+      "description": {
+        "_value": "寶箱們會乖乖地跟在你身後。"
+      }
+    },
+    "4015": {
+      "description": {
+        "_value": "讓你可以選定一面暫時性的護盾。"
+      }
+    },
+    "4016": {
+      "description": {
+        "_value": "義式辣香腸薄餅的效果持續時間加倍。"
+      }
+    },
+    "4017": {
+      "description": {
+        "_value": "一個名字很戲劇化的護盾，能夠讓你暫時擋下敵人的投射物。"
+      }
+    },
+    "4018": {
+      "description": {
+        "_value": "一個乍聽之下很科學的護盾，能夠讓你暫時擊退沒意外是幽靈的敵人。"
+      }
+    },
+    "4019": {
+      "description": {
+        "_value": "一個讓人感到放鬆的護盾，能夠暫時減緩敵人的移動速度。"
+      }
+    },
+    "4020": {
+      "description": {
+        "_value": "一個在大家心裡留下嚴重創傷的護盾，能夠每隔固定一段時間暫時擊退敵人。"
+      }
+    },
+    "4021": {
+      "description": {
+        "_value": "會先以金幣抵銷 1 點（含）以上的傷害，金幣都用盡了之後，才會開始扣生命值。1 枚金幣可以抵銷 1 點的傷害。"
+      }
+    },
+    "4022": {
+      "description": {
+        "_value": "只要碰觸一下，就可以破壞可摧毀的物品。"
+      }
+    },
+    "4023": {
+      "description": {
+        "_value": "根據你目前的復活次數來提高投射物數量。"
+      }
+    },
+    "4024": {
+      "description": {
+        "_value": "每隔固定一段時間，額外發動一次所有的武器。"
+      }
+    },
+    "4025": {
+      "description": {
+        "_value": "義式辣香腸薄餅的傷害加倍。"
+      }
+    },
+    "4026": {
+      "description": {
+        "_value": "讓你可以穿牆行走。"
+      }
+    },
+    "6003": {
+      "description": {
+        "_value": "生命值過低時：觸發一次「雪酪」的效果。"
+      }
+    },
+    "6004": {
+      "description": {
+        "_value": "生命值過低時：觸發一次「玫瑰念珠」的效果。"
+      }
+    },
+    "6005": {
+      "description": {
+        "_value": "生命值過低時：觸發一次「時禱懷錶」的效果。"
+      }
+    },
+    "6006": {
+      "description": {
+        "_value": "生命值過低時：觸發一次「聚星寶珠」的效果。"
+      }
+    },
+    "7004": {
+      "description": {
+        "_value": "超額治療 +16 點：觸發一次「義式辣香腸薄餅」的效果。"
+      }
+    },
+    "7005": {
+      "description": {
+        "_value": "超額治療 +16 點：發動你的起始武器。"
+      }
+    },
+    "7006": {
+      "description": {
+        "_value": "超額治療 +32 點：隨機獲得一組屬性數值加成。"
+      }
+    },
+    "7007": {
+      "description": {
+        "_value": "超額治療 +16 點：根據你的超額治療量獲得 +30% 的移動速度，其效果會持續 10 至 100 秒。"
+      }
+    },
+    "9000": {
+      "description": {
+        "_value": "召喚一隻行事自由的無敵棕精靈僕從。"
+      }
+    },
+    "10000": {
+      "description": {
+        "_value": "最後掙扎：觸發一次「玫瑰念珠」的效果。"
+      }
+    },
+    "11000": {
+      "description": {
+        "_value": "在無敵狀態結束之後，有一定的機率（取決於運氣數值高低）能夠再次觸發相同時長的無敵效果。"
+      }
+    },
+    "11001": {
+      "description": {
+        "_value": "在無敵狀態結束之後，犧牲 2% 的當前生命值並造成相應數值的爆炸傷害。"
+      }
+    },
+    "12000": {
+      "description": {
+        "_value": "在你觸碰到敵人的時候，有一定的機率（取決於運氣數值高低）能夠將對方變成一個跳跳單位。"
+      }
+    },
+    "12001": {
+      "description": {
+        "_value": "在你處於無敵狀態的期間，將觸碰到的敵人化為金幣。"
+      }
+    },
+    "13000": {
+      "description": {
+        "_value": "每獲得 1 枚金幣，有 2% 的機率能夠藉此購買 +1% 的力量。"
+      }
+    },
+    "14000": {
+      "description": {
+        "_value": "在處於無敵狀態的期間，生命恢復量加倍。"
+      }
+    },
+    "15000": {
+      "description": {
+        "_value": "在淘金狂潮的效果期間，獲得無敵效果。"
+      }
+    },
+    "16000": {
+      "description": {
+        "_value": "被擊敗的敵人有機率會掉落金幣。以火屬性武器擊敗的敵人必定會掉落金幣。"
+      }
+    },
+    "17000": {
+      "description": {
+        "_value": "每升 5 級，各個隱藏武器的等級提升 1 級。"
+      }
+    },
+    "18000": {
+      "description": {
+        "_value": "所有的寶箱都有機會能夠為你帶來解放的選項。"
+      }
+    },
+    "19000": {
+      "description": {
+        "_value": "在解放武器的時候，觸發一次「玫瑰念珠」的效果。"
+      }
+    },
+    "19001": {
+      "description": {
+        "_value": "在解放武器的時候，觸發一次「聚星寶珠」的效果。"
+      }
+    },
+    "20000": {
+      "description": {
+        "_value": "在拾取金幣的時候，發動你主要武器的效果。"
+      }
+    },
+    "23000": {
+      "description": {
+        "_value": "每分鐘整：觸發一次「玫瑰念珠」的效果。"
+      }
+    },
+    "23001": {
+      "description": {
+        "_value": "每分鐘整：觸發一次「聚星寶珠」的效果。"
+      }
+    },
+    "23002": {
+      "description": {
+        "_value": "每分鐘整：觸發一次「義式辣香腸薄餅」的效果。"
+      }
+    },
+    "23003": {
+      "description": {
+        "_value": "每分鐘整：觸發一次「雪酪」的效果。"
+      }
+    },
+    "23004": {
+      "description": {
+        "_value": "每分鐘整：觸發一次「時禱懷錶」的效果。"
+      }
+    },
+    "100000": {
+      "description": {
+        "_value": "超額治療：獲得 +0.2 點的最大生命值。"
+      }
+    },
+    "100001": {
+      "description": {
+        "_value": "在累積了一定的擊殺數之後，進入無敵狀態並獲得屬性數值加成，效果持續 30 秒。"
+      }
+    },
+    "100003": {
+      "description": {
+        "_value": "超額治療 +16 點：血屬性武器獲得 +5% 的力量加成。"
+      }
+    },
+    "101000": {
+      "description": {
+        "_value": "反擊、生命值過低、最後掙扎或是復活時：觸發大範圍血咒。"
+      }
+    },
+    "101001": {
+      "description": {
+        "_value": "反擊時：獲得暫時的屬性數值加成。"
+      }
+    },
+    "101002": {
+      "description": {
+        "_value": "最後掙扎：最大生命值提升 50%。"
+      }
+    },
+    "101003": {
+      "description": {
+        "_value": "生命值過低時：獲得 +1 次的復活次數。"
+      }
+    },
+    "101004": {
+      "description": {
+        "_value": "被擊敗的敵人有一定的機率（取決於詛咒數值高低）會儲存一具骷髏。每分鐘整：召喚出儲存的骷髏。"
+      }
+    },
+    "1114": {
+      "description": {
+        "_value": "每升 3 級，獲得 +1% 的狂潮加成。"
+      }
     }
   },
   "uk": {
@@ -11672,6 +17028,418 @@
     "218": {
       "name": {
         "_value": "В18 — «Космічне яйце»"
+      }
+    },
+    "29": {
+      "name": {
+        "_value": "VII — «Різнобарвна Стіна»"
+      },
+      "description": {
+        "_value": "Снаряди, що рикошетять, отримують додатковий відскік або тривалість. Вони можуть дублюватися після відбиття. Влучання такими снарядами у ворогів може зробити їх стрибучими."
+      }
+    },
+    "26": {
+      "name": {
+        "_value": "IV — «Ляльки-Велети»"
+      },
+      "description": {
+        "_value": "Розколює персонажа навпіл. Клонує всю зброю. Зменшує досвід удвічі."
+      }
+    },
+    "36": {
+      "name": {
+        "_value": "XIV — «Паща Золотих Небес»"
+      },
+      "description": {
+        "_value": "Знищення ворогів зазначеною зброєю або дотик до них під час невразливості може перетворити супротивників на золоті монети (залежить від удачі). Лихоманка також підвищує силу."
+      }
+    },
+    "37": {
+      "name": {
+        "_value": "XV — «Усе програти»"
+      },
+      "description": {
+        "_value": "Блокує отримання золота. Золоті монети перетворюються на вибухові снаряди, здатні завдавати критичної шкоди пропорційно до його запасу. Убивство ворогів збільшує множник золота наприкінці забігу."
+      }
+    },
+    "1109": {
+      "description": {
+        "_value": "Отримує +0,01 ОЗ/с до регенерації на кожному рівні."
+      }
+    },
+    "1110": {
+      "description": {
+        "_value": "Отримує +1% до прокляття на кожному рівні."
+      }
+    },
+    "1111": {
+      "description": {
+        "_value": "Отримує +1% до удачі на кожному рівні."
+      }
+    },
+    "1112": {
+      "description": {
+        "_value": "Отримує +1% до жадоби на кожному рівні."
+      }
+    },
+    "1113": {
+      "description": {
+        "_value": "Отримує +0,1% до воскресіння на кожному рівні."
+      }
+    },
+    "1204": {
+      "description": {
+        "_value": "Отримує +5% до сили в разі пропуску підвищення рівня."
+      }
+    },
+    "1205": {
+      "description": {
+        "_value": "Отримує +5% до області в разі пропуску підвищення рівня."
+      }
+    },
+    "1206": {
+      "description": {
+        "_value": "Отримує +5% до швидкості снаряду в разі пропуску підвищення рівня."
+      }
+    },
+    "1207": {
+      "description": {
+        "_value": "Отримує +5% до тривалості в разі пропуску підвищення рівня."
+      }
+    },
+    "1208": {
+      "description": {
+        "_value": "Отримує +5% до розвитку в разі пропуску підвищення рівня."
+      }
+    },
+    "1209": {
+      "description": {
+        "_value": "Отримує +5% до удачі в разі пропуску підвищення рівня."
+      }
+    },
+    "1210": {
+      "description": {
+        "_value": "Отримує +5% до жадоби в разі пропуску підвищення рівня."
+      }
+    },
+    "1211": {
+      "description": {
+        "_value": "Отримує +5% до прокляття в разі пропуску підвищення рівня."
+      }
+    },
+    "3004": {
+      "description": {
+        "_value": "Стріляє з усіх видів зброї, коли отримує шкоду."
+      }
+    },
+    "3005": {
+      "description": {
+        "_value": "Відповідає Вогненовою, коли отримує шкоду."
+      }
+    },
+    "3006": {
+      "description": {
+        "_value": "Відповідає Кригоновою, коли отримує шкоду."
+      }
+    },
+    "3007": {
+      "description": {
+        "_value": "Відповідає Страхоновою, коли отримує шкоду."
+      }
+    },
+    "4005": {
+      "description": {
+        "_value": "Персонаж стрибучий і слизький."
+      }
+    },
+    "4006": {
+      "description": {
+        "_value": "Джерела світла з шансом 2% викидають зерно."
+      }
+    },
+    "4007": {
+      "description": {
+        "_value": "Убиті вороги з шансом 0,2% викидають зерно."
+      }
+    },
+    "4008": {
+      "description": {
+        "_value": "Поки персонаж поранений, самоцвіти досвіду лікують на 20% своєї цінності, а не дають досвід."
+      }
+    },
+    "4009": {
+      "description": {
+        "_value": "Неможливо відновити ОЗ від їжі."
+      }
+    },
+    "4010": {
+      "description": {
+        "_value": "Поступово зменшує бонус відновлення, коли стоїть на місці (макс. -20%)."
+      }
+    },
+    "4011": {
+      "description": {
+        "_value": "Витрачайте золото — тільки так його можна втратити."
+      }
+    },
+    "4012": {
+      "description": {
+        "_value": "Під час вибору покращення рівня можуть з’являтися екзотичні Дружньоміміки."
+      }
+    },
+    "4013": {
+      "description": {
+        "_value": "Ціни торговців упали вдвічі."
+      }
+    },
+    "4014": {
+      "description": {
+        "_value": "Скрині скарбів вирушають за вами."
+      }
+    },
+    "4015": {
+      "description": {
+        "_value": "Дозволяє вибрати тимчасовий щит."
+      }
+    },
+    "4016": {
+      "description": {
+        "_value": "Ндуя Фрітта діє вдвічі довше."
+      }
+    },
+    "4017": {
+      "description": {
+        "_value": "Щит із гучним іменем. Тимчасово блокує ворожі снаряди."
+      }
+    },
+    "4018": {
+      "description": {
+        "_value": "Наукова розробка. Тимчасово відштовхує так званих примарних ворогів."
+      }
+    },
+    "4019": {
+      "description": {
+        "_value": "Щит спокою. Тимчасово вповільнює ворогів."
+      }
+    },
+    "4020": {
+      "description": {
+        "_value": "Щит травми. Тимчасово відштовхує ворогів через певні проміжки часу."
+      }
+    },
+    "4021": {
+      "description": {
+        "_value": "Шкода від 1 од. й більше спершу оплачується золотими монетами, а не ОЗ. 1 монета блокує 1 од. шкоди."
+      }
+    },
+    "4022": {
+      "description": {
+        "_value": "Дотик до крихкого об’єкта руйнує його."
+      }
+    },
+    "4023": {
+      "description": {
+        "_value": "Кількість зростає залежно від поточних оживлень."
+      }
+    },
+    "4024": {
+      "description": {
+        "_value": "Уся зброя стріляє ще раз через певні проміжки часу."
+      }
+    },
+    "4025": {
+      "description": {
+        "_value": "Ндуя Фрітта завдає подвійної шкоди."
+      }
+    },
+    "4026": {
+      "description": {
+        "_value": "Ви можете ходити крізь стіни."
+      }
+    },
+    "6003": {
+      "description": {
+        "_value": "Крит. рівень ОЗ: запускає Сорбет."
+      }
+    },
+    "6004": {
+      "description": {
+        "_value": "Крит. рівень ОЗ: запускає Чотки."
+      }
+    },
+    "6005": {
+      "description": {
+        "_value": "Крит. рівень ОЗ: запускає Часолов."
+      }
+    },
+    "6006": {
+      "description": {
+        "_value": "Крит. рівень ОЗ: запускає Вакуум."
+      }
+    },
+    "7004": {
+      "description": {
+        "_value": "Надмірне зцілення +16: запускає Ндую Фрітту."
+      }
+    },
+    "7005": {
+      "description": {
+        "_value": "Надмірне зцілення +16: запускає початкову зброю."
+      }
+    },
+    "7006": {
+      "description": {
+        "_value": "Надмірне зцілення +32: дає випадковий бонус до характеристики."
+      }
+    },
+    "7007": {
+      "description": {
+        "_value": "Надмірне зцілення +16: дає +30% до швидкості руху на 10–100 с залежно від його обсягу."
+      }
+    },
+    "9000": {
+      "description": {
+        "_value": "Викликає невразливого послідовника-брауні, чию поведінку неможливо передбачити."
+      }
+    },
+    "10000": {
+      "description": {
+        "_value": "Останній подих: запускає Чотки."
+      }
+    },
+    "11000": {
+      "description": {
+        "_value": "Після завершення невразливості може повторно активувати її на той самий час (залежить від удачі)."
+      }
+    },
+    "11001": {
+      "description": {
+        "_value": "Після завершення невразливості ви втрачаєте 2% від поточних ОЗ і вибухаєте, завдаючи стільки ж шкоди."
+      }
+    },
+    "12000": {
+      "description": {
+        "_value": "Під час дотику вороги можуть відстрибувати (залежить від удачі)."
+      }
+    },
+    "12001": {
+      "description": {
+        "_value": "Коли ви невразливі, дотик до ворогів перетворює їх на золото."
+      }
+    },
+    "13000": {
+      "description": {
+        "_value": "Кожна монета зі здобутого золота з шансом 2% купує 1% до сили."
+      }
+    },
+    "14000": {
+      "description": {
+        "_value": "Під час невразливості регенерація подвоюється."
+      }
+    },
+    "15000": {
+      "description": {
+        "_value": "Дає невразливість під час Золотої лихоманки."
+      }
+    },
+    "16000": {
+      "description": {
+        "_value": "Знищені вороги можуть викидати золоті монети. Вони завжди залишають монети, якщо знищити їх ВОГНЕПАЛОМ."
+      }
+    },
+    "17000": {
+      "description": {
+        "_value": "Кожні 5 рівнів уся прихована зброя отримує 1 новий рівень."
+      }
+    },
+    "18000": {
+      "description": {
+        "_value": "Будь-яка скриня скарбів може дати Еволюції."
+      }
+    },
+    "19000": {
+      "description": {
+        "_value": "Запускає Чотки, коли зброя еволюціонує."
+      }
+    },
+    "19001": {
+      "description": {
+        "_value": "Запускає Вакуум, коли зброя еволюціонує."
+      }
+    },
+    "20000": {
+      "description": {
+        "_value": "Збирання золота запускає основну зброю."
+      }
+    },
+    "23000": {
+      "description": {
+        "_value": "Щохвилини: запускає Чотки."
+      }
+    },
+    "23001": {
+      "description": {
+        "_value": "Таймер на 1 хв: запускає Вакуум."
+      }
+    },
+    "23002": {
+      "description": {
+        "_value": "Таймер на 1 хв: запускає Ндую Фрітту."
+      }
+    },
+    "23003": {
+      "description": {
+        "_value": "Таймер на 1 хв: запускає Сорбет."
+      }
+    },
+    "23004": {
+      "description": {
+        "_value": "Таймер на 1 хв: запускає Часолов."
+      }
+    },
+    "100000": {
+      "description": {
+        "_value": "Надмірне зцілення: дає +0,2 макс. ОЗ."
+      }
+    },
+    "100001": {
+      "description": {
+        "_value": "Стає невразливим й отримує бонус до характеристики на 30 с після певної кількості вбитих ворогів."
+      }
+    },
+    "100003": {
+      "description": {
+        "_value": "Надмірне зцілення +16: кривава зброя отримує +5% до сили."
+      }
+    },
+    "101000": {
+      "description": {
+        "_value": "Відплата, критичний рівень ОЗ, останній подих і результат за відродженням: запускають криваві прокляття, що діють у великій області."
+      }
+    },
+    "101001": {
+      "description": {
+        "_value": "Відплата: отримує тимчасовий бонус до характеристики."
+      }
+    },
+    "101002": {
+      "description": {
+        "_value": "Останній подих: макс. ОЗ зростає на 50%."
+      }
+    },
+    "101003": {
+      "description": {
+        "_value": "Крит. рівень ОЗ: дає +1 до оживлення."
+      }
+    },
+    "101004": {
+      "description": {
+        "_value": "Знищені вороги мають шанс зберегти скелет (залежить від прокляття). Таймер на 1 хв: викликає збережених скелетів."
+      }
+    },
+    "1114": {
+      "description": {
+        "_value": "Отримує +1% до лихоманки кожні 3 рівні."
       }
     }
   }

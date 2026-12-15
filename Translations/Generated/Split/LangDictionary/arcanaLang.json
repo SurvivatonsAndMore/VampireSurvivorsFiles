@@ -3680,5 +3680,1677 @@
         "uk": "В18 — «Космічне яйце»"
       }
     }
+  },
+  "29": {
+    "name": {
+      "_value": {
+        "en": "VII - Colorful Wall",
+        "fr": "VII - Mur coloré",
+        "it": "VII – Muro variopinto",
+        "de": "VII - Farbenfrohe Wand",
+        "es": "VII: Muro colorido",
+        "pt-BR": "VII - Muralha Colorida",
+        "pl": "VII – Ściana kolorów",
+        "ru": "VII — Пёстрая стена",
+        "tr": "VII - Rengârenk Duvar",
+        "zh-CN": "VII - 多彩墙壁",
+        "ja": "VII - 多彩な壁",
+        "ko": "VII - 다채로운 벽",
+        "zh-TW": "VII－繽紛之牆",
+        "uk": "VII — «Різнобарвна Стіна»"
+      }
+    },
+    "description": {
+      "_value": {
+        "en": "Bouncy projectiles gain an extra bounce or Duration. Projectiles might duplicate after bouncing. Hitting enemies with bouncing projectiles might make them bouncy.",
+        "fr": "Les projectiles rebondissants gagnent un rebond ou de la durée supplémentaire. Les projectiles peuvent se dupliquer après leur rebond. Peut rendre les ennemis rebondissants lorsqu'ils se font toucher.",
+        "it": "I proiettili rimbalzanti guadagnano Durata o un rimbalzo in più. Inoltre, potrebbero duplicarsi dopo un rimbalzo. I nemici colpiti coi proiettili rimbalzanti diventano elastici a loro volta.",
+        "de": "Abprall-Geschosse erhalten einen zusätzlichen Abprall oder Dauer. Geschosse vervielfältigen sich manchmal nach dem Abprallen. Von diesen Geschossen getroffene Gegner prallen ebenfalls manchmal ab.",
+        "es": "Los proyectiles que rebotan obtienen un rebote adicional o más duración. Los proyectiles pueden duplicarse tras rebotar. Golpear a los enemigos con proyectiles que rebotan puede hacer que reboten.",
+        "pt-BR": "Projéteis que ricocheteiam ganham Duração ou um ricochete a mais. Os projéteis podem se duplicar após ricochetear. Acertar inimigos com projéteis que ricocheteiam pode fazer com que eles também ricocheteiem.",
+        "pl": "Odbijające się pociski otrzymują dodatkowe odbicie albo Czas trwania. Pociski mogą powielić się po odbiciu. Trafienie wrogów odbijającymi się pociskami może sprawić, że zaczną się odbijać.",
+        "ru": "Рикошетящие снаряды получают дополнительный отскок или продолжительность. Снаряды могут клонироваться после отскока. Попадание рикошетящими снарядами по врагам может сделать врагов отскакивающими.",
+        "tr": "Seken fırlatılabilirler ekstradan bir sekme hakkı veya Tesir Süresi kazanır. Fırlatılabilirler sektikten sonra çoğalabilir. Seken fırlatılabilirler düşmanlara isabet ettiğinde onları sektirir.",
+        "zh-CN": "可弹跳的飞射物获得额外弹跳次数或持续时间。飞射物在弹跳后可能会复制。敌人被弹跳飞射物击中后，可能也会弹跳起来。",
+        "ja": "跳ね返る発射物は、追加の跳ね返りあるいは持続時間を獲得する。発射物は、跳ね返った後に増えることがある。跳ね返る発射物が敵に当たると、相手も跳ね返るようになる可能性あり。",
+        "ko": "튕기는 투사체는 추가로 한 번 튕기거나 지속 시간이 증가합니다. 투사체가 튕긴 후 복제될 수 있습니다. 튕기는 투사체로 적을 공격하면 적이 통통 튀게 될 수 있습니다.",
+        "zh-TW": "會彈跳的投射物會獲得額外一次彈跳機會或是更長的效果持續時間。在觸發彈跳過後，投射物有機率會自我複製。在以彈跳中的投射物擊中敵人之後，有機率讓敵人也跟著「彈跳」起來。",
+        "uk": "Снаряди, що рикошетять, отримують додатковий відскік або тривалість. Вони можуть дублюватися після відбиття. Влучання такими снарядами у ворогів може зробити їх стрибучими."
+      }
+    }
+  },
+  "26": {
+    "name": {
+      "_value": {
+        "en": "IV - Towering Dolls",
+        "fr": "IV - Poupées géantes",
+        "it": "IV – Dimezzoska",
+        "de": "IV - Gewaltige Puppen",
+        "es": "IV: Muñecas imponentes",
+        "pt-BR": "IV - Figuras Imponentes",
+        "pl": "IV – Monumentalne lalki",
+        "ru": "IV — Высоченные куклы",
+        "tr": "IV - Dev Bebekler",
+        "zh-CN": "IV - 耸立娃娃",
+        "ja": "IV - そびえ立つ人形たち",
+        "ko": "IV - 거대한 인형",
+        "zh-TW": "IV－聳立人偶",
+        "uk": "IV — «Ляльки-Велети»"
+      }
+    },
+    "description": {
+      "_value": {
+        "en": "Splits the character in two halves. Clones all weapons. Halves XP gain.",
+        "fr": "Divise le personnage en deux moitiés. Duplique toutes les armes. Réduit de moitié le gain d'EXP.",
+        "it": "Divide i personaggi a metà. Clona tutte le armi. Dimezza il guadagno di PE.",
+        "de": "Teilt den Charakter in zwei Hälften. Klont alle Waffen. Halbiert EP-Gewinn.",
+        "es": "Divide al personaje en dos mitades. Clona todas las armas. Reduce a la mitad la experiencia obtenida.",
+        "pt-BR": "Divide o personagem em duas metades. Clona todas as armas. Corta o ganho de EXP pela metade.",
+        "pl": "Rozdziela bohatera na dwie połowy. Klonuje wszystkie bronie. Zmniejsza zdobywane PD o połowę.",
+        "ru": "Разделяет персонажа на две половины. Клонирует всё оружие. Уменьшает получение опыта вдвое.",
+        "tr": "Karakteri ortadan ikiye böler. Tüm silahları kopyalar. XP kazancını yarıya düşürür.",
+        "zh-CN": "将角色一分为二，克隆所有武器，所获经验值减半。",
+        "ja": "キャラクターを2体に分裂させる。すべての武器を複製する。XP獲得量が半減する。",
+        "ko": "캐릭터를 둘로 나눕니다. 모든 무기를 복제합니다. XP 획득량이 절반으로 감소합니다.",
+        "zh-TW": "將角色一分為二。複製所有的武器。經驗值的獲得量減半。",
+        "uk": "Розколює персонажа навпіл. Клонує всю зброю. Зменшує досвід удвічі."
+      }
+    }
+  },
+  "36": {
+    "name": {
+      "_value": {
+        "en": "XIV - Jaws of a Golden Sky",
+        "fr": "XIV - Mâchoires d'un ciel doré",
+        "it": "XIV – Fauci di un cielo dorato",
+        "de": "XIV - Schlund des Goldhimmels",
+        "es": "XIV: Fauces de un cielo dorado",
+        "pt-BR": "XIV - Confins de um Céu Dourado",
+        "pl": "XIV – Szczęki Złotego Nieba",
+        "ru": "XIV — Жерло золотого неба",
+        "tr": "XIV - Altın Gökün Dişleri",
+        "zh-CN": "XIV - 金色苍穹之颚",
+        "ja": "XIV - 大口開く黄金の空",
+        "ko": "XIV - 황금 하늘의 주둥이",
+        "zh-TW": "XIV－黃金蒼穹之顎",
+        "uk": "XIV — «Паща Золотих Небес»"
+      }
+    },
+    "description": {
+      "_value": {
+        "en": "Defeating enemies with listed weapons, or touching them while invincible, has a Luck-based chance to turn them into gold coins. Fever also affects Might.",
+        "fr": "Si vous éliminez des ennemis avec les armes indiquées ou que vous les touchez en étant invulnérable, vous avez une chance de les transformer en pièces d'or. La fièvre affecte également la puissance.",
+        "it": "Sconfiggere i nemici con le armi elencate o toccarli mentre sei invincibile ha una probabilità basata su Fortuna di trasformarli in monete d'oro. Febbre influenza anche la Potenza.",
+        "de": "Werden Gegner mit gelisteten Waffen besiegt oder während Unbesiegbarkeit berührt, verwandeln sie sich mit einer glücksbasierten Chance in Goldmünzen. Rausch wirkt sich außerdem auf Macht aus.",
+        "es": "Derrotar enemigos con las armas indicadas o tocarlos mientras eres invencible tiene una probabilidad según la suerte de convertirlos en monedas de oro. La fiebre también afecta al poder.",
+        "pt-BR": "Derrotar inimigos com as armas listadas, ou tocá-los enquanto estiver invencível, oferece uma chance com base na Sorte de transformá-los em moedas de ouro. A Febre também afeta o Poder.",
+        "pl": "Pokonywanie wrogów przy użyciu wymienionych broni lub dotknięcie ich w stanie niezniszczalności daje zależną od Szczęścia szansę na zamienienie ich w złote monety. Gorączka wpływa też na Moc.",
+        "ru": "Победа над врагами указанным оружием или касание их в состоянии неуязвимости даёт шанс (зависящий от удачи) превратить их в золотые монеты. Лихорадка также влияет на силу.",
+        "tr": "Listelenen silahlarla düşmanları öldürmek ya da yenilmezken onlara dokunmak Şansa dayalı bir ihtimalle onları akçeye dönüştürür. Kasırga, Kuvveti de etkiler.",
+        "zh-CN": "使用所列武器击败敌人，或在无敌状态下触碰敌人，有一定几率（受运气影响）将敌人变成金币。狂热也会影响力量。",
+        "ja": "一覧にある武器で敵を倒す、あるいは無敵状態で敵に触れると、運によって相手を金貨に変える。フィーバーは攻撃力にも影響を与える。",
+        "ko": "목록에 있는 무기로 적을 처치하거나 무적 상태에서 적과 접촉하면, 행운에 따라 일정 확률로 적이 금화로 변합니다. 피버가 피해량에도 영향을 줍니다.",
+        "zh-TW": "以列出的武器擊敗敵人，或是在處於無敵狀態的時候觸碰敵人，就有一定的機率（取決於運氣數值高低）能夠將其化為金幣。狂潮的數值也會對力量數值造成影響。",
+        "uk": "Знищення ворогів зазначеною зброєю або дотик до них під час невразливості може перетворити супротивників на золоті монети (залежить від удачі). Лихоманка також підвищує силу."
+      }
+    }
+  },
+  "37": {
+    "name": {
+      "_value": {
+        "en": "XV - Everything to Lose",
+        "fr": "XV - Tout à perdre",
+        "it": "XV – Tutto da perdere",
+        "de": "XV - Alles oder nichts",
+        "es": "XV: Todo que perder",
+        "pt-BR": "XV - Tudo a Perder",
+        "pl": "XV – Wysoka stawka",
+        "ru": "XV — Всё на кону",
+        "tr": "XV - Kaybedilecek Her Şey",
+        "zh-CN": "XV - 倾家荡产",
+        "ja": "XV - 失うものすべて",
+        "ko": "XV - 모든 것을 잃다",
+        "zh-TW": "XV－傾家蕩產",
+        "uk": "XV — «Усе програти»"
+      }
+    },
+    "description": {
+      "_value": {
+        "en": "Halts gold gain. Gold coins turn into exploding projectiles that can deal gold count-based critical damage. Killing enemies increases the gold multiplier at the end of the run.",
+        "fr": "Met fin au gain d'or. Les pièces d'or se transforment en projectiles explosifs capables d'infliger des dégâts critiques proportionnels à la quantité d'or. Tuer des ennemis augmente le multiplicateur d'or à la fin de la partie.",
+        "it": "Non guadagni più monete d'oro. Queste si trasformano in proiettili esplosivi che possono infliggere danni critici in base al gruzzolo in tuo possesso. Uccidere i nemici aumenta il moltiplicatore delle monete a fine partita.",
+        "de": "Stoppt den Goldgewinn. Goldmünzen verwandeln sich in explodierende Geschosse, die kritischen Schaden abhängig von der Goldmenge verursachen. Das Töten von Gegnern erhöht den Goldmultiplikator am Ende des Durchlaufs.",
+        "es": "Detiene la obtención de oro. Las monedas de oro se convierten en proyectiles explosivos que pueden causar daño crítico según la cantidad de oro. Matar enemigos aumenta el multiplicador de oro al final de la partida.",
+        "pt-BR": "Interrompe o ganho de ouro. As moedas de ouro se transformam em projéteis explosivos capazes de causar dano crítico com base na quantidade de ouro. Matar inimigos aumenta o multiplicador de ouro no fim da partida.",
+        "pl": "Wstrzymuje zdobywanie złota. Złote monety zamieniają się w eksplodujące pociski, które mogą zadawać obrażenia krytyczne zależne od złota. Zabijanie wrogów zwiększa mnożnik złota na koniec rozgrywki.",
+        "ru": "Останавливает получение золота. Золотые монеты превращаются во взрывающиеся снаряды, способные наносить критический урон, зависящий от количества золота. Победа над врагами увеличивает множитель золота в конце забега.",
+        "tr": "Altın kazancını durdurur. Altın akçeler, altın sayısına dayalı kritik hasar veren patlayan fırlatılabilirlere dönüşür. Düşman öldürdükçe oyun sonundaki altın çarpanı artar.",
+        "zh-CN": "不再获得金币。金币变成会爆炸的飞射物，可基于金币数量造成暴击伤害。击杀敌人可提升本局结束时的金币倍率。",
+        "ja": "金貨を獲得できなくなる。金貨は爆発型の発射物に変化し、金貨の枚数に基づいたクリティカルダメージを与える。敵を倒すと、ラン終了時に金貨倍増が増加する。",
+        "ko": "골드 획득을 중단합니다. 금화가 폭발하는 투사체로 변해 금화 개수에 비례한 치명타 피해를 줄 수 있습니다. 적을 처치하면 런 종료 시 골드 배율이 증가합니다.",
+        "zh-TW": "停止獲得金幣。金幣變成會爆炸的投射物，還能夠根據金幣數量的多寡來造成暴擊傷害。擊殺敵人可以提高遊戲結算時的金幣獲得倍率。",
+        "uk": "Блокує отримання золота. Золоті монети перетворюються на вибухові снаряди, здатні завдавати критичної шкоди пропорційно до його запасу. Убивство ворогів збільшує множник золота наприкінці забігу."
+      }
+    }
+  },
+  "1109": {
+    "description": {
+      "_value": {
+        "en": "Gains +0.01HP/s Recovery every level.",
+        "fr": "Obtient +0,01 PV/s de guérison à chaque niveau.",
+        "it": "Guadagna +0,01 PS/s di Recupero ogni livello.",
+        "de": "Erhält pro Level +0,01 HP/s Erholung.",
+        "es": "Gana +0,01 PS/s de recuperación cada nivel.",
+        "pt-BR": "Ganha +0,01 PV/s de Recuperação a cada nível.",
+        "pl": "Otrzymuje +0,01PZ/s do Odzyskiwania co poziom.",
+        "ru": "Даёт +0,01 к регенерации здоровья в секунду каждый уровень.",
+        "tr": "Her seviyede +0.01 HP/sn İyileşme kazanır.",
+        "zh-CN": "每一级，恢复值+0.01HP/秒。",
+        "ja": "レベルごとに回復力が1秒につき0.01HP増加する。",
+        "ko": "레벨마다 회복력이 +0.01HP/s 증가합니다.",
+        "zh-TW": "每升 1 級，生命恢復量 +0.01HP/秒。",
+        "uk": "Отримує +0,01 ОЗ/с до регенерації на кожному рівні."
+      }
+    }
+  },
+  "1110": {
+    "description": {
+      "_value": {
+        "en": "Gains +1% Curse every level.",
+        "fr": "Obtient +1 malédiction à chaque niveau.",
+        "it": "Guadagna +1% di Maledizione ogni livello.",
+        "de": "Erhält pro Level +1% Fluch.",
+        "es": "Gana +1 % de maldición cada nivel.",
+        "pt-BR": "Ganha +1% de Maldição a cada nível.",
+        "pl": "Otrzymuje +1% Klątwy co poziom.",
+        "ru": "Даёт +1% к проклятию каждый уровень.",
+        "tr": "Her seviyede +%1 Lanet kazanır.",
+        "zh-CN": "每一级，诅咒+1%。",
+        "ja": "レベルごとに呪いが+1%増加。",
+        "ko": "각 레벨에서 저주를 +1% 획득합니다.",
+        "zh-TW": "每升 1 級，詛咒 +1%。",
+        "uk": "Отримує +1% до прокляття на кожному рівні."
+      }
+    }
+  },
+  "1111": {
+    "description": {
+      "_value": {
+        "en": "Gains +1% Luck every level.",
+        "fr": "Obtient +1 % de chance à chaque niveau.",
+        "it": "Guadagna +1% di Fortuna ogni livello.",
+        "de": "Erhält pro Level +1% Glück.",
+        "es": "Gana +1% de suerte cada nivel.",
+        "pt-BR": "Ganha +1% de Sorte a cada nível.",
+        "pl": "Otrzymuje +1% Szczęścia co poziom.",
+        "ru": "Даёт +1% к удаче каждый уровень.",
+        "tr": "Her seviyede +%1 Şans kazanır.",
+        "zh-CN": "每一级，运气+1%。",
+        "ja": "レベルごとに運を+1%獲得。",
+        "ko": "각 레벨에서 +1%의 행운을 획득합니다.",
+        "zh-TW": "每升 1 級，運氣 +1%。",
+        "uk": "Отримує +1% до удачі на кожному рівні."
+      }
+    }
+  },
+  "1112": {
+    "description": {
+      "_value": {
+        "en": "Gains +1% Greed every level.",
+        "fr": "Obtient +1 % d'avidité à chaque niveau.",
+        "it": "Guadagna +1% di Avidità ogni livello.",
+        "de": "Erhält pro Level +1% Gier.",
+        "es": "Gana +1% de avaricia cada nivel.",
+        "pt-BR": "Ganha +1% de Ganância a cada nível.",
+        "pl": "Otrzymuje +1% Chciwości co poziom.",
+        "ru": "Даёт +1% к жадности каждый уровень.",
+        "tr": "Her seviyede +%1 Açgözlülük kazanır.",
+        "zh-CN": "每一级，贪欲+1%。",
+        "ja": "レベルごとに欲深さが+1%増加。",
+        "ko": "레벨마다 탐욕이 +1% 증가합니다.",
+        "zh-TW": "每升 1 級，貪欲 +1%。",
+        "uk": "Отримує +1% до жадоби на кожному рівні."
+      }
+    }
+  },
+  "1113": {
+    "description": {
+      "_value": {
+        "en": "Gains +0.1% Revivals every level.",
+        "fr": "Obtient +0,1 % de résurrection à chaque niveau.",
+        "it": "Guadagna +0,1% di Resurrezione ogni livello.",
+        "de": "Erhält pro Level +0,1% Wiederbelebungen.",
+        "es": "Gana +0,1 % de resurrecciones cada nivel.",
+        "pt-BR": "Ganha +0,1% de Ressurreições a cada nível.",
+        "pl": "Otrzymuje +0,1% Wskrzeszenia co poziom.",
+        "ru": "Даёт +0,1% к оживлениям каждый уровень.",
+        "tr": "Her seviyede +%0.1 Canlanma kazanır.",
+        "zh-CN": "每一级，复活机会+0.1%。",
+        "ja": "レベルごとに復活が+0.1%増加。",
+        "ko": "레벨마다 부활 횟수가 +0.1% 증가합니다.",
+        "zh-TW": "每升 1 級，復活 +0.1%。",
+        "uk": "Отримує +0,1% до воскресіння на кожному рівні."
+      }
+    }
+  },
+  "1204": {
+    "description": {
+      "_value": {
+        "en": "Gains +5% Might when Skipping a Level Up.",
+        "fr": "Obtient +5 % de puissance lorsque vous passez un niveau.",
+        "it": "Guadagna +5% di Potenza all'Esenzione di un nuovo livello.",
+        "de": "Erhält +5% Macht, wenn du einen Levelaufstieg überspringst.",
+        "es": "Gana +5 % de poder al omitir una subida de nivel.",
+        "pt-BR": "Ganha +5% de Poder ao adiar subir de nível.",
+        "pl": "Po pominięciu awansu na kolejny poziom otrzymuje +5% Mocy.",
+        "ru": "Даёт +5% к силе за пропуск при повышении уровня.",
+        "tr": "Bir Seviye Atlama Atlandığında +%5 Kuvvet kazanır.",
+        "zh-CN": "跳过一次升级时，力量+5%。",
+        "ja": "レベルアップをスキップすると、攻撃力が+5%増加。",
+        "ko": "레벨 업을 건너뛸 때 피해량이 +5% 증가합니다.",
+        "zh-TW": "在你升級並「跳過」了強化選項的挑選環節以後，力量 +5%。",
+        "uk": "Отримує +5% до сили в разі пропуску підвищення рівня."
+      }
+    }
+  },
+  "1205": {
+    "description": {
+      "_value": {
+        "en": "Gains +5% Area when Skipping a Level Up.",
+        "fr": "Obtient +5 % de portée lorsque vous passez un niveau.",
+        "it": "Guadagna +5% di Area all'Esenzione di un nuovo livello.",
+        "de": "Erhält +5% Bereich, wenn du einen Levelaufstieg überspringst.",
+        "es": "Gana +5 % de área de efecto al omitir una subida de nivel.",
+        "pt-BR": "Ganha +5% de Área ao adiar subir de nível.",
+        "pl": "Po pominięciu awansu na kolejny poziom otrzymuje +5% Obszaru.",
+        "ru": "Даёт +5% к области за пропуск при повышении уровня.",
+        "tr": "Bir Seviye Atlama Atlandığında +%5 Alan kazanır.",
+        "zh-CN": "跳过一次升级时，攻击范围+5%。",
+        "ja": "レベルアップをスキップすると、攻撃範囲が+5%増加。",
+        "ko": "레벨 업을 건너뛸 때 공격 범위가 +5% 증가합니다.",
+        "zh-TW": "在你升級並「跳過」了強化選項的挑選環節以後，效果範圍 +5%。",
+        "uk": "Отримує +5% до області в разі пропуску підвищення рівня."
+      }
+    }
+  },
+  "1206": {
+    "description": {
+      "_value": {
+        "en": "Gains +5% Projectile Speed when Skipping a Level Up.",
+        "fr": "Obtient +5 % de vitesse des projectiles lorsque vous passez un niveau.",
+        "it": "Guadagna +5% di Velocità dei proiettili all'Esenzione di un nuovo livello.",
+        "de": "Erhält +5% Geschossschnelligkeit, wenn du einen Levelaufstieg überspringst.",
+        "es": "Gana +5 % de velocidad de proyectil al omitir una subida de nivel.",
+        "pt-BR": "Ganha +5% de Velocidade de Projéteis ao adiar subir de nível.",
+        "pl": "Po pominięciu awansu na kolejny poziom otrzymuje +5% Prędkości pocisków.",
+        "ru": "Даёт +5% к скорости снарядов за пропуск при повышении уровня.",
+        "tr": "Bir Seviye Atlama Atlandığında +%5 Fırlatılabilir Hızı kazanır.",
+        "zh-CN": "跳过一次升级时，飞射速度+5%。",
+        "ja": "レベルアップをスキップすると、弾速が+5%増加。",
+        "ko": "레벨 업을 건너뛸 때 투사체 속도가 +5% 증가합니다.",
+        "zh-TW": "在你升級並「跳過」了強化選項的挑選環節以後，投射物飛行速度 +5%。",
+        "uk": "Отримує +5% до швидкості снаряду в разі пропуску підвищення рівня."
+      }
+    }
+  },
+  "1207": {
+    "description": {
+      "_value": {
+        "en": "Gains +5% Duration when Skipping a Level Up.",
+        "fr": "Obtient +5 % de durée lorsque vous passez un niveau.",
+        "it": "Guadagna +5% di Durata all'Esenzione di un nuovo livello.",
+        "de": "Erhält +5% Dauer, wenn du einen Levelaufstieg überspringst.",
+        "es": "Gana +5 % de duración al omitir una subida de nivel.",
+        "pt-BR": "Ganha +5% de Duração ao adiar subir de nível.",
+        "pl": "Po pominięciu awansu na kolejny poziom otrzymuje +5% Czasu trwania.",
+        "ru": "Даёт +5% к продолжительности за пропуск при повышении уровня.",
+        "tr": "Bir Seviye Atlama Atlandığında +%5 Tesir Süresi kazanır.",
+        "zh-CN": "跳过一次升级时，持续时间+5%。",
+        "ja": "レベルアップをスキップすると、効果時間が+5%延長。",
+        "ko": "레벨 업을 건너뛸 때 지속 시간이 +5% 증가합니다.",
+        "zh-TW": "在你升級並「跳過」了強化選項的挑選環節以後，效果持續時間 +5%。",
+        "uk": "Отримує +5% до тривалості в разі пропуску підвищення рівня."
+      }
+    }
+  },
+  "1208": {
+    "description": {
+      "_value": {
+        "en": "Gains +5% Growth when Skipping a Level Up.",
+        "fr": "Obtient +5 % d'expertise lorsque vous passez un niveau.",
+        "it": "Guadagna +5% di Crescita all'Esenzione di un nuovo livello.",
+        "de": "Erhält +5% Entwicklung, wenn du einen Levelaufstieg überspringst.",
+        "es": "Gana +5 % de crecimiento al omitir una subida de nivel.",
+        "pt-BR": "Ganha +5% de Crescimento ao adiar subir de nível.",
+        "pl": "Po pominięciu awansu na kolejny poziom otrzymuje +5% Rozwoju.",
+        "ru": "Даёт +5% к развитию за пропуск при повышении уровня.",
+        "tr": "Bir Seviye Atlama Atlandığında +%5 Büyüme kazanır.",
+        "zh-CN": "跳过一次升级时，成长+5%。",
+        "ja": "レベルアップをスキップすると、成長効率が+5%増加。",
+        "ko": "레벨 업을 건너뛸 때 성장이 +5% 증가합니다.",
+        "zh-TW": "在你升級並「跳過」了強化選項的挑選環節以後，成長 +5%。",
+        "uk": "Отримує +5% до розвитку в разі пропуску підвищення рівня."
+      }
+    }
+  },
+  "1209": {
+    "description": {
+      "_value": {
+        "en": "Gains +5% Luck when Skipping a Level Up.",
+        "fr": "Obtient +5 % de chance lorsque vous passez un niveau.",
+        "it": "Guadagna +5% di Fortuna all'Esenzione di un nuovo livello.",
+        "de": "Erhält +5% Glück, wenn du einen Levelaufstieg überspringst.",
+        "es": "Gana +5 % de suerte al omitir una subida de nivel.",
+        "pt-BR": "Ganha +5% de Sorte ao adiar subir de nível.",
+        "pl": "Po pominięciu awansu na kolejny poziom otrzymuje +5% Szczęścia.",
+        "ru": "Даёт +5% к удаче за пропуск при повышении уровня.",
+        "tr": "Bir Seviye Atlama Atlandığında +%5 Şans kazanır.",
+        "zh-CN": "跳过一次升级时，运气+5%。",
+        "ja": "レベルアップをスキップすると、運が+5%増加。",
+        "ko": "레벨 업을 건너뛸 때 행운이 +5% 증가합니다.",
+        "zh-TW": "在你升級並「跳過」了強化選項的挑選環節以後，運氣 +5%。",
+        "uk": "Отримує +5% до удачі в разі пропуску підвищення рівня."
+      }
+    }
+  },
+  "1210": {
+    "description": {
+      "_value": {
+        "en": "Gains +5% Greed when Skipping a Level Up.",
+        "fr": "Obtient +5 % d'avidité lorsque vous passez un niveau.",
+        "it": "Guadagna +5% di Avidità all'Esenzione di un nuovo livello.",
+        "de": "Erhält +5% Gier, wenn du einen Levelaufstieg überspringst.",
+        "es": "Gana +5 % de avaricia al omitir una subida de nivel.",
+        "pt-BR": "Ganha +5% de Ganância ao adiar subir de nível.",
+        "pl": "Po pominięciu awansu na kolejny poziom otrzymuje +5% Chciwości.",
+        "ru": "Даёт +5% к жадности за пропуск при повышении уровня.",
+        "tr": "Bir Seviye Atlama Atlandığında +%5 Açgözlülük kazanır.",
+        "zh-CN": "跳过一次升级时，贪欲+5%。",
+        "ja": "レベルアップをスキップすると、欲深さが+5%増加。",
+        "ko": "레벨 업을 건너뛸 때 탐욕이 +5% 증가합니다.",
+        "zh-TW": "在你升級並「跳過」了強化選項的挑選環節以後，貪欲 +5%。",
+        "uk": "Отримує +5% до жадоби в разі пропуску підвищення рівня."
+      }
+    }
+  },
+  "1211": {
+    "description": {
+      "_value": {
+        "en": "Gains +5% Curse when Skipping a Level Up.",
+        "fr": "Obtient +5 % de malédiction lorsque vous passez un niveau.",
+        "it": "Guadagna +5% di Maledizione all'Esenzione di un nuovo livello.",
+        "de": "Erhält +5% Fluch, wenn du einen Levelaufstieg überspringst.",
+        "es": "Gana +5 % de maldición al omitir una subida de nivel.",
+        "pt-BR": "Ganha +5% de Maldição ao adiar subir de nível.",
+        "pl": "Po pominięciu awansu na kolejny poziom otrzymuje +5% Klątwy.",
+        "ru": "Дает +5% к проклятию за пропуск при повышении уровня.",
+        "tr": "Bir Seviye Atlama Atlandığında +%5 Lanet kazanır.",
+        "zh-CN": "跳过一次升级时，诅咒+5%。",
+        "ja": "レベルアップをスキップすると、呪いが+5%増加。",
+        "ko": "레벨 업을 건너뛸 때 저주가 +5% 증가합니다.",
+        "zh-TW": "在你升級並「跳過」了強化選項的挑選環節以後，詛咒 +5%。",
+        "uk": "Отримує +5% до прокляття в разі пропуску підвищення рівня."
+      }
+    }
+  },
+  "3004": {
+    "description": {
+      "_value": {
+        "en": "Fires all weapons when taking damage.",
+        "fr": "Active toutes les armes lorsque vous subissez des dégâts.",
+        "it": "Attiva tutte le armi quando subisci danni.",
+        "de": "Wenn du Schaden erleidest, feuerst du alle Waffen ab.",
+        "es": "Dispara todas las armas al recibir daño.",
+        "pt-BR": "Ativa todas as armas ao sofrer dano.",
+        "pl": "Po otrzymaniu obrażeń wystrzeliwuje ze wszystkich broni.",
+        "ru": "Стреляет из всего оружия при получении урона.",
+        "tr": "Hasar alındığında tüm silahları ateşler.",
+        "zh-CN": "受到伤害时，发射所有武器。",
+        "ja": "ダメージを受けるとすべての武器を発射する。",
+        "ko": "피해를 입으면 모든 무기를 발사합니다.",
+        "zh-TW": "受到傷害時，發動所有的武器。",
+        "uk": "Стріляє з усіх видів зброї, коли отримує шкоду."
+      }
+    }
+  },
+  "3005": {
+    "description": {
+      "_value": {
+        "en": "Retaliates with a Fire Nova when taking damage.",
+        "fr": "Riposte avec Nova de feu lorsque vous subissez des dégâts.",
+        "it": "Contrattacca con una Nova di fuoco quando subisci danni.",
+        "de": "Wenn du Schaden erleidest, übst du mit einer Feuer-Nova Vergeltung.",
+        "es": "Refleja el daño con una nova ígnea al recibir daño.",
+        "pt-BR": "Retalia com Fogo Nova ao sofrer dano.",
+        "pl": "Po otrzymaniu obrażeń bierze odwet za pomocą Nowej ognia.",
+        "ru": "Отвечает Новой «Огненной» при получении урона.",
+        "tr": "Hasar alındığında Ateş Novası ile misilleme yapar.",
+        "zh-CN": "受到伤害时，使用火焰新星进行反击。",
+        "ja": "ダメージを受けると、ファイヤー・ノヴァで報復する。",
+        "ko": "피해를 입으면 화염 노바로 반격합니다.",
+        "zh-TW": "受到傷害時，以火焰新星展開反擊。",
+        "uk": "Відповідає Вогненовою, коли отримує шкоду."
+      }
+    }
+  },
+  "3006": {
+    "description": {
+      "_value": {
+        "en": "Retaliates with an Ice Nova when taking damage.",
+        "fr": "Riposte avec Nova de glace lorsque vous subissez des dégâts.",
+        "it": "Contrattacca con una Nova di ghiaccio quando subisci danni.",
+        "de": "Wenn du Schaden erleidest, übst du mit einer Eis-Nova Vergeltung.",
+        "es": "Refleja el daño con una nova escarchada al recibir daño.",
+        "pt-BR": "Retalia com Gelo Nova ao sofrer dano.",
+        "pl": "Po otrzymaniu obrażeń bierze odwet za pomocą Nowej lodu.",
+        "ru": "Отвечает Новой «Ледяной» при получении урона.",
+        "tr": "Hasar alındığında Buz Novası ile misilleme yapar.",
+        "zh-CN": "受到伤害时，使用冰霜新星进行反击。",
+        "ja": "ダメージを受けると、アイス・ノヴァで報復する。",
+        "ko": "피해를 입으면 얼음 노바로 반격합니다.",
+        "zh-TW": "受到傷害時，以寒冰新星展開反擊。",
+        "uk": "Відповідає Кригоновою, коли отримує шкоду."
+      }
+    }
+  },
+  "3007": {
+    "description": {
+      "_value": {
+        "en": "Retaliates with a Fear Nova when taking damage.",
+        "fr": "Riposte avec Nova de peur lorsque vous subissez des dégâts.",
+        "it": "Contrattacca con una Nova di paura quando subisci danni.",
+        "de": "Wenn du Schaden erleidest, übst du mit einer Angst-Nova Vergeltung.",
+        "es": "Refleja el daño con una nova escalofriante al recibir daño.",
+        "pt-BR": "Retalia com Medo Nova ao sofrer dano.",
+        "pl": "Po otrzymaniu obrażeń bierze odwet za pomocą Nowej strachu.",
+        "ru": "Отвечает Новой «Страшной» при получении урона.",
+        "tr": "Hasar alındığında Korku Novası ile misilleme yapar.",
+        "zh-CN": "受到伤害时，使用恐惧新星进行反击。",
+        "ja": "ダメージを受けると、フィアー・ノヴァで報復する。",
+        "ko": "피해를 입으면 공포 노바로 반격합니다.",
+        "zh-TW": "受到傷害時，以恐懼新星展開反擊。",
+        "uk": "Відповідає Страхоновою, коли отримує шкоду."
+      }
+    }
+  },
+  "4005": {
+    "description": {
+      "_value": {
+        "en": "The character is bouncy and slippery.",
+        "fr": "Le personnage rebondit et glisse.",
+        "it": "Il personaggio è elastico e scivoloso.",
+        "de": "Der Charakter prallt ab und ist rutschig.",
+        "es": "El personaje rebota y resbala.",
+        "pt-BR": "O personagem ricocheteia e escorrega.",
+        "pl": "Bohater odbija się i ślizga.",
+        "ru": "Персонаж отскакивает и скользит.",
+        "tr": "Karakter seker ve kayar.",
+        "zh-CN": "角色具有弹跳和滑溜特征。",
+        "ja": "キャラクターが跳ね返りやすく、滑りやすい状態になる。",
+        "ko": "캐릭터가 탄력 있고 미끄럽습니다.",
+        "zh-TW": "這個角色是一個很咕溜的跳跳單位。",
+        "uk": "Персонаж стрибучий і слизький."
+      }
+    }
+  },
+  "4006": {
+    "description": {
+      "_value": {
+        "en": "Light sources have a 2% chance to drop Corn.",
+        "fr": "Les sources de lumières ont 2 % de chance de lâcher du Maïs.",
+        "it": "Le fonti di luce hanno il 2% di possibilità di rilasciare Granturco.",
+        "de": "Lichtquellen können mit einer Chance von 2% Körner fallen lassen.",
+        "es": "Las fuentes de luz tienen un 2 % de probabilidad de soltar maíz.",
+        "pt-BR": "Fontes de luz têm 2% de chance de conceder Milho.",
+        "pl": "2% szansy na znalezienie Kukurydzy w źródłach światła.",
+        "ru": "Источники света с шансом 2% оставляют кукурузу.",
+        "tr": "Işık kaynaklarından %2 şansla mısır düşer.",
+        "zh-CN": "光源有2%的几率会掉落玉米。",
+        "ja": "光源は2%の確率でコーンをドロップする。",
+        "ko": "광원이 2% 확률로 옥수수를 떨어뜨립니다.",
+        "zh-TW": "光源有 2% 的機率會掉落玉米。",
+        "uk": "Джерела світла з шансом 2% викидають зерно."
+      }
+    }
+  },
+  "4007": {
+    "description": {
+      "_value": {
+        "en": "Defeated enemies have a 0.2% chance to drop Corn.",
+        "fr": "Les ennemis vaincus ont 0,2 % de chance de lâcher du Maïs.",
+        "it": "I nemici sconfitti hanno lo 0,2% di possibilità di rilasciare Granturco.",
+        "de": "Besiegte Gegner können mit einer Chance von 0,2% Körner fallen lassen.",
+        "es": "Los enemigos derrotados tienen un 0,2 % de probabilidad de soltar maíz.",
+        "pt-BR": "Inimigos derrotados têm 0,2% de chance de conceder Milho.",
+        "pl": "Pokonani wrogowie mają 0,2% szansy na pozostawienie Kukurydzy.",
+        "ru": "Побеждённые враги с шансом 0,2% оставляют кукурузу.",
+        "tr": "Öldürülen düşmanlar %0.2 şansla mısır düşürür.",
+        "zh-CN": "落败的敌人有0.2%的几率会掉落玉米。",
+        "ja": "敵を倒すと0.2%の確率でコーンをドロップする。",
+        "ko": "처치한 적이 0.2% 확률로 옥수수를 떨어뜨립니다.",
+        "zh-TW": "擊敗的敵人有 0.2% 機率會掉落玉米。",
+        "uk": "Убиті вороги з шансом 0,2% викидають зерно."
+      }
+    }
+  },
+  "4008": {
+    "description": {
+      "_value": {
+        "en": "While injured XP Crystals heal for 20% of their value instead of granting XP.",
+        "fr": "Lorsque votre personnage est blessé, les cristaux d'EXP soignent à hauteur de 20 % de leur valeur au lieu d'octroyer de l'EXP.",
+        "it": "Se si subiscono danni, le gemme PE curano del 20% del loro valore anziché fornire PE.",
+        "de": "Bist du verletzt, heilen Erfahrungsedelsteine um 20% ihres Werts, statt EP zu verleihen.",
+        "es": "Cuando te faltan PS, las gemas de EXP te curan un 20 % de su valor en lugar de otorgar experiencia.",
+        "pt-BR": "Enquanto estiver ferido, cristais de EXP curam 20% do seu valor em vez de conceder EXP.",
+        "pl": "Po otrzymaniu obrażeń kryształy PD przywracają zdrowie równe 20% ich wartości, zamiast przyznawać PD.",
+        "ru": "Пока вы ранены, кристаллы опыта восполняют здоровье на 20% от своего значения вместо выдачи опыта.",
+        "tr": "Yaralıyken, XP Mücevherleri XP vermek yerine değerlerinin %20'si kadar iyileştirir.",
+        "zh-CN": "受伤时，经验水晶将本该提供的经验值转化为20%的治疗值。",
+        "ja": "負傷中、XPクリスタルはXPを付与する代わりに、その価値の20%分を回復する。",
+        "ko": "부상을 입은 동안 XP 수정이 경험치를 주는 대신 가치의 20%만큼 체력을 회복시킵니다.",
+        "zh-TW": "生命值如果不是全滿的話，那麼在你取得經驗值水晶的時候，你不會獲得經驗值，而是會改為恢復其數值 20% 的生命值。",
+        "uk": "Поки персонаж поранений, самоцвіти досвіду лікують на 20% своєї цінності, а не дають досвід."
+      }
+    }
+  },
+  "4009": {
+    "description": {
+      "_value": {
+        "en": "You cannot recover HP from food.",
+        "fr": "Vous ne pouvez plus récupérer de PV via la nourriture.",
+        "it": "Non puoi recuperare PS consumando il cibo.",
+        "de": "Nahrung heilt deine LP nicht.",
+        "es": "No puedes recuperar PS con comida.",
+        "pt-BR": "Você não pode recuperar PV com comida.",
+        "pl": "Jedzenie nie przywraca PZ.",
+        "ru": "Вы не можете восполнять здоровье едой.",
+        "tr": "Yiyecekler iyileştirmez.",
+        "zh-CN": "无法通过食物恢复生命值。",
+        "ja": "食べ物でHPを回復できない。",
+        "ko": "음식으로 HP를 회복할 수 없습니다.",
+        "zh-TW": "無法透過吃東西來恢復生命值。",
+        "uk": "Неможливо відновити ОЗ від їжі."
+      }
+    }
+  },
+  "4010": {
+    "description": {
+      "_value": {
+        "en": "Gains an incremental Cooldown bonus while standing still (Max -20%).",
+        "fr": "Obtient un bonus de recharge en restant immobile (-20 % max).",
+        "it": "Guadagna un bonus incrementale al Tempo di ricarica restando immobile sul posto (massimo -20%).",
+        "de": "Erhält einen inkrementellen Abklingzeit-Bonus, während du stillstehst (max. -20%).",
+        "es": "Gana una bonificación progresiva de recarga al permanecer inmóvil (máx.: -20 %).",
+        "pt-BR": "Ganha uma Recarga bônus progressiva enquanto estiver imóvel (máx. de -20%).",
+        "pl": "Podczas stania w miejscu otrzymuje stopniową premię do Odnawiania (maks. -20%).",
+        "ru": "Пока вы стоите на месте, постепенно снижает перезарядку (макс. -20%).",
+        "tr": "Hareketsiz dururken, artan bir Bekleme Süresi bonusu kazanır (Maks. -%20)",
+        "zh-CN": "静止不动时，获得逐渐增加的冷却时间加成，最多-20%。",
+        "ja": "止まっている間、クールダウンボーナスが徐々に増加する（最大-20%）。",
+        "ko": "가만히 서 있으면 재사용 대기시간 보너스가 점진적으로 증가합니다(최대 -20%).",
+        "zh-TW": "在你靜止不動的時候，你可以逐步獲得冷卻時間加成（最多 -20% 的冷卻時間加成）。",
+        "uk": "Поступово зменшує бонус відновлення, коли стоїть на місці (макс. -20%)."
+      }
+    }
+  },
+  "4011": {
+    "description": {
+      "_value": {
+        "en": "Gold is not lost except when you spend it.",
+        "fr": "Les pièces d'or ne se perdent que lorsque vous les dépensez.",
+        "it": "Non perdi oro, a meno che tu non lo spenda.",
+        "de": "Du verlierst kein Geld, außer, du gibst es aus.",
+        "es": "El oro solo se pierde al gastarlo.",
+        "pt-BR": "O ouro não é perdido (exceto quando gasto).",
+        "pl": "Złoto można stracić jedynie poprzez wydawanie go.",
+        "ru": "Золото не теряется, но вы по-прежнему можете его тратить.",
+        "tr": "Harcamadığın sürece altın kaybın olmaz.",
+        "zh-CN": "除非主动花费，否则不会失去金币。",
+        "ja": "自分が使う時を除いて、金貨を失うことはない。",
+        "ko": "사용할 때를 제외하면 금화를 잃지 않습니다.",
+        "zh-TW": "除非你出手花費金幣，不然的話，你的金幣不會減少。",
+        "uk": "Витрачайте золото — тільки так його можна втратити."
+      }
+    }
+  },
+  "4012": {
+    "description": {
+      "_value": {
+        "en": "Exotic Amimics can appear as level-up choices.",
+        "fr": "Les Amimics exotiques peuvent apparaître en tant que choix de passage au niveau supérieur.",
+        "it": "Possono apparire degli Amimic esotici come scelta quando sali di livello.",
+        "de": "Beim Levelaufstieg können exotische Amimics als Wahlmöglichkeiten erscheinen.",
+        "es": "Pueden aparecer amimos exóticos como opciones al subir de nivel.",
+        "pt-BR": "Amímigos exóticos podem aparecer como escolhas ao subir de nível.",
+        "pl": "Egzotyczne Skrzyniowtóry mogą pojawić się w wyborze przy awansie na wyższy poziom.",
+        "ru": "Редкие амимики могут появляться среди вариантов при повышении уровня.",
+        "tr": "Egzotik Amimicler, seviye atlama seçeneği olarak çıkabilir.",
+        "zh-CN": "异域谜谜怪可作为升级选项出现。",
+        "ja": "エキゾチック・アミミックがレベルアップの選択肢として表示されることがある。",
+        "ko": "이색 아미믹이 레벨 업 선택지로 등장할 수 있습니다.",
+        "zh-TW": "異種寶友箱有機率會作為升級選項出現。",
+        "uk": "Під час вибору покращення рівня можуть з’являтися екзотичні Дружньоміміки."
+      }
+    }
+  },
+  "4013": {
+    "description": {
+      "_value": {
+        "en": "Merchant prices are halved.",
+        "fr": "Les prix des marchands sont réduits de moitié.",
+        "it": "I prezzi del mercante sono dimezzati.",
+        "de": "Händlerpreise werden halbiert.",
+        "es": "Los precios de los mercaderes se reducen a la mitad.",
+        "pt-BR": "Os preços dos Mercadores são cortados pela metade.",
+        "pl": "Ceny u kupca są niższe o połowę.",
+        "ru": "Цены у торговца снижены вдвое.",
+        "tr": "Tüccarın fiyatları yarıya düşer.",
+        "zh-CN": "商人售价减半。",
+        "ja": "商人のコストが半減する。",
+        "ko": "상점 가격이 절반이 됩니다.",
+        "zh-TW": "商人的商品售價減半。",
+        "uk": "Ціни торговців упали вдвічі."
+      }
+    }
+  },
+  "4014": {
+    "description": {
+      "_value": {
+        "en": "Treasure Chests follow behind you.",
+        "fr": "Les coffres au trésor vous suivent.",
+        "it": "I Forzieri del tesoro ti seguono.",
+        "de": "Schatztruhen folgen dir.",
+        "es": "Los cofres del tesoro te siguen.",
+        "pt-BR": "Baús do Tesouro seguem você.",
+        "pl": "Skrzynie skarbów podążają za tobą.",
+        "ru": "Сундуки с сокровищами следуют за вами.",
+        "tr": "Hazine Sandıkları arkandan gelir.",
+        "zh-CN": "宝箱跟在你身后。",
+        "ja": "宝箱が自分の後をついてくる。",
+        "ko": "보물상자가 뒤를 따라옵니다.",
+        "zh-TW": "寶箱們會乖乖地跟在你身後。",
+        "uk": "Скрині скарбів вирушають за вами."
+      }
+    }
+  },
+  "4015": {
+    "description": {
+      "_value": {
+        "en": "Lets you choose a temporary shield.",
+        "fr": "Vous permet de choisir un bouclier temporaire.",
+        "it": "Ti consente di scegliere uno scudo temporaneo.",
+        "de": "Ermöglicht es dir, einen temporären Schild auszuwählen.",
+        "es": "Te permite elegir un escudo temporal.",
+        "pt-BR": "Permite que você escolha um escudo temporário.",
+        "pl": "Pozwala na wybór tymczasowej tarczy.",
+        "ru": "Позволяет выбрать временный щит.",
+        "tr": "Geçici bir kalkan seçmeni sağlar.",
+        "zh-CN": "你可以选择一种临时护盾。",
+        "ja": "一時的なシールドを選択できる。",
+        "ko": "일시적인 방패를 선택할 수 있습니다.",
+        "zh-TW": "讓你可以選定一面暫時性的護盾。",
+        "uk": "Дозволяє вибрати тимчасовий щит."
+      }
+    }
+  },
+  "4016": {
+    "description": {
+      "_value": {
+        "en": "Nduja Fritta lasts twice as long.",
+        "fr": "La durée de Nduja Fritta est doublée.",
+        "it": "Nduja Fritta dura il doppio.",
+        "de": "Nduja Fritta hält zweimal so lang an.",
+        "es": "La Nduja Fritta dura el doble.",
+        "pt-BR": "Nduja Fritta tem o dobro de Duração.",
+        "pl": "Nduja Fritta trwa dwa razy dłużej.",
+        "ru": "Ндуя фритта действует в два раза дольше.",
+        "tr": "Nduja Fritta iki kat daha uzun sürer.",
+        "zh-CN": "辣香肠酱持续时间翻倍。",
+        "ja": "ンドゥヤ・フリッタの効果時間が2倍になる。",
+        "ko": "은두자 프리타가 2배 오래 지속됩니다.",
+        "zh-TW": "義式辣香腸薄餅的效果持續時間加倍。",
+        "uk": "Ндуя Фрітта діє вдвічі довше."
+      }
+    }
+  },
+  "4017": {
+    "description": {
+      "_value": {
+        "en": "Dramatically named shield temporarily blocks enemy projectiles.",
+        "fr": "Bouclier au nom dramatique qui bloque temporairement les projectiles ennemis.",
+        "it": "Scudo con un nome altisonante che blocca i proiettili nemici.",
+        "de": "Ein Schild mit dramatischem Namen, der vorübergehend gegnerische Geschosse blockt.",
+        "es": "Escudo de nombre dramático que bloquea temporalmente los proyectiles enemigos.",
+        "pt-BR": "Escudo com nome dramático que bloqueia temporariamente projéteis de inimigos.",
+        "pl": "Tarcza o dramatycznej nazwie tymczasowo blokuje pociski wroga.",
+        "ru": "Щит с пафосным названием, который временно блокирует вражеские снаряды.",
+        "tr": "Etkileyici bir ismi olan bu kalkan düşmanların attığı fırlatılabilirleri geçici olarak engeller.",
+        "zh-CN": "名字响亮的护盾，可暂时格挡敌方飞射物。",
+        "ja": "敵の発射物を一時的に防ぐことができる、仰々しい名前のシールド。",
+        "ko": "거창한 이름의 방패가 일시적으로 적 투사체를 막습니다.",
+        "zh-TW": "一個名字很戲劇化的護盾，能夠讓你暫時擋下敵人的投射物。",
+        "uk": "Щит із гучним іменем. Тимчасово блокує ворожі снаряди."
+      }
+    }
+  },
+  "4018": {
+    "description": {
+      "_value": {
+        "en": "Scientific shield temporarily repels alleged ghostly enemies.",
+        "fr": "Bouclier scientifique qui repousse temporairement les ennemis fantomatiques.",
+        "it": "Scudo scientifico che blocca temporaneamente i presunti nemici spettrali.",
+        "de": "Hochwissenschaftlicher Schild, der angebliche gegnerische Geister vorübergehend abstößt.",
+        "es": "Escudo científico que repele temporalmente a los supuestos enemigos fantasmales.",
+        "pt-BR": "Escudo com nome científico que repele temporariamente supostos inimigos fantasmas.",
+        "pl": "Naukowa tarcza tymczasowo odstrasza rzekomo upiornych wrogów.",
+        "ru": "Научный щит, который временно отгоняет возможных призрачных врагов.",
+        "tr": "Bu bilimsel kalkan, sözde hayalet düşmanları geçici olarak püskürtür.",
+        "zh-CN": "相信科学的护盾，可暂时击退所谓的幽灵敌人。",
+        "ja": "ゴースト系とされる敵を一時的に撃退できる、科学のシールド。",
+        "ko": "과학 방패가 유령으로 추정되는 적을 일시적으로 밀어냅니다.",
+        "zh-TW": "一個乍聽之下很科學的護盾，能夠讓你暫時擊退沒意外是幽靈的敵人。",
+        "uk": "Наукова розробка. Тимчасово відштовхує так званих примарних ворогів."
+      }
+    }
+  },
+  "4019": {
+    "description": {
+      "_value": {
+        "en": "Relaxing shield temporarily slows enemies down.",
+        "fr": "Bouclier relaxant qui ralentit temporairement les ennemis.",
+        "it": "Scudo rilassante che rallenta temporaneamente i nemici.",
+        "de": "Ein entspannender Schild, der Gegner vorübergehend verlangsamt.",
+        "es": "Escudo relajante que ralentiza temporalmente a los enemigos.",
+        "pt-BR": "Escudo relaxante que causa lentidão temporária em inimigos.",
+        "pl": "Relaksująca tarcza tymczasowo spowalnia wrogów.",
+        "ru": "Успокаивающий щит, который временно замедляет врагов.",
+        "tr": "Bu iç ferahlatan kalkan geçici olarak düşmanları yavaşlatır.",
+        "zh-CN": "令人放松的护盾，可暂时使敌人减速。",
+        "ja": "敵の動きを一時的に遅くしてくれる、リラックス系シールド。",
+        "ko": "안락한 방패가 적의 이동 속도를 일시적으로 늦춥니다.",
+        "zh-TW": "一個讓人感到放鬆的護盾，能夠暫時減緩敵人的移動速度。",
+        "uk": "Щит спокою. Тимчасово вповільнює ворогів."
+      }
+    }
+  },
+  "4020": {
+    "description": {
+      "_value": {
+        "en": "Traumatic shield temporarily pushes enemies away at fixed intervals.",
+        "fr": "Bouclier traumatique qui repousse temporairement les ennemis à intervalles réguliers.",
+        "it": "Scudo traumatico che respinge temporaneamente i nemici a intervalli regolari.",
+        "de": "Traumaverursachender Schild, der Gegner vorübergehend in bestimmten Abständen zurückstößt.",
+        "es": "Escudo traumático que empuja temporalmente a los enemigos a intervalos fijos.",
+        "pt-BR": "Escudo traumático que afasta inimigos temporariamente em intervalos fixos.",
+        "pl": "Traumatyczna tarcza tymczasowo odpycha wrogów w stałych odstępach czasu.",
+        "ru": "Травмирующий щит, который временно отталкивает врагов через равные промежутки времени.",
+        "tr": "Bu travmatik kalkan, düşmanları belirli aralıklarla geçici olarak iter.",
+        "zh-CN": "激发创伤的护盾，每隔一段时间可暂时推开敌人。",
+        "ja": "一定の間隔で敵を一時的に押し返す、トラウマ系シールド。",
+        "ko": "충격적인 방패가 일정한 간격으로 적을 일시적으로 밀어냅니다.",
+        "zh-TW": "一個在大家心裡留下嚴重創傷的護盾，能夠每隔固定一段時間暫時擊退敵人。",
+        "uk": "Щит травми. Тимчасово відштовхує ворогів через певні проміжки часу."
+      }
+    }
+  },
+  "4021": {
+    "description": {
+      "_value": {
+        "en": "Damage of 1 or more is paid with gold coins before HP. 1 coin blocks 1 damage.",
+        "fr": "Les dégâts subis sont absorbés par vos pièces d'or avant d'affecter vos PV. 1 pièce d'or bloque 1 dégât.",
+        "it": "I danni pari a 1 o più costano monete d'oro prima di costare PS. Una moneta blocca un danno.",
+        "de": "Schaden, der 1 oder höher beträgt, wird zuerst mit Goldmünzen, dann mit LP beglichen. 1 Münze blockt 1 Schaden.",
+        "es": "El daño de 1 o más se paga con monedas de oro antes que con PS. 1 moneda bloquea 1 de daño.",
+        "pt-BR": "Dano de 1 ou mais é pago com moedas de ouro antes de PV. 1 moeda bloqueia 1 de dano.",
+        "pl": "Za obrażenia wynoszące 1 lub więcej płaci się złotymi monetami przed PZ. 1 złota moneta blokuje obrażenia 1.",
+        "ru": "Урон от 1 единицы и выше расходует золотые монеты вместо здоровья. 1 монета блокирует 1 единицу урона.",
+        "tr": "1 veya daha fazla hasar aldığında HP yerine altın akçe kaybedersin. 1 akçe 1 hasar engeller.",
+        "zh-CN": "不低于1的伤害在扣除生命值前，先用金币抵扣。1枚金币抵扣1点伤害。",
+        "ja": "HPを失う前に、1以上のダメージを金貨で支払う。金貨1枚につき1ダメージ防ぐことができる。",
+        "ko": "피해를 1 이상 받으면 HP보다 금화가 먼저 차감됩니다. 금화 1개는 피해 1을 막습니다.",
+        "zh-TW": "會先以金幣抵銷 1 點（含）以上的傷害，金幣都用盡了之後，才會開始扣生命值。1 枚金幣可以抵銷 1 點的傷害。",
+        "uk": "Шкода від 1 од. й більше спершу оплачується золотими монетами, а не ОЗ. 1 монета блокує 1 од. шкоди."
+      }
+    }
+  },
+  "4022": {
+    "description": {
+      "_value": {
+        "en": "Touching a destructible destroys it.",
+        "fr": "Les éléments destructibles se détruisent lorsque vous les touchez.",
+        "it": "Toccare un oggetto distruttibile basta a distruggerlo.",
+        "de": "Zerstörbare Objekte können durch Berührung zerstört werden.",
+        "es": "Tocar un objeto destruible lo destruye.",
+        "pt-BR": "Tocar um item destrutível o destrói.",
+        "pl": "Dotknięcie obiektu zniszczalnego powoduje jego zniszczenie.",
+        "ru": "Касание разрушаемых объектов уничтожает их.",
+        "tr": "Bir parçalanabilire dokunmak onu yok eder.",
+        "zh-CN": "触碰可破坏物品时，会将其摧毁。",
+        "ja": "破壊可能アイテムに触れると破壊する。",
+        "ko": "파괴 가능한 물체에 닿으면 파괴합니다.",
+        "zh-TW": "只要碰觸一下，就可以破壞可摧毀的物品。",
+        "uk": "Дотик до крихкого об’єкта руйнує його."
+      }
+    }
+  },
+  "4023": {
+    "description": {
+      "_value": {
+        "en": "Amount increases by your current Revivals.",
+        "fr": "La quantité augmente en fonction de vos résurrections.",
+        "it": "La Quantità aumenta del valore delle tue Resurrezioni.",
+        "de": "Menge erhöht sich je nach deinen aktuellen Wiederbelebungen.",
+        "es": "La cantidad aumenta según tus resurrecciones actuales.",
+        "pt-BR": "Quantidade aumenta conforme o seu número atual de Ressurreições.",
+        "pl": "Ilość zwiększona o bieżącą liczbę Wskrzeszeń.",
+        "ru": "Боезапас увеличивается на текущее значение оживлений.",
+        "tr": "Mevcut Canlanmalar Miktar'ı artırır.",
+        "zh-CN": "发射数量会随着当前的复活机会而增加。",
+        "ja": "現在持っている復活に応じて量が増加する。",
+        "ko": "현재 부활 횟수만큼 수량이 증가합니다.",
+        "zh-TW": "根據你目前的復活次數來提高投射物數量。",
+        "uk": "Кількість зростає залежно від поточних оживлень."
+      }
+    }
+  },
+  "4024": {
+    "description": {
+      "_value": {
+        "en": "All weapons fire an extra time at a fixed interval.",
+        "fr": "Toutes les armes s'activent une fois supplémentaire à intervalles réguliers.",
+        "it": "Tutte le armi sparano una volta in più a intervalli regolari.",
+        "de": "Alle Waffen feuern ein zusätzliches Mal in bestimmten Abständen.",
+        "es": "Todas las armas disparan una vez más a intervalos fijos.",
+        "pt-BR": "Todas as armas ganham um disparo extra a um intervalo fixo.",
+        "pl": "Wszystkie bronie wystrzeliwują dodatkowy raz w stałych odstępach czasu.",
+        "ru": "Всё оружие стреляет ещё один раз через фиксированный промежуток времени.",
+        "tr": "Tüm silahlar belli aralıklarla bir kez daha ateşlenir.",
+        "zh-CN": "每隔一段时间，所有武器额外发射一次。",
+        "ja": "すべての武器が一定の間隔で追加射撃を放つ。",
+        "ko": "모든 무기가 일정한 간격으로 한 번 더 발사합니다.",
+        "zh-TW": "每隔固定一段時間，額外發動一次所有的武器。",
+        "uk": "Уся зброя стріляє ще раз через певні проміжки часу."
+      }
+    }
+  },
+  "4025": {
+    "description": {
+      "_value": {
+        "en": "Nduja Fritta deals double damage.",
+        "fr": "Nduja Fritta inflige des dégâts doublés.",
+        "it": "Nduja Fritta infligge il doppio dei danni.",
+        "de": "Nduja Fritta verursacht doppelten Schaden.",
+        "es": "La Nduja Fritta causa el doble de daño.",
+        "pt-BR": "Nduja Fritta causa o dobro de dano.",
+        "pl": "Nduja Fritta zadaje podwójne obrażenia.",
+        "ru": "Ндуя фритта наносит двойной урон.",
+        "tr": "Nduja Fritta iki kat hasar verir.",
+        "zh-CN": "辣香肠酱造成双倍伤害。",
+        "ja": "ンドゥヤ・フリッタのダメージが2倍になる。",
+        "ko": "은두자 프리타가 피해를 2배로 줍니다.",
+        "zh-TW": "義式辣香腸薄餅的傷害加倍。",
+        "uk": "Ндуя Фрітта завдає подвійної шкоди."
+      }
+    }
+  },
+  "4026": {
+    "description": {
+      "_value": {
+        "en": "You can walk through walls.",
+        "fr": "Vous pouvez traverser les murs.",
+        "it": "Puoi attraversare i muri.",
+        "de": "Du kannst durch Wände gehen.",
+        "es": "Puedes atravesar muros.",
+        "pt-BR": "Você pode atravessar paredes.",
+        "pl": "Możesz przechodzić przez ściany.",
+        "ru": "Вы можете проходить сквозь стены.",
+        "tr": "Duvarların içinden geçebilirsin.",
+        "zh-CN": "你可以穿墙行走。",
+        "ja": "壁を通り抜けることができる。",
+        "ko": "벽을 통과해 이동할 수 있습니다.",
+        "zh-TW": "讓你可以穿牆行走。",
+        "uk": "Ви можете ходити крізь стіни."
+      }
+    }
+  },
+  "6003": {
+    "description": {
+      "_value": {
+        "en": "HP-Critical: triggers a Sorbetto.",
+        "fr": "Résilience : déclenche un Sorbetto.",
+        "it": "PS critici: attiva un Sorbetto.",
+        "de": "Kritischer LP-Wert: Ein Sorbetto wird ausgelöst.",
+        "es": "PS en punto crítico: activa un sorbetto.",
+        "pt-BR": "PV/Crítico: ativa um Sorbetto.",
+        "pl": "Krytyczny poziom zdrowia: wyzwala Sorbetto.",
+        "ru": "Крит. уровень здоровья: активирует Сорбетто.",
+        "tr": "Kritik HP: bir Sorbetto tetikler.",
+        "zh-CN": "濒死时：触发雪芭。",
+        "ja": "HP-クリティカル：ソルベットを発動。",
+        "ko": "HP 위기: 소르베토를 발동합니다.",
+        "zh-TW": "生命值過低時：觸發一次「雪酪」的效果。",
+        "uk": "Крит. рівень ОЗ: запускає Сорбет."
+      }
+    }
+  },
+  "6004": {
+    "description": {
+      "_value": {
+        "en": "HP-Critical: triggers a Rosary.",
+        "fr": "Résilience : déclenche un Chapelet.",
+        "it": "PS critici: attiva un Rosario.",
+        "de": "Kritischer LP-Wert: Ein Rosenkranz wird ausgelöst.",
+        "es": "PS en punto crítico: activa un rosario.",
+        "pt-BR": "PV/Crítico: ativa um Rosário.",
+        "pl": "Krytyczny poziom zdrowia: wyzwala Różaniec.",
+        "ru": "Крит. уровень здоровья: активирует Чётки.",
+        "tr": "Kritik HP: bir Tespih tetikler.",
+        "zh-CN": "濒死时：触发玫瑰念珠。",
+        "ja": "HP-クリティカル：ロザリオを発動。",
+        "ko": "HP 위기: 묵주를 발동합니다.",
+        "zh-TW": "生命值過低時：觸發一次「玫瑰念珠」的效果。",
+        "uk": "Крит. рівень ОЗ: запускає Чотки."
+      }
+    }
+  },
+  "6005": {
+    "description": {
+      "_value": {
+        "en": "HP-Critical: triggers an Orologion.",
+        "fr": "Résilience : déclenche un Orologion.",
+        "it": "PS critici: attiva un Orologion.",
+        "de": "Kritischer LP-Wert: Ein Orologion wird ausgelöst.",
+        "es": "PS en punto crítico: activa un reloj mágico.",
+        "pt-BR": "PV/Crítico: ativa um Orologion.",
+        "pl": "Krytyczny poziom zdrowia: wyzwala Orologion.",
+        "ru": "Крит. уровень здоровья: активирует Часослов.",
+        "tr": "Kritik HP: bir Zamantutan tetikler.",
+        "zh-CN": "濒死时：触发时祷怀表。",
+        "ja": "HP-クリティカル：懐中時計を発動。",
+        "ko": "HP 위기: 회중시계를 발동합니다.",
+        "zh-TW": "生命值過低時：觸發一次「時禱懷錶」的效果。",
+        "uk": "Крит. рівень ОЗ: запускає Часолов."
+      }
+    }
+  },
+  "6006": {
+    "description": {
+      "_value": {
+        "en": "HP-Critical: triggers a Vacuum.",
+        "fr": "Résilience : déclenche un Vortex.",
+        "it": "PS critici: attiva un Risucchio.",
+        "de": "Kritischer LP-Wert: Ein Vakuum wird ausgelöst.",
+        "es": "PS en punto crítico: activa un aspiragemas.",
+        "pt-BR": "PV/Crítico: ativa um Aspirador.",
+        "pl": "Krytyczny poziom zdrowia: wyzwala Próżnię.",
+        "ru": "Крит. уровень здоровья: активирует Вакуум.",
+        "tr": "Kritik HP: bir Vakum tetikler.",
+        "zh-CN": "濒死时：触发聚星宝珠。",
+        "ja": "HP-クリティカル：吸引のオーブを発動。",
+        "ko": "HP 위기: 흡입기를 발동합니다.",
+        "zh-TW": "生命值過低時：觸發一次「聚星寶珠」的效果。",
+        "uk": "Крит. рівень ОЗ: запускає Вакуум."
+      }
+    }
+  },
+  "7004": {
+    "description": {
+      "_value": {
+        "en": "Overheal +16: triggers an Nduja Fritta.",
+        "fr": "Surguérison +16 : déclenche un Nduja Fritta.",
+        "it": "=+16 oltre la salute massima: attiva una Nduja Fritta.",
+        "de": "Überheilung um +16: Eine Nduja Fritta wird ausgelöst.",
+        "es": "Curación +16 de más: activa una Nduja Fritta.",
+        "pt-BR": "Vida excessiva +16: ativa uma Nduja Fritta.",
+        "pl": "Nadmierne uleczenie +16: wyzwala Nduja Frittę.",
+        "ru": "Избыточное лечение +16: активирует Ндую фритту.",
+        "tr": "Aşırı İyileşme +16: bir Nduja Fritta tetikler.",
+        "zh-CN": "过度治疗+16时：触发辣香肠酱。",
+        "ja": "オーバーヒール+16：ンドゥヤ・フリッタを発動。",
+        "ko": "=+16 과잉 치유: 은두자 프리타를 발동합니다.",
+        "zh-TW": "超額治療 +16 點：觸發一次「義式辣香腸薄餅」的效果。",
+        "uk": "Надмірне зцілення +16: запускає Ндую Фрітту."
+      }
+    }
+  },
+  "7005": {
+    "description": {
+      "_value": {
+        "en": "Overheal +16: fires your starting weapon.",
+        "fr": "Surguérison +16 : active votre arme de départ.",
+        "it": "=+16 oltre la salute massima: attiva la tua arma iniziale.",
+        "de": "Überheilung um +16: Feuert deine Startwaffe.",
+        "es": "Curación +16 de más: dispara tu arma inicial.",
+        "pt-BR": "Vida excessiva +16: dispara sua arma inicial.",
+        "pl": "Nadmierne uleczenie +16: aktywuje broń początkową.",
+        "ru": "Избыточное лечение +16: стреляет из вашего стартового оружия.",
+        "tr": "Aşırı İyileşme +16: başlangıç silahını ateşler.",
+        "zh-CN": "过度治疗+16时：发射你的初始武器。",
+        "ja": "オーバーヒール+16：開始時武器を発射する。",
+        "ko": "=+16 과잉 치유: 시작 무기를 발사합니다.",
+        "zh-TW": "超額治療 +16 點：發動你的起始武器。",
+        "uk": "Надмірне зцілення +16: запускає початкову зброю."
+      }
+    }
+  },
+  "7006": {
+    "description": {
+      "_value": {
+        "en": "Overheal +32: gains a random stat bonus.",
+        "fr": "Surguérison +32 : obtient un bonus de statistique aléatoire.",
+        "it": "=+32 oltre la salute massima: guadagni un bonus per una statistica casuale.",
+        "de": "Überheilung um +32: Erhält einen zufälligen Wertebonus.",
+        "es": "Curación +32 de más: gana una bonificación de atributo aleatoria.",
+        "pt-BR": "Vida excessiva +32: concede um bônus de atributo aleatório.",
+        "pl": "Nadmierne uleczenie +32: otrzymuje losową premię do parametrów.",
+        "ru": "Избыточное лечение +32: даёт случайный бонус к характеристикам.",
+        "tr": "Aşırı İyileşme +32: rastgele bir istatistik bonusu kazanır.",
+        "zh-CN": "过度治疗+32时：获得一项随机属性加成。",
+        "ja": "オーバーヒール+32：ランダムなステータスボーナスを獲得。",
+        "ko": "=+32 과잉 치유: 무작위 능력치 보너스를 획득합니다.",
+        "zh-TW": "超額治療 +32 點：隨機獲得一組屬性數值加成。",
+        "uk": "Надмірне зцілення +32: дає випадковий бонус до характеристики."
+      }
+    }
+  },
+  "7007": {
+    "description": {
+      "_value": {
+        "en": "Overheal +16: gains +30% MoveSpeed for 10 to 100 seconds based on the overheal.",
+        "fr": "Surguérison +16 : obtient +30 % de vitesse de déplacement pendant 10 à 100 secondes en fonction de la surguérison.",
+        "it": "=+16 oltre la salute massima: +30% alla Velocità di movimento da 10 a 100 secondi in base alla salute in eccesso.",
+        "de": "Überheilung um +16: +30% Bewegungstempo für 10 bis 100 Sek., basierend auf der Überheilung.",
+        "es": "Curación +16 de más: gana +30 % de velocidad de movimiento de 10 a 100 segundos según la curación de más.",
+        "pt-BR": "Vida excessiva +16: concede +30% de Velocidade de Movimento por 10 a 100 segundos com base na vida excessiva.",
+        "pl": "Nadmierne uleczenie +16: otrzymuje +30% Prędkości ruchu na 10 do 100 sekund w zależności od nadwyżki uleczenia.",
+        "ru": "Избыточное лечение +16: даёт +30% к скорости движения на 10–100 секунд в зависимости от величины избыточного лечения.",
+        "tr": "Aşırı İyileşme +16: aşırı iyileşmeye bağlı olarak 10 ila 100 saniye arası +%30 Hareket Hızı kazanır.",
+        "zh-CN": "过度治疗+16时：移动速度+30%，持续10到100秒，具体取决于过度治疗量。",
+        "ja": "オーバーヒール+16：オーバーヒールに応じて、10〜100秒間素早さが+30%増加する。",
+        "ko": "16 과잉 치유: 과잉 치유량에 따라 10~100초 동안 이동 속도가 +30% 증가합니다.",
+        "zh-TW": "超額治療 +16 點：根據你的超額治療量獲得 +30% 的移動速度，其效果會持續 10 至 100 秒。",
+        "uk": "Надмірне зцілення +16: дає +30% до швидкості руху на 10–100 с залежно від його обсягу."
+      }
+    }
+  },
+  "9000": {
+    "description": {
+      "_value": {
+        "en": "Summons an invulnerable Brownie follower with a random behavior.",
+        "fr": "Invoque un disciple Brownie invulnérable au comportement aléatoire.",
+        "it": "Invoca un seguace Brownie invulnerabile con un comportamento casuale.",
+        "de": "Beschwört einen unverwundbaren Topasi mit zufälligem Verhalten.",
+        "es": "Invoca un seguidor brownie invulnerable con un comportamiento aleatorio.",
+        "pt-BR": "Invoca um Brownie invulnerável de comportamento aleatório para seguir você.",
+        "pl": "Wzywa niezniszczalnego wyznawcę Skrzata o losowym zachowaniu.",
+        "ru": "Призывает неуязвимого спутника-брауни со случайным поведением.",
+        "tr": "Rastgele davranan dokunulmaz bir Brownie takipçi çağırır.",
+        "zh-CN": "召唤一个具有一种随机行为的无敌棕精灵随从。",
+        "ja": "ランダムな行動を取る無敵のブラウニーのフォロワーを召喚する。",
+        "ko": "무작위 행동을 하는 무적 브라우니 사역마를 소환합니다.",
+        "zh-TW": "召喚一隻行事自由的無敵棕精靈僕從。",
+        "uk": "Викликає невразливого послідовника-брауні, чию поведінку неможливо передбачити."
+      }
+    }
+  },
+  "10000": {
+    "description": {
+      "_value": {
+        "en": "LastBreath: triggers a Rosary.",
+        "fr": "Dernier souffle : déclenche un Chapelet.",
+        "it": "Ultima esalazione: attiva un Rosario.",
+        "de": "Letzter Atem: Ein Rosenkranz wird ausgelöst.",
+        "es": "Último aliento: activa un rosario.",
+        "pt-BR": "Último Suspiro: ativa um Rosário.",
+        "pl": "Ostatnie tchnienie: wyzwala Różaniec.",
+        "ru": "Последний вздох: активирует Чётки.",
+        "tr": "Son Nefes: bir Tespih tetikler.",
+        "zh-CN": "最后一息时：触发玫瑰念珠。",
+        "ja": "最後の吐息：ロザリオを発動。",
+        "ko": "최후의 숨결: 묵주를 발동합니다.",
+        "zh-TW": "最後掙扎：觸發一次「玫瑰念珠」的效果。",
+        "uk": "Останній подих: запускає Чотки."
+      }
+    }
+  },
+  "11000": {
+    "description": {
+      "_value": {
+        "en": "When invulnerability ends there is a Luck-based chance to repeat it for the same duration.",
+        "fr": "Lorsque la période d'invulnérabilité prend fin, une nouvelle période de même durée peut se déclencher en fonction de votre chance.",
+        "it": "Quando l'invulnerabilità si esaurisce, c'è una probabilità basata sulla fortuna di riattivarla con la stessa durata.",
+        "de": "Wenn Unverwundbarkeit endet, besteht eine glücksbasierte Chance, dass sie noch einmal für die gleiche Dauer ausgelöst wird.",
+        "es": "Cuando termina el estado de invulnerabilidad, hay una probabilidad según la suerte de repetirla con la misma duración.",
+        "pt-BR": "Quando a invulnerabilidade acaba, há uma chance com base na Sorte de repeti-la pela mesma duração.",
+        "pl": "Gdy niezniszczalność dobiegnie końca, istnieje zależna od Szczęścia szansa, że zostanie powtórzona na taki sam czas.",
+        "ru": "Когда неуязвимость заканчивается, есть шанс (зависящий от удачи) продлить её на то же время.",
+        "tr": "Dokunulmazlık bittiğinde Şansa dayalı bir ihtimalle aynı süreyle tekrar başlar.",
+        "zh-CN": "无敌状态结束时，有一定几率（受运气影响）再次进入相同时长的无敌状态。",
+        "ja": "無敵状態が終了すると、運に基づいて同じ持続時間で無敵状態を繰り返す可能性がある。",
+        "ko": "무적 상태가 끝나면 행운에 따라 같은 지속 시간 동안 무적 상태를 다시 발동할 확률이 있습니다.",
+        "zh-TW": "在無敵狀態結束之後，有一定的機率（取決於運氣數值高低）能夠再次觸發相同時長的無敵效果。",
+        "uk": "Після завершення невразливості може повторно активувати її на той самий час (залежить від удачі)."
+      }
+    }
+  },
+  "11001": {
+    "description": {
+      "_value": {
+        "en": "When invulnerability ends you lose 2% of current HP and explode for that damage.",
+        "fr": "Lorsque la fenêtre d'invulnérabilité se termine, vous perdez 2 % de vos PV actuels et provoquez une explosion de valeur égale.",
+        "it": "Quando l'invulnerabilità si esaurisce, perdi il 2% dei tuoi PS attuali. Viene generata un'esplosione dello stesso valore.",
+        "de": "Wenn Unverwundbarkeit endet, verlierst du 2% deiner aktuellen LP, explodierst und verursachst Schaden in der Höhe.",
+        "es": "Cuando termina el estado de invulnerabilidad, pierdes el 2 % de tus PS actuales y explotas para causar ese daño.",
+        "pt-BR": "Quando a invulnerabilidade acaba, você perde 2% dos PV atuais e explode por esse dano.",
+        "pl": "Gdy niezniszczalność dobiegnie końca, tracisz 2% obecnych PZ w wyniku eksplozji.",
+        "ru": "Когда неуязвимость заканчивается, вы теряете 2% от текущего здоровья и взрываетесь, нанося этот урон.",
+        "tr": "Dokunulmazlık bittiğinde mevcut HP'nin %2'sini kaybedip patlayarak bu kadar hasar verirsin.",
+        "zh-CN": "无敌状态结束时，当前生命值损失2%，并引发等量伤害值的爆炸。",
+        "ja": "無敵状態が終了すると、現在のHPを2%失い、そのダメージ分爆発する。",
+        "ko": "무적 상태가 끝나면 현재 HP의 2%를 잃고, 그 피해량만큼 폭발합니다.",
+        "zh-TW": "在無敵狀態結束之後，犧牲 2% 的當前生命值並造成相應數值的爆炸傷害。",
+        "uk": "Після завершення невразливості ви втрачаєте 2% від поточних ОЗ і вибухаєте, завдаючи стільки ж шкоди."
+      }
+    }
+  },
+  "12000": {
+    "description": {
+      "_value": {
+        "en": "Touching enemies has a Luck-based chance to turn them bouncy.",
+        "fr": "Votre chance détermine la probabilité de rendre les ennemis rebondissants au contact.",
+        "it": "Toccare i nemici ha una probabilità basata sulla Fortuna di rendere i nemici elastici.",
+        "de": "Beim Berühren von Gegnern besteht eine glücksbasierte Chance, dass sie anfangen abzuprallen.",
+        "es": "Tocar a los enemigos tiene una probabilidad según la suerte de hacer que reboten.",
+        "pt-BR": "Ao tocar nos inimigos, há uma chance com base na Sorte de torná-los ricocheteantes.",
+        "pl": "Istnieje zależna od Szczęścia szansa, że dotknięci wrogowie zaczną się odbijać.",
+        "ru": "Касание врагов с шансом, зависящим от удачи, делает их отскакивающими.",
+        "tr": "Düşmanlara dokunmak Şansa dayalı bir ihtimalle onları sektirir.",
+        "zh-CN": "触碰敌人有一定几率（受运气影响）让敌人弹跳起来。",
+        "ja": "敵に触れると、運によって跳ね返り状態を付与する可能性あり。",
+        "ko": "적과 접촉하면 행운에 따라 적이 튕기는 상태가 될 확률이 있습니다.",
+        "zh-TW": "在你觸碰到敵人的時候，有一定的機率（取決於運氣數值高低）能夠將對方變成一個跳跳單位。",
+        "uk": "Під час дотику вороги можуть відстрибувати (залежить від удачі)."
+      }
+    }
+  },
+  "12001": {
+    "description": {
+      "_value": {
+        "en": "While invulnerable enemies you touch turn into gold.",
+        "fr": "Les ennemis que vous touchez en étant invulnérable se transforment en pièces d'or.",
+        "it": "Quando sei invulnerabile, i nemici che tocchi si trasformano in monete d'oro.",
+        "de": "Du verwandelst Gegner durch Berühren in Gold, während du unverwundbar bist.",
+        "es": "Mientras eres invulnerable, los enemigos que tocas se convierten en oro.",
+        "pt-BR": "Quando invulnerável, inimigos tocados se transformam em ouro.",
+        "pl": "Podczas niezniszczalności dotknięci wrogowie zamieniają się w złoto.",
+        "ru": "Пока вы неуязвимы, враги, которых вы касаетесь, превращаются в золото.",
+        "tr": "Dokunulmazken dokunduğun düşmanlar altına dönüşür.",
+        "zh-CN": "无敌状态下，你触碰的敌人变成金币。",
+        "ja": "無敵状態の間敵に触れると、相手が金貨に変わる。",
+        "ko": "무적 상태에서 접촉한 적을 금으로 바꿉니다.",
+        "zh-TW": "在你處於無敵狀態的期間，將觸碰到的敵人化為金幣。",
+        "uk": "Коли ви невразливі, дотик до ворогів перетворює їх на золото."
+      }
+    }
+  },
+  "13000": {
+    "description": {
+      "_value": {
+        "en": "Each gold gained has a 2% chance per gold to buy +1% Might.",
+        "fr": "Chaque pièce d'or obtenue a 2 % de chance d'acheter +1 % de puissance.",
+        "it": "Ogni moneta d'oro guadagnata ha il 2% di possibilità di acquistare +1% di Potenza.",
+        "de": "Pro erhaltenem Gold besteht eine 2%ige Chance pro Gold, +1% Macht zu kaufen.",
+        "es": "Cada vez que se obtiene oro, hay un 2 % de probabilidad por moneda de comprar +1 % de poder.",
+        "pt-BR": "Cada ouro recebido tem 2% de chance por ouro de comprar +1% de Poder.",
+        "pl": "Każda zdobyta sztuka złota ma 2% na zakup +1% Mocy.",
+        "ru": "Каждая полученная монета даёт шанс 2% за единицу золота купить +1% к силе.",
+        "tr": "Kazandığın her altınla, altın başına %2 şansla +%1 Kuvvet satın alırsın.",
+        "zh-CN": "每当获得金币时，每枚金币有2%的几率购买+1%力量。",
+        "ja": "金貨を獲得するごとに、金貨1枚につき2%の確率で攻撃力を+1%購入できる。",
+        "ko": "골드를 획득하면 골드 1당 2% 확률로 공격력 +1%를 구매합니다.",
+        "zh-TW": "每獲得 1 枚金幣，有 2% 的機率能夠藉此購買 +1% 的力量。",
+        "uk": "Кожна монета зі здобутого золота з шансом 2% купує 1% до сили."
+      }
+    }
+  },
+  "14000": {
+    "description": {
+      "_value": {
+        "en": "While invulnerable Recovery is doubled.",
+        "fr": "La guérison est doublée lorsque vous êtes invulnérable.",
+        "it": "Quando sei invulnerabile, Recupero è raddoppiato.",
+        "de": "Erholung ist verdoppelt, während du unverwundbar bist.",
+        "es": "Mientras eres invulnerable, la recuperación se duplica.",
+        "pt-BR": "Enquanto invulnerável, a Recuperação é dobrada.",
+        "pl": "Podczas niezniszczalności Odzyskiwanie wzrasta dwukrotnie.",
+        "ru": "Пока вы неуязвимы, регенерация удваивается.",
+        "tr": "Dokunulmazken İyileşme iki katına çıkar.",
+        "zh-CN": "无敌状态下，恢复量翻倍。",
+        "ja": "無敵状態の間は回復力が2倍になる。",
+        "ko": "무적 상태일 때 회복력이 2배로 증가합니다.",
+        "zh-TW": "在處於無敵狀態的期間，生命恢復量加倍。",
+        "uk": "Під час невразливості регенерація подвоюється."
+      }
+    }
+  },
+  "15000": {
+    "description": {
+      "_value": {
+        "en": "Grants invulnerability during Gold Fever.",
+        "fr": "Octroie invulnérabilité pendant Pluie d'or.",
+        "it": "Dona invulnerabilità durante la Febbre dell'oro.",
+        "de": "Verleiht Unverwundbarkeit während Goldrausch.",
+        "es": "Otorga invulnerabilidad durante la fiebre del oro.",
+        "pt-BR": "Concede invulnerabilidade durante a Febre de Ouro.",
+        "pl": "Przyznaje niezniszczalność podczas Gorączki Złota.",
+        "ru": "Дарует неуязвимость во время Золотой лихорадки.",
+        "tr": "Altın Kasırgası sırasında dokunulmazlık verir.",
+        "zh-CN": "淘金狂潮期间，获得无敌状态。",
+        "ja": "ゴールドフィーバー中は無敵状態になる。",
+        "ko": "황금의 피버타임 동안 무적 상태가 됩니다.",
+        "zh-TW": "在淘金狂潮的效果期間，獲得無敵效果。",
+        "uk": "Дає невразливість під час Золотої лихоманки."
+      }
+    }
+  },
+  "16000": {
+    "description": {
+      "_value": {
+        "en": "Defeated enemies might drop gold coins. Enemies always drop gold coins if defeated by a FIRE-type weapon.",
+        "fr": "Les ennemis vaincus peuvent lâcher des pièces d'or. Les ennemis lâchent toujours des pièces d'or s'ils sont vaincus par une arme de type FEU.",
+        "it": "I nemici sconfitti possono rilasciare monete d'oro. Se uccisi con un'arma di tipo Fuoco, la probabilità è del 100%.",
+        "de": "Besiegte Gegner können Goldmünzen fallen lassen. Gegner lassen immer Goldmünzen fallen, wenn sie von einer FEUERbasierten Waffe besiegt wurden.",
+        "es": "Puede que los enemigos derrotados suelten monedas de oro. Los enemigos siempre sueltan monedas de oro si los derrotas con un arma de FUEGO.",
+        "pt-BR": "Inimigos derrotados podem conceder moedas de ouro. Inimigos sempre concedem moedas de ouro se derrotados por uma arma de tipo fogo.",
+        "pl": "Pokonani wrogowie mogą pozostawić złote monety. Wrogowie pozostawiają złote monety zawsze, gdy zostaną pokonani przy użyciu broni ognistego typu.",
+        "ru": "Побеждённые враги могут оставлять золотые монеты. Враги всегда оставляют золотые монеты при гибели от огненного оружия.",
+        "tr": "Öldürülen düşmanlar altın akçe düşürebilir. Düşmanlar, ATEŞ tipi silahlarla öldürüldüğünde her zaman altın akçe düşürür.",
+        "zh-CN": "落败的敌人可能会掉落金币。被火焰类型武器击败的敌人必定掉落金币。",
+        "ja": "敵を倒すと、金貨をドロップする可能性がある。敵を炎系の武器で倒すと、確実に金貨をドロップする。",
+        "ko": "처치한 적이 금화를 떨어뜨릴 수도 있습니다. 적을 화염 속성 무기로 처치하면 적이 항상 금화를 떨어뜨립니다.",
+        "zh-TW": "被擊敗的敵人有機率會掉落金幣。以火屬性武器擊敗的敵人必定會掉落金幣。",
+        "uk": "Знищені вороги можуть викидати золоті монети. Вони завжди залишають монети, якщо знищити їх ВОГНЕПАЛОМ."
+      }
+    }
+  },
+  "17000": {
+    "description": {
+      "_value": {
+        "en": "Every 5 levels each hidden weapon gains 1 level up.",
+        "fr": "Chaque arme cachée gagne 1 niveau tous les 5 niveaux.",
+        "it": "Ogni cinque livelli, ogni arma nascosta guadagna un livello.",
+        "de": "Versteckte Waffen erhalten alle 5 Levelaufstiege einen Levelaufstieg.",
+        "es": "Cada 5 niveles, cada arma oculta sube 1 nivel.",
+        "pt-BR": "A cada 5 níveis, cada arma oculta sobe 1 nível.",
+        "pl": "Co 5 poziomów każda ukryta broń awansuje o 1 poziom.",
+        "ru": "Каждые 5 уровней каждое скрытое оружие получает повышение на 1 уровень.",
+        "tr": "Her 5 seviyede bir, her gizli silah 1 seviye atlar.",
+        "zh-CN": "每5级，每件隐藏武器升1级。",
+        "ja": "5レベルごとに、それぞれの隠し武器が1レベルアップする。",
+        "ko": "5레벨마다 각 숨겨진 무기의 레벨이 1씩 증가합니다.",
+        "zh-TW": "每升 5 級，各個隱藏武器的等級提升 1 級。",
+        "uk": "Кожні 5 рівнів уся прихована зброя отримує 1 новий рівень."
+      }
+    }
+  },
+  "18000": {
+    "description": {
+      "_value": {
+        "en": "Any Treasure Chest might allow Evolutions.",
+        "fr": "Les coffres au trésor peuvent permettre des évolutions.",
+        "it": "Ogni Forziere del tesoro potrebbe custodire Evoluzioni.",
+        "de": "Jede Schatztruhe kann Waffenverbesserungen auslösen.",
+        "es": "Cualquier cofre del tesoro puede permitir las evoluciones.",
+        "pt-BR": "Qualquer Baú do Tesouro pode permitir Evoluções.",
+        "pl": "Wszystkie skrzynie skarbów mogą zawierać ulepszenia.",
+        "ru": "Любой сундук с сокровищами может дать улучшения.",
+        "tr": "Her Hazine Sandığı'ndan da Evrim çıkabilir.",
+        "zh-CN": "任何宝箱都可能带来进化。",
+        "ja": "どの宝箱でも進化を獲得できる可能性がある。",
+        "ko": "모든 보물상자에서 진화가 가능할 수도 있습니다.",
+        "zh-TW": "所有的寶箱都有機會能夠為你帶來解放的選項。",
+        "uk": "Будь-яка скриня скарбів може дати Еволюції."
+      }
+    }
+  },
+  "19000": {
+    "description": {
+      "_value": {
+        "en": "Triggers a Rosary when a weapon evolves.",
+        "fr": "Déclenche un Chapelet lorsqu'une arme évolue.",
+        "it": "Attiva un Rosario quando migliori un'arma.",
+        "de": "Ein Rosenkranz wird ausgelöst, wenn eine Waffe verbessert wird.",
+        "es": "Activa un rosario al hacer evolucionar un arma.",
+        "pt-BR": "Ativa um Rosário quando uma arma é evoluída.",
+        "pl": "Po ulepszeniu broni wyzwala Różaniec.",
+        "ru": "Активирует Чётки при улучшении оружия.",
+        "tr": "Bir silah evriltildiğinde bir Tespih tetikler.",
+        "zh-CN": "进化武器时，触发玫瑰念珠。",
+        "ja": "武器が進化するとロザリオを発動。",
+        "ko": "무기가 진화하면 묵주를 발동합니다.",
+        "zh-TW": "在解放武器的時候，觸發一次「玫瑰念珠」的效果。",
+        "uk": "Запускає Чотки, коли зброя еволюціонує."
+      }
+    }
+  },
+  "19001": {
+    "description": {
+      "_value": {
+        "en": "Triggers a Vacuum when a weapon evolves.",
+        "fr": "Déclenche un Vortex lorsqu'une arme évolue.",
+        "it": "Attiva un Risucchio quando migliori un'arma.",
+        "de": "Ein Vakuum wird ausgelöst, wenn eine Waffe verbessert wird.",
+        "es": "Activa un aspiragemas al hacer evolucionar un arma.",
+        "pt-BR": "Ativa um Aspirador quando uma arma é evoluída.",
+        "pl": "Po ulepszeniu broni wyzwala Próżnię.",
+        "ru": "Активирует Вакуум при улучшении оружия.",
+        "tr": "Bir silah evriltildiğinde bir Vakum tetikler.",
+        "zh-CN": "进化武器时，触发聚星宝珠。",
+        "ja": "武器が進化すると、吸引のオーブを発動。",
+        "ko": "무기가 진화하면 흡입기를 발동합니다.",
+        "zh-TW": "在解放武器的時候，觸發一次「聚星寶珠」的效果。",
+        "uk": "Запускає Вакуум, коли зброя еволюціонує."
+      }
+    }
+  },
+  "20000": {
+    "description": {
+      "_value": {
+        "en": "Picking up gold triggers the main weapon.",
+        "fr": "L'arme principale s'active lorsque vous ramassez des pièces d'or.",
+        "it": "Raccogliere monete attiva l'arma principale.",
+        "de": "Das Aufsammeln von Gold löst die Hauptwaffe aus.",
+        "es": "El arma principal se activa al recoger oro.",
+        "pt-BR": "Coletar ouro ativa a arma principal.",
+        "pl": "Zbieranie złota uruchamia broń główną.",
+        "ru": "Сбор золота активирует основное оружие.",
+        "tr": "Altın toplamak ana silahı tetikler.",
+        "zh-CN": "拾取金币时，触发主武器。",
+        "ja": "金貨を拾うとメインの武器を発動する。",
+        "ko": "금화 획득 시 주 무기를 발동합니다.",
+        "zh-TW": "在拾取金幣的時候，發動你主要武器的效果。",
+        "uk": "Збирання золота запускає основну зброю."
+      }
+    }
+  },
+  "23000": {
+    "description": {
+      "_value": {
+        "en": "OnMinute: triggers a Rosary.",
+        "fr": "À la minute : déclenche un Chapelet.",
+        "it": "Al minuto: attiva un Rosario.",
+        "de": "Jede Minute: Ein Rosenkranz wird ausgelöst.",
+        "es": "Cada minuto: activa un rosario.",
+        "pt-BR": "A cada minuto: ativa um Rosário.",
+        "pl": "Co minutę: wyzwala Różaniec.",
+        "ru": "Каждую минуту: активирует Чётки.",
+        "tr": "O Dakika: bir Tespih tetikler.",
+        "zh-CN": "整分钟时：触发玫瑰念珠。",
+        "ja": "1分経過時：ロザリオを発動。",
+        "ko": "매분: 묵주를 발동합니다.",
+        "zh-TW": "每分鐘整：觸發一次「玫瑰念珠」的效果。",
+        "uk": "Щохвилини: запускає Чотки."
+      }
+    }
+  },
+  "23001": {
+    "description": {
+      "_value": {
+        "en": "OnMinute: triggers a Vacuum.",
+        "fr": "À la minute : déclenche un Vortex.",
+        "it": "Al minuto: attiva un Risucchio.",
+        "de": "Jede Minute: Ein Vakuum wird ausgelöst.",
+        "es": "Cada minuto: activa un aspiragemas.",
+        "pt-BR": "A cada minuto: ativa um Aspirador.",
+        "pl": "Co minutę: wyzwala Próżnię.",
+        "ru": "Каждую минуту: активирует Вакуум.",
+        "tr": "O Dakika: bir Vakum tetikler.",
+        "zh-CN": "整分钟时：触发聚星宝珠。",
+        "ja": "1分経過時：吸引のオーブを発動。",
+        "ko": "매분: 흡입기를 발동합니다.",
+        "zh-TW": "每分鐘整：觸發一次「聚星寶珠」的效果。",
+        "uk": "Таймер на 1 хв: запускає Вакуум."
+      }
+    }
+  },
+  "23002": {
+    "description": {
+      "_value": {
+        "en": "OnMinute: triggers a Nduja Fritta.",
+        "fr": "À la minute : déclenche un Nduja Fritta.",
+        "it": "Al minuto: attiva una Nduja Fritta.",
+        "de": "Jede Minute: Eine Nduja Fritta wird ausgelöst.",
+        "es": "Cada minuto: activa una Nduja Fritta.",
+        "pt-BR": "A cada minuto: ativa uma Nduja Fritta.",
+        "pl": "Co minutę: wyzwala Nduję Frittę.",
+        "ru": "Каждую минуту: активирует Ндую фритту.",
+        "tr": "O Dakika: bir Nduja Fritta tetikler.",
+        "zh-CN": "整分钟时：触发辣香肠酱。",
+        "ja": "1分経過時：ンドゥヤ・フリッタを発動。",
+        "ko": "매분: 은두자 프리타를 발동합니다.",
+        "zh-TW": "每分鐘整：觸發一次「義式辣香腸薄餅」的效果。",
+        "uk": "Таймер на 1 хв: запускає Ндую Фрітту."
+      }
+    }
+  },
+  "23003": {
+    "description": {
+      "_value": {
+        "en": "OnMinute: triggers a Sorbetto.",
+        "fr": "À la minute : déclenche un Sorbetto.",
+        "it": "Al minuto: attiva un Sorbetto.",
+        "de": "Jede Minute: Ein Sorbetto wird ausgelöst.",
+        "es": "Cada minuto: activa un sorbetto.",
+        "pt-BR": "A cada minuto: ativa um Sorbetto.",
+        "pl": "Co minutę: wyzwala Sorbetto.",
+        "ru": "Каждую минуту: активирует Сорбетто.",
+        "tr": "O Dakika: bir Sorbetto tetikler.",
+        "zh-CN": "整分钟时：触发雪芭。",
+        "ja": "1分経過時：ソルベットを発動。",
+        "ko": "매분: 소르베토를 발동합니다.",
+        "zh-TW": "每分鐘整：觸發一次「雪酪」的效果。",
+        "uk": "Таймер на 1 хв: запускає Сорбет."
+      }
+    }
+  },
+  "23004": {
+    "description": {
+      "_value": {
+        "en": "OnMinute: triggers an Orologion.",
+        "fr": "À la minute : déclenche un Orologion.",
+        "it": "Al minuto: attiva un Orologion.",
+        "de": "Jede Minute: Ein Orologion wird ausgelöst.",
+        "es": "Cada minuto: activa un reloj mágico.",
+        "pt-BR": "A cada minuto: ativa um Orologion.",
+        "pl": "Co minutę: wyzwala Orologion.",
+        "ru": "Каждую минуту: активирует Часослов.",
+        "tr": "O Dakika: bir Zamantutan tetikler.",
+        "zh-CN": "整分钟时：触发时祷怀表。",
+        "ja": "1分経過時：懐中時計を発動。",
+        "ko": "매분: 회중시계를 발동합니다.",
+        "zh-TW": "每分鐘整：觸發一次「時禱懷錶」的效果。",
+        "uk": "Таймер на 1 хв: запускає Часолов."
+      }
+    }
+  },
+  "100000": {
+    "description": {
+      "_value": {
+        "en": "Overheal: gains +0.2 MaxHP.",
+        "fr": "Obtient +0,2 % de PV max lors d'une surguérison.",
+        "it": "Cura oltre la salute massima: Salute massima aumentata di +0,2.",
+        "de": "Überheilung: Du erhältst +0,2 max. LP.",
+        "es": "Curación de más: gana +0,2 de PS máx.",
+        "pt-BR": "Vida excessiva: ganha +0,2 de Vida Máx.",
+        "pl": "Nadmierne uleczenie: otrzymuje +0,2 Maks. zdrowia.",
+        "ru": "Избыточное лечение: даёт +0,2 к макс. здоровью.",
+        "tr": "Aşırı İyileşme: +0.2 Maks HP kazanır.",
+        "zh-CN": "过度治疗时：生命值上限+0.2。",
+        "ja": "オーバーヒール：最大HPが+0.2増加。",
+        "ko": "과잉 치유: 최대 HP가 +0.2 증가합니다.",
+        "zh-TW": "超額治療：獲得 +0.2 點的最大生命值。",
+        "uk": "Надмірне зцілення: дає +0,2 макс. ОЗ."
+      }
+    }
+  },
+  "100001": {
+    "description": {
+      "_value": {
+        "en": "Becomes invulnerable and gets a stats bonus for 30 seconds after a set amount of kills.",
+        "fr": "Devient invulnérable et obtient un bonus statistique pendant 30 secondes après une certaine quantité d'éliminations.",
+        "it": "Diventa invulnerabile e guadagna un bonus alle statistiche per 30 secondi oltre un tot di nemici uccisi.",
+        "de": "Wird unverwundbar und erhält 30 Sek. nach Töten einer bestimmten Gegneranzahl einen Wertebonus.",
+        "es": "Se vuelve invulnerable y obtiene una bonificación de atributo durante 30 segundos tras una cantidad determinada de víctimas.",
+        "pt-BR": "Se torna invulnerável e recebe um bônus de atributo por 30 segundos após um número específico de inimigos mortos.",
+        "pl": "Po pokonaniu określonej liczby wrogów otrzymuje niezniszczalność i premię do parametrów na 30 sekund.",
+        "ru": "Вы становитесь неуязвимыми и получаете бонус к характеристикам на 30 секунд после определённого числа побед над врагами.",
+        "tr": "Belli sayıda düşman öldürdükten sonra 30 saniyeliğine dokunulmaz olur ve bir istatistik bonusu kazanır.",
+        "zh-CN": "击杀一定数量的敌人后，进入无敌状态并获得一项属性加成，持续30秒。",
+        "ja": "一定数のキルを達成すると、30秒間無敵状態になりステータスボーナスを獲得。",
+        "ko": "일정 수의 적을 처치한 후 30초 동안 무적이 되고 능력치 보너스를 얻습니다.",
+        "zh-TW": "在累積了一定的擊殺數之後，進入無敵狀態並獲得屬性數值加成，效果持續 30 秒。",
+        "uk": "Стає невразливим й отримує бонус до характеристики на 30 с після певної кількості вбитих ворогів."
+      }
+    }
+  },
+  "100003": {
+    "description": {
+      "_value": {
+        "en": "Overheal +16: Blood-type weapons gain +5% Might.",
+        "fr": "Surguérison +16 : les armes de type SANG obtiennent +5 % de puissance.",
+        "it": "=+16 oltre la salute massima: +5% di Potenza alle armi di tipo Sangue.",
+        "de": "Überheilung um +16: Blutbasierte Waffen erhalten +5% Macht.",
+        "es": "Curación +16 de más: las armas de sangre ganan +5 % de poder.",
+        "pt-BR": "Vida excessiva +16: armas de tipo sangue ganham +5% de Poder.",
+        "pl": "Nadmierne uleczenie +16: bronie krwistego typu otrzymują +5% Mocy.",
+        "ru": "Избыточное лечение +16: кровавое оружие получает +5% к силе.",
+        "tr": "Aşırı İyileşme +16: Kan tipi silahlar +%5 Kuvvet kazanır.",
+        "zh-CN": "过度治疗+16时：鲜血类型武器的力量+5%。",
+        "ja": "オーバーヒール+16：ブラッド系の武器の攻撃力が+5%増加。",
+        "ko": "과잉 치유 +16: 블러드 무기의 피해량이 +5% 증가합니다.",
+        "zh-TW": "超額治療 +16 點：血屬性武器獲得 +5% 的力量加成。",
+        "uk": "Надмірне зцілення +16: кривава зброя отримує +5% до сили."
+      }
+    }
+  },
+  "101000": {
+    "description": {
+      "_value": {
+        "en": "Retaliation, HP-Critical, LastBreath, and OnRevival: triggers a wide area blood hex.",
+        "fr": "Riposte, Résilience, Dernier souffle, et Résurgence : déclenchent un sort de sang à large portée.",
+        "it": "Contrattacco, PS critici, Ultima esalazione e Alla resurrezione: attiva una maledizione di sangue ad ampio raggio.",
+        "de": "Vergeltung, Kritische LP, Letzter Atem und Bei Wiederbelebung: löst einen Blut-Hex in großem Bereich aus.",
+        "es": "Reflejar daño, PS en punto crítico, Último aliento y Al revivir: activa un hechizo de sangre de zona amplia.",
+        "pt-BR": "Retaliação, PV/Crítico, Último Suspiro e Ao Ressuscitar: ativam uma maldição sangrenta de área ampla.",
+        "pl": "Odwet, Krytyczny poziom zdrowia, Ostatnie tchnienie i Wskrzeszenie: rzuca klątwę krwi na szeroki obszar.",
+        "ru": "«Ответный удар», «Крит. уровень здоровья», «Последний вздох» и «При оживлении»: накладывают кровавое проклятие по большой области.",
+        "tr": "Misilleme, Kritik HP, Son Nefes ve Canlanma Vakti: geniş bir alanda kan büyüsü tetikler.",
+        "zh-CN": "反伤/濒死/最后一息/复活时：触发大范围的血咒。",
+        "ja": "報復、HP-クリティカル、最後の吐息、そして復活時：広範囲に及ぶ血のまじないを発動する。",
+        "ko": "보복, HP 위기, 최후의 숨결, 부활 시점: 넓은 범위의 블러드 헥스를 발동합니다.",
+        "zh-TW": "反擊、生命值過低、最後掙扎或是復活時：觸發大範圍血咒。",
+        "uk": "Відплата, критичний рівень ОЗ, останній подих і результат за відродженням: запускають криваві прокляття, що діють у великій області."
+      }
+    }
+  },
+  "101001": {
+    "description": {
+      "_value": {
+        "en": "Retaliation: gains a temporary stat bonus.",
+        "fr": "Riposte : obtient un bonus statistique temporaire.",
+        "it": "Contrattacco: guadagna un bonus temporaneo a una statistica.",
+        "de": "Vergeltung: Du erhältst einen temporären Wertebonus.",
+        "es": "Reflejar daño: gana una bonificación temporal de atributo.",
+        "pt-BR": "Retaliação: concede um bônus de atributo temporário.",
+        "pl": "Odwet: otrzymuje tymczasową premię do parametrów.",
+        "ru": "Ответный удар: даёт временный бонус к характеристикам.",
+        "tr": "Misilleme: geçici bir istatistik bonusu kazanır.",
+        "zh-CN": "反伤时：获得一项临时属性加成。",
+        "ja": "報復：一時的なステータスボーナスを獲得。",
+        "ko": "반격: 일시적인 능력치 보너스를 얻습니다.",
+        "zh-TW": "反擊時：獲得暫時的屬性數值加成。",
+        "uk": "Відплата: отримує тимчасовий бонус до характеристики."
+      }
+    }
+  },
+  "101002": {
+    "description": {
+      "_value": {
+        "en": "LastBreath: MaxHP increases by 50%.",
+        "fr": "Dernier souffle : les PV max augmentent de +50 %.",
+        "it": "Ultima esalazione: Salute massima aumentata del 50%.",
+        "de": "Letzter Atem: Deine max. LP erhöhen sich um 50%.",
+        "es": "Último aliento: los PS máx. aumentan un 50 %.",
+        "pt-BR": "Último Suspiro: aumenta em 50% a Vida Máx.",
+        "pl": "Ostatnie tchnienie: Maks. zdrowie wzrasta o 50%.",
+        "ru": "Последний вздох: макс. здоровье увеличивается на 50%.",
+        "tr": "Son Nefes: Maks HP %50 artar.",
+        "zh-CN": "最后一息时：生命值上限+50%。",
+        "ja": "最後の吐息：最大HPが50%増加。",
+        "ko": "최후의 숨결: 최대 HP가 50% 증가합니다.",
+        "zh-TW": "最後掙扎：最大生命值提升 50%。",
+        "uk": "Останній подих: макс. ОЗ зростає на 50%."
+      }
+    }
+  },
+  "101003": {
+    "description": {
+      "_value": {
+        "en": "HP-Critical: gains +1 Revival.",
+        "fr": "Résilience : obtient +1 résurrection.",
+        "it": "PS critici: +1 Resurrezione.",
+        "de": "Kritischer LP-Wert: Du erhältst +1 Wiederbelebung.",
+        "es": "PS en punto crítico: gana +1 resurrección.",
+        "pt-BR": "PV/Crítico: concede +1 Ressurreição.",
+        "pl": "Krytycznie niskie PZ: otrzymuje +1 Wskrzeszenie.",
+        "ru": "Крит. уровень здоровья: даёт +1 к оживлению.",
+        "tr": "Kritik HP: +1 Canlanma kazanır.",
+        "zh-CN": "濒死时：复活机会+1。",
+        "ja": "HP-クリティカル：復活を+1獲得。",
+        "ko": "HP 위기: 부활 횟수가 +1 증가합니다.",
+        "zh-TW": "生命值過低時：獲得 +1 次的復活次數。",
+        "uk": "Крит. рівень ОЗ: дає +1 до оживлення."
+      }
+    }
+  },
+  "101004": {
+    "description": {
+      "_value": {
+        "en": "Defeated enemies have a Curse-based chance to store a skeleton. OnMinute: summons stored skeletons.",
+        "fr": "Les ennemis vaincus ont une chance de stocker un squelette en fonction de la malédiction. À la minute : invoque les squelettes stockés.",
+        "it": "I nemici sconfitti hanno una probabilità basata sulla Maledizione di conservare uno scheletro. Al minuto: evoca gli scheletri conservati.",
+        "de": "Besiegte Gegner haben eine fluchbasierte Chance, Skelette zu speichern. Jede Minute: Beschwört gespeicherte Skelette.",
+        "es": "Los enemigos derrotados tienen una probabilidad según la maldición de almacenar un esqueleto. Cada minuto: invoca los esqueletos almacenados.",
+        "pt-BR": "Inimigos derrotados têm uma chance com base na Maldição de armazenar um esqueleto. A cada minuto: invoca os esqueletos armazenados.",
+        "pl": "Istnieje zależna od Klątwy szansa, że szkielety pokonanych wrogów zostaną zachowane. Co minutę: przywołuje zachowane szkielety.",
+        "ru": "Побеждённые враги с шансом, зависящим от проклятия, оставляют скелет. Каждую минуту: призывает накопленные скелеты.",
+        "tr": "Öldürülen düşmanların, Lanet'e dayalı bir şansla iskeleti olur. O Dakika: bu iskeletleri çağırır.",
+        "zh-CN": "击败敌人时，有一定几率（受诅咒影响）将其转化为骷髅囤积起来。整分钟时：召唤已囤积的骷髅。",
+        "ja": "敵を倒すと、呪いに基づいた確率でスケルトンを蓄積する。\n1分経過時：蓄積されたスケルトンを召喚する。",
+        "ko": "처치한 적이 저주에 따른 확률로 해골을 저장합니다. 매분: 저장된 해골을 소환합니다.",
+        "zh-TW": "被擊敗的敵人有一定的機率（取決於詛咒數值高低）會儲存一具骷髏。每分鐘整：召喚出儲存的骷髏。",
+        "uk": "Знищені вороги мають шанс зберегти скелет (залежить від прокляття). Таймер на 1 хв: викликає збережених скелетів."
+      }
+    }
+  },
+  "1114": {
+    "description": {
+      "_value": {
+        "en": "Gains +1% Fever every 3 levels.",
+        "fr": "Obtient +1 % de fièvre tous les 3 niveaux.",
+        "it": "Guadagna +1% Febbre ogni tre livelli.",
+        "de": "Erhält alle drei Level +1% Rausch.",
+        "es": "Gana +1 % de fiebre cada 3 niveles.",
+        "pt-BR": "Ganha +1% de Febre a cada 3 níveis.",
+        "pl": "Otrzymuje +1% Gorączki co 3 poziomy.",
+        "ru": "Даёт +1% к лихорадке каждые 3 уровня.",
+        "tr": "Her 3 seviyede bir +%1 Kasırga kazanır.",
+        "zh-CN": "每3级，狂热+1%。",
+        "ja": "3レベルごとにフィーバーが+1%増加。",
+        "ko": "3레벨마다 피버가 1% 증가합니다.",
+        "zh-TW": "每升 3 級，獲得 +1% 的狂潮加成。",
+        "uk": "Отримує +1% до лихоманки кожні 3 рівні."
+      }
+    }
   }
 }

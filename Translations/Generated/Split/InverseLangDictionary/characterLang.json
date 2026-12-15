@@ -3446,7 +3446,7 @@
         "_value": null
       },
       "description": {
-        "_value": "Starts and is Adept with an array of holy weapons, depending on their availability in the Collection. Lastbreath: triggers a Rosary."
+        "_value": "Starts and is Adept with an array of weapons, depending on their availability in the Collection. Lastbreath: triggers a Rosary."
       }
     },
     "JAMANJATO": {
@@ -3531,6 +3531,62 @@
       },
       "description": {
         "_value": "Recovers HP instead of receiving damage, but disappears after reaching the current Time Limit. Starts with a Pearl Magatama."
+      }
+    },
+    "AMBERBORNE": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Amberborne"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "Bumps into everything. When moving, can retaliate by turning enemies bouncy. Vincible: has a luck-based chance to re-trigger the invulnerability window."
+      }
+    },
+    "CANNONE": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Cannone"
+      },
+      "surname": {
+        "_value": "Ladonna"
+      },
+      "description": {
+        "_value": "Gains +1% Fever every 3 levels. Starts with Amimic Apollo. Accumulates explosions while invulnerable and releases them every time the clock strikes a minute."
+      }
+    },
+    "EX_SEFIROTTO": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Real Trio"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "Charge ability affected by Might: ultimate sword sweeps the battlefield."
+      }
+    },
+    "EX_BARONHUSKER": {
+      "prefix": {
+        "_value": "Baron"
+      },
+      "charName": {
+        "_value": "Husker"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "Corn might drop from light sources and defeated enemies. Consuming Corn triggers a random pickup bonus and a stat bonus. XP Crystals heal when injured. Cannot recover HP from food. Has hidden Ebony Wings and Pako Battiliar."
       }
     }
   },
@@ -7067,6 +7123,62 @@
       "description": {
         "_value": "Récupère des PV au lieu de subir des dégâts, mais disparaît après la limite de temps actuelle. Commence avec une Perle Magatama."
       }
+    },
+    "AMBERBORNE": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Amberborne"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "Se cogne partout. Peut riposter en rendant ses adversaires rebondissants lorsqu'il se déplace. Vulnérable : votre chance détermine la probabilité de réactiver la fenêtre d'invulnérabilité."
+      }
+    },
+    "CANNONE": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Cannone"
+      },
+      "surname": {
+        "_value": "Ladonna"
+      },
+      "description": {
+        "_value": "Obtient +1 % de fièvre tous les 3 niveaux. Commence avec un Amimic Apollo. Accumule des explosions en étant invulnérable et les libère chaque nouvelle minute."
+      }
+    },
+    "EX_SEFIROTTO": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Véritable trio"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "La puissance affecte la compétence de charge : l'épée ultime fauche le champ de bataille."
+      }
+    },
+    "EX_BARONHUSKER": {
+      "prefix": {
+        "_value": "Baron"
+      },
+      "charName": {
+        "_value": "Husker"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "Les sources de lumière et les ennemis vaincus peuvent lâcher du Maïs. Consommer du Maïs déclenche l'effet d'un boost aléatoire et octroie un bonus de statistique. Lorsque le personnage est blessé, les cristaux d'EXP le soignent. Ne peut pas récupérer de PV via la nourriture. Possède des Ailes d'ébène et un Pako Battiliar cachés."
+      }
     }
   },
   "it": {
@@ -10601,6 +10713,62 @@
       },
       "description": {
         "_value": "Ripristina PS anziché subire danni, ma scompare dopo aver raggiunto il Limite di tempo attuale. Comincia con una Perla Magatama."
+      }
+    },
+    "AMBERBORNE": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Amberborne"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "Va sbattere contro qualsiasi cosa. Quando si muove, può contrattaccare rendendo i nemici elastici. Vincibile: ha una probabilità basata su Fortuna di riattivare gli intervalli di invulnerabilità."
+      }
+    },
+    "CANNONE": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Cannone"
+      },
+      "surname": {
+        "_value": "Ladonna"
+      },
+      "description": {
+        "_value": "Guadagna +1% di Febbre ogni tre livelli. Comincia con Amimic Apollo. Accumula esplosioni quando invulnerabile e le scatena ogni volta che passa un minuto."
+      }
+    },
+    "EX_SEFIROTTO": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Real Trio"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "Carica abilità influenzate da Potenza: una spada suprema si abbatte sul campo di battaglia."
+      }
+    },
+    "EX_BARONHUSKER": {
+      "prefix": {
+        "_value": "Barone"
+      },
+      "charName": {
+        "_value": "Husker"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "Le fonti di luce e i nemici sconfitti possono rilasciare Granturco. Consumare il Granturco attiva l'effetto di un collezionabile casuale e conferisce un bonus a una statistica. Quando è ferito, le gemme PE lo curano. Non può recuperare PS consumando il cibo. Ha Ali d'ebano e Pako Battiliar nascosti."
       }
     }
   },
@@ -14137,6 +14305,62 @@
       "description": {
         "_value": "Gewinnt LP dazu, statt Schaden zu erleiden, verschwindet aber, wenn man das aktuelle Zeitlimit erreicht. Startet mit Perlen-Magatama."
       }
+    },
+    "AMBERBORNE": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Amberborne"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "Stößt gegen absolut alles. Kann in Bewegung Vergeltung üben, indem sie Gegner abprallen lässt. Verwundbar: Löst mit einer glücksbasierten Chance Unverwundbarkeit erneut aus."
+      }
+    },
+    "CANNONE": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Cannone"
+      },
+      "surname": {
+        "_value": "Ladonna"
+      },
+      "description": {
+        "_value": "Erhält alle drei Level +1% Rausch. Beginnt mit Amimic Apollo. Sammelt während Unverwundbarkeit Explosionen an und löst sie jedes Mal aus, wenn die Uhr eine Minute schlägt."
+      }
+    },
+    "EX_SEFIROTTO": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Echtes Trio"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "Aufladefähigkeit durch Macht beeinflusst: Das ultimative Schwert fegt über das Schlachtfeld."
+      }
+    },
+    "EX_BARONHUSKER": {
+      "prefix": {
+        "_value": "Baron"
+      },
+      "charName": {
+        "_value": "Husker"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "Lichtquellen und besiegte Gegner können Körner fallen lassen. Das Verzehren von Körnern löst den Effekt eines zufälligen Pickups aus und gewährt einen Wertebonus. Bei Verletzung heilen Erfahrungsedelsteine. Nahrung heilt keine LP. Besitzt versteckte Ebenholzflügel und einen versteckten Pako Battiliar."
+      }
     }
   },
   "es": {
@@ -17671,6 +17895,62 @@
       },
       "description": {
         "_value": "Recupera PS en lugar de recibir daño, pero desaparece al llegar al límite de tiempo actual. Empieza con una perla magatama."
+      }
+    },
+    "AMBERBORNE": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Ambarino"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "Choca contra todo. Al moverse, puede reflejar daño haciendo que los enemigos reboten. Vencible: tiene una probabilidad según la suerte de volver a activar la ventana de invulnerabilidad."
+      }
+    },
+    "CANNONE": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Cannone"
+      },
+      "surname": {
+        "_value": "Ladonna"
+      },
+      "description": {
+        "_value": "Gana +1 % de fiebre cada 3 niveles. Empieza con el amimo Apolo. Acumula explosiones mientras es invulnerable y las libera cada vez que el reloj marca un minuto."
+      }
+    },
+    "EX_SEFIROTTO": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Trío real"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "La habilidad de carga se ve afectada por el poder: la espada definitiva surca el campo de batalla."
+      }
+    },
+    "EX_BARONHUSKER": {
+      "prefix": {
+        "_value": "Barón"
+      },
+      "charName": {
+        "_value": "Husker"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "Las fuentes de luz y los enemigos derrotados pueden soltar maíz. Consumir maíz activa el efecto de un objeto aleatorio y otorga una bonificación de atributo. Cuando está herido, las gemas de EXP lo curan. No puede recuperar PS con comida. Tiene unas alas de ébano y una banda damurcie ocultas."
       }
     }
   },
@@ -21207,6 +21487,62 @@
       "description": {
         "_value": "Recupera Vida em vez de sofrer dano, mas desaparece após alcançar o Limite de Tempo atual. Começa com Pérola Magatama."
       }
+    },
+    "AMBERBORNE": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Amberborne"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "Bate em tudo. Ao se mover, pode retaliar fazendo inimigos ricochetearem. Quando a invulnerabilidade acaba, tem uma chance com base na Sorte de reativar a janela de invulnerabilidade."
+      }
+    },
+    "CANNONE": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Canhão"
+      },
+      "surname": {
+        "_value": "Ladonna"
+      },
+      "description": {
+        "_value": "Ganha +1% de Febre a cada 3 níveis. Começa com Amímigo Apolo. Acumula explosões quando invulnerável e depois as libera a cada minuto fechado pelo relógio."
+      }
+    },
+    "EX_SEFIROTTO": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Real Trio"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "Habilidade de carga afetada pelo Poder: a espada definitiva varre o campo de batalha."
+      }
+    },
+    "EX_BARONHUSKER": {
+      "prefix": {
+        "_value": "Barão"
+      },
+      "charName": {
+        "_value": "Husker"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "Fontes de luz e inimigos derrotados podem conceder Milho. Consumir Milho ativa o efeito de um coletável aleatório e concede um bônus de atributo. Enquanto estiver ferido, cristais de EXP curam. Não pode recuperar PV com comida. Tem Asas de Ébano e Pako Battiliar ocultos."
+      }
     }
   },
   "pl": {
@@ -24742,6 +25078,62 @@
       "description": {
         "_value": "Odzyskuje PZ, zamiast otrzymywać obrażenia, ale znika po upływie obecnego Limitu czasu. Zaczyna z Perłową magatamą."
       }
+    },
+    "AMBERBORNE": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Amberbone"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "Na wszystko wpada. Podczas ruchu może wziąć odwet, sprawiając, że wrogowie zaczynają się odbijać. Zniszczalność: ma zależną od Szczęścia szansę na ponowne wyzwolenie niezniszczalności."
+      }
+    },
+    "CANNONE": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Cannone"
+      },
+      "surname": {
+        "_value": "Ladonna"
+      },
+      "description": {
+        "_value": "Otrzymuje +1% Gorączki co 3 poziomy. Zaczyna z Amimikiem Apollo. W trakcie niezniszczalności kumuluje eksplozje i wyzwala je za każdym razem, gdy zegar wybije minutę."
+      }
+    },
+    "EX_SEFIROTTO": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Prawdziwe trio"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "Ładowana umiejętność zależna od Mocy: potężny miecz przeczesuje pole bitwy."
+      }
+    },
+    "EX_BARONHUSKER": {
+      "prefix": {
+        "_value": "Baron"
+      },
+      "charName": {
+        "_value": "Husker"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "Źródła światła i pokonani wrogowie mogą pozostawić Kukurydzę. Zjedzenie Kukurydzy aktywuje efekt losowego łupu i zapewnia premię do parametrów. Po otrzymaniu obrażeń kryształy PD przywracają zdrowie. Jedzenie nie przywraca PZ. Ma ukryte Czarne skrzydła i ukrytego Wielotoperza."
+      }
     }
   },
   "ru": {
@@ -24797,10 +25189,10 @@
     },
     "EXDASH": {
       "charName": {
-        "_value": "Exdash"
+        "_value": "Эксдеш"
       },
       "surname": {
-        "_value": "Exiviiq"
+        "_value": "Эксивик"
       },
       "description": {
         "_value": "Зато удачи хоть отбавляй."
@@ -28059,10 +28451,10 @@
         "_value": null
       },
       "charName": {
-        "_value": "Malice"
+        "_value": "Малиция"
       },
       "surname": {
-        "_value": "Bloodmoon"
+        "_value": "Кроволун"
       },
       "description": {
         "_value": "Получает 0,1 к регенерации каждые 4 уровня. Триггеры «Ответный удар», «Крит. уровень здоровья», «Последний вздох» и «При оживлении»: активирует проклятие крови, действующее по большой области."
@@ -28276,6 +28668,62 @@
       },
       "description": {
         "_value": "Вместо получения урона восстанавливает здоровье, но исчезает по истечении текущего лимита времени. Начинает с «Жемчужной магатамой»."
+      }
+    },
+    "AMBERBORNE": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Янтарник"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "Врезается во всё подряд. При движении может контратаковать, делая врагов отскакивающими. Когда уязвим: есть шанс (зависящий от удачи) повторно активировать окно неуязвимости."
+      }
+    },
+    "CANNONE": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Канноне"
+      },
+      "surname": {
+        "_value": "Ладонна"
+      },
+      "description": {
+        "_value": "Получает +1% к лихорадке каждые 3 уровня. Начинает с Амимиком-Аполлоном. Накапливает взрывы во время неуязвимости и выпускает их каждый раз, когда стрелка часов отсчитывает минуту."
+      }
+    },
+    "EX_SEFIROTTO": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Настоящее Трио"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "Способность с зарядами, зависящая от силы: абсолютный клинок сметает всё на поле боя."
+      }
+    },
+    "EX_BARONHUSKER": {
+      "prefix": {
+        "_value": "Барон"
+      },
+      "charName": {
+        "_value": "Хаскер"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "Источники света и побеждённые враги могут оставлять кукурузу. Поедание кукурузы активирует эффект случайной находки и даёт бонус к характеристикам. Пока персонаж ранен, кристаллы опыта восполняют здоровье. Не может восполнять здоровье едой. Имеет скрытые Черные крылья и Пако Бэтильяр."
       }
     }
   },
@@ -31594,10 +32042,10 @@
         "_value": null
       },
       "charName": {
-        "_value": "Малиция"
+        "_value": "Malice"
       },
       "surname": {
-        "_value": "Кроволун"
+        "_value": "Bloodmoon"
       },
       "description": {
         "_value": "Her 4 seviyede bir 0.1 İyileşme kazanır. Misilleme, Kritik HP, Son Nefes ve Canlanma Vakti: geniş bir alanda kan büyüsü tetikler."
@@ -31608,7 +32056,7 @@
         "_value": null
       },
       "charName": {
-        "_value": "阿蚀塔特"
+        "_value": "Ashtart"
       },
       "surname": {
         "_value": null
@@ -31812,6 +32260,62 @@
       "description": {
         "_value": "Hasar almaz, onun yerine HP'sini yeniler ama mevcut Zaman Sınırına ulaşıldığında kaybolur. Bir Magatama İncisi ile başlar."
       }
+    },
+    "AMBERBORNE": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Amberborne"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "Önüne gelen her şeye toslar. Hareket hâlindeyken düşmanları sektirerek misilleme yapar.\nYenilir: Şansa dayalı bir ihtimalle dokunulmazlığı yeniden tetikler."
+      }
+    },
+    "CANNONE": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Cannone"
+      },
+      "surname": {
+        "_value": "Ladonna"
+      },
+      "description": {
+        "_value": "Her 3 seviyede bir +%1 Kasırga kazanır. Amimic Apollo ile başlar. Dokunulmazken patlamaları biriktirir ve 1 dakika geçtiğinde bunları tetikler."
+      }
+    },
+    "EX_SEFIROTTO": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Efsane Üçlü"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "Hücum yeteneği Kuvvet'ten etkilenir: mükemmel kılıç darbeleriyle savaş alanında kimseyi ayakta bırakmaz."
+      }
+    },
+    "EX_BARONHUSKER": {
+      "prefix": {
+        "_value": "Baron"
+      },
+      "charName": {
+        "_value": "Husker"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "Işık kaynaklarından ve öldürülen düşmanlardan mısır düşebilir. Mısır tüketmek rastgele bir toplanabilirin etkisini tetikler ve bir istatistik bonusu verir. Yaralıyken XP Mücevherleri iyileştirir. Yiyecekler iyileştirmez. Gizli Abanoz Kanatları ve Pako Battiliar'ı vardır."
+      }
     }
   },
   "zh-CN": {
@@ -31867,10 +32371,10 @@
     },
     "EXDASH": {
       "charName": {
-        "_value": "Exdash"
+        "_value": "艾克斯达什"
       },
       "surname": {
-        "_value": "Exiviiq"
+        "_value": "艾克西维克"
       },
       "description": {
         "_value": "至少运气好。"
@@ -35143,7 +35647,7 @@
         "_value": null
       },
       "charName": {
-        "_value": "アシュタロト"
+        "_value": "阿蚀塔特"
       },
       "surname": {
         "_value": null
@@ -35347,6 +35851,62 @@
       "description": {
         "_value": "在应当承受伤害时改为恢复生命值，但当到达时限后会消失。开局自带一件珍珠勾玉。"
       }
+    },
+    "AMBERBORNE": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "安珀博恩"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "无所不撞。移动时，可通过让敌人弹跳起来进行反击。无敌结束时：有一定几率（受运气影响）再次触发无敌状态。"
+      }
+    },
+    "CANNONE": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "加农"
+      },
+      "surname": {
+        "_value": "拉多纳"
+      },
+      "description": {
+        "_value": "每3级，狂热+1%。开局自带谜谜怪阿波罗。无敌状态期间累积爆炸，并在整分钟时释放。"
+      }
+    },
+    "EX_SEFIROTTO": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "真三人组"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "充能技能受力量影响：终极之剑横扫战场。"
+      }
+    },
+    "EX_BARONHUSKER": {
+      "prefix": {
+        "_value": "男爵"
+      },
+      "charName": {
+        "_value": "哈斯克"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "光源和落败的敌人可能会掉落玉米。食用玉米会触发一个随机拾取物的效果，并获得一项属性加成。受伤时，经验水晶会恢复生命值。无法通过食物恢复生命值。拥有隐藏的黑翼和蝙蝠群。"
+      }
     }
   },
   "ja": {
@@ -35402,10 +35962,10 @@
     },
     "EXDASH": {
       "charName": {
-        "_value": "Exdash"
+        "_value": "エクスダッシュ"
       },
       "surname": {
-        "_value": "Exiviiq"
+        "_value": "エクシヴィーク"
       },
       "description": {
         "_value": "ともあれ, 運は強い。"
@@ -38678,7 +39238,7 @@
         "_value": null
       },
       "charName": {
-        "_value": "애쉬타트"
+        "_value": "アシュタロト"
       },
       "surname": {
         "_value": null
@@ -38882,6 +39442,62 @@
       "description": {
         "_value": "ダメージを受ける代わりにHPを回復するが、現在のタイムリミットに到達すると消滅する。また、真珠の勾玉を持って開始する。"
       }
+    },
+    "AMBERBORNE": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "アンバーボーン"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "何にでもぶつかる。移動中は、敵に跳ね返り効果を付与して報復できる。無敵：運に基づいて無敵状態を再発動する可能性がある。"
+      }
+    },
+    "CANNONE": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "キャノーネ"
+      },
+      "surname": {
+        "_value": "・ラドンナ"
+      },
+      "description": {
+        "_value": "3レベルごとにフィーバーが+1%増加。アミミック・アポロから始まる。無敵状態の間に爆発を蓄積し、時計が1分を刻むたびに爆発を繰り出す。"
+      }
+    },
+    "EX_SEFIROTTO": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "リアル・トリオ"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "究極の剣が戦場を薙ぎ払う。チャージ能力は攻撃力に左右される。"
+      }
+    },
+    "EX_BARONHUSKER": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "ハスカー"
+      },
+      "surname": {
+        "_value": "男爵"
+      },
+      "description": {
+        "_value": "光源や倒した敵がコーンをドロップすることがある。コーンを消費すると、ランダムなピックアップの効果が発動し、ステータスボーナスを獲得する。負傷中はXPクリスタルでHPが回復する。食べ物でHPを回復できない。隠された漆黒の鳩とパコ・バッティリアを持っている。"
+      }
     }
   },
   "ko": {
@@ -38937,10 +39553,10 @@
     },
     "EXDASH": {
       "charName": {
-        "_value": "Exdash"
+        "_value": "엑스대시"
       },
       "surname": {
-        "_value": "Exiviiq"
+        "_value": "엑시비크"
       },
       "description": {
         "_value": "어쨌든 운이 좋군요."
@@ -42213,7 +42829,7 @@
         "_value": null
       },
       "charName": {
-        "_value": "阿絲塔特"
+        "_value": "애쉬타트"
       },
       "surname": {
         "_value": null
@@ -42417,6 +43033,62 @@
       "description": {
         "_value": "피해를 받는 대신 HP를 회복하지만, 현재 제한 시간에 도달하면 사라집니다. 펄 마가타마로 시작합니다."
       }
+    },
+    "AMBERBORNE": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "앰버본"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "모든 것에 부딪힙니다. 이동 중 적을 통통 튀게 만들어 반격할 수 있습니다. 빈서블: 운에 따라 무적 시간을 다시 발동할 확률이 있습니다."
+      }
+    },
+    "CANNONE": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "칸노네"
+      },
+      "surname": {
+        "_value": "라돈나"
+      },
+      "description": {
+        "_value": "3 레벨마다 피버가 +1% 증가합니다. 아미믹 아폴로로 시작합니다. 무적 상태일 때 폭발을 축적하고, 매분 시계가 울릴 때마다 방출합니다."
+      }
+    },
+    "EX_SEFIROTTO": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "리얼 트리오"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "피해량의 영향을 받는 충전 능력: 궁극의 검이 전장을 휩쓸어 버립니다."
+      }
+    },
+    "EX_BARONHUSKER": {
+      "prefix": {
+        "_value": "바론"
+      },
+      "charName": {
+        "_value": "허스커"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "광원과 처치한 적이 옥수수를 떨어뜨릴 수 있습니다. 옥수수를 먹으면 무작위 픽업 효과가 발동하고 능력치 보너스를 획득합니다. 부상을 입은 동안 XP 수정이 체력을 회복시킵니다. 음식으로 체력을 회복할 수 없습니다. 숨겨진 검은 비둘기와 파코 바틸리아를 보유합니다."
+      }
     }
   },
   "zh-TW": {
@@ -42472,10 +43144,10 @@
     },
     "EXDASH": {
       "charName": {
-        "_value": "Exdash"
+        "_value": "艾克斯達什"
       },
       "surname": {
-        "_value": "Exiviiq"
+        "_value": "艾克西維克"
       },
       "description": {
         "_value": "至少啊，這傢伙的運氣還挺不錯的。"
@@ -45748,7 +46420,7 @@
         "_value": null
       },
       "charName": {
-        "_value": "Астарта"
+        "_value": "阿絲塔特"
       },
       "surname": {
         "_value": null
@@ -45951,6 +46623,62 @@
       },
       "description": {
         "_value": "不會受到傷害，而是恢復生命值，但在存活達時間上限之後，這個免疫效果便會消失。開場時，即可獲得一個珍珠勾玉。"
+      }
+    },
+    "AMBERBORNE": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "琥珀仔"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "會撞上眼前的一切事物。在移動時，能夠進行反擊並讓敵人變成一個跳跳單位。無敵效果結束時：有一定的機率（取決於運氣數值高低）能夠重新觸發無敵狀態。"
+      }
+    },
+    "CANNONE": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "巨砲"
+      },
+      "surname": {
+        "_value": "女王"
+      },
+      "description": {
+        "_value": "每升 3 級，獲得 +1% 的狂潮加成。開場時，寶友箱・阿波羅即會陪伴你。在處於無敵狀態的期間，會持續累積爆炸，並在時間達到整分鐘的時候一次釋放累積起來的爆炸。"
+      }
+    },
+    "EX_SEFIROTTO": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "正港三人組"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "蓄力能力的威力取決於力量值：以究極之劍橫掃整個戰場。"
+      }
+    },
+    "EX_BARONHUSKER": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "哈斯克"
+      },
+      "surname": {
+        "_value": "男爵"
+      },
+      "description": {
+        "_value": "光源和擊敗的敵人可能會掉落玉米。食用玉米會觸發一種隨機拾取物的效果，並獲得一組屬性加成。受傷時，經驗值水晶會恢復生命值。無法透過吃東西來恢復生命值。擁有隱藏的黑翼和湧動蝙蝠。"
       }
     }
   },
@@ -49486,6 +50214,62 @@
       },
       "description": {
         "_value": "Відновлює ОЗ замість отримання шкоди, але зникає, коли досягнуто поточного обмеження за часом. Починає з перлової магатами."
+      }
+    },
+    "AMBERBORNE": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Янтарнород"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "Натикається на все. В русі може відплатити ворогам, зробивши їх стрибучими. Вразливість: може повторно активувати вікно невразливості (залежить від удачі)."
+      }
+    },
+    "CANNONE": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Каноне"
+      },
+      "surname": {
+        "_value": "Ладонна"
+      },
+      "description": {
+        "_value": "Отримує +1% до лихоманки кожні 3 рівні. Починає з Дружньоміміком-Аполлоном. Накопичує вибухи під час невразливості й вивільняє їх щоразу, коли минає хвилина."
+      }
+    },
+    "EX_SEFIROTTO": {
+      "prefix": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Реальна трійця"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "На здатність заряджатися впливає сила: нищівний меч змітає все на полі бою."
+      }
+    },
+    "EX_BARONHUSKER": {
+      "prefix": {
+        "_value": "Барон"
+      },
+      "charName": {
+        "_value": "Хаскер"
+      },
+      "surname": {
+        "_value": null
+      },
+      "description": {
+        "_value": "Джерела світла й убиті вороги можуть викидати зерно. Поїдання зерна активує ефект випадкової знахідки й дає бонус до характеристики. Поки персонаж поранений, самоцвіти досвіду лікують. Неможливо відновити ОЗ від їжі. Має приховані Ебенові крила та Пако Бетільяр."
       }
     }
   }

@@ -1247,12 +1247,12 @@
     },
     "DefeatBatDragons": {
       "description": {
-        "_value": "EXTRA: Big Troubler"
+        "_value": "EXTRA: Unearthly Bolt"
       }
     },
     "EvolveUnearthlyBolt": {
       "description": {
-        "_value": "EXTRA: Unearthly Bolt"
+        "_value": "EXTRA: Big Troubler"
       }
     },
     "Dark_00Troubler": {
@@ -1418,6 +1418,66 @@
     "BMN25_FindMap_Bloodmoon": {
       "description": {
         "_value": "Red Moon Manor Map"
+      }
+    },
+    "FindManyGildedClovers": {
+      "description": {
+        "_value": "EXTRA: BIggus Discus"
+      }
+    },
+    "GetMartHelloToLevel7": {
+      "description": {
+        "_value": "EXTRA: Mart-Hello"
+      }
+    },
+    "EvolveMartHello": {
+      "description": {
+        "_value": "EXTRA: Hammer-Dah"
+      }
+    },
+    "Survive20minutesInScutum": {
+      "description": {
+        "_value": "EXTRA: Amberborne"
+      }
+    },
+    "Dark_14Amberborne": {
+      "description": {
+        "_value": "EXTRA: XIV - Jaws of a Golden Sky"
+      }
+    },
+    "FindAntipyretic": {
+      "description": {
+        "_value": "EXTRA: Antipyretic"
+      }
+    },
+    "FindAmimic": {
+      "description": {
+        "_value": "EXTRA: Amimic"
+      }
+    },
+    "Defeat1000SelfDestructEnemies": {
+      "description": {
+        "_value": "EXTRA: Garneton"
+      }
+    },
+    "EvolveGarneton": {
+      "description": {
+        "_value": "EXTRA: Cannone Ladonna"
+      }
+    },
+    "Dark_07Cannone": {
+      "description": {
+        "_value": "EXTRA: VII - Colorful Wall"
+      }
+    },
+    "FindMPShout": {
+      "description": {
+        "_value": "EXTRA: MP Shout"
+      }
+    },
+    "Dark_15Challenge": {
+      "description": {
+        "_value": "EXTRA: Everything to Lose"
       }
     }
   },
@@ -2669,12 +2729,12 @@
     },
     "DefeatBatDragons": {
       "description": {
-        "_value": "EXTRA : Lo-Pain"
+        "_value": "EXTRA : Éclair surnaturel"
       }
     },
     "EvolveUnearthlyBolt": {
       "description": {
-        "_value": "EXTRA : Éclair surnaturel"
+        "_value": "EXTRA : Lo-Pain"
       }
     },
     "Dark_00Troubler": {
@@ -2840,6 +2900,66 @@
     "BMN25_FindMap_Bloodmoon": {
       "description": {
         "_value": "Carte du Manoir de la Lune Rouge"
+      }
+    },
+    "FindManyGildedClovers": {
+      "description": {
+        "_value": "EXTRA : Biggus Discus"
+      }
+    },
+    "GetMartHelloToLevel7": {
+      "description": {
+        "_value": "EXTRA : Mart'Ello"
+      }
+    },
+    "EvolveMartHello": {
+      "description": {
+        "_value": "EXTRA : Hammer-Dah"
+      }
+    },
+    "Survive20minutesInScutum": {
+      "description": {
+        "_value": "EXTRA : Amberborne"
+      }
+    },
+    "Dark_14Amberborne": {
+      "description": {
+        "_value": "EXTRA: XIV - Mâchoires d'un ciel doré"
+      }
+    },
+    "FindAntipyretic": {
+      "description": {
+        "_value": "EXTRA : Antipyrétique"
+      }
+    },
+    "FindAmimic": {
+      "description": {
+        "_value": "EXTRA : Amimic"
+      }
+    },
+    "Defeat1000SelfDestructEnemies": {
+      "description": {
+        "_value": "EXTRA : Garneton"
+      }
+    },
+    "EvolveGarneton": {
+      "description": {
+        "_value": "EXTRA : Cannone Ladonna"
+      }
+    },
+    "Dark_07Cannone": {
+      "description": {
+        "_value": "EXTRA : VII - Mur coloré"
+      }
+    },
+    "FindMPShout": {
+      "description": {
+        "_value": "EXTRA : MP Shout"
+      }
+    },
+    "Dark_15Challenge": {
+      "description": {
+        "_value": "EXTRA : Tout à perdre"
       }
     }
   },
@@ -4091,12 +4211,12 @@
     },
     "DefeatBatDragons": {
       "description": {
-        "_value": "EXTRA: Grosso combinaguai"
+        "_value": "EXTRA: Saetta spettrale"
       }
     },
     "EvolveUnearthlyBolt": {
       "description": {
-        "_value": "EXTRA: Saetta spettrale"
+        "_value": "EXTRA: Grosso combinaguai"
       }
     },
     "Dark_00Troubler": {
@@ -4262,6 +4382,66 @@
     "BMN25_FindMap_Bloodmoon": {
       "description": {
         "_value": "Mappa del Maniero della Luna Rossa"
+      }
+    },
+    "FindManyGildedClovers": {
+      "description": {
+        "_value": "EXTRA: Biggus Discus"
+      }
+    },
+    "GetMartHelloToLevel7": {
+      "description": {
+        "_value": "EXTRA: Mart-Hello"
+      }
+    },
+    "EvolveMartHello": {
+      "description": {
+        "_value": "EXTRA: Hammer-Dah"
+      }
+    },
+    "Survive20minutesInScutum": {
+      "description": {
+        "_value": "EXTRA: Amberborne"
+      }
+    },
+    "Dark_14Amberborne": {
+      "description": {
+        "_value": "EXTRA: XIV - Fauci di un cielo dorato"
+      }
+    },
+    "FindAntipyretic": {
+      "description": {
+        "_value": "EXTRA: Antipiretico"
+      }
+    },
+    "FindAmimic": {
+      "description": {
+        "_value": "EXTRA: Amimic"
+      }
+    },
+    "Defeat1000SelfDestructEnemies": {
+      "description": {
+        "_value": "EXTRA: Garneton"
+      }
+    },
+    "EvolveGarneton": {
+      "description": {
+        "_value": "EXTRA: Cannone Ladonna"
+      }
+    },
+    "Dark_07Cannone": {
+      "description": {
+        "_value": "EXTRA: VII - Muro variopinto"
+      }
+    },
+    "FindMPShout": {
+      "description": {
+        "_value": "EXTRA: Grido MP"
+      }
+    },
+    "Dark_15Challenge": {
+      "description": {
+        "_value": "EXTRA: Tutto da perdere"
       }
     }
   },
@@ -5513,12 +5693,12 @@
     },
     "DefeatBatDragons": {
       "description": {
-        "_value": "EXTRA: Po Lan"
+        "_value": "EXTRA: Geisterblitz"
       }
     },
     "EvolveUnearthlyBolt": {
       "description": {
-        "_value": "EXTRA: Geisterblitz"
+        "_value": "EXTRA: Po Lan"
       }
     },
     "Dark_00Troubler": {
@@ -5684,6 +5864,66 @@
     "BMN25_FindMap_Bloodmoon": {
       "description": {
         "_value": "Rotmond-Anwesen-Karte"
+      }
+    },
+    "FindManyGildedClovers": {
+      "description": {
+        "_value": "EXTRA: Biggus Discus"
+      }
+    },
+    "GetMartHelloToLevel7": {
+      "description": {
+        "_value": "EXTRA: Mart-Hello"
+      }
+    },
+    "EvolveMartHello": {
+      "description": {
+        "_value": "EXTRA: Hammer-Dah"
+      }
+    },
+    "Survive20minutesInScutum": {
+      "description": {
+        "_value": "EXTRA: Amberborne"
+      }
+    },
+    "Dark_14Amberborne": {
+      "description": {
+        "_value": "EXTRA: XIV - Schlund des Goldhimmels"
+      }
+    },
+    "FindAntipyretic": {
+      "description": {
+        "_value": "EXTRA: Fiebersenker"
+      }
+    },
+    "FindAmimic": {
+      "description": {
+        "_value": "EXTRA: Amimic"
+      }
+    },
+    "Defeat1000SelfDestructEnemies": {
+      "description": {
+        "_value": "EXTRA: Garneton"
+      }
+    },
+    "EvolveGarneton": {
+      "description": {
+        "_value": "EXTRA: Cannone Ladonna"
+      }
+    },
+    "Dark_07Cannone": {
+      "description": {
+        "_value": "EXTRA: VII - Farbenfrohe Wand"
+      }
+    },
+    "FindMPShout": {
+      "description": {
+        "_value": "EXTRA: MP Shout"
+      }
+    },
+    "Dark_15Challenge": {
+      "description": {
+        "_value": "EXTRA: Alles oder nichts"
       }
     }
   },
@@ -6935,12 +7175,12 @@
     },
     "DefeatBatDragons": {
       "description": {
-        "_value": "ADICIONAL: Golpista"
+        "_value": "ADICIONAL: Rayo sobrenatural"
       }
     },
     "EvolveUnearthlyBolt": {
       "description": {
-        "_value": "ADICIONAL: Rayo sobrenatural"
+        "_value": "ADICIONAL: Golpista"
       }
     },
     "Dark_00Troubler": {
@@ -7106,6 +7346,66 @@
     "BMN25_FindMap_Bloodmoon": {
       "description": {
         "_value": "Mapa de la Mansión Luna Roja"
+      }
+    },
+    "FindManyGildedClovers": {
+      "description": {
+        "_value": "ADICIONAL: Biggus Discus"
+      }
+    },
+    "GetMartHelloToLevel7": {
+      "description": {
+        "_value": "ADICIONAL: Mart-hello"
+      }
+    },
+    "EvolveMartHello": {
+      "description": {
+        "_value": "ADICIONAL: Martillo-dah"
+      }
+    },
+    "Survive20minutesInScutum": {
+      "description": {
+        "_value": "ADICIONAL: Ambarino"
+      }
+    },
+    "Dark_14Amberborne": {
+      "description": {
+        "_value": "ADICIONAL: XIV: Fauces de un cielo dorado"
+      }
+    },
+    "FindAntipyretic": {
+      "description": {
+        "_value": "ADICIONAL: Antipirético"
+      }
+    },
+    "FindAmimic": {
+      "description": {
+        "_value": "ADICIONAL: Amimo"
+      }
+    },
+    "Defeat1000SelfDestructEnemies": {
+      "description": {
+        "_value": "ADICIONAL: Garneton"
+      }
+    },
+    "EvolveGarneton": {
+      "description": {
+        "_value": "ADICIONAL: Cannone Ladonna"
+      }
+    },
+    "Dark_07Cannone": {
+      "description": {
+        "_value": "ADICIONAL: VII: Muro colorido"
+      }
+    },
+    "FindMPShout": {
+      "description": {
+        "_value": "ADICIONAL: Grito MP"
+      }
+    },
+    "Dark_15Challenge": {
+      "description": {
+        "_value": "ADICIONAL: Todo que perder"
       }
     }
   },
@@ -8357,12 +8657,12 @@
     },
     "DefeatBatDragons": {
       "description": {
-        "_value": "EXTRA: Po Lan"
+        "_value": "EXTRA: Raio Etéreo"
       }
     },
     "EvolveUnearthlyBolt": {
       "description": {
-        "_value": "EXTRA: Raio Etéreo"
+        "_value": "EXTRA: Po Lan"
       }
     },
     "Dark_00Troubler": {
@@ -8528,6 +8828,66 @@
     "BMN25_FindMap_Bloodmoon": {
       "description": {
         "_value": "Mapa da Mansão Lua Vermelha"
+      }
+    },
+    "FindManyGildedClovers": {
+      "description": {
+        "_value": "EXTRA: Biggus Discus"
+      }
+    },
+    "GetMartHelloToLevel7": {
+      "description": {
+        "_value": "EXTRA: Mart-Hello"
+      }
+    },
+    "EvolveMartHello": {
+      "description": {
+        "_value": "EXTRA: Mertadelo"
+      }
+    },
+    "Survive20minutesInScutum": {
+      "description": {
+        "_value": "EXTRA: Amberborne"
+      }
+    },
+    "Dark_14Amberborne": {
+      "description": {
+        "_value": "EXTRA: XIV - Confins de um Céu Dourado"
+      }
+    },
+    "FindAntipyretic": {
+      "description": {
+        "_value": "EXTRA: Antipirético"
+      }
+    },
+    "FindAmimic": {
+      "description": {
+        "_value": "EXTRA: Amímigo"
+      }
+    },
+    "Defeat1000SelfDestructEnemies": {
+      "description": {
+        "_value": "EXTRA: Garneton"
+      }
+    },
+    "EvolveGarneton": {
+      "description": {
+        "_value": "EXTRA: Canhão Ladonna"
+      }
+    },
+    "Dark_07Cannone": {
+      "description": {
+        "_value": "EXTRA: VII - Muralha Colorida"
+      }
+    },
+    "FindMPShout": {
+      "description": {
+        "_value": "EXTRA: MP Shout"
+      }
+    },
+    "Dark_15Challenge": {
+      "description": {
+        "_value": "EXTRA: Tudo a Perder"
       }
     }
   },
@@ -9779,12 +10139,12 @@
     },
     "DefeatBatDragons": {
       "description": {
-        "_value": "EKSTRA: Wielki Drako"
+        "_value": "EKSTRA: Nieziemski bełt"
       }
     },
     "EvolveUnearthlyBolt": {
       "description": {
-        "_value": "EKSTRA: Nieziemski bełt"
+        "_value": "EKSTRA: Wielki Drako"
       }
     },
     "Dark_00Troubler": {
@@ -9950,6 +10310,66 @@
     "BMN25_FindMap_Bloodmoon": {
       "description": {
         "_value": "Mapa Dworu Czerwonego Księżyca"
+      }
+    },
+    "FindManyGildedClovers": {
+      "description": {
+        "_value": "EKSTRA: Biggus Discus"
+      }
+    },
+    "GetMartHelloToLevel7": {
+      "description": {
+        "_value": "EKSTRA: Mart-hello"
+      }
+    },
+    "EvolveMartHello": {
+      "description": {
+        "_value": "EKSTRA: Młot-bum"
+      }
+    },
+    "Survive20minutesInScutum": {
+      "description": {
+        "_value": "EKSTRA: Amberbone"
+      }
+    },
+    "Dark_14Amberborne": {
+      "description": {
+        "_value": "EKSTRA: XIV – Szczęki Złotego Nieba"
+      }
+    },
+    "FindAntipyretic": {
+      "description": {
+        "_value": "EKSTRA: Paracetamol"
+      }
+    },
+    "FindAmimic": {
+      "description": {
+        "_value": "EKSTRA: Amimik"
+      }
+    },
+    "Defeat1000SelfDestructEnemies": {
+      "description": {
+        "_value": "EKSTRA: Garneton"
+      }
+    },
+    "EvolveGarneton": {
+      "description": {
+        "_value": "EKSTRA: Cannone Ladonna"
+      }
+    },
+    "Dark_07Cannone": {
+      "description": {
+        "_value": "EKSTRA: VII – Ściana kolorów"
+      }
+    },
+    "FindMPShout": {
+      "description": {
+        "_value": "EKSTRA: MP Shout"
+      }
+    },
+    "Dark_15Challenge": {
+      "description": {
+        "_value": "EKSTRA: Wysoka stawka"
       }
     }
   },
@@ -11201,12 +11621,12 @@
     },
     "DefeatBatDragons": {
       "description": {
-        "_value": "ДОПОЛНИТЕЛЬНО: Большой Переполох"
+        "_value": "ДОПОЛНИТЕЛЬНО: Неземной разряд"
       }
     },
     "EvolveUnearthlyBolt": {
       "description": {
-        "_value": "ДОПОЛНИТЕЛЬНО: Неземной разряд"
+        "_value": "ДОПОЛНИТЕЛЬНО: Большой Переполох"
       }
     },
     "Dark_00Troubler": {
@@ -11372,6 +11792,66 @@
     "BMN25_FindMap_Bloodmoon": {
       "description": {
         "_value": "Карта Поместья Красной Луны"
+      }
+    },
+    "FindManyGildedClovers": {
+      "description": {
+        "_value": "ДОПОЛНИТЕЛЬНО: Биггус-Дискус"
+      }
+    },
+    "GetMartHelloToLevel7": {
+      "description": {
+        "_value": "ДОПОЛНИТЕЛЬНО: Март-Прив"
+      }
+    },
+    "EvolveMartHello": {
+      "description": {
+        "_value": "ДОПОЛНИТЕЛЬНО: Да-Молот"
+      }
+    },
+    "Survive20minutesInScutum": {
+      "description": {
+        "_value": "ДОПОЛНИТЕЛЬНО: Янтарник"
+      }
+    },
+    "Dark_14Amberborne": {
+      "description": {
+        "_value": "ДОПОЛНИТЕЛЬНО: XIV — Жерло золотого неба"
+      }
+    },
+    "FindAntipyretic": {
+      "description": {
+        "_value": "ДОПОЛНИТЕЛЬНО: Жаропонижающее"
+      }
+    },
+    "FindAmimic": {
+      "description": {
+        "_value": "ДОПОЛНИТЕЛЬНО: Амимик"
+      }
+    },
+    "Defeat1000SelfDestructEnemies": {
+      "description": {
+        "_value": "ДОПОЛНИТЕЛЬНО: Гарнетон"
+      }
+    },
+    "EvolveGarneton": {
+      "description": {
+        "_value": "ДОПОЛНИТЕЛЬНО: Канноне Ладонна"
+      }
+    },
+    "Dark_07Cannone": {
+      "description": {
+        "_value": "ДОПОЛНИТЕЛЬНО: VII — Пёстрая стена"
+      }
+    },
+    "FindMPShout": {
+      "description": {
+        "_value": "ДОПОЛНИТЕЛЬНО: Мегакрик"
+      }
+    },
+    "Dark_15Challenge": {
+      "description": {
+        "_value": "ДОПОЛНИТЕЛЬНО: Всё на кону"
       }
     }
   },
@@ -12623,12 +13103,12 @@
     },
     "DefeatBatDragons": {
       "description": {
-        "_value": "EKSTRA: Büyük Bela"
+        "_value": "EKSTRA: İlahi Ok"
       }
     },
     "EvolveUnearthlyBolt": {
       "description": {
-        "_value": "EKSTRA: İlahi Ok"
+        "_value": "EKSTRA: Büyük Bela"
       }
     },
     "Dark_00Troubler": {
@@ -12794,6 +13274,66 @@
     "BMN25_FindMap_Bloodmoon": {
       "description": {
         "_value": "Kızıl Ay Malikânesi Haritası"
+      }
+    },
+    "FindManyGildedClovers": {
+      "description": {
+        "_value": "EKSTRA: Biggus Discus"
+      }
+    },
+    "GetMartHelloToLevel7": {
+      "description": {
+        "_value": "EKSTRA: Mart-Hello"
+      }
+    },
+    "EvolveMartHello": {
+      "description": {
+        "_value": "EKSTRA: Çekiç-Dah"
+      }
+    },
+    "Survive20minutesInScutum": {
+      "description": {
+        "_value": "EKSTRA: Amberborne"
+      }
+    },
+    "Dark_14Amberborne": {
+      "description": {
+        "_value": "EKSTRA: IV - Altın Gökün Dişleri"
+      }
+    },
+    "FindAntipyretic": {
+      "description": {
+        "_value": "EKSTRA: Antipiretik"
+      }
+    },
+    "FindAmimic": {
+      "description": {
+        "_value": "EKSTRA: Amimic"
+      }
+    },
+    "Defeat1000SelfDestructEnemies": {
+      "description": {
+        "_value": "EKSTRA: Garneton"
+      }
+    },
+    "EvolveGarneton": {
+      "description": {
+        "_value": "EKSTRA: Cannone Ladonna"
+      }
+    },
+    "Dark_07Cannone": {
+      "description": {
+        "_value": "EKSTRA: VII - Rengârenk Duvar"
+      }
+    },
+    "FindMPShout": {
+      "description": {
+        "_value": "EKSTRA: MP Shout"
+      }
+    },
+    "Dark_15Challenge": {
+      "description": {
+        "_value": "EKSTRA: Kaybedilecek Her Şey"
       }
     }
   },
@@ -14045,12 +14585,12 @@
     },
     "DefeatBatDragons": {
       "description": {
-        "_value": "额外：大妖魔"
+        "_value": "额外：异界霹雳"
       }
     },
     "EvolveUnearthlyBolt": {
       "description": {
-        "_value": "额外：异界霹雳"
+        "_value": "额外：大妖魔"
       }
     },
     "Dark_00Troubler": {
@@ -14216,6 +14756,66 @@
     "BMN25_FindMap_Bloodmoon": {
       "description": {
         "_value": "红月庄园地图"
+      }
+    },
+    "FindManyGildedClovers": {
+      "description": {
+        "_value": "额外：比格迪克斯"
+      }
+    },
+    "GetMartHelloToLevel7": {
+      "description": {
+        "_value": "额外：玛特-哈喽"
+      }
+    },
+    "EvolveMartHello": {
+      "description": {
+        "_value": "额外：锤子-哒"
+      }
+    },
+    "Survive20minutesInScutum": {
+      "description": {
+        "_value": "额外：安珀博恩"
+      }
+    },
+    "Dark_14Amberborne": {
+      "description": {
+        "_value": "额外：XIV - 金色苍穹之颚"
+      }
+    },
+    "FindAntipyretic": {
+      "description": {
+        "_value": "额外：退烧药"
+      }
+    },
+    "FindAmimic": {
+      "description": {
+        "_value": "额外：谜谜怪"
+      }
+    },
+    "Defeat1000SelfDestructEnemies": {
+      "description": {
+        "_value": "额外：加内顿"
+      }
+    },
+    "EvolveGarneton": {
+      "description": {
+        "_value": "额外：加农 拉多纳"
+      }
+    },
+    "Dark_07Cannone": {
+      "description": {
+        "_value": "额外： VII - 多彩墙壁"
+      }
+    },
+    "FindMPShout": {
+      "description": {
+        "_value": "额外：MP啸啸"
+      }
+    },
+    "Dark_15Challenge": {
+      "description": {
+        "_value": "额外：倾家荡产"
       }
     }
   },
@@ -15467,12 +16067,12 @@
     },
     "DefeatBatDragons": {
       "description": {
-        "_value": "追加：怪奇の魔術師"
+        "_value": "追加：超自然の雷撃"
       }
     },
     "EvolveUnearthlyBolt": {
       "description": {
-        "_value": "追加：超自然の雷撃"
+        "_value": "追加：怪奇の魔術師"
       }
     },
     "Dark_00Troubler": {
@@ -15638,6 +16238,66 @@
     "BMN25_FindMap_Bloodmoon": {
       "description": {
         "_value": "レッドムーン邸のマップ"
+      }
+    },
+    "FindManyGildedClovers": {
+      "description": {
+        "_value": "追加：大円盤"
+      }
+    },
+    "GetMartHelloToLevel7": {
+      "description": {
+        "_value": "追加：マルト・ハロー"
+      }
+    },
+    "EvolveMartHello": {
+      "description": {
+        "_value": "追加：ハンマー・ダー"
+      }
+    },
+    "Survive20minutesInScutum": {
+      "description": {
+        "_value": "追加：アンバーボーン"
+      }
+    },
+    "Dark_14Amberborne": {
+      "description": {
+        "_value": "追加：XIV - 大口開く黄金の空"
+      }
+    },
+    "FindAntipyretic": {
+      "description": {
+        "_value": "追加：解熱剤"
+      }
+    },
+    "FindAmimic": {
+      "description": {
+        "_value": "追加：アミミック"
+      }
+    },
+    "Defeat1000SelfDestructEnemies": {
+      "description": {
+        "_value": "追加：ガルネトン"
+      }
+    },
+    "EvolveGarneton": {
+      "description": {
+        "_value": "追加：キャノーネ・ラドンナ"
+      }
+    },
+    "Dark_07Cannone": {
+      "description": {
+        "_value": "追加：VII - 多彩な壁"
+      }
+    },
+    "FindMPShout": {
+      "description": {
+        "_value": "追加：MPシャウト"
+      }
+    },
+    "Dark_15Challenge": {
+      "description": {
+        "_value": "追加：失うものすべて"
       }
     }
   },
@@ -16889,12 +17549,12 @@
     },
     "DefeatBatDragons": {
       "description": {
-        "_value": "추가: 빅 트러블러"
+        "_value": "추가: 기이한 볼트"
       }
     },
     "EvolveUnearthlyBolt": {
       "description": {
-        "_value": "추가: 기이한 볼트"
+        "_value": "추가: 빅 트러블러"
       }
     },
     "Dark_00Troubler": {
@@ -17060,6 +17720,66 @@
     "BMN25_FindMap_Bloodmoon": {
       "description": {
         "_value": "붉은 달 장원 지도"
+      }
+    },
+    "FindManyGildedClovers": {
+      "description": {
+        "_value": "추가: 비거스 디스커스"
+      }
+    },
+    "GetMartHelloToLevel7": {
+      "description": {
+        "_value": "추가: 마트-헬로"
+      }
+    },
+    "EvolveMartHello": {
+      "description": {
+        "_value": "추가: 해머-다"
+      }
+    },
+    "Survive20minutesInScutum": {
+      "description": {
+        "_value": "추가: 앰버본"
+      }
+    },
+    "Dark_14Amberborne": {
+      "description": {
+        "_value": "추가: XIV - 황금 하늘의 주둥이"
+      }
+    },
+    "FindAntipyretic": {
+      "description": {
+        "_value": "추가: 해열제"
+      }
+    },
+    "FindAmimic": {
+      "description": {
+        "_value": "추가: 아미믹"
+      }
+    },
+    "Defeat1000SelfDestructEnemies": {
+      "description": {
+        "_value": "추가: 가네톤"
+      }
+    },
+    "EvolveGarneton": {
+      "description": {
+        "_value": "추가: 칸노네 라돈나"
+      }
+    },
+    "Dark_07Cannone": {
+      "description": {
+        "_value": "추가: VII - 다채로운 벽"
+      }
+    },
+    "FindMPShout": {
+      "description": {
+        "_value": "추가: MP 샤우트"
+      }
+    },
+    "Dark_15Challenge": {
+      "description": {
+        "_value": "추가: 죄다 잃을 것들"
       }
     }
   },
@@ -18311,12 +19031,12 @@
     },
     "DefeatBatDragons": {
       "description": {
-        "_value": "額外：大尾妖魔"
+        "_value": "額外：異界之矢"
       }
     },
     "EvolveUnearthlyBolt": {
       "description": {
-        "_value": "額外：異界之矢"
+        "_value": "額外：大尾妖魔"
       }
     },
     "Dark_00Troubler": {
@@ -18482,6 +19202,66 @@
     "BMN25_FindMap_Bloodmoon": {
       "description": {
         "_value": "紅月莊園的地圖"
+      }
+    },
+    "FindManyGildedClovers": {
+      "description": {
+        "_value": "額外：巨碟舞廳"
+      }
+    },
+    "GetMartHelloToLevel7": {
+      "description": {
+        "_value": "額外：哈囉鎚"
+      }
+    },
+    "EvolveMartHello": {
+      "description": {
+        "_value": "額外：鏘鏘鎚"
+      }
+    },
+    "Survive20minutesInScutum": {
+      "description": {
+        "_value": "額外：琥珀仔"
+      }
+    },
+    "Dark_14Amberborne": {
+      "description": {
+        "_value": "額外：XIV－黃金蒼穹之顎"
+      }
+    },
+    "FindAntipyretic": {
+      "description": {
+        "_value": "額外：退燒藥"
+      }
+    },
+    "FindAmimic": {
+      "description": {
+        "_value": "額外：寶友箱"
+      }
+    },
+    "Defeat1000SelfDestructEnemies": {
+      "description": {
+        "_value": "額外：石榴巨砲"
+      }
+    },
+    "EvolveGarneton": {
+      "description": {
+        "_value": "額外：巨砲女王"
+      }
+    },
+    "Dark_07Cannone": {
+      "description": {
+        "_value": "額外：VII－繽紛之牆"
+      }
+    },
+    "FindMPShout": {
+      "description": {
+        "_value": "額外：尬廣大聲公"
+      }
+    },
+    "Dark_15Challenge": {
+      "description": {
+        "_value": "額外：傾家蕩產"
       }
     }
   },
@@ -19733,12 +20513,12 @@
     },
     "DefeatBatDragons": {
       "description": {
-        "_value": "ДОДАТКОВО: Великий Винуватець"
+        "_value": "ДОДАТКОВО: Неземна блискавка"
       }
     },
     "EvolveUnearthlyBolt": {
       "description": {
-        "_value": "ДОДАТКОВО: Неземна блискавка"
+        "_value": "ДОДАТКОВО: Великий Винуватець"
       }
     },
     "Dark_00Troubler": {
@@ -19904,6 +20684,66 @@
     "BMN25_FindMap_Bloodmoon": {
       "description": {
         "_value": "Мапа Замку Червоного Місяця"
+      }
+    },
+    "FindManyGildedClovers": {
+      "description": {
+        "_value": "ДОДАТКОВО: Великий Дискач"
+      }
+    },
+    "GetMartHelloToLevel7": {
+      "description": {
+        "_value": "ДОДАТКОВО: Молотело"
+      }
+    },
+    "EvolveMartHello": {
+      "description": {
+        "_value": "ДОДАТКОВО: Моло-Так"
+      }
+    },
+    "Survive20minutesInScutum": {
+      "description": {
+        "_value": "ДОДАТКОВО: Янтарнород"
+      }
+    },
+    "Dark_14Amberborne": {
+      "description": {
+        "_value": "ДОДАТКОВО: XIV — «Паща Золотих Небес»"
+      }
+    },
+    "FindAntipyretic": {
+      "description": {
+        "_value": "ДОДАТКОВО: Жарознижувальне"
+      }
+    },
+    "FindAmimic": {
+      "description": {
+        "_value": "ДОДАТКОВО: Дружньомімік"
+      }
+    },
+    "Defeat1000SelfDestructEnemies": {
+      "description": {
+        "_value": "ДОДАТКОВО: Гранатон"
+      }
+    },
+    "EvolveGarneton": {
+      "description": {
+        "_value": "ДОДАТКОВО: Каноне Ладонна"
+      }
+    },
+    "Dark_07Cannone": {
+      "description": {
+        "_value": "ДОДАТКОВО: VII — «Різнобарвна Стіна»"
+      }
+    },
+    "FindMPShout": {
+      "description": {
+        "_value": "ДОДАТКОВО: Крик МП"
+      }
+    },
+    "Dark_15Challenge": {
+      "description": {
+        "_value": "ДОДАТКОВО: Усе програти"
       }
     }
   }

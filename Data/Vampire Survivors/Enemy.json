@@ -36,7 +36,7 @@
   ],
   "BAT2": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.5,
       "speed": 140,
       "power": 5,
@@ -55,7 +55,7 @@
   ],
   "BAT3": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.5,
       "speed": 140,
       "power": 5,
@@ -74,7 +74,7 @@
   ],
   "BAT6": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 1.1,
       "speed": 140,
       "power": 5,
@@ -102,7 +102,7 @@
   ],
   "SKULLINO": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.6,
       "speed": 140,
       "power": 5,
@@ -131,7 +131,7 @@
   ],
   "SKULOROSSO": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 1,
       "speed": 140,
       "power": 5,
@@ -159,7 +159,7 @@
   ],
   "BAT4": [
     {
-      "level": 1,
+      "level": 14,
       "maxHp": 5,
       "speed": 140,
       "power": 10,
@@ -181,7 +181,7 @@
   ],
   "BAT5": [
     {
-      "level": 1,
+      "level": 14,
       "maxHp": 5,
       "speed": 140,
       "power": 10,
@@ -228,7 +228,7 @@
   ],
   "SKELANGUE": [
     {
-      "level": 1,
+      "level": 3,
       "maxHp": 1.5,
       "speed": 100,
       "power": 5,
@@ -257,7 +257,7 @@
   ],
   "SKELETON": [
     {
-      "level": 1,
+      "level": 3,
       "maxHp": 1.5,
       "speed": 100,
       "power": 10,
@@ -297,7 +297,7 @@
   ],
   "SKELETON2": [
     {
-      "level": 1,
+      "level": 3,
       "maxHp": 1.5,
       "speed": 100,
       "power": 10,
@@ -321,7 +321,7 @@
   ],
   "SKELETON3": [
     {
-      "level": 1,
+      "level": 3,
       "maxHp": 1.5,
       "speed": 100,
       "power": 10,
@@ -345,7 +345,7 @@
   ],
   "SKELETON4": [
     {
-      "level": 1,
+      "level": 3,
       "maxHp": 1.5,
       "speed": 100,
       "power": 10,
@@ -369,7 +369,7 @@
   ],
   "ZOMBIE": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 1,
       "speed": 100,
       "power": 10,
@@ -401,7 +401,7 @@
   ],
   "MUDMAN1": [
     {
-      "level": 1,
+      "level": 5,
       "maxHp": 7,
       "speed": 100,
       "power": 10,
@@ -431,7 +431,7 @@
   ],
   "MUDMAN2": [
     {
-      "level": 1,
+      "level": 6,
       "maxHp": 15,
       "speed": 100,
       "power": 10,
@@ -450,7 +450,7 @@
   ],
   "FLOWER": [
     {
-      "level": 1,
+      "level": 4,
       "maxHp": 3,
       "speed": 20,
       "power": 1,
@@ -482,7 +482,7 @@
   ],
   "EX_SKELEGEM": [
     {
-      "level": 1,
+      "level": 3,
       "maxHp": 1.5,
       "speed": 40,
       "power": 1,
@@ -507,7 +507,7 @@
   ],
   "GHOST": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 1,
       "speed": 200,
       "power": 5,
@@ -540,7 +540,7 @@
   ],
   "GHOST2": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 1,
       "speed": 200,
       "power": 5,
@@ -560,7 +560,7 @@
   ],
   "GHOSTSWARM": [
     {
-      "level": 1,
+      "level": 3,
       "maxHp": 1,
       "speed": 700,
       "power": 5,
@@ -584,7 +584,7 @@
   ],
   "WEREWOLF": [
     {
-      "level": 1,
+      "level": 8,
       "maxHp": 18,
       "speed": 130,
       "power": 14,
@@ -612,7 +612,7 @@
   ],
   "MUD": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.5,
       "speed": 140,
       "power": 5,
@@ -640,7 +640,7 @@
   ],
   "BUER": [
     {
-      "level": 1,
+      "level": 4,
       "maxHp": 0.3,
       "speed": 200,
       "power": 3,
@@ -671,7 +671,7 @@
   ],
   "MILK": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.5,
       "speed": 140,
       "power": 5,
@@ -695,12 +695,14 @@
       "bIndex": 15,
       "bInclude": true,
       "bHighlight": true,
-      "bVariants": []
+      "bVariants": [
+        "MILK2"
+      ]
     }
   ],
   "MILK2": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 1,
       "speed": 140,
       "power": 5,
@@ -720,7 +722,7 @@
   ],
   "PANTHER": [
     {
-      "level": 1,
+      "level": 4,
       "maxHp": 0.3,
       "speed": 200,
       "power": 3,
@@ -742,7 +744,7 @@
   ],
   "XLDRAGON1": [
     {
-      "level": 1,
+      "level": 5,
       "maxHp": 0.4,
       "speed": 200,
       "power": 3,
@@ -775,7 +777,7 @@
   ],
   "XLDRAGON1_FLAG": [
     {
-      "level": 1,
+      "level": 6,
       "maxHp": 0.5,
       "speed": 400,
       "power": 3,
@@ -799,7 +801,7 @@
   ],
   "XLDRAGON2": [
     {
-      "level": 1,
+      "level": 11,
       "maxHp": 2,
       "speed": 200,
       "power": 8,
@@ -821,7 +823,7 @@
   ],
   "XLDRAGON2_FLAG": [
     {
-      "level": 1,
+      "level": 13,
       "maxHp": 2,
       "speed": 400,
       "power": 6,
@@ -845,7 +847,7 @@
   ],
   "XLDRAGON3_FLAG": [
     {
-      "level": 1,
+      "level": 13,
       "maxHp": 2,
       "speed": 400,
       "power": 6,
@@ -869,7 +871,7 @@
   ],
   "SHADEBLUE": [
     {
-      "level": 1,
+      "level": 8,
       "maxHp": 1.5,
       "speed": 300,
       "power": 3,
@@ -895,7 +897,7 @@
   ],
   "SHADERED": [
     {
-      "level": 1,
+      "level": 8,
       "maxHp": 1.1,
       "speed": 330,
       "power": 3,
@@ -931,7 +933,7 @@
   ],
   "POLTER_DEST": [
     {
-      "level": 1,
+      "level": 4,
       "maxHp": 1,
       "speed": 0,
       "power": 3,
@@ -957,7 +959,7 @@
   ],
   "POLTER": [
     {
-      "level": 1,
+      "level": 3,
       "maxHp": 0.5,
       "speed": 50,
       "power": 3,
@@ -996,7 +998,7 @@
   ],
   "BOSS_COUNT1": [
     {
-      "level": 30,
+      "level": 44,
       "maxHp": 25,
       "speed": 210,
       "power": 30,
@@ -1037,7 +1039,7 @@
   ],
   "BOSS_COUNT2": [
     {
-      "level": 30,
+      "level": 36,
       "maxHp": 20,
       "speed": 160,
       "power": 30,
@@ -1075,7 +1077,7 @@
   ],
   "SKULL2_SCALING": [
     {
-      "level": 1,
+      "level": 9,
       "maxHp": 0.65,
       "speed": 140,
       "power": 20,
@@ -1098,7 +1100,7 @@
   ],
   "SKULL2_EASY": [
     {
-      "level": 1,
+      "level": 3,
       "maxHp": 2,
       "speed": 100,
       "power": 10,
@@ -1118,7 +1120,7 @@
   ],
   "SKULL2_SWARM": [
     {
-      "level": 1,
+      "level": 4,
       "maxHp": 2.5,
       "speed": 700,
       "power": 3,
@@ -1143,7 +1145,7 @@
   ],
   "BOSS_SKULL2": [
     {
-      "level": 1,
+      "level": 14,
       "maxHp": 5,
       "speed": 140,
       "power": 10,
@@ -1166,7 +1168,7 @@
   ],
   "MUMMY": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 1.5,
       "speed": 140,
       "power": 3,
@@ -1255,7 +1257,7 @@
   ],
   "HARPY": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 2.5,
       "speed": 240,
       "maxSpeed": 340,
@@ -1308,7 +1310,7 @@
   ],
   "HARPYV": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 2.5,
       "speed": 240,
       "maxSpeed": 340,
@@ -1331,7 +1333,7 @@
   ],
   "MEDUSA2": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 2.5,
       "speed": 240,
       "maxSpeed": 340,
@@ -1355,7 +1357,7 @@
   ],
   "MEDUSA2_AGGRO": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 2.5,
       "speed": 240,
       "maxSpeed": 340,
@@ -1375,7 +1377,7 @@
   ],
   "MEDUSA2_FAST": [
     {
-      "level": 1,
+      "level": 3,
       "maxHp": 2.5,
       "speed": 600,
       "maxSpeed": 700,
@@ -1432,7 +1434,7 @@
   ],
   "ECTO2": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 1.3,
       "speed": 160,
       "maxSpeed": 200,
@@ -1452,7 +1454,7 @@
   ],
   "IMP": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 1.3,
       "speed": 160,
       "maxSpeed": 200,
@@ -1481,7 +1483,7 @@
   ],
   "DULL0": [
     {
-      "level": 1,
+      "level": 3,
       "maxHp": 3.5,
       "speed": 100,
       "power": 8,
@@ -1513,7 +1515,7 @@
   ],
   "DULL1": [
     {
-      "level": 1,
+      "level": 4,
       "maxHp": 7,
       "speed": 100,
       "power": 8,
@@ -1532,7 +1534,7 @@
   ],
   "DULL2": [
     {
-      "level": 1,
+      "level": 6,
       "maxHp": 15,
       "speed": 100,
       "power": 8,
@@ -1551,7 +1553,7 @@
   ],
   "DEVIL1": [
     {
-      "level": 1,
+      "level": 4,
       "maxHp": 7,
       "speed": 100,
       "power": 8,
@@ -1580,7 +1582,7 @@
   ],
   "ARMOR1": [
     {
-      "level": 1,
+      "level": 6,
       "maxHp": 15,
       "speed": 100,
       "power": 8,
@@ -1598,7 +1600,7 @@
   ],
   "DEVIL3": [
     {
-      "level": 1,
+      "level": 14,
       "maxHp": 5,
       "speed": 140,
       "power": 10,
@@ -1620,7 +1622,7 @@
   ],
   "XLMAGIO": [
     {
-      "level": 1,
+      "level": 10,
       "maxHp": 22,
       "speed": 130,
       "power": 14,
@@ -1650,7 +1652,7 @@
   ],
   "WITCH1": [
     {
-      "level": 1,
+      "level": 8,
       "maxHp": 22,
       "speed": 130,
       "power": 14,
@@ -1679,7 +1681,7 @@
   ],
   "WITCH2": [
     {
-      "level": 10,
+      "level": 14,
       "maxHp": 50,
       "speed": 200,
       "power": 20,
@@ -1708,7 +1710,7 @@
   ],
   "XLARMOR1": [
     {
-      "level": 10,
+      "level": 14,
       "maxHp": 50,
       "speed": 200,
       "power": 20,
@@ -1736,7 +1738,7 @@
   ],
   "XLARMOR2": [
     {
-      "level": 10,
+      "level": 14,
       "maxHp": 50,
       "speed": 200,
       "power": 20,
@@ -1764,7 +1766,7 @@
   ],
   "XLMEDUSA": [
     {
-      "level": 10,
+      "level": 14,
       "maxHp": 80,
       "speed": 150,
       "power": 15,
@@ -1792,7 +1794,7 @@
   ],
   "XLBAT": [
     {
-      "level": 10,
+      "level": 8,
       "maxHp": 27,
       "speed": 140,
       "power": 10,
@@ -1909,7 +1911,7 @@
   ],
   "BOSS_WEREWOLF": [
     {
-      "level": 1,
+      "level": 28,
       "maxHp": 20,
       "speed": 130,
       "power": 20,
@@ -1932,7 +1934,7 @@
   ],
   "BOSS_WEREWOLF2": [
     {
-      "level": 1,
+      "level": 33,
       "maxHp": 1000,
       "speed": 130,
       "power": 20,
@@ -1952,7 +1954,7 @@
   ],
   "BOSS_XLMUMMY": [
     {
-      "level": 15,
+      "level": 27,
       "maxHp": 25,
       "speed": 80,
       "power": 20,
@@ -1981,7 +1983,7 @@
   ],
   "BOSS_XLBAT": [
     {
-      "level": 15,
+      "level": 40,
       "maxHp": 50,
       "speed": 140,
       "power": 20,
@@ -2030,7 +2032,7 @@
   ],
   "BOSS_XLMANTIS": [
     {
-      "level": 15,
+      "level": 28,
       "maxHp": 15,
       "speed": 160,
       "power": 20,
@@ -2054,7 +2056,7 @@
   ],
   "BOSS_XLFLOWER": [
     {
-      "level": 30,
+      "level": 32,
       "maxHp": 15,
       "speed": 160,
       "power": 30,
@@ -2078,7 +2080,7 @@
   ],
   "BOSS_XLTRICKSTER": [
     {
-      "level": 100,
+      "level": 70,
       "maxHp": 255,
       "speed": 0,
       "power": 50,
@@ -2129,9 +2131,35 @@
       ]
     }
   ],
+  "EX_TREASURY_STALKER": [
+    {
+      "level": 39,
+      "maxHp": 65535,
+      "speed": 300,
+      "power": 0,
+      "res_Freeze": 2,
+      "res_Knockback": 1,
+      "res_Debuffs": 1,
+      "res_Rosary": 1,
+      "res_Defang": 1,
+      "knockback": 0,
+      "maxKnockback": 0,
+      "deathKB": 0,
+      "killedAmount": 0,
+      "scale": 1.5,
+      "xp": 0,
+      "passThroughWalls": true,
+      "end": 29,
+      "idleFrameCount": 8,
+      "textureName": "enemies_Universal",
+      "frameNames": [
+        "Stalker_0.png"
+      ]
+    }
+  ],
   "BOSS_XLLEDA": [
     {
-      "level": 99,
+      "level": 96,
       "maxHp": 8888,
       "speed": 100,
       "power": 50,
@@ -2155,7 +2183,7 @@
   ],
   "BOSS_NOOB": [
     {
-      "level": 99,
+      "level": 100,
       "maxHp": 8888,
       "speed": 140,
       "power": 50,
@@ -2207,7 +2235,7 @@
   ],
   "BOSS_HARPY": [
     {
-      "level": 1,
+      "level": 15,
       "maxHp": 5,
       "speed": 170,
       "power": 10,
@@ -2230,7 +2258,7 @@
   ],
   "BOSS_PANTHER": [
     {
-      "level": 1,
+      "level": 15,
       "maxHp": 5,
       "speed": 170,
       "power": 10,
@@ -2253,7 +2281,7 @@
   ],
   "BOSS_XLDRAGON1": [
     {
-      "level": 1,
+      "level": 15,
       "maxHp": 5,
       "speed": 170,
       "power": 10,
@@ -2276,7 +2304,7 @@
   ],
   "BOSS_XLDRAGON2": [
     {
-      "level": 1,
+      "level": 16,
       "maxHp": 6,
       "speed": 170,
       "power": 10,
@@ -2299,7 +2327,7 @@
   ],
   "BOSS_ECTO": [
     {
-      "level": 1,
+      "level": 15,
       "maxHp": 5,
       "speed": 170,
       "power": 10,
@@ -2322,7 +2350,7 @@
   ],
   "BOSS_MUD": [
     {
-      "level": 1,
+      "level": 15,
       "maxHp": 5,
       "speed": 170,
       "power": 10,
@@ -2345,7 +2373,7 @@
   ],
   "BOSS_BUER": [
     {
-      "level": 1,
+      "level": 15,
       "maxHp": 5,
       "speed": 170,
       "power": 10,
@@ -2368,7 +2396,7 @@
   ],
   "BOSS_MEDUSA1": [
     {
-      "level": 1,
+      "level": 14,
       "maxHp": 4,
       "speed": 170,
       "power": 10,
@@ -2391,7 +2419,7 @@
   ],
   "BOSS_XLMEDUSA": [
     {
-      "level": 15,
+      "level": 28,
       "maxHp": 15,
       "speed": 160,
       "power": 20,
@@ -2415,7 +2443,7 @@
   ],
   "BOSS_XLARMOR1": [
     {
-      "level": 15,
+      "level": 28,
       "maxHp": 15,
       "speed": 160,
       "power": 20,
@@ -2439,7 +2467,7 @@
   ],
   "BOSS_XLARMOR2": [
     {
-      "level": 15,
+      "level": 28,
       "maxHp": 15,
       "speed": 160,
       "power": 20,
@@ -2463,7 +2491,7 @@
   ],
   "BOSS_WITCH2": [
     {
-      "level": 10,
+      "level": 35,
       "maxHp": 15,
       "speed": 200,
       "power": 30,
@@ -2487,7 +2515,7 @@
   ],
   "FISHMAN_1": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.5,
       "speed": 140,
       "power": 4,
@@ -2519,7 +2547,7 @@
   ],
   "BULLET_1": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.1,
       "speed": 200,
       "power": 20,
@@ -2569,7 +2597,7 @@
   ],
   "PILE1": [
     {
-      "level": 2,
+      "level": 3,
       "maxHp": 2.5,
       "speed": 0,
       "power": 10,
@@ -2599,7 +2627,7 @@
   ],
   "MERMA1_3": [
     {
-      "level": 3,
+      "level": 4,
       "maxHp": 6,
       "speed": 100,
       "power": 8,
@@ -2618,7 +2646,7 @@
   ],
   "LIZARD2_3": [
     {
-      "level": 3,
+      "level": 5,
       "maxHp": 12,
       "speed": 100,
       "power": 7,
@@ -2646,7 +2674,7 @@
   ],
   "PILE2": [
     {
-      "level": 3,
+      "level": 5,
       "maxHp": 15,
       "speed": 0,
       "power": 10,
@@ -2676,7 +2704,7 @@
   ],
   "BULLET_2": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.1,
       "speed": 250,
       "power": 25,
@@ -2698,7 +2726,7 @@
   ],
   "MERMA2_4": [
     {
-      "level": 4,
+      "level": 6,
       "maxHp": 15,
       "speed": 100,
       "power": 8,
@@ -2718,7 +2746,7 @@
   ],
   "JELLYFISH": [
     {
-      "level": 4,
+      "level": 6,
       "maxHp": 14,
       "speed": 200,
       "power": 6,
@@ -2751,7 +2779,7 @@
   ],
   "JELLYFISH2": [
     {
-      "level": 4,
+      "level": 7,
       "maxHp": 18,
       "speed": 150,
       "power": 8,
@@ -2770,7 +2798,7 @@
   ],
   "JELLYFISH2_SWARM": [
     {
-      "level": 4,
+      "level": 7,
       "maxHp": 18,
       "speed": 150,
       "power": 10,
@@ -2793,7 +2821,7 @@
   ],
   "SKELENIN1": [
     {
-      "level": 4,
+      "level": 7,
       "maxHp": 13,
       "speed": 200,
       "power": 8,
@@ -2825,7 +2853,7 @@
   ],
   "PILE3": [
     {
-      "level": 4,
+      "level": 6,
       "maxHp": 18,
       "speed": 0,
       "power": 10,
@@ -2856,7 +2884,7 @@
   ],
   "BOSS_PILE3": [
     {
-      "level": 4,
+      "level": 11,
       "maxHp": 7,
       "speed": 0,
       "skills": [
@@ -2901,7 +2929,7 @@
   ],
   "BULLET_W": [
     {
-      "level": 3,
+      "level": 57,
       "maxHp": 65535,
       "speed": 0,
       "power": 10,
@@ -2949,7 +2977,7 @@
   ],
   "SKELENIN2": [
     {
-      "level": 5,
+      "level": 8,
       "maxHp": 20,
       "speed": 200,
       "power": 9,
@@ -2968,7 +2996,7 @@
   ],
   "GOLEM1": [
     {
-      "level": 5,
+      "level": 8,
       "maxHp": 30,
       "speed": 100,
       "power": 11,
@@ -2996,7 +3024,7 @@
   ],
   "MIGNO1_5": [
     {
-      "level": 5,
+      "level": 8,
       "maxHp": 25,
       "speed": 130,
       "power": 10,
@@ -3024,7 +3052,7 @@
   ],
   "BOSS_MIGNO2_5": [
     {
-      "level": 5,
+      "level": 18,
       "maxHp": 6,
       "speed": 200,
       "power": 11,
@@ -3046,7 +3074,7 @@
   ],
   "BOSS_MIGNO2_5_L": [
     {
-      "level": 5,
+      "level": 16,
       "maxHp": 5,
       "speed": 180,
       "power": 11,
@@ -3069,7 +3097,7 @@
   ],
   "BOSS_MERMAN": [
     {
-      "level": 5,
+      "level": 15,
       "maxHp": 5,
       "speed": 140,
       "power": 11,
@@ -3093,7 +3121,7 @@
   ],
   "BOSS_ARMOR1": [
     {
-      "level": 5,
+      "level": 16,
       "maxHp": 6,
       "speed": 140,
       "power": 11,
@@ -3116,7 +3144,7 @@
   ],
   "MIGNO3_5": [
     {
-      "level": 5,
+      "level": 10,
       "maxHp": 25,
       "speed": 280,
       "power": 10,
@@ -3135,7 +3163,7 @@
   ],
   "MIGNO_3_5SWARM": [
     {
-      "level": 5,
+      "level": 11,
       "maxHp": 25,
       "speed": 600,
       "power": 9,
@@ -3167,7 +3195,7 @@
   ],
   "PATROL_MIGNO_3_5SWARM": [
     {
-      "level": 5,
+      "level": 12,
       "maxHp": 30,
       "speed": 600,
       "power": 10,
@@ -3188,7 +3216,7 @@
   ],
   "ARMORSPEAR_6": [
     {
-      "level": 6,
+      "level": 10,
       "maxHp": 30,
       "speed": 160,
       "power": 15,
@@ -3216,7 +3244,7 @@
   ],
   "ARMOR_6": [
     {
-      "level": 6,
+      "level": 10,
       "maxHp": 30,
       "speed": 140,
       "power": 15,
@@ -3244,7 +3272,7 @@
   ],
   "PATROL_ARMOR_6": [
     {
-      "level": 6,
+      "level": 9,
       "maxHp": 40,
       "speed": 140,
       "power": 10,
@@ -3264,7 +3292,7 @@
   ],
   "PATROL_WITCH": [
     {
-      "level": 30,
+      "level": 17,
       "maxHp": 5,
       "speed": 250,
       "power": 7,
@@ -3293,7 +3321,7 @@
   ],
   "SKELEWING": [
     {
-      "level": 6,
+      "level": 9,
       "maxHp": 35,
       "speed": 160,
       "power": 10,
@@ -3326,7 +3354,7 @@
   ],
   "SKELEWING_INO": [
     {
-      "level": 5,
+      "level": 8,
       "maxHp": 22,
       "speed": 130,
       "power": 14,
@@ -3345,7 +3373,7 @@
   ],
   "PATROL_SKELEWING": [
     {
-      "level": 6,
+      "level": 11,
       "maxHp": 40,
       "speed": 250,
       "power": 10,
@@ -3366,7 +3394,7 @@
   ],
   "XLTRITON": [
     {
-      "level": 7,
+      "level": 12,
       "maxHp": 50,
       "speed": 150,
       "power": 15,
@@ -3397,7 +3425,7 @@
   ],
   "XLCHIMERA": [
     {
-      "level": 7,
+      "level": 13,
       "maxHp": 70,
       "speed": 140,
       "power": 15,
@@ -3425,7 +3453,7 @@
   ],
   "XLCOCKATRICE": [
     {
-      "level": 7,
+      "level": 13,
       "maxHp": 70,
       "speed": 140,
       "power": 15,
@@ -3454,7 +3482,7 @@
   ],
   "XLCOCKATRICE_GOLD": [
     {
-      "level": 7,
+      "level": 12,
       "maxHp": 60,
       "speed": 140,
       "power": 15,
@@ -3474,7 +3502,7 @@
   ],
   "XLGOLEM1": [
     {
-      "level": 7,
+      "level": 14,
       "maxHp": 70,
       "speed": 140,
       "power": 20,
@@ -3504,7 +3532,7 @@
   ],
   "XLGOLEM2": [
     {
-      "level": 7,
+      "level": 14,
       "maxHp": 70,
       "speed": 140,
       "power": 20,
@@ -3523,7 +3551,7 @@
   ],
   "XLGOLEM3": [
     {
-      "level": 7,
+      "level": 15,
       "maxHp": 90,
       "speed": 140,
       "power": 20,
@@ -3553,7 +3581,7 @@
   ],
   "XLGOLEM4": [
     {
-      "level": 7,
+      "level": 15,
       "maxHp": 90,
       "speed": 140,
       "power": 20,
@@ -3572,7 +3600,7 @@
   ],
   "XLARMOR_SWORD": [
     {
-      "level": 7,
+      "level": 14,
       "maxHp": 70,
       "speed": 140,
       "power": 20,
@@ -3601,7 +3629,7 @@
   ],
   "PATROL_XLARMOR_SWORD": [
     {
-      "level": 7,
+      "level": 17,
       "maxHp": 80,
       "speed": 200,
       "power": 20,
@@ -3643,7 +3671,7 @@
   ],
   "PATROL_SKELEWING_BIG": [
     {
-      "level": 7,
+      "level": 17,
       "maxHp": 80,
       "speed": 200,
       "power": 20,
@@ -3665,7 +3693,7 @@
   ],
   "BOSS_XLCOCKATRICE": [
     {
-      "level": 30,
+      "level": 34,
       "maxHp": 20,
       "speed": 180,
       "power": 20,
@@ -3691,7 +3719,7 @@
   ],
   "BOSS_XLCHIMERA": [
     {
-      "level": 30,
+      "level": 34,
       "maxHp": 20,
       "speed": 180,
       "power": 20,
@@ -3717,7 +3745,7 @@
   ],
   "BOSS_XLTRITON": [
     {
-      "level": 30,
+      "level": 34,
       "maxHp": 20,
       "speed": 180,
       "power": 20,
@@ -3743,7 +3771,7 @@
   ],
   "BOSS_XLGOLEM1": [
     {
-      "level": 30,
+      "level": 32,
       "maxHp": 20,
       "speed": 180,
       "power": 20,
@@ -3767,7 +3795,7 @@
   ],
   "BOSS_XLGOLEM2": [
     {
-      "level": 30,
+      "level": 32,
       "maxHp": 20,
       "speed": 180,
       "power": 20,
@@ -3791,7 +3819,7 @@
   ],
   "BOSS_XLGOLEM1_29": [
     {
-      "level": 30,
+      "level": 21,
       "maxHp": 8,
       "speed": 120,
       "power": 20,
@@ -3815,7 +3843,7 @@
   ],
   "BOSS_XLGOLEM2_29": [
     {
-      "level": 30,
+      "level": 21,
       "maxHp": 8,
       "speed": 120,
       "power": 20,
@@ -3839,7 +3867,7 @@
   ],
   "BOSS_XLARMOR": [
     {
-      "level": 30,
+      "level": 44,
       "maxHp": 25,
       "speed": 210,
       "power": 30,
@@ -3894,7 +3922,7 @@
   ],
   "BOSS_XLCRAB": [
     {
-      "level": 30,
+      "level": 55,
       "maxHp": 50,
       "speed": 200,
       "power": 30,
@@ -3931,7 +3959,7 @@
   ],
   "BOSS_XLPINCER": [
     {
-      "level": 30,
+      "level": 14,
       "maxHp": 0.5,
       "speed": 0,
       "power": 12,
@@ -3998,7 +4026,7 @@
   ],
   "ADV_MOLISANI_MOVING": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.3,
       "speed": 50,
       "power": 1,
@@ -4022,7 +4050,7 @@
   ],
   "ADV_MOLISANI_SWARM": [
     {
-      "level": 1,
+      "level": 4,
       "maxHp": 0.3,
       "speed": 400,
       "power": 1,
@@ -4070,7 +4098,7 @@
   "ADV_MOON_GARLIC_SMALL": [
     {
       "enemyType": "ADV_MOON_GARLIC_SMALL",
-      "level": 1,
+      "level": 2,
       "maxHp": 0.5,
       "speed": 80,
       "power": 16,
@@ -4092,7 +4120,7 @@
   "ADV_MOLISANI_MOVING2": [
     {
       "enemyType": "ADV_MOLISANI_MOVING2",
-      "level": 1,
+      "level": 2,
       "maxHp": 0.3,
       "speed": 50,
       "power": 1,
@@ -4116,7 +4144,7 @@
   "ADV_MOLISANI_MOVING3": [
     {
       "enemyType": "ADV_MOLISANI_MOVING3",
-      "level": 1,
+      "level": 2,
       "maxHp": 0.3,
       "speed": 50,
       "power": 1,
@@ -4253,7 +4281,7 @@
   ],
   "MOLISANO_GROSSO": [
     {
-      "level": 2,
+      "level": 1,
       "maxHp": 2,
       "speed": 0,
       "power": 1,
@@ -4273,7 +4301,7 @@
   ],
   "MOLISANO_ROSSO": [
     {
-      "level": 3,
+      "level": 1,
       "maxHp": 3,
       "speed": 0,
       "power": 1,
@@ -4294,7 +4322,7 @@
   ],
   "MOLISANO_FAGIOLO": [
     {
-      "level": 4,
+      "level": 1,
       "maxHp": 4,
       "speed": 0,
       "power": 1,
@@ -4315,7 +4343,7 @@
   ],
   "MOLISANO_COLONNA": [
     {
-      "level": 5,
+      "level": 2,
       "maxHp": 5,
       "speed": 0,
       "power": 1,
@@ -4344,7 +4372,7 @@
   ],
   "MOLISANO_VECCHIO": [
     {
-      "level": 6,
+      "level": 2,
       "maxHp": 6,
       "speed": 0,
       "power": 1,
@@ -4374,7 +4402,7 @@
   ],
   "MOLISANO_ANFORA": [
     {
-      "level": 6,
+      "level": 2,
       "maxHp": 6,
       "speed": 0,
       "power": 1,
@@ -4385,7 +4413,7 @@
       "alpha": 0.75,
       "killedAmount": 0,
       "textureName": "enemies_Universal",
-      "end": 29,
+      "end": 12,
       "frameNames": [
         "H1_0.png",
         "H2_0.png"
@@ -4394,7 +4422,7 @@
   ],
   "MOLISANO_ANFORA_GOLD": [
     {
-      "level": 6,
+      "level": 2,
       "maxHp": 6,
       "speed": 0,
       "power": 1,
@@ -4414,7 +4442,7 @@
   ],
   "BOSS_THICKTREE": [
     {
-      "level": 1,
+      "level": 9,
       "maxHp": 1000,
       "speed": 40,
       "power": 1,
@@ -4441,7 +4469,7 @@
   ],
   "EX_SNOWMAN_HAUNTED": [
     {
-      "level": 10,
+      "level": 9,
       "maxHp": 30,
       "speed": 80,
       "power": 20,
@@ -4533,7 +4561,7 @@
   ],
   "EX_SNOWMAN": [
     {
-      "level": 1,
+      "level": 3,
       "maxHp": 5,
       "speed": 0,
       "power": 10,
@@ -4560,7 +4588,7 @@
   ],
   "EX_SPIRIT1": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.5,
       "speed": 140,
       "power": 5,
@@ -4595,7 +4623,7 @@
   ],
   "EX_SNOWELEM": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 1,
       "speed": 100,
       "power": 10,
@@ -4617,7 +4645,7 @@
   ],
   "EX_SNOWELEM2": [
     {
-      "level": 1,
+      "level": 3,
       "maxHp": 1,
       "speed": 120,
       "power": 10,
@@ -4639,7 +4667,7 @@
   ],
   "EX_FROST": [
     {
-      "level": 1,
+      "level": 3,
       "maxHp": 1.5,
       "speed": 100,
       "power": 10,
@@ -4661,7 +4689,7 @@
   ],
   "EX_GOLEM_ICE": [
     {
-      "level": 10,
+      "level": 8,
       "maxHp": 27,
       "speed": 140,
       "power": 10,
@@ -4692,7 +4720,7 @@
   ],
   "EX_GOLEM_SNOW": [
     {
-      "level": 1,
+      "level": 8,
       "maxHp": 18,
       "speed": 130,
       "power": 14,
@@ -4713,7 +4741,7 @@
   "MS_ADV_MADDONNAS1": [
     {
       "skipCredits": true,
-      "level": 1,
+      "level": 8,
       "maxHp": 1,
       "speed": 100,
       "power": 10,
@@ -4738,7 +4766,7 @@
   "MS_ADV_MADDONNAS2": [
     {
       "skipCredits": true,
-      "level": 1,
+      "level": 6,
       "maxHp": 0.5,
       "speed": 100,
       "power": 10,
@@ -4763,7 +4791,7 @@
   "MS_ADV_MADDONNAS3": [
     {
       "skipCredits": true,
-      "level": 1,
+      "level": 2,
       "maxHp": 1,
       "speed": 100,
       "power": 10,
@@ -4784,7 +4812,7 @@
   ],
   "EX_ILLUSION": [
     {
-      "level": 1,
+      "level": 5,
       "maxHp": 7,
       "speed": 100,
       "power": 10,
@@ -4819,7 +4847,7 @@
   ],
   "EX_ILLUSION2": [
     {
-      "level": 1,
+      "level": 6,
       "maxHp": 15,
       "speed": 100,
       "power": 10,
@@ -4841,7 +4869,7 @@
   "EX_BOSS_KITSUNE": [
     {
       "skipCredits": true,
-      "level": 30,
+      "level": 42,
       "maxHp": 60,
       "speed": 100,
       "power": 20,
@@ -4885,7 +4913,7 @@
   "EX_BOSS_KITSUNE_TAIL": [
     {
       "skipCredits": true,
-      "level": 1,
+      "level": 18,
       "maxHp": 20,
       "speed": 0,
       "power": 10,
@@ -4918,7 +4946,7 @@
   "EX_FOXFIRE": [
     {
       "skipCredits": true,
-      "level": 1,
+      "level": 4,
       "maxHp": 1,
       "speed": 400,
       "power": 10,
@@ -4949,7 +4977,7 @@
     {
       "skipCredits": true,
       "enemyType": "EX_CONSTABLEBOT",
-      "level": 5,
+      "level": 8,
       "maxHp": 25,
       "speed": 130,
       "power": 10,
@@ -4971,7 +4999,7 @@
     {
       "skipCredits": true,
       "enemyType": "EX_TDCCC",
-      "level": 1,
+      "level": 3,
       "maxHp": 1.5,
       "speed": 100,
       "power": 10,
@@ -4992,7 +5020,7 @@
   "EX_RETROBOT": [
     {
       "skipCredits": true,
-      "level": 5,
+      "level": 8,
       "maxHp": 30,
       "speed": 100,
       "power": 11,
@@ -5024,7 +5052,7 @@
     {
       "skipCredits": true,
       "enemyType": "EX_BOUNTYHUNTER",
-      "level": 4,
+      "level": 7,
       "maxHp": 13,
       "speed": 200,
       "power": 8,
@@ -5051,7 +5079,7 @@
     {
       "skipCredits": true,
       "enemyType": "EX_ER2000",
-      "level": 400,
+      "level": 12,
       "maxHp": 40,
       "speed": 100,
       "power": 25,
@@ -5076,7 +5104,7 @@
     {
       "skipCredits": true,
       "enemyType": "EX_APEX",
-      "level": 6,
+      "level": 10,
       "maxHp": 30,
       "speed": 160,
       "power": 15,
@@ -5102,7 +5130,7 @@
   "EX_GYORUNTIN": [
     {
       "skipCredits": true,
-      "level": 5,
+      "level": 11,
       "maxHp": 25,
       "speed": 280,
       "power": 10,
@@ -5132,7 +5160,7 @@
   "EX_BOSSGYORUNTIN": [
     {
       "skipCredits": true,
-      "level": 100,
+      "level": 32,
       "maxHp": 20,
       "speed": 150,
       "power": 20,
@@ -5161,7 +5189,7 @@
   "EX_BOSSGYORUNTIN_SOLID": [
     {
       "skipCredits": true,
-      "level": 100,
+      "level": 26,
       "maxHp": 10,
       "speed": 150,
       "power": 20,
@@ -5190,7 +5218,7 @@
   "EX_COSMICEYE": [
     {
       "skipCredits": true,
-      "level": 7,
+      "level": 57,
       "maxHp": 150,
       "speed": 150,
       "power": 15,
@@ -5218,7 +5246,7 @@
   "EX_FISHMAN_1GREEN": [
     {
       "skipCredits": true,
-      "level": 1,
+      "level": 2,
       "maxHp": 0.95,
       "speed": 140,
       "power": 4,
@@ -5239,7 +5267,7 @@
   "EX_RETROBOT_SWARM": [
     {
       "skipCredits": true,
-      "level": 5,
+      "level": 11,
       "maxHp": 25,
       "speed": 600,
       "power": 9,
@@ -5263,7 +5291,7 @@
   "EX_GYORUNTIN_SWARM": [
     {
       "skipCredits": true,
-      "level": 5,
+      "level": 12,
       "maxHp": 25,
       "speed": 600,
       "power": 10,
@@ -5292,7 +5320,7 @@
   "EX_YTRAINEE_SWARM": [
     {
       "skipCredits": true,
-      "level": 1,
+      "level": 4,
       "maxHp": 1.5,
       "speed": 640,
       "power": 5,
@@ -5315,7 +5343,7 @@
   "EX_EXPLOANGEL_SWARM": [
     {
       "skipCredits": true,
-      "level": 5,
+      "level": 12,
       "maxHp": 25,
       "speed": 480,
       "power": 10,
@@ -5341,7 +5369,7 @@
   "EX_TRINA_SWARM": [
     {
       "skipCredits": true,
-      "level": 7,
+      "level": 18,
       "maxHp": 70,
       "speed": 640,
       "power": 15,
@@ -5365,7 +5393,7 @@
   "EX_COSMICEYE_SWARM": [
     {
       "skipCredits": true,
-      "level": 7,
+      "level": 72,
       "maxHp": 150,
       "speed": 300,
       "power": 15,
@@ -5394,7 +5422,7 @@
   "EX_MUD_FASTSWARM": [
     {
       "skipCredits": true,
-      "level": 1,
+      "level": 2,
       "maxHp": 0.5,
       "speed": 700,
       "power": 5,
@@ -5417,7 +5445,7 @@
   "EX_ECTO2_FASTSWARM": [
     {
       "skipCredits": true,
-      "level": 1,
+      "level": 3,
       "maxHp": 1.3,
       "speed": 700,
       "maxSpeed": 200,
@@ -5441,7 +5469,7 @@
   "EX_JELLYFISH2_FASTSWARM": [
     {
       "skipCredits": true,
-      "level": 4,
+      "level": 10,
       "maxHp": 18,
       "speed": 650,
       "power": 10,
@@ -5465,7 +5493,7 @@
   "EX_CONSTABLEBOT_RANGED": [
     {
       "skipCredits": true,
-      "level": 5,
+      "level": 9,
       "maxHp": 25,
       "speed": 130,
       "power": 10,
@@ -5489,7 +5517,7 @@
     {
       "skipCredits": true,
       "enemyType": "EX_TDCCC",
-      "level": 1,
+      "level": 3,
       "maxHp": 1.5,
       "speed": 100,
       "power": 10,
@@ -5512,7 +5540,7 @@
   "EX_BOUNTYHUNTER_RANGED": [
     {
       "skipCredits": true,
-      "level": 4,
+      "level": 8,
       "maxHp": 13,
       "speed": 200,
       "power": 8,
@@ -5535,7 +5563,7 @@
     {
       "skipCredits": true,
       "enemyType": "EX_ER2000",
-      "level": 400,
+      "level": 14,
       "maxHp": 40,
       "speed": 100,
       "power": 25,
@@ -5609,7 +5637,7 @@
   "EX_RACING_BAT3": [
     {
       "skipCredits": true,
-      "level": 1,
+      "level": 2,
       "maxHp": 0.5,
       "speed": 140,
       "power": 5,
@@ -5629,7 +5657,7 @@
   "EX_RACING_XLBAT": [
     {
       "skipCredits": true,
-      "level": 10,
+      "level": 8,
       "maxHp": 27,
       "speed": 140,
       "power": 10,
@@ -5654,7 +5682,7 @@
   "EX_RACING_RETRO": [
     {
       "skipCredits": true,
-      "level": 5,
+      "level": 8,
       "maxHp": 30,
       "speed": 100,
       "power": 11,
@@ -5675,7 +5703,7 @@
   "EX_RACING_FISHMAN_1": [
     {
       "skipCredits": true,
-      "level": 1,
+      "level": 2,
       "maxHp": 0.5,
       "speed": 140,
       "power": 4,
@@ -5695,7 +5723,7 @@
   "EX_RACING_LIZARD2_3": [
     {
       "skipCredits": true,
-      "level": 3,
+      "level": 5,
       "maxHp": 12,
       "speed": 100,
       "power": 7,
@@ -5735,7 +5763,7 @@
   "EX_RACING_MERMA1_3": [
     {
       "skipCredits": true,
-      "level": 3,
+      "level": 4,
       "maxHp": 6,
       "speed": 100,
       "power": 8,
@@ -5755,7 +5783,7 @@
   "EX_RACING_MERMA2_4": [
     {
       "skipCredits": true,
-      "level": 4,
+      "level": 6,
       "maxHp": 15,
       "speed": 100,
       "power": 8,
@@ -5776,7 +5804,7 @@
   "EX_RACING_PILE1": [
     {
       "skipCredits": true,
-      "level": 2,
+      "level": 4,
       "maxHp": 2.5,
       "speed": 100,
       "power": 10,
@@ -5798,7 +5826,7 @@
   "EX_RACING_PILE2": [
     {
       "skipCredits": true,
-      "level": 3,
+      "level": 7,
       "maxHp": 15,
       "speed": 100,
       "power": 10,
@@ -5820,7 +5848,7 @@
   "EX_RACING_PILE3": [
     {
       "skipCredits": true,
-      "level": 4,
+      "level": 8,
       "maxHp": 18,
       "speed": 120,
       "power": 10,
@@ -5842,7 +5870,7 @@
   "EX_RACING_BOSS_PILE3": [
     {
       "skipCredits": true,
-      "level": 4,
+      "level": 16,
       "maxHp": 7,
       "speed": 140,
       "skills": [
@@ -5866,7 +5894,7 @@
   "EX_RACING_BOSS_MERMAN": [
     {
       "skipCredits": true,
-      "level": 5,
+      "level": 15,
       "maxHp": 5,
       "speed": 140,
       "power": 11,
@@ -5891,7 +5919,7 @@
   "EX_RACING_BUER": [
     {
       "skipCredits": true,
-      "level": 1,
+      "level": 5,
       "maxHp": 0.4,
       "speed": 200,
       "power": 3,
@@ -5915,7 +5943,7 @@
   "EX_RACING_IMP": [
     {
       "skipCredits": true,
-      "level": 1,
+      "level": 2,
       "maxHp": 1.3,
       "speed": 160,
       "maxSpeed": 200,
@@ -5936,7 +5964,7 @@
   "EX_RACING_XLDRAGON1": [
     {
       "skipCredits": true,
-      "level": 1,
+      "level": 9,
       "maxHp": 3,
       "speed": 200,
       "power": 3,
@@ -5959,7 +5987,7 @@
   "EX_RACING_BOSS_MIGNO2_5": [
     {
       "skipCredits": true,
-      "level": 5,
+      "level": 18,
       "maxHp": 6,
       "speed": 200,
       "power": 11,
@@ -6166,7 +6194,7 @@
 
   "COOP_CHICKEN_COUNTER": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.65,
       "speed": 300,
       "power": 5,
@@ -6215,7 +6243,7 @@
   ],
   "COOP_CHICKEN": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.65,
       "speed": 300,
       "power": 5,
@@ -6244,7 +6272,7 @@
   ],
   "COOP_CHICKEN_H": [
     {
-      "level": 1,
+      "level": 3,
       "maxHp": 0.65,
       "speed": 600,
       "power": 7,
@@ -6263,7 +6291,7 @@
   ],
   "COOP_CHICKEN_SWARM": [
     {
-      "level": 1,
+      "level": 3,
       "maxHp": 0.65,
       "speed": 800,
       "power": 7,
@@ -6286,7 +6314,7 @@
   ],
   "COOP_COCK": [
     {
-      "level": 1,
+      "level": 3,
       "maxHp": 1.5,
       "speed": 250,
       "power": 7,
@@ -6315,7 +6343,7 @@
   ],
   "COOP_COCK_H": [
     {
-      "level": 1,
+      "level": 4,
       "maxHp": 1.4,
       "speed": 600,
       "power": 7,
@@ -6334,7 +6362,7 @@
   ],
   "COOP_COCK_SWARM": [
     {
-      "level": 1,
+      "level": 4,
       "maxHp": 1.4,
       "speed": 800,
       "power": 7,
@@ -6357,7 +6385,7 @@
   ],
   "COOP_CHIK": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.5,
       "speed": 280,
       "power": 4,
@@ -6386,7 +6414,7 @@
   ],
   "COOP_CHIK_H": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.5,
       "speed": 450,
       "power": 4,
@@ -6405,7 +6433,7 @@
   ],
   "COOP_CHIK_SWARM": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.5,
       "speed": 800,
       "power": 4,
@@ -6457,7 +6485,7 @@
   ],
   "COOP_EGG_H": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.3,
       "speed": 450,
       "power": 3,
@@ -6476,7 +6504,7 @@
   ],
   "COOP_EGG_SWARM": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.3,
       "speed": 800,
       "power": 3,
@@ -6499,7 +6527,7 @@
   ],
   "COOP_ROAST_CHICKEN": [
     {
-      "level": 1,
+      "level": 9,
       "maxHp": 1.1,
       "speed": 130,
       "power": 9,
@@ -6535,7 +6563,7 @@
   ],
   "COOP_ROAST_CHICKEN_H": [
     {
-      "level": 1,
+      "level": 12,
       "maxHp": 1.1,
       "speed": 330,
       "power": 9,
@@ -6561,7 +6589,7 @@
   ],
   "COOP_ROAST_CHICKEN_SWARM": [
     {
-      "level": 1,
+      "level": 13,
       "maxHp": 1.1,
       "speed": 700,
       "power": 9,
@@ -6587,7 +6615,7 @@
 
   "COOP_PATROL": [
     {
-      "level": 1,
+      "level": 12,
       "maxHp": 3,
       "speed": 100,
       "power": 12,
@@ -6612,7 +6640,7 @@
   ],
   "COOP_ABRAXAS": [
     {
-      "level": 1,
+      "level": 7,
       "maxHp": 7,
       "speed": 250,
       "power": 12,
@@ -6646,7 +6674,7 @@
   ],
   "COOP_ABRAXAS_H": [
     {
-      "level": 1,
+      "level": 8,
       "maxHp": 7,
       "speed": 700,
       "power": 12,
@@ -6665,7 +6693,7 @@
   ],
   "COOP_ABRAXASCROWN": [
     {
-      "level": 1,
+      "level": 10,
       "maxHp": 20,
       "speed": 250,
       "power": 16,
@@ -6694,7 +6722,7 @@
   ],
   "COOP_ABRAXASCROWN_H": [
     {
-      "level": 1,
+      "level": 12,
       "maxHp": 20,
       "speed": 700,
       "power": 16,
@@ -6713,7 +6741,7 @@
   ],
   "COOP_ABRAXASHALO": [
     {
-      "level": 1,
+      "level": 11,
       "maxHp": 25,
       "speed": 250,
       "power": 16,
@@ -6742,7 +6770,7 @@
   ],
   "COOP_ABRAXASHALO_H": [
     {
-      "level": 1,
+      "level": 13,
       "maxHp": 25,
       "speed": 700,
       "power": 16,
@@ -6770,7 +6798,7 @@
   ],
   "COOP_BOSS_ABRAXAS": [
     {
-      "level": 1,
+      "level": 16,
       "maxHp": 5,
       "speed": 160,
       "power": 10,
@@ -6795,7 +6823,7 @@
   ],
   "COOP_BOSS_ABRAXASCROWN": [
     {
-      "level": 1,
+      "level": 20,
       "maxHp": 8,
       "speed": 160,
       "power": 12,
@@ -6820,7 +6848,7 @@
   ],
   "COOP_BOSS_ABRAXASHALO": [
     {
-      "level": 1,
+      "level": 24,
       "maxHp": 12,
       "speed": 160,
       "power": 14,
@@ -6845,7 +6873,7 @@
   ],
   "COOP_BOSS_COCK": [
     {
-      "level": 1,
+      "level": 13,
       "maxHp": 5,
       "speed": 100,
       "power": 10,
@@ -6870,7 +6898,7 @@
   "EX_BATS_COUNTER": [
     {
       "enemyType": "EX_BATS_COUNTER",
-      "level": 3,
+      "level": 2,
       "maxHp": 0.5,
       "speed": 140,
       "power": 5,
@@ -6920,7 +6948,7 @@
   "EX_BATSPACE_ALL4": [
     {
       "enemyType": "EX_BATSPACE_ALL4",
-      "level": 3,
+      "level": 2,
       "maxHp": 0.5,
       "speed": 140,
       "power": 5,
@@ -6958,7 +6986,7 @@
   "EX_BATSPACE_A": [
     {
       "enemyType": "EX_BATSPACE_A",
-      "level": 3,
+      "level": 2,
       "maxHp": 0.5,
       "speed": 140,
       "power": 5,
@@ -6979,7 +7007,7 @@
   "EX_BATSPACE_B": [
     {
       "enemyType": "EX_BATSPACE_B",
-      "level": 3,
+      "level": 2,
       "maxHp": 0.5,
       "speed": 140,
       "power": 5,
@@ -7000,7 +7028,7 @@
   "EX_BATSPACE_C": [
     {
       "enemyType": "EX_BATSPACE_C",
-      "level": 3,
+      "level": 2,
       "maxHp": 0.5,
       "speed": 140,
       "power": 5,
@@ -7021,7 +7049,7 @@
   "EX_BATSPACE_D": [
     {
       "enemyType": "EX_BATSPACE_D",
-      "level": 3,
+      "level": 2,
       "maxHp": 0.5,
       "speed": 140,
       "power": 5,
@@ -7042,7 +7070,7 @@
   "EX_BATSPACE_SWARM": [
     {
       "enemyType": "EX_BATSPACE_SWARM",
-      "level": 5,
+      "level": 1,
       "maxHp": 0.1,
       "speed": 700,
       "power": 1,
@@ -7098,7 +7126,7 @@
   "EX_RABBIT_SWARM": [
     {
       "enemyType": "EX_RABBIT_SWARM",
-      "level": 9,
+      "level": 3,
       "maxHp": 1,
       "speed": 700,
       "power": 5,
@@ -7132,7 +7160,7 @@
   "EX_RABBIT_SWARM_H": [
     {
       "enemyType": "EX_RABBIT_SWARM_H",
-      "level": 9,
+      "level": 3,
       "maxHp": 1,
       "speed": 250,
       "power": 5,
@@ -7157,7 +7185,7 @@
   "EX_DUCK_SWARM": [
     {
       "enemyType": "EX_DUCK_SWARM",
-      "level": 9,
+      "level": 3,
       "maxHp": 1,
       "speed": 350,
       "power": 5,
@@ -7191,7 +7219,7 @@
   "EX_DUCK_SWARM_H": [
     {
       "enemyType": "EX_DUCK_SWARM_H",
-      "level": 9,
+      "level": 3,
       "maxHp": 1,
       "speed": 250,
       "power": 5,
@@ -7216,7 +7244,7 @@
   "EX_BROCCOLI_SCALE": [
     {
       "enemyType": "EX_BROCCOLI_SCALE",
-      "level": 1,
+      "level": 3,
       "maxHp": 2,
       "speed": 160,
       "power": 4,
@@ -7237,7 +7265,7 @@
   "EX_ANT": [
     {
       "enemyType": "EX_ANT",
-      "level": 12,
+      "level": 5,
       "maxHp": 7,
       "speed": 100,
       "power": 10,
@@ -7269,7 +7297,7 @@
   "EX_ANT_SCALE": [
     {
       "enemyType": "EX_ANT_SCALE",
-      "level": 12,
+      "level": 5,
       "maxHp": 7,
       "speed": 140,
       "power": 10,
@@ -7289,7 +7317,7 @@
   "EX_ANTBRAIN": [
     {
       "enemyType": "EX_ANTBRAIN",
-      "level": 8,
+      "level": 6,
       "maxHp": 15,
       "speed": 100,
       "power": 10,
@@ -7310,7 +7338,7 @@
   "EX_ANTBRAIN_SCALE": [
     {
       "enemyType": "EX_ANTBRAIN_SCALE",
-      "level": 8,
+      "level": 7,
       "maxHp": 15,
       "speed": 140,
       "power": 10,
@@ -7330,7 +7358,7 @@
   "EX_PICKLE": [
     {
       "enemyType": "EX_PICKLE",
-      "level": 11,
+      "level": 1,
       "maxHp": 1.5,
       "speed": 120,
       "power": 1,
@@ -7360,7 +7388,7 @@
   "EX_PICKLE_SCALE": [
     {
       "enemyType": "EX_PICKLE_SCALE",
-      "level": 11,
+      "level": 2,
       "maxHp": 2,
       "speed": 160,
       "power": 1,
@@ -7412,7 +7440,7 @@
   "EX_PHALIEN_L": [
     {
       "enemyType": "EX_PHALIEN_L",
-      "level": 10,
+      "level": 7,
       "maxHp": 24,
       "speed": 120,
       "power": 10,
@@ -7432,7 +7460,7 @@
   "EX_PHALIEN": [
     {
       "enemyType": "EX_PHALIEN",
-      "level": 10,
+      "level": 5,
       "maxHp": 12,
       "speed": 160,
       "power": 5,
@@ -7452,7 +7480,7 @@
   "EX_PHALIEN_XL_BOSS": [
     {
       "enemyType": "EX_PHALIEN_XL_BOSS",
-      "level": 10,
+      "level": 15,
       "maxHp": 4,
       "speed": 100,
       "power": 20,
@@ -7476,7 +7504,7 @@
   "EX_PHALIEN_L_BOSS": [
     {
       "enemyType": "EX_PHALIEN_L_BOSS",
-      "level": 10,
+      "level": 11,
       "maxHp": 2,
       "speed": 140,
       "power": 10,
@@ -7500,7 +7528,7 @@
   "EX_PHALIEN_BOSS": [
     {
       "enemyType": "EX_PHALIEN_BOSS",
-      "level": 10,
+      "level": 7,
       "maxHp": 1,
       "speed": 180,
       "power": 5,
@@ -7524,7 +7552,7 @@
   "EX_CUBE_HITS_STATIC": [
     {
       "enemyType": "EX_CUBE_HITS_STATIC",
-      "level": 1,
+      "level": 3,
       "maxHp": 5,
       "speed": 0,
       "power": 10,
@@ -7554,7 +7582,7 @@
   "EX_CUBE_HITS_AXE": [
     {
       "enemyType": "EX_CUBE_HITS_AXE",
-      "level": 1,
+      "level": 6,
       "maxHp": 5,
       "speed": 300,
       "power": 10,
@@ -7583,7 +7611,7 @@
   "EX_CUBE_HITS_AGGRO": [
     {
       "enemyType": "EX_CUBE_HITS_AGGRO",
-      "level": 1,
+      "level": 5,
       "maxHp": 5,
       "speed": 160,
       "power": 10,
@@ -7613,7 +7641,7 @@
   "EX_CUBE_HITS_PATH": [
     {
       "enemyType": "EX_CUBE_HITS_PATH",
-      "level": 1,
+      "level": 6,
       "maxHp": 5,
       "speed": 300,
       "power": 10,
@@ -7640,7 +7668,7 @@
   "EX_CUBE_HITS_MEDUSA": [
     {
       "enemyType": "EX_CUBE_HITS_MEDUSA",
-      "level": 1,
+      "level": 5,
       "maxHp": 5,
       "speed": 120,
       "power": 10,
@@ -7673,7 +7701,7 @@
   "EX_CUBE_HITS_FACING": [
     {
       "enemyType": "EX_CUBE_HITS_FACING",
-      "level": 1,
+      "level": 5,
       "maxHp": 5,
       "speed": 160,
       "power": 10,
@@ -7702,7 +7730,7 @@
   "EX_CUBE_HITS_STERILE": [
     {
       "enemyType": "EX_CUBE_HITS_STERILE",
-      "level": 1,
+      "level": 7,
       "maxHp": 5,
       "speed": 300,
       "power": 10,
@@ -7799,7 +7827,7 @@
   ],
   "SKULLNOAURA": [
     {
-      "level": 1,
+      "level": 3,
       "maxHp": 3,
       "speed": 100,
       "power": 10,
@@ -7830,7 +7858,7 @@
   ],
   "SKELEPANTHER": [
     {
-      "level": 1,
+      "level": 5,
       "maxHp": 5,
       "speed": 140,
       "power": 10,
@@ -7858,7 +7886,7 @@
   ],
   "SKELENIN_ZONE": [
     {
-      "level": 4,
+      "level": 6,
       "maxHp": 8,
       "speed": 190,
       "power": 8,
@@ -7877,7 +7905,7 @@
   ],
   "SKELEWING_ZONE": [
     {
-      "level": 5,
+      "level": 7,
       "maxHp": 13,
       "speed": 130,
       "power": 14,
@@ -7896,7 +7924,7 @@
   ],
   "XLSKELETON": [
     {
-      "level": 10,
+      "level": 8,
       "maxHp": 21,
       "speed": 80,
       "power": 20,
@@ -7924,7 +7952,7 @@
   ],
   "SKELEGLOW": [
     {
-      "level": 1,
+      "level": 14,
       "maxHp": 5,
       "speed": 140,
       "power": 10,
@@ -7946,7 +7974,7 @@
   ],
   "SKELETONE": [
     {
-      "level": 29,
+      "level": 8,
       "maxHp": 0.7,
       "skills": [
         "HP_x_Level"
@@ -7983,7 +8011,7 @@
   ],
   "BOSS_XLSKELETON": [
     {
-      "level": 30,
+      "level": 28,
       "maxHp": 10,
       "speed": 160,
       "power": 30,
@@ -8007,7 +8035,7 @@
   ],
   "SKETAMARI": [
     {
-      "level": 1,
+      "level": 100,
       "maxHp": 1080,
       "speed": 220,
       "power": 40,
@@ -8043,7 +8071,7 @@
   ],
   "MASK_GOLD": [
     {
-      "level": 99,
+      "level": 84,
       "maxHp": 3000,
       "speed": 200,
       "power": 50,
@@ -8082,7 +8110,7 @@
   ],
   "MASK_SILVER": [
     {
-      "level": 99,
+      "level": 84,
       "maxHp": 3000,
       "speed": 200,
       "power": 50,
@@ -8121,7 +8149,7 @@
   ],
   "MASK_LEFT": [
     {
-      "level": 99,
+      "level": 84,
       "maxHp": 3000,
       "speed": 200,
       "power": 50,
@@ -8160,7 +8188,7 @@
   ],
   "MASK_RIGHT": [
     {
-      "level": 99,
+      "level": 84,
       "maxHp": 3000,
       "speed": 200,
       "power": 50,
@@ -8199,7 +8227,7 @@
   ],
   "MOON_MASK3": [
     {
-      "level": 99,
+      "level": 56,
       "maxHp": 16,
       "speed": 200,
       "power": 30,
@@ -8272,7 +8300,7 @@
   ],
   "MOON_SNEK_GREEN": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.5,
       "speed": 140,
       "power": 5,
@@ -8291,7 +8319,7 @@
   ],
   "MOON_SNEK_RED": [
     {
-      "level": 1,
+      "level": 3,
       "maxHp": 3,
       "speed": 140,
       "power": 5,
@@ -8310,7 +8338,7 @@
   ],
   "MOON_GARLIC": [
     {
-      "level": 10,
+      "level": 8,
       "maxHp": 35,
       "speed": 80,
       "power": 14,
@@ -8338,7 +8366,7 @@
   ],
   "MOON_NIGHTSHADE": [
     {
-      "level": 10,
+      "level": 8,
       "maxHp": 35,
       "speed": 80,
       "power": 14,
@@ -8366,7 +8394,7 @@
   ],
   "MOON_BOSS_GARLIC": [
     {
-      "level": 10,
+      "level": 24,
       "maxHp": 20,
       "speed": 80,
       "power": 20,
@@ -8389,7 +8417,7 @@
   ],
   "MOON_BOSS_NIGHTSHADE": [
     {
-      "level": 10,
+      "level": 24,
       "maxHp": 20,
       "speed": 80,
       "power": 20,
@@ -8412,7 +8440,7 @@
   ],
   "MOON_GHOST": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 1,
       "speed": 150,
       "power": 5,
@@ -8432,7 +8460,7 @@
   ],
   "MOON_SHADEBLUE": [
     {
-      "level": 1,
+      "level": 3,
       "maxHp": 3,
       "speed": 160,
       "power": 5,
@@ -8489,7 +8517,7 @@
   ],
   "MOON_MEDUSA2": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 2.5,
       "speed": 240,
       "maxSpeed": 340,
@@ -8515,7 +8543,7 @@
   ],
   "MOON_FISHMAN": [
     {
-      "level": 1,
+      "level": 4,
       "maxHp": 8,
       "speed": 120,
       "power": 4,
@@ -8560,7 +8588,7 @@
   ],
   "MOON_XLTRITON": [
     {
-      "level": 7,
+      "level": 12,
       "maxHp": 50,
       "speed": 150,
       "power": 15,
@@ -8579,7 +8607,7 @@
   ],
   "MOON_TRINACRIA": [
     {
-      "level": 7,
+      "level": 29,
       "maxHp": 20,
       "speed": 150,
       "power": 15,
@@ -8605,7 +8633,7 @@
   ],
   "MOON_CRABBINO": [
     {
-      "level": 1,
+      "level": 5,
       "maxHp": 0.5,
       "speed": 120,
       "maxSpeed": 340,
@@ -8639,7 +8667,7 @@
   ],
   "MOON_BOSS_CRABBINO": [
     {
-      "level": 1,
+      "level": 11,
       "maxHp": 5,
       "speed": 120,
       "power": 5,
@@ -8664,7 +8692,7 @@
   ],
   "MOON_ANFORA": [
     {
-      "level": 3,
+      "level": 1,
       "maxHp": 3,
       "speed": 0,
       "power": 0,
@@ -8683,9 +8711,31 @@
       ]
     }
   ],
+  "MOON_ANFORA2": [
+    {
+      "level": 1,
+      "maxHp": 3,
+      "speed": 0,
+      "power": 0,
+      "knockback": 0,
+      "maxKnockback": 0,
+      "res_Defang": 1,
+      "deathKB": 1,
+      "xp": 0,
+      "alpha": 0.85,
+      "killedAmount": 0,
+      "textureName": "enemies_Universal",
+      "end": 29,
+      "frameNames": [
+        "H1_0.png",
+        "H2_0.png",
+        "TreasureChest_0"
+      ]
+    }
+  ],
   "MOON_MASK1": [
     {
-      "level": 99,
+      "level": 56,
       "maxHp": 16,
       "skills": [
         "HP_x_Level"
@@ -8712,7 +8762,7 @@
   ],
   "MOON_MASK2": [
     {
-      "level": 99,
+      "level": 56,
       "maxHp": 16,
       "skills": [
         "HP_x_Level"
@@ -8739,7 +8789,7 @@
   ],
   "MOON_MASK4": [
     {
-      "level": 99,
+      "level": 56,
       "maxHp": 16,
       "skills": [
         "HP_x_Level"
@@ -8766,7 +8816,7 @@
   ],
   "MOON_MASK5": [
     {
-      "level": 99,
+      "level": 56,
       "maxHp": 16,
       "skills": [
         "HP_x_Level"
@@ -8793,7 +8843,7 @@
   ],
   "MOON_BAT": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.5,
       "speed": 140,
       "power": 5,
@@ -8821,7 +8871,7 @@
   ],
   "MOON_BAT_PROJECTILE": [
     {
-      "level": 1,
+      "level": 3,
       "maxHp": 1.5,
       "speed": 900,
       "power": 3,
@@ -8854,7 +8904,7 @@
   ],
   "MOON_SHADE": [
     {
-      "level": 1,
+      "level": 3,
       "maxHp": 1.1,
       "speed": 330,
       "power": 3,
@@ -8924,7 +8974,7 @@
   ],
   "MOON_TRINACRIA_X": [
     {
-      "level": 7,
+      "level": 23,
       "maxHp": 30,
       "speed": 150,
       "power": 5,
@@ -8950,7 +9000,7 @@
   ],
   "MOON_EYE1": [
     {
-      "level": 7,
+      "level": 10,
       "maxHp": 1.8,
       "speed": 150,
       "power": 10,
@@ -8973,7 +9023,7 @@
   ],
   "MOON_EYE2": [
     {
-      "level": 7,
+      "level": 13,
       "maxHp": 2.7,
       "speed": 150,
       "power": 10,
@@ -9007,7 +9057,7 @@
   ],
   "MOON_EYE3": [
     {
-      "level": 7,
+      "level": 18,
       "maxHp": 5,
       "speed": 150,
       "power": 15,
@@ -9033,7 +9083,7 @@
   ],
   "MOON_EYE1S": [
     {
-      "level": 7,
+      "level": 34,
       "maxHp": 30,
       "speed": 150,
       "power": 15,
@@ -9060,7 +9110,7 @@
   ],
   "MOON_EYE2S": [
     {
-      "level": 7,
+      "level": 34,
       "maxHp": 30,
       "speed": 150,
       "power": 15,
@@ -9086,7 +9136,7 @@
   ],
   "MOON_EYE3S": [
     {
-      "level": 7,
+      "level": 34,
       "maxHp": 30,
       "speed": 150,
       "power": 15,
@@ -9135,7 +9185,7 @@
   ],
   "TRAINEE": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 1.5,
       "speed": 140,
       "power": 5,
@@ -9154,7 +9204,7 @@
   ],
   "TRAINEE_Y": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.5,
       "speed": 140,
       "power": 5,
@@ -9181,7 +9231,7 @@
   ],
   "TRAINEE_B": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.5,
       "speed": 140,
       "power": 5,
@@ -9200,7 +9250,7 @@
   ],
   "TRAINEE_G": [
     {
-      "level": 1,
+      "level": 3,
       "maxHp": 4,
       "speed": 140,
       "power": 5,
@@ -9219,7 +9269,7 @@
   ],
   "TRAINEE_P": [
     {
-      "level": 4,
+      "level": 7,
       "maxHp": 18,
       "speed": 150,
       "power": 8,
@@ -9238,7 +9288,7 @@
   ],
   "TRAINEE_R": [
     {
-      "level": 50,
+      "level": 53,
       "maxHp": 255,
       "speed": 600,
       "power": 255,
@@ -9257,7 +9307,7 @@
   ],
   "TRAINEE_ANY": [
     {
-      "level": 30,
+      "level": 21,
       "maxHp": 8,
       "speed": 120,
       "power": 20,
@@ -9293,7 +9343,7 @@
   ],
   "FANGEL1": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.5,
       "speed": 140,
       "power": 4,
@@ -9348,7 +9398,7 @@
   ],
   "FANGEL3": [
     {
-      "level": 3,
+      "level": 5,
       "maxHp": 15,
       "speed": 100,
       "power": 7,
@@ -9375,7 +9425,7 @@
   ],
   "KALI1": [
     {
-      "level": 3,
+      "level": 4,
       "maxHp": 7,
       "speed": 100,
       "power": 8,
@@ -9406,7 +9456,7 @@
   ],
   "ARMOR_SWORD": [
     {
-      "level": 3,
+      "level": 7,
       "maxHp": 15,
       "speed": 120,
       "power": 10,
@@ -9427,7 +9477,7 @@
   ],
   "KALI2": [
     {
-      "level": 4,
+      "level": 7,
       "maxHp": 15,
       "speed": 200,
       "power": 8,
@@ -9446,7 +9496,7 @@
   ],
   "ARMOR_FIRE": [
     {
-      "level": 4,
+      "level": 6,
       "maxHp": 15,
       "speed": 120,
       "power": 8,
@@ -9474,7 +9524,7 @@
   ],
   "SUCCUBUS": [
     {
-      "level": 5,
+      "level": 8,
       "maxHp": 25,
       "speed": 130,
       "power": 10,
@@ -9502,7 +9552,7 @@
   ],
   "KALI2_FAST": [
     {
-      "level": 5,
+      "level": 9,
       "maxHp": 25,
       "speed": 200,
       "power": 9,
@@ -9521,7 +9571,7 @@
   ],
   "XLARMOR_GREEN": [
     {
-      "level": 5,
+      "level": 8,
       "maxHp": 30,
       "speed": 100,
       "power": 11,
@@ -9549,7 +9599,7 @@
   ],
   "DEMON": [
     {
-      "level": 5,
+      "level": 8,
       "maxHp": 25,
       "speed": 140,
       "power": 10,
@@ -9568,7 +9618,7 @@
   ],
   "DEMON_FAST": [
     {
-      "level": 5,
+      "level": 10,
       "maxHp": 25,
       "speed": 280,
       "power": 10,
@@ -9596,7 +9646,7 @@
   ],
   "ANGEL1": [
     {
-      "level": 5,
+      "level": 8,
       "maxHp": 30,
       "speed": 100,
       "power": 11,
@@ -9625,7 +9675,7 @@
   ],
   "ANGEL2": [
     {
-      "level": 5,
+      "level": 10,
       "maxHp": 25,
       "speed": 280,
       "power": 10,
@@ -9653,7 +9703,7 @@
   ],
   "ANGEL3": [
     {
-      "level": 6,
+      "level": 10,
       "maxHp": 30,
       "speed": 160,
       "power": 15,
@@ -9681,7 +9731,7 @@
   ],
   "XLARMOR_GOLD": [
     {
-      "level": 6,
+      "level": 10,
       "maxHp": 30,
       "speed": 140,
       "power": 15,
@@ -9709,7 +9759,7 @@
   ],
   "XLDEMON": [
     {
-      "level": 6,
+      "level": 10,
       "maxHp": 30,
       "speed": 160,
       "power": 15,
@@ -9738,7 +9788,7 @@
   ],
   "XLDEMON2": [
     {
-      "level": 7,
+      "level": 12,
       "maxHp": 50,
       "speed": 150,
       "power": 15,
@@ -9757,7 +9807,7 @@
   ],
   "XLARCHDEMON": [
     {
-      "level": 8,
+      "level": 14,
       "maxHp": 70,
       "speed": 140,
       "power": 20,
@@ -9785,7 +9835,7 @@
   ],
   "TRINACRIA": [
     {
-      "level": 7,
+      "level": 13,
       "maxHp": 70,
       "speed": 140,
       "power": 15,
@@ -9814,7 +9864,7 @@
   ],
   "BOSS_EYE2": [
     {
-      "level": 5,
+      "level": 18,
       "maxHp": 6,
       "speed": 200,
       "power": 11,
@@ -9837,7 +9887,7 @@
   ],
   "BOSS_FANGEL3": [
     {
-      "level": 5,
+      "level": 15,
       "maxHp": 5,
       "speed": 140,
       "power": 11,
@@ -9868,7 +9918,7 @@
   ],
   "BOSS_SUCCUBUS": [
     {
-      "level": 5,
+      "level": 16,
       "maxHp": 6,
       "speed": 140,
       "power": 11,
@@ -9891,7 +9941,7 @@
   ],
   "BOSS_XLARMOR_GREEN": [
     {
-      "level": 5,
+      "level": 17,
       "maxHp": 7,
       "speed": 140,
       "power": 11,
@@ -9914,7 +9964,7 @@
   ],
   "BOSS_XLARCHDEMON": [
     {
-      "level": 5,
+      "level": 17,
       "maxHp": 8,
       "speed": 140,
       "power": 11,
@@ -9937,7 +9987,7 @@
   ],
   "STAGEKILLER": [
     {
-      "level": 99,
+      "level": 9,
       "maxHp": 1,
       "speed": 140,
       "power": 11,
@@ -9986,7 +10036,7 @@
   ],
   "STAGEKILLER2": [
     {
-      "level": 99,
+      "level": 9,
       "maxHp": 1.1,
       "speed": 140,
       "power": 11,
@@ -10025,7 +10075,7 @@
   ],
   "BOSS_TRINACRIA": [
     {
-      "level": 30,
+      "level": 44,
       "maxHp": 25,
       "speed": 210,
       "power": 30,
@@ -10052,7 +10102,7 @@
   ],
   "POLTER_GEM_STATIC": [
     {
-      "level": 1,
+      "level": 3,
       "maxHp": 0.5,
       "speed": 0,
       "power": 3,
@@ -10081,7 +10131,7 @@
   ],
   "POLTER_GEM": [
     {
-      "level": 1,
+      "level": 5,
       "maxHp": 0.5,
       "speed": 150,
       "power": 3,
@@ -10344,7 +10394,7 @@
   ],
   "BOSS_BLINDER_NORMAL": [
     {
-      "level": 100,
+      "level": 81,
       "maxHp": 255,
       "speed": 150,
       "power": 25,
@@ -10424,7 +10474,7 @@
   ],
   "BULLET_SCYTHE": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.1,
       "speed": 400,
       "power": 10,
@@ -10447,7 +10497,7 @@
   ],
   "BOSS_GIANT_MIMIC1": [
     {
-      "level": 100,
+      "level": 26,
       "maxHp": 10,
       "speed": 150,
       "power": 20,
@@ -10487,7 +10537,7 @@
   ],
   "BOSS_GIANT_MIMIC2": [
     {
-      "level": 100,
+      "level": 26,
       "maxHp": 10,
       "speed": 150,
       "power": 20,
@@ -10526,7 +10576,7 @@
   ],
   "BOSS_GIANT_MIMIC3": [
     {
-      "level": 100,
+      "level": 26,
       "maxHp": 10,
       "speed": 150,
       "power": 20,
@@ -10565,7 +10615,7 @@
   ],
   "BOSS_XLCRAB_RASH": [
     {
-      "level": 30,
+      "level": 50,
       "maxHp": 40,
       "speed": 190,
       "power": 30,
@@ -10592,7 +10642,7 @@
   ],
   "BOSS_DRAGOGION": [
     {
-      "level": 100,
+      "level": 44,
       "maxHp": 20,
       "speed": 150,
       "power": 50,
@@ -10629,7 +10679,7 @@
   ],
   "BRIDGE_TRAINEE": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.5,
       "speed": 140,
       "power": 5,
@@ -10656,7 +10706,7 @@
   ],
   "BRIDGE_MINION": [
     {
-      "level": 1,
+      "level": 5,
       "maxHp": 7,
       "speed": 100,
       "power": 10,
@@ -10683,7 +10733,7 @@
   ],
   "BRIDGE_TETRA": [
     {
-      "level": 4,
+      "level": 7,
       "maxHp": 15,
       "speed": 200,
       "power": 8,
@@ -10711,7 +10761,7 @@
   ],
   "BRIDGE_ARMOR": [
     {
-      "level": 6,
+      "level": 8,
       "maxHp": 20,
       "speed": 140,
       "power": 15,
@@ -10738,7 +10788,7 @@
   ],
   "XLSWORDIAN_V": [
     {
-      "level": 7,
+      "level": 20,
       "maxHp": 70,
       "speed": 400,
       "power": 15,
@@ -10767,7 +10817,7 @@
   ],
   "XLSWORDIAN_AGGRO": [
     {
-      "level": 7,
+      "level": 13,
       "maxHp": 70,
       "speed": 120,
       "power": 20,
@@ -10791,7 +10841,7 @@
   ],
   "BOSS_XLSWORDIAN": [
     {
-      "level": 7,
+      "level": 24,
       "maxHp": 10,
       "skills": [
         "HP_x_Level"
@@ -10819,7 +10869,7 @@
   ],
   "BOSS_XLSWORDIAN_2": [
     {
-      "level": 7,
+      "level": 24,
       "maxHp": 10,
       "skills": [
         "HP_x_Level"
@@ -10848,7 +10898,7 @@
   ],
   "BRIDGE_BOSS": [
     {
-      "level": 90,
+      "level": 79,
       "maxHp": 5555,
       "speed": 150,
       "power": 30,
@@ -10874,7 +10924,7 @@
   ],
   "BOSS_DROWNER_RASH": [
     {
-      "level": 100,
+      "level": 69,
       "maxHp": 80,
       "speed": 150,
       "power": 50,
@@ -10902,7 +10952,7 @@
   ],
   "BOSS_ENDER_RASH": [
     {
-      "level": 100,
+      "level": 83,
       "maxHp": 127,
       "speed": 150,
       "power": 50,
@@ -10930,7 +10980,7 @@
   ],
   "XXLBAT": [
     {
-      "level": 128,
+      "level": 14,
       "maxHp": 128,
       "speed": 140,
       "power": 10,
@@ -10983,7 +11033,7 @@
   ],
   "EX_SCALING_BAT2": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.5,
       "speed": 140,
       "power": 5,
@@ -11002,7 +11052,7 @@
   ],
   "EX_SCALING_BAT3": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 1.1,
       "speed": 140,
       "power": 5,
@@ -11021,7 +11071,7 @@
   ],
   "EX_SCALING_BAT3_YELLOW": [
     {
-      "level": 1,
+      "level": 3,
       "maxHp": 4,
       "speed": 140,
       "power": 5,
@@ -11041,7 +11091,7 @@
   ],
   "EX_SCALING_BAT3_GREEN": [
     {
-      "level": 1,
+      "level": 5,
       "maxHp": 7,
       "speed": 140,
       "power": 8,
@@ -11061,7 +11111,7 @@
   ],
   "EX_SCALING_BAT3_PURPLE": [
     {
-      "level": 1,
+      "level": 6,
       "maxHp": 10,
       "speed": 140,
       "power": 11,
@@ -11081,7 +11131,7 @@
   ],
   "EX_SCALING_XLBAT": [
     {
-      "level": 10,
+      "level": 8,
       "maxHp": 27,
       "speed": 140,
       "power": 10,
@@ -11105,7 +11155,7 @@
   ],
   "EX_SCALING_XXLBAT": [
     {
-      "level": 50,
+      "level": 11,
       "maxHp": 50,
       "speed": 140,
       "power": 12,
@@ -11129,7 +11179,7 @@
   ],
   "EX_AXE_BAT3": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.5,
       "speed": 300,
       "power": 5,
@@ -11149,7 +11199,7 @@
   ],
   "EX_DIAMOND": [
     {
-      "level": 1,
+      "level": 5,
       "maxHp": 5,
       "speed": 0,
       "power": 30,
@@ -11173,9 +11223,35 @@
       }
     }
   ],
+  "EX_DIAMOND_LABYRINTH": [
+    {
+      "level": 5,
+      "maxHp": 5,
+      "speed": 0,
+      "power": 30,
+      "knockback": 0,
+      "maxKnockback": 0,
+      "deathKB": 0,
+      "killedAmount": 0,
+      "res_Defang": 1,
+      "xp": 5,
+      "end": 19,
+      "idleFrameCount": 0,
+      "passThroughWalls": true,
+      "textureName": "enemies2025",
+      "frameNames": [
+        "diamondBlack_i01.png"
+      ],
+      "colliderOverride": {
+        "radius": 0.4,
+        "offsetX": 0,
+        "offsetY": 0
+      }
+    }
+  ],
   "EX_DIAMOND_AXE": [
     {
-      "level": 1,
+      "level": 6,
       "maxHp": 5,
       "speed": 300,
       "power": 10,
@@ -11196,7 +11272,7 @@
   ],
   "DIRECTER": [
     {
-      "level": 0,
+      "level": 1,
       "maxHp": -0.1,
       "speed": 0,
       "power": 0,
@@ -11229,7 +11305,7 @@
   ],
   "D_WEAK_REAPER_A": [
     {
-      "level": 1,
+      "level": 7,
       "maxHp": 1,
       "speed": 140,
       "skills": [
@@ -11253,7 +11329,7 @@
   ],
   "D_WEAK_REAPER_B": [
     {
-      "level": 1,
+      "level": 7,
       "maxHp": 1,
       "speed": 140,
       "skills": [
@@ -11277,7 +11353,7 @@
   ],
   "D_WEAK_REAPER_C": [
     {
-      "level": 1,
+      "level": 7,
       "maxHp": 1,
       "speed": 140,
       "skills": [
@@ -11301,7 +11377,7 @@
   ],
   "D_WEAK_REAPER_D": [
     {
-      "level": 1,
+      "level": 7,
       "maxHp": 1,
       "speed": 140,
       "skills": [
@@ -11325,7 +11401,7 @@
   ],
   "D_WEAK_REAPER_E": [
     {
-      "level": 1,
+      "level": 7,
       "maxHp": 1,
       "speed": 140,
       "skills": [
@@ -11349,7 +11425,7 @@
   ],
   "D_WEAK_EYE": [
     {
-      "level": 1,
+      "level": 7,
       "maxHp": 0.5,
       "speed": 150,
       "skills": [
@@ -11371,7 +11447,7 @@
   ],
   "D_SKULL": [
     {
-      "level": 30,
+      "level": 1,
       "maxHp": 2,
       "speed": 0,
       "power": 1,
@@ -11397,7 +11473,7 @@
   ],
   "D_EYE": [
     {
-      "level": 30,
+      "level": 1,
       "maxHp": 2,
       "speed": 0,
       "power": 1,
@@ -11422,7 +11498,7 @@
   ],
   "D_MASK_SUN": [
     {
-      "level": 30,
+      "level": 1,
       "maxHp": 2,
       "speed": 0,
       "power": 1,
@@ -11448,7 +11524,7 @@
   ],
   "D_MASK_MOON": [
     {
-      "level": 30,
+      "level": 1,
       "maxHp": 2,
       "speed": 0,
       "power": 1,
@@ -11474,7 +11550,7 @@
   ],
   "D_MASK_CITY": [
     {
-      "level": 30,
+      "level": 1,
       "maxHp": 2,
       "speed": 0,
       "power": 1,
@@ -11500,7 +11576,7 @@
   ],
   "D_MASK_VOLCANO": [
     {
-      "level": 30,
+      "level": 1,
       "maxHp": 2,
       "speed": 0,
       "power": 1,
@@ -11526,7 +11602,7 @@
   ],
   "D_MASK_WINDS": [
     {
-      "level": 30,
+      "level": 1,
       "maxHp": 2,
       "speed": 0,
       "power": 1,
@@ -11552,7 +11628,7 @@
   ],
   "D_MASK_GREED": [
     {
-      "level": 30,
+      "level": 1,
       "maxHp": 2,
       "speed": 0,
       "power": 1,
@@ -11578,7 +11654,7 @@
   ],
   "D_MASK_VOID": [
     {
-      "level": 30,
+      "level": 1,
       "maxHp": 2,
       "speed": 0,
       "power": 1,
@@ -11604,7 +11680,7 @@
   ],
   "D_CLUSTER_COINS": [
     {
-      "level": 30,
+      "level": 4,
       "maxHp": 100,
       "speed": 0,
       "power": 1,
@@ -11629,7 +11705,7 @@
   ],
   "D_CLUSTER_GEMS": [
     {
-      "level": 30,
+      "level": 4,
       "maxHp": 100,
       "speed": 0,
       "power": 1,
@@ -11654,7 +11730,7 @@
   ],
   "BULLET_EGG": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.1,
       "speed": 400,
       "power": 10,
@@ -11677,7 +11753,7 @@
   ],
   "BULLET_EYE": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.1,
       "speed": 400,
       "power": 10,
@@ -11702,7 +11778,7 @@
   ],
   "UNDEADHEAD": [
     {
-      "level": 1,
+      "level": 11,
       "maxHp": 3,
       "speed": 100,
       "skills": [
@@ -11726,7 +11802,7 @@
   ],
   "UNDEADEYES": [
     {
-      "level": 1,
+      "level": 11,
       "maxHp": 3,
       "speed": 100,
       "skills": [
@@ -11750,7 +11826,7 @@
   ],
   "BOSS_SHARD_INFERNAS": [
     {
-      "level": 100,
+      "level": 83,
       "maxHp": 128,
       "speed": 150,
       "power": 50,
@@ -11813,7 +11889,7 @@
   ],
   "STARDUST_SKULL": [
     {
-      "level": 1,
+      "level": 3,
       "maxHp": 3,
       "speed": 160,
       "power": 6,
@@ -11832,7 +11908,7 @@
   ],
   "STARDUST_MUMMY": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 2,
       "speed": 140,
       "power": 3,
@@ -11851,7 +11927,7 @@
   ],
   "STARDUST_GHOUL": [
     {
-      "level": 1,
+      "level": 4,
       "maxHp": 4,
       "speed": 160,
       "power": 7,
@@ -11870,7 +11946,7 @@
   ],
   "STARDUST_XLMUMMY": [
     {
-      "level": 1,
+      "level": 6,
       "maxHp": 8,
       "speed": 180,
       "power": 10,
@@ -11889,7 +11965,7 @@
   ],
   "STARDUST_GOLEM": [
     {
-      "level": 1,
+      "level": 6,
       "maxHp": 12,
       "speed": 180,
       "power": 8,
@@ -11908,7 +11984,7 @@
   ],
   "BOSS_STARDUST_XLMUMMY": [
     {
-      "level": 15,
+      "level": 20,
       "maxHp": 10,
       "speed": 80,
       "power": 20,
@@ -11932,7 +12008,7 @@
   ],
   "STARDUST_CHAIR": [
     {
-      "level": 1,
+      "level": 7,
       "maxHp": 1,
       "speed": 100,
       "skills": [
@@ -11964,7 +12040,7 @@
   ],
   "STARDUST_CLOAK": [
     {
-      "level": 1,
+      "level": 9,
       "maxHp": 24,
       "speed": 180,
       "power": 10,
@@ -12001,7 +12077,7 @@
   ],
   "STARDUST_HEAD": [
     {
-      "level": 1,
+      "level": 8,
       "maxHp": 1,
       "speed": 100,
       "skills": [
@@ -12023,7 +12099,7 @@
   ],
   "STARDUST_EYES": [
     {
-      "level": 1,
+      "level": 6,
       "maxHp": 0.8,
       "speed": 100,
       "skills": [
@@ -12076,7 +12152,7 @@
   ],
   "STARDUST_PORTRAIT_A": [
     {
-      "level": 1,
+      "level": 5,
       "maxHp": 0.2,
       "speed": 120,
       "skills": [
@@ -12110,7 +12186,7 @@
   ],
   "STARDUST_PORTRAIT_B": [
     {
-      "level": 1,
+      "level": 5,
       "maxHp": 0.2,
       "speed": 120,
       "skills": [
@@ -12132,7 +12208,7 @@
   ],
   "STARDUST_PORTRAIT_C": [
     {
-      "level": 1,
+      "level": 5,
       "maxHp": 0.2,
       "speed": 120,
       "skills": [
@@ -12154,7 +12230,7 @@
   ],
   "STARDUST_JOE": [
     {
-      "level": 1,
+      "level": 15,
       "maxHp": 5,
       "speed": 120,
       "skills": [
@@ -12191,7 +12267,7 @@
   ],
   "COSMIC_EGG": [
     {
-      "level": 1,
+      "level": 21,
       "maxHp": 20,
       "speed": 80,
       "skills": [
@@ -12228,7 +12304,7 @@
   ],
   "STARDUST_GHOST": [
     {
-      "level": 1,
+      "level": 5,
       "maxHp": 10,
       "speed": 140,
       "power": 7,
@@ -12275,7 +12351,7 @@
   ],
   "STARDUST_RELLYFISH": [
     {
-      "level": 4,
+      "level": 6,
       "maxHp": 14,
       "speed": 200,
       "power": 6,
@@ -12298,6 +12374,7 @@
   ],
   "STARDUST_RELLYFISH_SWARM": [
     {
+      "level": 7,
       "maxHp": 18,
       "speed": 150,
       "power": 10,
@@ -12320,7 +12397,7 @@
   ],
   "STARDUST_HEMO": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.5,
       "speed": 140,
       "power": 5,
@@ -12342,7 +12419,7 @@
   "STARDUST_BLINDER_PATROL": [
     {
       "skipCredits": true,
-      "level": 10,
+      "level": 16,
       "maxHp": 5,
       "speed": 140,
       "power": 10,
@@ -12371,7 +12448,7 @@
     {
       "skipCredits": true,
       "enemyType": "DEVIL_HP_1",
-      "level": 3,
+      "level": 7,
       "maxHp": 0.5,
       "speed": 140,
       "power": 5,
@@ -12416,7 +12493,7 @@
     {
       "skipCredits": true,
       "enemyType": "DEVIL_HP_2",
-      "level": 3,
+      "level": 8,
       "maxHp": 1,
       "speed": 140,
       "power": 5,
@@ -12444,7 +12521,7 @@
     {
       "skipCredits": true,
       "enemyType": "DEVIL_HP_3",
-      "level": 3,
+      "level": 10,
       "maxHp": 1.5,
       "speed": 140,
       "power": 6,
@@ -12470,7 +12547,7 @@
     {
       "skipCredits": true,
       "enemyType": "DEVIL_HP_4",
-      "level": 3,
+      "level": 11,
       "maxHp": 2,
       "speed": 140,
       "power": 6,
@@ -12496,7 +12573,7 @@
     {
       "skipCredits": true,
       "enemyType": "DEVIL_HP_5",
-      "level": 3,
+      "level": 13,
       "maxHp": 2.5,
       "speed": 140,
       "power": 7,
@@ -12524,7 +12601,7 @@
     {
       "skipCredits": true,
       "enemyType": "DEVIL_HP_6",
-      "level": 5,
+      "level": 14,
       "maxHp": 3,
       "speed": 140,
       "power": 7,
@@ -12550,7 +12627,7 @@
     {
       "skipCredits": true,
       "enemyType": "DEVIL_HP_7",
-      "level": 5,
+      "level": 17,
       "maxHp": 3.5,
       "speed": 140,
       "power": 8,
@@ -12587,7 +12664,7 @@
     {
       "skipCredits": true,
       "enemyType": "DEVIL_HP_8",
-      "level": 9,
+      "level": 20,
       "maxHp": 4,
       "speed": 140,
       "power": 8,
@@ -12613,7 +12690,7 @@
     {
       "skipCredits": true,
       "enemyType": "DEVIL_HP_9",
-      "level": 9,
+      "level": 23,
       "maxHp": 4.5,
       "speed": 140,
       "power": 9,
@@ -12641,7 +12718,7 @@
     {
       "skipCredits": true,
       "enemyType": "DEVIL_HP_10",
-      "level": 9,
+      "level": 25,
       "maxHp": 5,
       "speed": 140,
       "power": 9,
@@ -12667,7 +12744,7 @@
     {
       "skipCredits": true,
       "enemyType": "DEVIL_HP_11",
-      "level": 9,
+      "level": 27,
       "maxHp": 5,
       "speed": 140,
       "power": 9,
@@ -12704,7 +12781,7 @@
     {
       "skipCredits": true,
       "enemyType": "DEVIL_HP_12",
-      "level": 9,
+      "level": 28,
       "maxHp": 5,
       "speed": 140,
       "power": 9,
@@ -12730,7 +12807,7 @@
     {
       "skipCredits": true,
       "enemyType": "DEVIL_HP_13",
-      "level": 9,
+      "level": 30,
       "maxHp": 5,
       "speed": 140,
       "power": 10,
@@ -12765,7 +12842,7 @@
     {
       "skipCredits": true,
       "enemyType": "DEVIL_HP_14",
-      "level": 9,
+      "level": 31,
       "maxHp": 5,
       "speed": 140,
       "power": 10,
@@ -12802,7 +12879,7 @@
     {
       "skipCredits": true,
       "enemyType": "DEVIL_HP_15",
-      "level": 9,
+      "level": 33,
       "maxHp": 5,
       "speed": 140,
       "power": 11,
@@ -12839,7 +12916,7 @@
     {
       "skipCredits": true,
       "enemyType": "EX_TRUEDEVIL",
-      "level": 30,
+      "level": 45,
       "maxHp": 8,
       "speed": 120,
       "power": 20,
@@ -12864,7 +12941,7 @@
     {
       "skipCredits": true,
       "enemyType": "EX_DEMON_RED",
-      "level": 9,
+      "level": 20,
       "maxHp": 50,
       "speed": 120,
       "power": 11,
@@ -12889,7 +12966,7 @@
     {
       "skipCredits": true,
       "enemyType": "EX_HELLPUP",
-      "level": 200,
+      "level": 22,
       "maxHp": 6,
       "speed": 180,
       "power": 20,
@@ -12916,7 +12993,7 @@
     {
       "skipCredits": true,
       "enemyType": "EX_IMPERIALPULP",
-      "level": 50,
+      "level": 6,
       "maxHp": 5,
       "speed": 120,
       "power": 20,
@@ -12938,7 +13015,7 @@
     {
       "skipCredits": true,
       "enemyType": "EX_BOSS_OGREHEAD",
-      "level": 9,
+      "level": 56,
       "maxHp": 10,
       "speed": 100,
       "power": 40,
@@ -12965,7 +13042,7 @@
     {
       "skipCredits": true,
       "enemyType": "EX_BATGOBLIN",
-      "level": 9,
+      "level": 16,
       "maxHp": 5,
       "speed": 200,
       "power": 10,
@@ -13002,7 +13079,7 @@
     {
       "skipCredits": true,
       "enemyType": "EX_BATGOBLIN2",
-      "level": 9,
+      "level": 16,
       "maxHp": 5,
       "speed": 200,
       "power": 10,
@@ -13027,7 +13104,7 @@
   "EX_TREASURE_VICIOUSHUNGER": [
     {
       "skipCredits": true,
-      "level": 7,
+      "level": 23,
       "maxHp": 10,
       "speed": 150,
       "power": 15,
@@ -13062,7 +13139,7 @@
   ],
   "EX_ECTOGOLD": [
     {
-      "level": 1,
+      "level": 4,
       "passThroughWalls": true,
       "maxHp": 0.4,
       "speed": 160,
@@ -13093,7 +13170,7 @@
   ],
   "EX_GOLDPILE": [
     {
-      "level": 4,
+      "level": 6,
       "passThroughWalls": true,
       "maxHp": 0.6,
       "speed": 0,
@@ -13126,7 +13203,7 @@
   ],
   "EX_BULLET_COIN": [
     {
-      "level": 1,
+      "level": 2,
       "scale": 0.9,
       "maxHp": 0.1,
       "speed": 200,
@@ -13151,7 +13228,7 @@
     {
       "skipCredits": true,
       "passThroughWalls": true,
-      "level": 0.2,
+      "level": 32,
       "maxHp": 18,
       "speed": 650,
       "power": 10,
@@ -13185,7 +13262,7 @@
   ],
   "EX_JELLYBAG_GREEN": [
     {
-      "level": 1,
+      "level": 5,
       "maxHp": 0.6,
       "speed": 600,
       "maxSpeed": 700,
@@ -13214,7 +13291,7 @@
   ],
   "EX_JELLYBAG_PURPLE": [
     {
-      "level": 5,
+      "level": 10,
       "passThroughWalls": true,
       "maxHp": 1.2,
       "speed": 130,
@@ -13240,7 +13317,7 @@
   ],
   "EX_XLDRAGON_GOLD": [
     {
-      "level": 1,
+      "level": 10,
       "passThroughWalls": true,
       "maxHp": 1.6,
       "speed": 200,
@@ -13269,7 +13346,7 @@
   ],
   "EX_XLDRAGON_GOLD_FLAG": [
     {
-      "level": 1,
+      "level": 13,
       "scale": 1.5,
       "maxHp": 2,
       "speed": 400,
@@ -13294,7 +13371,7 @@
   ],
   "EX_XLMANTIS_GOLD": [
     {
-      "level": 15,
+      "level": 13,
       "passThroughWalls": true,
       "maxHp": 3,
       "speed": 80,
@@ -13382,7 +13459,7 @@
   ],
   "EX_SPADEKNIGHT1": [
     {
-      "level": 23,
+      "level": 14,
       "passThroughWalls": false,
       "maxHp": 55,
       "speed": 160,
@@ -13425,7 +13502,7 @@
   ],
   "EX_SPADEKNIGHT2": [
     {
-      "level": 23,
+      "level": 15,
       "passThroughWalls": false,
       "maxHp": 70,
       "speed": 120,
@@ -13458,7 +13535,7 @@
   ],
   "EX_BOSS_SPADEKNIGHT": [
     {
-      "level": 23,
+      "level": 36,
       "passThroughWalls": false,
       "maxHp": 25,
       "speed": 180,
@@ -13496,7 +13573,7 @@
   ],
   "EX_BOSS_SPADEKNIGHT2": [
     {
-      "level": 23,
+      "level": 44,
       "passThroughWalls": false,
       "maxHp": 40,
       "speed": 140,
@@ -13534,7 +13611,7 @@
   ],
   "EX_BARM": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.4,
       "speed": 160,
       "maxSpeed": 200,
@@ -13560,7 +13637,7 @@
   ],
   "EX_CASINOGHOUL": [
     {
-      "level": 5,
+      "level": 2,
       "maxHp": 0.5,
       "speed": 100,
       "power": 7,
@@ -13589,7 +13666,7 @@
   ],
   "EX_CLUBBIE": [
     {
-      "level": 1,
+      "level": 2,
       "scale": 1.2,
       "maxHp": 1,
       "speed": 160,
@@ -13616,6 +13693,7 @@
   ],
   "EX_DANDYBRINE": [
     {
+      "level": 15,
       "maxHp": 5,
       "passThroughWalls": true,
       "scale": 1.3,
@@ -13647,7 +13725,7 @@
   ],
   "EX_DAIMON": [
     {
-      "level": 25,
+      "level": 26,
       "passThroughWalls": true,
       "maxHp": 10,
       "speed": 160,
@@ -13681,7 +13759,7 @@
   ],
   "EX_GAMBERGAR": [
     {
-      "level": 1,
+      "level": 4,
       "maxHp": 4,
       "speed": 140,
       "power": 8,
@@ -13706,7 +13784,7 @@
   ],
   "EX_GAMBLIN": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 1.5,
       "speed": 140,
       "power": 4,
@@ -13735,7 +13813,7 @@
   ],
   "EX_GAMBLIN2": [
     {
-      "level": 1,
+      "level": 3,
       "maxHp": 2,
       "speed": 150,
       "power": 4,
@@ -13758,7 +13836,7 @@
   ],
   "EX_JASTOR": [
     {
-      "level": 15,
+      "level": 8,
       "passThroughWalls": true,
       "maxHp": 22,
       "speed": 130,
@@ -13784,7 +13862,7 @@
   ],
   "EX_JASTOR_PATROL": [
     {
-      "level": 7,
+      "level": 13,
       "maxHp": 44,
       "speed": 200,
       "power": 18,
@@ -13808,7 +13886,7 @@
   ],
   "EX_ROULETTEMUSH": [
     {
-      "level": 1,
+      "level": 14,
       "passThroughWalls": true,
       "maxHp": 5,
       "speed": 140,
@@ -13838,7 +13916,7 @@
   ],
   "EX_TOLL2": [
     {
-      "level": 1,
+      "level": 5,
       "maxHp": 13,
       "speed": 100,
       "power": 8,
@@ -13863,7 +13941,7 @@
   ],
   "EX_VALENTINE": [
     {
-      "level": 25,
+      "level": 26,
       "passThroughWalls": true,
       "maxHp": 15,
       "speed": 120,
@@ -13896,7 +13974,7 @@
   ],
   "EX_SQUILLER_1": [
     {
-      "level": 1,
+      "level": 3,
       "passThroughWalls": true,
       "maxHp": 0.1,
       "speed": 800,
@@ -13931,7 +14009,7 @@
   ],
   "EX_SQUILLER_2": [
     {
-      "level": 1,
+      "level": 4,
       "passThroughWalls": true,
       "maxHp": 0.2,
       "speed": 600,
@@ -13959,7 +14037,7 @@
   ],
   "EX_SQUILLER_COMBO": [
     {
-      "level": 1,
+      "level": 4,
       "passThroughWalls": true,
       "maxHp": 0.2,
       "speed": 700,
@@ -13990,7 +14068,7 @@
   "EX_GEMSTONE_HITS_STATIC": [
     {
       "enemyType": "EX_GEMSTONE_HITS_STATIC",
-      "level": 1,
+      "level": 3,
       "maxHp": 5,
       "speed": 0,
       "power": 10,
@@ -14023,7 +14101,7 @@
     
   "EX_DICE": [
     {
-      "level": 1,
+      "level": 5,
       "maxHp": 5,
       "speed": 0,
       "power": 30,
@@ -14048,7 +14126,7 @@
   "EX_DICE_AGGRO": [
     {
       "enemyType": "EX_DICE_AGGRO",
-      "level": 1,
+      "level": 5,
       "maxHp": 5,
       "speed": 160,
       "power": 10,
@@ -14080,7 +14158,7 @@
   ],
   "EX_CARDSHARP": [
     {
-      "level": 5,
+      "level": 12,
       "maxHp": 3,
       "speed": 130,
       "power": 11,
@@ -14115,7 +14193,7 @@
   ],
   "EX_CHARGER": [
     {
-      "level": 5,
+      "level": 8,
       "maxHp": 25,
       "speed": 130,
       "power": 10,
@@ -14171,7 +14249,7 @@
   ],
   "EX_JOYATAURO": [
     {
-      "level": 1,
+      "level": 4,
       "maxHp": 4,
       "speed": 150,
       "power": 6,
@@ -14200,7 +14278,7 @@
   ],
   "EX_MEANATAUR": [
     {
-      "level": 1,
+      "level": 5,
       "maxHp": 11,
       "speed": 120,
       "power": 8,
@@ -14229,7 +14307,7 @@
   ],
   "EX_17COLOSSUS_BURIED": [
     {
-      "level": 21,
+      "level": 51,
       "maxHp": 50,
       "speed": 117,
       "power": 40,
@@ -14267,7 +14345,7 @@
   ],
   "EX_17COLOSSUS": [
     {
-      "level": 1,
+      "level": 100,
       "maxHp": 200,
       "minimumHpScalingLevel": 80,
       "speed": 117,
@@ -14307,7 +14385,7 @@
   ],
   "EX_CHARGER_RED_S": [
     {
-      "level": 5,
+      "level": 6,
       "maxHp": 0.8,
       "speed": 150,
       "power": 5,
@@ -14337,7 +14415,7 @@
   ],
   "EX_CHARGER_RED_M": [
     {
-      "level": 5,
+      "level": 11,
       "maxHp": 2.5,
       "speed": 145,
       "power": 7.5,
@@ -14367,7 +14445,7 @@
   ],
   "EX_CHARGER_RED_L": [
     {
-      "level": 5,
+      "level": 15,
       "maxHp": 6,
       "speed": 140,
       "power": 10,
@@ -14397,7 +14475,7 @@
   ],
   "EX_CHARGER_YELLOW_S": [
     {
-      "level": 5,
+      "level": 7,
       "maxHp": 25,
       "speed": 110,
       "power": 10,
@@ -14424,7 +14502,7 @@
   ],
   "EX_CHARGER_YELLOW_M": [
     {
-      "level": 5,
+      "level": 7,
       "maxHp": 25,
       "speed": 115,
       "power": 10,
@@ -14451,7 +14529,7 @@
   ],
   "EX_CHARGER_YELLOW_L": [
     {
-      "level": 5,
+      "level": 8,
       "maxHp": 25,
       "speed": 120,
       "power": 10,
@@ -14478,7 +14556,7 @@
   ],
   "EX_MAZERELLA_DANCER": [
     {
-      "level": 5,
+      "level": 6,
       "res_Freeze": 1.1,
       "res_Rosary": 1,
       "res_Debuffs": 1,
@@ -14543,7 +14621,7 @@
 
   "EX_BOSS_BATDRAGON_1": [
     {
-      "level": 10,
+      "level": 71,
       "maxHp": 100,
       "minimumHpScalingLevel": 80,
       "speed": 110,
@@ -14577,18 +14655,19 @@
 
       "bName": ".",
       "bDesc": ".",
-      "bPlaces": ["FOREST", "MOLISE"],
+      "bPlaces": ["FOREST", "MOLISE", "EX_SCUTUM"],
       "bIndex": 169,
       "bInclude": true,
       "bHighlight": true,
       "bVariants": [
-        "EX_BOSS_BATDRAGON_2"
+        "EX_BOSS_BATDRAGON_2",
+        "EX_BOSS_BATDRAGON_3"
       ]
     }
   ],
   "EX_BOSS_BATDRAGON_2": [
     {
-      "level": 10,
+      "level": 71,
       "maxHp": 100,
       "minimumHpScalingLevel": 80,
       "speed": 110,
@@ -14621,10 +14700,44 @@
       }
     }
   ],
-  
+  "EX_BOSS_BATDRAGON_3": [
+    {
+      "level": 71,
+      "maxHp": 100,
+      "minimumHpScalingLevel": 80,
+      "speed": 110,
+      "power": 20,
+      "knockback": 0,
+      "maxKnockback": 1,
+      "deathKB": 0,
+      "xp": 100,
+      "scale" : 2,
+      "idleFrameCount": 6,
+      "killedAmount": 0,
+      "textureName": "enemies2025",
+      "end": 0,
+      "frameNames": [
+        "EX_BatDragonXL_0.png"
+      ],
+      "skills": [
+        "HP_x_Level"
+      ],
+      "passThroughWalls": true,
+      "res_Freeze": 2,
+      "res_Knockback": 1,
+      "res_Debuffs": 1,
+      "res_Defang": 1,
+      "res_Rosary": 1,
+      "colliderOverride": {
+        "radius": 0.34,
+        "offsetX": 0,
+        "offsetY": 12
+      }
+    }
+  ],
   "EX_BATDRAKELET": [
     {
-      "level": 1,
+      "level": 12,
       "maxHp": 3,
       "speed": 150,
       "power": 8,
@@ -14658,7 +14771,7 @@
   ],
   "EX_BATDRAKELET_CIRCLING": [
     {
-      "level": 1,
+      "level": 12,
       "maxHp": 3,
       "speed": 120,
       "power": 8,
@@ -14690,7 +14803,7 @@
   ],
   "EX_BATDRAKELET_STATIONARY": [
     {
-      "level": 1,
+      "level": 8,
       "maxHp": 3,
       "speed": 10,
       "power": 8,
@@ -14721,7 +14834,7 @@
     {
       "alpha": 0.6,
       "tint": "000000",
-      "level": 1,
+      "level": 12,
       "passThroughWalls": true,
       "maxHp": 10,
       "speed": 1500,
@@ -14748,7 +14861,7 @@
   
   "EX_CRABBINO_MEDUSA": [
     {
-      "level": 1,
+      "level": 6,
       "maxHp": 0.5,
       "speed": 120,
       "maxSpeed": 340,
@@ -14878,7 +14991,7 @@
   ],
   "EX_SEAANGEL_MEDUSA": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 0.3,
       "speed": 240,
       "maxSpeed": 340,
@@ -14904,7 +15017,7 @@
   ],
   "EX_SEAHORSE_MEDUSA": [
     {
-      "level": 1,
+      "level": 3,
       "maxHp": 1.6,
       "speed": 140,
       "maxSpeed": 240,
@@ -14934,7 +15047,7 @@
   ],
   "EX_JELLY_MEDUSA": [
     {
-      "level": 1,
+      "level": 2,
       "maxHp": 2.5,
       "speed": 240,
       "maxSpeed": 340,
@@ -14958,7 +15071,6 @@
       ]
     }
   ],
-  
   "EX_SEAANGEL": [
     {
       "level": 1,
@@ -14990,7 +15102,7 @@
   ],
   "EX_SEAPIG": [
     {
-      "level": 1,
+      "level": 2,
       "alpha": 0.7,
       "maxHp": 1,
       "speed": 100,
@@ -15020,7 +15132,7 @@
   ],
   "EX_SEASLUG": [
     {
-      "level": 1,
+      "level": 2,
       "alpha": 0.7,
       "maxHp": 1,
       "speed": 100,
@@ -15048,10 +15160,9 @@
       "bVariants": []
     }
   ],
-  
   "EX_ICHTHYOCENTAUR_01": [
     {
-      "level": 1,
+      "level": 5,
       "maxHp": 7,
       "speed": 150,
       "power": 10,
@@ -15085,7 +15196,7 @@
   ],
   "EX_ICHTHYOCENTAUR_02": [
     {
-      "level": 1,
+      "level": 7,
       "maxHp": 15,
       "speed": 150,
       "power": 10,
@@ -15105,7 +15216,7 @@
   ],
   "EX_ICHTHYOCENTAUR_03": [
     {
-      "level": 4,
+      "level": 6,
       "maxHp": 13,
       "speed": 150,
       "power": 8,
@@ -15126,7 +15237,7 @@
   ],
   "EX_ICHTHYOCENTAUR_04": [
     {
-      "level": 4,
+      "level": 6,
       "maxHp": 13,
       "speed": 150,
       "power": 8,
@@ -15147,7 +15258,7 @@
   ],
   "EX_ICHTHYOCENTAUR_05": [
     {
-      "level": 4,
+      "level": 6,
       "maxHp": 13,
       "speed": 150,
       "power": 8,
@@ -15166,10 +15277,9 @@
       ]
     }
   ],
-  
   "EX_TRITONT_01": [
     {
-      "level": 4,
+      "level": 6,
       "maxHp": 15,
       "speed": 100,
       "power": 8,
@@ -15187,7 +15297,7 @@
   ],
   "EX_TRITONT_02": [
     {
-      "level": 4,
+      "level": 6,
       "maxHp": 15,
       "speed": 100,
       "power": 8,
@@ -15203,10 +15313,9 @@
       ]
     }
   ],
-  
   "EX_LEAFYSEAHORSE_01": [
     {
-      "level": 1,
+      "level": 3,
       "maxHp": 1.2,
       "speed": 140,
       "power": 10,
@@ -15239,7 +15348,7 @@
   ],
   "EX_LEAFYSEAHORSE_02": [
     {
-      "level": 1,
+      "level": 3,
       "maxHp": 1.6,
       "speed": 140,
       "power": 10,
@@ -15261,11 +15370,10 @@
       }
     }
   ],
-  
   "EX_OLM": [
     {
       "skipCredits": true,
-      "level": 5,
+      "level": 9,
       "maxHp": 30,
       "speed": 140,
       "power": 11,
@@ -15295,7 +15403,7 @@
     {
       "skipCredits": true,
       "enemyType": "EX_AHUIZOTL",
-      "level": 5,
+      "level": 9,
       "maxHp": 25,
       "speed": 180,
       "power": 10,
@@ -15325,7 +15433,7 @@
     {
       "skipCredits": true,
       "enemyType": "EX_BUKAVAC",
-      "level": 1,
+      "level": 6,
       "maxHp": 15,
       "speed": 100,
       "power": 10,
@@ -15352,10 +15460,9 @@
       "bVariants": []
     }
   ],
-
   "EX_ARCANA_SALMON": [
     {
-      "level": 1,
+      "level": 13,
       "maxHp": 5,
       "speed": 100,
       "power": 10,
@@ -15378,7 +15485,7 @@
   ],
   "EX_BOSS_PINKJELLYFISH": [
     {
-      "level": 1,
+      "level": 15,
       "maxHp": 5,
       "speed": 150,
       "power": 10,
@@ -15409,7 +15516,7 @@
   ],
   "EX_BOSS_CRAB_LYCAEUM": [
     {
-      "level": 30,
+      "level": 50,
       "maxHp": 40,
       "speed": 190,
       "power": 30,
@@ -15436,7 +15543,7 @@
   ],
   "EX_BOSS_ICHTHYOCENTAUR": [
     {
-      "level": 100,
+      "level": 33,
       "maxHp": 20,
       "speed": 170,
       "power": 20,
@@ -15467,7 +15574,7 @@
   "EX_BOSS_SEASPHYNX": [
     {
       "skipCredits": true,
-      "level": 30,
+      "level": 52,
       "maxHp": 60,
       "speed": 200,
       "power": 20,
@@ -15509,7 +15616,7 @@
   ],
   "EX_BOSS_SALMONARI": [
     {
-      "level": 1,
+      "level": 100,
       "maxHp": 1080,
       "speed": 220,
       "power": 40,
@@ -15567,7 +15674,7 @@
   ],
   "EX_BOSS_TRITON_LYCAEUM": [
     {
-      "level": 30,
+      "level": 34,
       "maxHp": 20,
       "speed": 180,
       "power": 20,
@@ -15594,7 +15701,7 @@
   ],
   "EX_SIGRABLU_SWARM": [
     {
-      "level": 1,
+      "level": 4,
       "maxHp": 3,
       "speed": 600,
       "power": 5,
@@ -15619,7 +15726,7 @@
   ],
   "EX_SIGRABLU_EXPLO": [
     {
-      "level": 1,
+      "level": 8,
       "maxHp": 1.1,
       "speed": 330,
       "power": 3,
@@ -15640,6 +15747,1094 @@
       "skills": [
         "Self_Destruct",
         "HP_x_Level"
+      ]
+    }
+  ],
+
+
+  "EX_ARMLESS": [
+    {
+      "level": 1,
+      "maxHp": 0.1,
+      "speed": 140,
+      "power": 5,
+      "knockback": 1,
+      "maxKnockback": 3,
+      "deathKB": 2,
+      "xp": 1,
+      "idleFrameCount": 4,
+      "killedAmount": 0,
+      "textureName": "enemies2025",
+      "end": 29,
+      "frameNames": [
+        "armless_0.png"
+      ],
+      "bInclude": true,
+      "bName": "Barely Scratched Black Knight",
+      "bDesc": " ",
+      "bPlaces": [
+        "EX_SCUTUM"
+      ],
+      "bHighlight": false,
+      "bIndex": 182,
+      "bVariants": ["EX_SCUTUM_ARMOR1", "EX_SCUTUM_ARMOR2"]
+    }
+  ],
+  "EX_GORGONZOLA": [
+    {
+      "level": 8,
+      "maxHp": 22,
+      "speed": 130,
+      "power": 14,
+      "knockback": 0.8,
+      "maxKnockback": 3,
+      "deathKB": 0,
+      "xp": 3,
+      "idleFrameCount": 4,
+      "killedAmount": 0,
+      "textureName": "enemies2025",
+      "end": 18,
+      "frameNames": [
+        "gorgonzola_0.png"
+      ],
+      "bInclude": true,
+      "bName": "Gorgonzola",
+      "bDesc": " ",
+      "bPlaces": [
+        "EX_SCUTUM"
+      ],
+      "bHighlight": false,
+      "bIndex": 183
+    }
+  ],
+  "EX_KRABBIT": [
+    {
+      "level": 2,
+      "maxHp": 0.5,
+      "speed": 140,
+      "power": 5,
+      "knockback": 1,
+      "maxKnockback": 3,
+      "deathKB": 1,
+      "xp": 1,
+      "idleFrameCount": 4,
+      "killedAmount": 0,
+      "textureName": "enemies2025",
+      "end": 14,
+      "frameNames": [
+        "krabbit_0.png"
+      ],
+      "bInclude": true,
+      "bName": "Killed Killer Rabbit",
+      "bDesc": " ",
+      "bPlaces": [
+        "EX_SCUTUM"
+      ],
+      "bHighlight": false,
+      "bIndex": 181
+    }
+  ],
+  
+  "EX_SKELEBEAN_O": [
+    {
+      "level": 1,
+      "maxHp": 0.1,
+      "speed": 140,
+      "power": 5,
+      "knockback": 1,
+      "maxKnockback": 3,
+      "deathKB": 2,
+      "xp": 1,
+      "fireDelay": 500,
+      "bulletType": "EX_BULLET_HAMMER",
+      "idleFrameCount": 4,
+      "killedAmount": 0,
+      "textureName": "enemies2025",
+      "end": 15,
+      "frameNames": [
+        "skelebeanO_0.png"
+      ],
+      "bInclude": true,
+      "bName": "Skelebean",
+      "bDesc": "",
+      "bPlaces": [
+        "EX_SCUTUM"
+      ],
+      "bHighlight": false,
+      "bVariants": [
+        "EX_SKELEBEAN_P",
+        "EX_SKELEBEAN_Y",
+        "EX_SKELEBEAN_G",
+        "EX_SKELEBEAN_B"
+      ],
+      "bIndex": 184
+    }
+  ],
+  "EX_SKELEBEAN_P": [
+    {
+      "level": 1,
+      "maxHp": 0.1,
+      "speed": 140,
+      "power": 5,
+      "knockback": 1,
+      "maxKnockback": 3,
+      "deathKB": 2,
+      "xp": 1,
+      "fireDelay": 500,
+      "bulletType": "EX_BULLET_HAMMER",
+      "idleFrameCount": 4,
+      "killedAmount": 0,
+      "textureName": "enemies2025",
+      "end": 15,
+      "frameNames": [
+        "skelebeanP_0.png"
+      ]
+    }
+  ],
+  "EX_SKELEBEAN_Y": [
+    {
+      "level": 1,
+      "maxHp": 0.1,
+      "speed": 140,
+      "power": 5,
+      "knockback": 1,
+      "maxKnockback": 3,
+      "deathKB": 2,
+      "xp": 1,
+      "fireDelay": 500,
+      "bulletType": "EX_BULLET_HAMMER",
+      "idleFrameCount": 4,
+      "killedAmount": 0,
+      "textureName": "enemies2025",
+      "end": 15,
+      "frameNames": [
+        "skelebeanY_0.png"
+      ]
+    }
+  ],
+  "EX_SKELEBEAN_G": [
+    {
+      "level": 1,
+      "maxHp": 0.1,
+      "speed": 140,
+      "power": 5,
+      "knockback": 1,
+      "maxKnockback": 3,
+      "deathKB": 2,
+      "xp": 1,
+      "fireDelay": 500,
+      "bulletType": "EX_BULLET_HAMMER",
+      "idleFrameCount": 4,
+      "killedAmount": 0,
+      "textureName": "enemies2025",
+      "end": 15,
+      "frameNames": [
+        "skelebeanG_0.png"
+      ]
+    }
+  ],
+  "EX_SKELEBEAN_B": [
+    {
+      "level": 1,
+      "maxHp": 0.1,
+      "speed": 140,
+      "power": 5,
+      "knockback": 1,
+      "maxKnockback": 3,
+      "deathKB": 2,
+      "xp": 1,
+      "fireDelay": 500,
+      "bulletType": "EX_BULLET_HAMMER",
+      "idleFrameCount": 4,
+      "killedAmount": 0,
+      "textureName": "enemies2025",
+      "end": 15,
+      "frameNames": [
+        "skelebeanB_0.png"
+      ]
+    }
+  ],
+  "EX_SKELERUNNER": [
+    {
+      "level": 4,
+      "maxHp": 10,
+      "speed": 400,
+      "power": 1,
+      "knockback": 1,
+      "maxKnockback": 3,
+      "deathKB": 2,
+      "xp": 1,
+      "idleFrameCount": 4,
+      "killedAmount": 0,
+      "textureName": "enemies2025",
+      "end": 15,
+      "frameNames": [
+        "skelebeanO_0.png",
+        "skelebeanP_0.png",
+        "skelebeanY_0.png",
+        "skelebeanG_0.png",
+        "skelebeanB_0.png"
+      ],
+      "skills": ["Fixed_Direction"]
+    }
+  ],
+  "EX_SHADEYELLOW": [
+    {
+      "level": 8,
+      "maxHp": 1.1,
+      "speed": 330,
+      "power": 3,
+      "skills": [
+        "Self_Destruct",
+        "HP_x_Level"
+      ],
+      "knockback": 1,
+      "maxKnockback": 3,
+      "deathKB": 1,
+      "xp": 2,
+      "moreX": 50,
+      "moreY": 60,
+      "alpha": 0.75,
+      "passThroughWalls": true,
+      "killedAmount": 0,
+      "textureName": "enemies2025",
+      "idleFrameCount": 4,
+      "end": 16,
+      "frameNames": [
+        "EX_SigRaInGiallo_0.png"
+      ],
+      "bInclude": true,
+      "bName": "Sig.ra Giallo",
+      "bDesc": " ",
+      "bPlaces": [
+        "EX_SCUTUM"
+      ],
+      "bHighlight": false,
+      "bIndex": 185
+    }
+  ],
+  "EX_SCUTUM_SKELETON1": [
+    {
+      "level": 1,
+      "maxHp": 0.1,
+      "speed": 160,
+      "maxSpeed": 200,
+      "power": 2,
+      "knockback": 1,
+      "maxKnockback": 3,
+      "deathKB": 1,
+      "xp": 1,
+      "killedAmount": 0,
+      "textureName": "enemies_Universal",
+      "idleFrameCount": 4,
+      "end": 18,
+      "frameNames": [
+        "Skeleton1_0.png",
+        "Skeleton2_0.png",
+        "Skeleton3_0.png",
+        "Skeleton4_0.png",
+        "Skeleton5_0.png",
+        "Skeleton6_0.png"
+      ]
+    }
+  ],
+  "EX_SCUTUM_TAURUS1": [
+    {
+      "level": 2,
+      "maxHp": 1.5,
+      "speed": 140,
+      "power": 3,
+      "knockback": 1,
+      "maxKnockback": 3,
+      "deathKB": 1,
+      "xp": 2,
+      "killedAmount": 0,
+      "textureName": "enemies2025",
+      "idleFrameCount": 4,
+      "end": 12,
+      "frameNames": [
+        "Torino_Y_0.png"
+      ]
+    }
+  ],
+  "EX_SCUTUM_TAURUS2": [
+    {
+      "level": 10,
+      "maxHp": 50,
+      "speed": 80,
+      "power": 20,
+      "knockback": 0,
+      "maxKnockback": 3,
+      "deathKB": 0,
+      "xp": 3,
+      "killedAmount": 0,
+      "textureName": "enemies2025",
+      "idleFrameCount": 4,
+      "end": 14,
+      "frameNames": [
+        "EX_Mino_0.png"
+      ]
+    }
+  ],
+  "EX_SCUTUM_ARMOR1": [
+    {
+      "level": 4,
+      "maxHp": 7,
+      "speed": 100,
+      "power": 8,
+      "knockback": 0.3,
+      "maxKnockback": 3,
+      "deathKB": 1,
+      "xp": 2,
+      "killedAmount": 0,
+      "textureName": "enemies2025",
+      "idleFrameCount": 4,
+      "end": 29,
+      "frameNames": [
+        "armless_0.png"
+      ]
+    }
+  ],
+  "EX_SCUTUM_SKELETON2": [
+    {
+      "level": 2,
+      "maxHp": 1.3,
+      "speed": 160,
+      "maxSpeed": 200,
+      "power": 4,
+      "knockback": 1,
+      "maxKnockback": 3,
+      "deathKB": 1,
+      "xp": 1,
+      "killedAmount": 0,
+      "textureName": "enemies_Universal",
+      "idleFrameCount": 4,
+      "end": 18,
+      "frameNames": [
+        "Skeleton1_0.png",
+        "Skeleton2_0.png",
+        "Skeleton3_0.png",
+        "Skeleton4_0.png",
+        "Skeleton5_0.png",
+        "Skeleton6_0.png"
+      ]
+    }
+  ],
+  "EX_YGHOST": [
+    {
+      "level": 2,
+      "maxHp": 1,
+      "speed": 200,
+      "power": 5,
+      "knockback": 0,
+      "maxKnockback": 3,
+      "deathKB": 0,
+      "xp": 1.5,
+      "alpha": 0.5,
+      "killedAmount": 0,
+      "textureName": "enemies2025",
+      "idleFrameCount": 4,
+      "end": 17,
+      "frameNames": [
+        "EX_YGHOST_0.png"
+      ]
+    }
+  ],
+  "EX_BOSS_ARCHON1": [
+    {
+      "level": 15,
+      "maxHp": 5,
+      "speed": 170,
+      "power": 10,
+      "skills": [
+        "HP_x_Level"
+      ],
+      "knockback": 1,
+      "maxKnockback": 1,
+      "deathKB": 2,
+      "scale": 1.5,
+      "xp": 30,
+      "killedAmount": 0,
+      "textureName": "enemies2",
+      "idleFrameCount": 4,
+      "end": 16,
+      "frameNames": [
+        "XLArmor1_0.png"
+      ]
+    }
+  ],
+  "EX_BOSS_ARCHON2": [
+    {
+      "level": 15,
+      "maxHp": 5,
+      "speed": 170,
+      "power": 10,
+      "skills": [
+        "HP_x_Level"
+      ],
+      "knockback": 1,
+      "maxKnockback": 1,
+      "deathKB": 2,
+      "scale": 1.5,
+      "xp": 30,
+      "killedAmount": 0,
+      "textureName": "enemies3",
+      "idleFrameCount": 4,
+      "end": 29,
+      "frameNames": [
+        "XLArmor5_0.png"
+      ]
+    }
+  ],
+  "EX_SCUTUM_SNAKES": [
+    {
+      "level": 4,
+      "maxHp": 0.3,
+      "speed": 200,
+      "power": 3,
+      "knockback": 1,
+      "maxKnockback": 3,
+      "deathKB": 1,
+      "xp": 2,
+      "skills": [
+        "HP_x_Level"
+      ],
+      "killedAmount": 0,
+      "textureName": "enemies2025",
+      "idleFrameCount": 4,
+      "end": 11,
+      "frameNames": [
+        "EX_Snake4_0.png",
+        "EX_Snake5_0.png",
+        "EX_Snake6_0.png"
+      ]
+    }
+  ],
+  "EX_BOSS_ARCHON3": [
+    {
+      "level": 23,
+      "maxHp": 5,
+      "minimumHpScalingLevel": 60,
+      "speed": 170,
+      "power": 10,
+      "skills": [
+        "HP_x_Level"
+      ],
+      "res_Knockback": 2,
+      "knockback": 0,
+      "maxKnockback": 0,
+      "deathKB": 2,
+      "scale": 1.5,
+      "xp": 30,
+      "fireDelay": 10000,
+      "bulletType": "EX_BULLET_DISK1",
+      "killedAmount": 0,
+      "textureName": "enemies2",
+      "idleFrameCount": 4,
+      "end": 16,
+      "frameNames": [
+        "XLArmor2_0.png"
+      ]
+    }
+  ],
+  "EX_BOSS_GORGONZOLA": [
+    {
+      "level": 28,
+      "maxHp": 15,
+      "speed": 160,
+      "power": 20,
+      "skills": [
+        "HP_x_Level"
+      ],
+      "res_Freeze": 1.1,
+      "knockback": 0.5,
+      "maxKnockback": 1,
+      "deathKB": 2,
+      "scale": 1.5,
+      "xp": 30,
+      "killedAmount": 0,
+      "textureName": "enemies2025",
+      "idleFrameCount": 4,
+      "end": 18,
+      "frameNames": [
+        "gorgonzola_0.png"
+      ]
+    }
+  ],
+  "EX_SCUTUM_ARMOR2": [
+    {
+      "level": 6,
+      "maxHp": 15,
+      "speed": 100,
+      "power": 8,
+      "knockback": 0.2,
+      "maxKnockback": 3,
+      "deathKB": 2,
+      "xp": 2,
+      "killedAmount": 0,
+      "textureName": "enemies2025",
+      "idleFrameCount": 4,
+      "end": 29,
+      "frameNames": [
+        "armless_0.png"
+      ]
+    }
+  ],
+  "EX_BOSS_ARCHON4": [
+    {
+      "level": 35,
+      "maxHp": 15,
+      "speed": 200,
+      "power": 30,
+      "skills": [
+        "HP_x_Level"
+      ],
+      "scale": 1.5,
+      "res_Freeze": 1.1,
+      "knockback": 0.6,
+      "maxKnockback": 1,
+      "deathKB": 1,
+      "xp": 3,
+      "killedAmount": 0,
+      "textureName": "enemies3",
+      "idleFrameCount": 4,
+      "end": 29,
+      "frameNames": [
+        "XLArmor3_0.png"
+      ]
+    }
+  ],
+  "EX_BOSS_ARCHON5": [
+    {
+      "level": 49,
+      "minimumHpScalingLevel": 80,
+      "maxHp": 20,
+      "speed": 160,
+      "power": 30,
+      "skills": [
+        "HP_x_Level"
+      ],
+      "res_Freeze": 1,
+      "knockback": 0,
+      "maxKnockback": 1,
+      "deathKB": 1,
+      "scale": 1.5,
+      "xp": 50,
+      "killedAmount": 0,
+      "textureName": "enemies2025",
+      "idleFrameCount": 4,
+      "end": 29,
+      "frameNames": [
+        "armless_0.png"
+      ],
+      "colliderOverride": {
+        "radius": 0.3,
+        "offsetY": 16,
+        "offsetX": 0
+      }
+    }
+  ],
+  "EX_BOSS_ARCHON6": [
+    {
+      "level": 18,
+      "maxHp": 5,
+      "speed": 170,
+      "power": 10,
+      "skills": [
+        "HP_x_Level"
+      ],
+      "res_Knockback": 2,
+      "knockback": 0,
+      "maxKnockback": 0,
+      "deathKB": 2,
+      "scale": 1.5,
+      "xp": 30,
+      "fireDelay": 10000,
+      "bulletType": "EX_BULLET_DISK1",
+      "killedAmount": 0,
+      "textureName": "enemies2",
+      "idleFrameCount": 4,
+      "end": 16,
+      "frameNames": [
+        "XLArmor2_0.png"
+      ]
+    }
+  ],
+  "EX_BULLET_DISK1": [
+    {
+      "level": 13,
+      "maxHp": 100,
+      "speed": 250,
+      "power": 5,
+      "scale": 0.5,
+      "skills": [
+        "Fixed_Direction"
+      ],
+      "passThroughWalls": true,
+      "res_Freeze": 1.1,
+      "res_Defang": 1,
+      "res_Debuffs": 2,
+      "res_Knockback": 2,
+      "res_Corridor": 1,
+      "knockback": 0,
+      "maxKnockback": 0,
+      "deathKB": 0,
+      "xp": 0,
+      "end": 0,
+      "textureName": "enemies2025",
+      "killedAmount": 0,
+      "frameNames": [
+        "ProjectileDisk1.png"
+      ]
+    }
+  ],
+  "EX_BULLET_DISK2": [
+    {
+      "level": 13,
+      "maxHp": 100,
+      "speed": 250,
+      "power": 5,
+      "scale": 0.5,
+      "skills": [
+        "Fixed_Direction"
+      ],
+      "passThroughWalls": true,
+      "res_Freeze": 1.1,
+      "res_Defang": 1,
+      "res_Debuffs": 2,
+      "res_Knockback": 2,
+      "res_Corridor": 1,
+      "knockback": 0,
+      "maxKnockback": 0,
+      "deathKB": 0,
+      "xp": 0,
+      "end": 0,
+      "textureName": "enemies2025",
+      "killedAmount": 0,
+      "frameNames": [
+        "ProjectileDisk2.png"
+      ]
+    }
+  ],
+  "EX_SIGRABLU_EXPLO_SOLID": [
+    {
+      "level": 8,
+      "maxHp": 1.1,
+      "speed": 330,
+      "power": 3,
+      "knockback": 1,
+      "maxKnockback": 3,
+      "deathKB": 1,
+      "xp": 0,
+      "alpha": 0.65,
+      "passThroughWalls": false,
+      "killedAmount": 0,
+      "textureName": "enemies2025",
+      "end": 13,
+      "frameNames": [
+        "EX_SigRaBlu_0.png"
+      ],
+      "idleFrameCount": 5,
+      "res_Defang": 1,
+      "skills": [
+        "Self_Destruct",
+        "HP_x_Level"
+      ]
+    }
+  ],
+  "SHADERED_SOLID": [
+    {
+      "level": 8,
+      "maxHp": 1.1,
+      "speed": 330,
+      "power": 3,
+      "skills": [
+        "Self_Destruct",
+        "HP_x_Level"
+      ],
+      "knockback": 1,
+      "maxKnockback": 3,
+      "deathKB": 1,
+      "xp": 2,
+      "moreX": 50,
+      "moreY": 60,
+      "alpha": 0.75,
+      "idleFrameCount": 3,
+      "passThroughWalls": false,
+      "killedAmount": 0,
+      "textureName": "enemies_Universal",
+      "end": 12,
+      "frameNames": [
+        "ShadeRed_0.png"
+      ]
+    }
+  ],
+  "EX_SHADEYELLOW_SOLID": [
+    {
+      "level": 8,
+      "maxHp": 1.1,
+      "speed": 330,
+      "power": 3,
+      "skills": [
+        "Self_Destruct",
+        "HP_x_Level"
+      ],
+      "knockback": 1,
+      "maxKnockback": 3,
+      "deathKB": 1,
+      "xp": 2,
+      "moreX": 50,
+      "moreY": 60,
+      "alpha": 0.75,
+      "passThroughWalls": false,
+      "killedAmount": 0,
+      "textureName": "enemies2025",
+      "idleFrameCount": 4,
+      "end": 16,
+      "frameNames": [
+        "EX_SigRaInGiallo_0.png"
+      ]
+    }
+  ],
+  "EX_ARCHON_DISK_SHOOTER": [
+    {
+      "level": 10,
+      "maxHp": 22,
+      "speed": 130,
+      "power": 14,
+      "knockback": 0,
+      "maxKnockback": 0,
+      "deathKB": 1,
+      "xp": 3,
+      "idleFrameCount": 4,
+      "fireDelay": 2000,
+      "bulletType": "EX_BULLET_DISK1",
+      "killedAmount": 0,
+      "textureName": "enemies2",
+      "end": 16,
+      "scale": 1,
+      "frameNames": [
+        "XLArmor2_0.png"
+      ]
+    }
+  ],
+  "EX_ARCHON_DISK_SHOOTER2": [
+    {
+      "level": 10,
+      "maxHp": 22,
+      "speed": 130,
+      "power": 14,
+      "knockback": 0,
+      "maxKnockback": 0,
+      "deathKB": 1,
+      "xp": 3,
+      "idleFrameCount": 4,
+      "fireDelay": 2000,
+      "bulletType": "EX_BULLET_DISK2",
+      "killedAmount": 0,
+      "textureName": "enemies2",
+      "end": 16,
+      "scale": 1,
+      "frameNames": [
+        "XLArmor2_0.png"
+      ]
+    }
+  ],
+  "EX_SCUTUM_FLOWER": [
+    {
+      "level": 4,
+      "maxHp": 3,
+      "speed": 20,
+      "power": 1,
+      "knockback": 1,
+      "maxKnockback": 3,
+      "deathKB": 2,
+      "killedAmount": 0,
+      "skills": [
+        "HP_x_Level"
+      ],
+      "xp": 2,
+      "end": 14,
+      "textureName": "enemies2025",
+      "idleFrameCount": 4,
+      "frameNames": [
+        "EX_MedusaStationary_0.png",
+        "EX_MedusaStationaryB_0.png"
+      ]
+    }
+  ],
+  "EX_BOSS_MIDASMEDUSAS": [
+    {
+      "skipCredits": true,
+      "level": 73,
+      "maxHp": 10000000,
+      "speed": 0,
+      "power": 20,
+      "knockback": 0,
+      "maxKnockback": 1,
+      "deathKB": 0,
+      "killedAmount": 0,
+      "xp": 100,
+      "res_Freeze": 1,
+      "res_Rosary": 1,
+      "res_Corridor": 0,
+      "res_Knockback": 2,
+      "res_Debuffs": 2,
+      "idleFrameCount": 0,
+      "end": 0,
+      "textureName": "enemies2025",
+      "frameNames": [
+        "MidasMedusasCenter"
+      ],
+      "bIndex": 186,
+      "bInclude": true,
+      "bName": "Midas Medusas",
+      "bDesc": " ",
+      "bPlaces": [
+        "EX_SCUTUM"
+      ]
+    }
+  ],
+  "EX_BOSS_TRISTEVERE": [
+    {
+      "level": 81,
+      "maxHp": 100,
+      "minimumHpScalingLevel": 80,
+      "speed": 165,
+      "power": 20,
+      "knockback": 0,
+      "maxKnockback": 1,
+      "deathKB": 0,
+      "xp": 100,
+      "scale": 2,
+      "idleFrameCount": 0,
+      "killedAmount": 0,
+      "textureName": "character_sefirotto",
+      "end": 0,
+      "frameNames": [
+        "player_sirtristevere01"
+      ],
+      "skills": [
+        "HP_x_Level"
+      ],
+      "passThroughWalls": true,
+      "res_Freeze": 2,
+      "res_Knockback": 1,
+      "res_Debuffs": 1,
+      "res_Defang": 1,
+      "res_Rosary": 1,
+      "colliderOverride": {
+        "radius": 0.34,
+        "offsetX": 0,
+        "offsetY": 12
+      },
+      "skipCredits": true,
+      "bIndex": 187,
+      "bInclude": true,
+      "bName": "Sir Tristevere",
+      "bDesc": " ",
+      "bPlaces": [
+        "EX_SCUTUM"
+      ]
+    }
+  ],
+  "EX_TRISTE_KNIGHT": [
+    {
+      "level": 44,
+      "maxHp": 50,
+      "speed": 200,
+      "power": 20,
+      "knockback": 1.5,
+      "maxKnockback": 3,
+      "deathKB": 1,
+      "xp": 0,
+      "idleFrameCount": 4,
+      "killedAmount": 0,
+      "textureName": "enemies2",
+      "end": 16,
+      "frameNames": [
+        "XLArmor1_0.png"
+      ],
+      "skills": [
+        "HP_x_Level"
+      ],
+      "passThroughWalls": true,
+      "skipCredits": true,
+      "bInclude": false
+    }
+  ],
+  "EX_BOSS_CHESTELLO": [
+    {
+      "level": 71,
+      "maxHp": 100,
+      "minimumHpScalingLevel": 80,
+      "speed": 110,
+      "power": 20,
+      "knockback": 0,
+      "maxKnockback": 1,
+      "deathKB": 0,
+      "xp": 100,
+      "scale": 2,
+      "idleFrameCount": 0,
+      "killedAmount": 0,
+      "textureName": "character_sefirotto",
+      "end": 0,
+      "frameNames": [
+        "player_chestello01"
+      ],
+      "skills": [
+        "HP_x_Level"
+      ],
+      "passThroughWalls": true,
+      "res_Freeze": 2,
+      "res_Knockback": 1,
+      "res_Debuffs": 1,
+      "res_Defang": 1,
+      "res_Rosary": 1,
+      "colliderOverride": {
+        "radius": 0.34,
+        "offsetX": 0,
+        "offsetY": 12
+      },
+      "skipCredits": true,
+      "bIndex": 188,
+      "bInclude": true,
+      "bName": "Chestello",
+      "bDesc": " ",
+      "bPlaces": [
+        "EX_SCUTUM"
+      ]
+    }
+  ],
+  "EX_BOSS_CICOVA": [
+    {
+      "level": 1,
+      "maxHp": 1,
+      "speed": 0,
+      "power": 0,
+      "knockback": 0,
+      "maxKnockback": 0,
+      "deathKB": 0,
+      "xp": 0,
+      "scale": 1,
+      "idleFrameCount": 0,
+      "killedAmount": 0,
+      "textureName": "character_sefirotto",
+      "end": 0,
+      "frameNames": [
+        "player_cicova01"
+      ],
+      "skipCredits": true,
+      "bIndex": 189,
+      "bInclude": true,
+      "bName": "Cicova",
+      "bDesc": " ",
+      "bPlaces": [
+        "EX_SCUTUM"
+      ]
+    }
+  ],
+  "EX_NEMIMIC": [
+    {
+      "level": 13,
+      "maxHp": 3,
+      "speed": 160,
+      "power": 10,
+      "knockback": 1,
+      "maxKnockback": 2,
+      "deathKB": 1,
+      "xp": 2,
+      "idleFrameCount": 4,
+      "killedAmount": 0,
+      "textureName": "enemies2025",
+      "end": 11,
+      "frameNames": [
+        "nemimic_0"
+      ],
+      "skills": [
+        "HP_x_Level"
+      ],
+      "passThroughWalls": false,
+      "skipCredits": true,
+      "bInclude": false
+    }
+  ],
+  "EX_NEMIMIC_SELFDESC": [
+    {
+      "level": 6,
+      "maxHp": 1,
+      "speed": 0,
+      "power": 10,
+      "skills": [
+        "Self_Destruct",
+        "HP_x_Level"
+      ],
+      "knockback": 0,
+      "maxKnockback": 0,
+      "deathKB": 1,
+      "xp": 0,
+      "moreX": 50,
+      "moreY": 60,
+      "idleFrameCount": 0,
+      "passThroughWalls": false,
+      "killedAmount": 0,
+      "textureName": "tps_lossless_icons",
+      "end": 0,
+      "frameNames": [
+        "BoxOpen"
+      ],
+      "skipCredits": true,
+      "bInclude": false
+    }
+  ],
+  "EX_BULLET_HAMMER": [
+    {
+      "level": 10,
+      "maxHp": 100,
+      "speed": 0,
+      "power": 10,
+      "passThroughWalls": true,
+      "res_Freeze": 1.1,
+      "res_Defang": 1,
+      "res_Debuffs": 2,
+      "res_Knockback": 2,
+      "res_Corridor": 1,
+      "knockback": 0,
+      "maxKnockback": 0,
+      "deathKB": 0,
+      "xp": 0,
+      "end": 0,
+      "textureName": "tps_lossless_icons",
+      "killedAmount": 0,
+      "frameNames": [
+        "ex_hammer1"
+      ]
+    }
+  ],
+  "EX_SCUTUM_MASK3": [
+    {
+      "level": 56,
+      "maxHp": 16,
+      "speed": 200,
+      "power": 30,
+      "skills": [
+        "HP_x_Level"
+      ],
+      "res_Freeze": 2,
+      "res_Knockback": 1,
+      "res_Debuffs": 1,
+      "res_Rosary": 1,
+      "knockback": 0,
+      "maxKnockback": 0,
+      "deathKB": 0,
+      "killedAmount": 0,
+      "scale": 1,
+      "xp": 30,
+      "end": 29,
+      "idleFrameCount": 4,
+      "textureName": "enemies_Universal",
+      "frameNames": [
+        "CapeRight_0.png"
       ]
     }
   ]

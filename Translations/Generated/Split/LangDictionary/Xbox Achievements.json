@@ -4982,26 +4982,6 @@
   "DefeatBatDragons": {
     "description": {
       "_value": {
-        "en": "EXTRA: Big Troubler",
-        "fr": "EXTRA : Lo-Pain",
-        "it": "EXTRA: Grosso combinaguai",
-        "de": "EXTRA: Po Lan",
-        "es": "ADICIONAL: Golpista",
-        "pt-BR": "EXTRA: Po Lan",
-        "pl": "EKSTRA: Wielki Drako",
-        "ru": "ДОПОЛНИТЕЛЬНО: Большой Переполох",
-        "tr": "EKSTRA: Büyük Bela",
-        "zh-CN": "额外：大妖魔",
-        "ja": "追加：怪奇の魔術師",
-        "ko": "추가: 빅 트러블러",
-        "zh-TW": "額外：大尾妖魔",
-        "uk": "ДОДАТКОВО: Великий Винуватець"
-      }
-    }
-  },
-  "EvolveUnearthlyBolt": {
-    "description": {
-      "_value": {
         "en": "EXTRA: Unearthly Bolt",
         "fr": "EXTRA : Éclair surnaturel",
         "it": "EXTRA: Saetta spettrale",
@@ -5016,6 +4996,26 @@
         "ko": "추가: 기이한 볼트",
         "zh-TW": "額外：異界之矢",
         "uk": "ДОДАТКОВО: Неземна блискавка"
+      }
+    }
+  },
+  "EvolveUnearthlyBolt": {
+    "description": {
+      "_value": {
+        "en": "EXTRA: Big Troubler",
+        "fr": "EXTRA : Lo-Pain",
+        "it": "EXTRA: Grosso combinaguai",
+        "de": "EXTRA: Po Lan",
+        "es": "ADICIONAL: Golpista",
+        "pt-BR": "EXTRA: Po Lan",
+        "pl": "EKSTRA: Wielki Drako",
+        "ru": "ДОПОЛНИТЕЛЬНО: Большой Переполох",
+        "tr": "EKSTRA: Büyük Bela",
+        "zh-CN": "额外：大妖魔",
+        "ja": "追加：怪奇の魔術師",
+        "ko": "추가: 빅 트러블러",
+        "zh-TW": "額外：大尾妖魔",
+        "uk": "ДОДАТКОВО: Великий Винуватець"
       }
     }
   },
@@ -5676,6 +5676,246 @@
         "ko": "붉은 달 장원 지도",
         "zh-TW": "紅月莊園的地圖",
         "uk": "Мапа Замку Червоного Місяця"
+      }
+    }
+  },
+  "FindManyGildedClovers": {
+    "description": {
+      "_value": {
+        "en": "EXTRA: BIggus Discus",
+        "fr": "EXTRA : Biggus Discus",
+        "it": "EXTRA: Biggus Discus",
+        "de": "EXTRA: Biggus Discus",
+        "es": "ADICIONAL: Biggus Discus",
+        "pt-BR": "EXTRA: Biggus Discus",
+        "pl": "EKSTRA: Biggus Discus",
+        "ru": "ДОПОЛНИТЕЛЬНО: Биггус-Дискус",
+        "tr": "EKSTRA: Biggus Discus",
+        "zh-CN": "额外：比格迪克斯",
+        "ja": "追加：大円盤",
+        "ko": "추가: 비거스 디스커스",
+        "zh-TW": "額外：巨碟舞廳",
+        "uk": "ДОДАТКОВО: Великий Дискач"
+      }
+    }
+  },
+  "GetMartHelloToLevel7": {
+    "description": {
+      "_value": {
+        "en": "EXTRA: Mart-Hello",
+        "fr": "EXTRA : Mart'Ello",
+        "it": "EXTRA: Mart-Hello",
+        "de": "EXTRA: Mart-Hello",
+        "es": "ADICIONAL: Mart-hello",
+        "pt-BR": "EXTRA: Mart-Hello",
+        "pl": "EKSTRA: Mart-hello",
+        "ru": "ДОПОЛНИТЕЛЬНО: Март-Прив",
+        "tr": "EKSTRA: Mart-Hello",
+        "zh-CN": "额外：玛特-哈喽",
+        "ja": "追加：マルト・ハロー",
+        "ko": "추가: 마트-헬로",
+        "zh-TW": "額外：哈囉鎚",
+        "uk": "ДОДАТКОВО: Молотело"
+      }
+    }
+  },
+  "EvolveMartHello": {
+    "description": {
+      "_value": {
+        "en": "EXTRA: Hammer-Dah",
+        "fr": "EXTRA : Hammer-Dah",
+        "it": "EXTRA: Hammer-Dah",
+        "de": "EXTRA: Hammer-Dah",
+        "es": "ADICIONAL: Martillo-dah",
+        "pt-BR": "EXTRA: Mertadelo",
+        "pl": "EKSTRA: Młot-bum",
+        "ru": "ДОПОЛНИТЕЛЬНО: Да-Молот",
+        "tr": "EKSTRA: Çekiç-Dah",
+        "zh-CN": "额外：锤子-哒",
+        "ja": "追加：ハンマー・ダー",
+        "ko": "추가: 해머-다",
+        "zh-TW": "額外：鏘鏘鎚",
+        "uk": "ДОДАТКОВО: Моло-Так"
+      }
+    }
+  },
+  "Survive20minutesInScutum": {
+    "description": {
+      "_value": {
+        "en": "EXTRA: Amberborne",
+        "fr": "EXTRA : Amberborne",
+        "it": "EXTRA: Amberborne",
+        "de": "EXTRA: Amberborne",
+        "es": "ADICIONAL: Ambarino",
+        "pt-BR": "EXTRA: Amberborne",
+        "pl": "EKSTRA: Amberbone",
+        "ru": "ДОПОЛНИТЕЛЬНО: Янтарник",
+        "tr": "EKSTRA: Amberborne",
+        "zh-CN": "额外：安珀博恩",
+        "ja": "追加：アンバーボーン",
+        "ko": "추가: 앰버본",
+        "zh-TW": "額外：琥珀仔",
+        "uk": "ДОДАТКОВО: Янтарнород"
+      }
+    }
+  },
+  "Dark_14Amberborne": {
+    "description": {
+      "_value": {
+        "en": "EXTRA: XIV - Jaws of a Golden Sky",
+        "fr": "EXTRA: XIV - Mâchoires d'un ciel doré",
+        "it": "EXTRA: XIV - Fauci di un cielo dorato",
+        "de": "EXTRA: XIV - Schlund des Goldhimmels",
+        "es": "ADICIONAL: XIV: Fauces de un cielo dorado",
+        "pt-BR": "EXTRA: XIV - Confins de um Céu Dourado",
+        "pl": "EKSTRA: XIV – Szczęki Złotego Nieba",
+        "ru": "ДОПОЛНИТЕЛЬНО: XIV — Жерло золотого неба",
+        "tr": "EKSTRA: IV - Altın Gökün Dişleri",
+        "zh-CN": "额外：XIV - 金色苍穹之颚",
+        "ja": "追加：XIV - 大口開く黄金の空",
+        "ko": "추가: XIV - 황금 하늘의 주둥이",
+        "zh-TW": "額外：XIV－黃金蒼穹之顎",
+        "uk": "ДОДАТКОВО: XIV — «Паща Золотих Небес»"
+      }
+    }
+  },
+  "FindAntipyretic": {
+    "description": {
+      "_value": {
+        "en": "EXTRA: Antipyretic",
+        "fr": "EXTRA : Antipyrétique",
+        "it": "EXTRA: Antipiretico",
+        "de": "EXTRA: Fiebersenker",
+        "es": "ADICIONAL: Antipirético",
+        "pt-BR": "EXTRA: Antipirético",
+        "pl": "EKSTRA: Paracetamol",
+        "ru": "ДОПОЛНИТЕЛЬНО: Жаропонижающее",
+        "tr": "EKSTRA: Antipiretik",
+        "zh-CN": "额外：退烧药",
+        "ja": "追加：解熱剤",
+        "ko": "추가: 해열제",
+        "zh-TW": "額外：退燒藥",
+        "uk": "ДОДАТКОВО: Жарознижувальне"
+      }
+    }
+  },
+  "FindAmimic": {
+    "description": {
+      "_value": {
+        "en": "EXTRA: Amimic",
+        "fr": "EXTRA : Amimic",
+        "it": "EXTRA: Amimic",
+        "de": "EXTRA: Amimic",
+        "es": "ADICIONAL: Amimo",
+        "pt-BR": "EXTRA: Amímigo",
+        "pl": "EKSTRA: Amimik",
+        "ru": "ДОПОЛНИТЕЛЬНО: Амимик",
+        "tr": "EKSTRA: Amimic",
+        "zh-CN": "额外：谜谜怪",
+        "ja": "追加：アミミック",
+        "ko": "추가: 아미믹",
+        "zh-TW": "額外：寶友箱",
+        "uk": "ДОДАТКОВО: Дружньомімік"
+      }
+    }
+  },
+  "Defeat1000SelfDestructEnemies": {
+    "description": {
+      "_value": {
+        "en": "EXTRA: Garneton",
+        "fr": "EXTRA : Garneton",
+        "it": "EXTRA: Garneton",
+        "de": "EXTRA: Garneton",
+        "es": "ADICIONAL: Garneton",
+        "pt-BR": "EXTRA: Garneton",
+        "pl": "EKSTRA: Garneton",
+        "ru": "ДОПОЛНИТЕЛЬНО: Гарнетон",
+        "tr": "EKSTRA: Garneton",
+        "zh-CN": "额外：加内顿",
+        "ja": "追加：ガルネトン",
+        "ko": "추가: 가네톤",
+        "zh-TW": "額外：石榴巨砲",
+        "uk": "ДОДАТКОВО: Гранатон"
+      }
+    }
+  },
+  "EvolveGarneton": {
+    "description": {
+      "_value": {
+        "en": "EXTRA: Cannone Ladonna",
+        "fr": "EXTRA : Cannone Ladonna",
+        "it": "EXTRA: Cannone Ladonna",
+        "de": "EXTRA: Cannone Ladonna",
+        "es": "ADICIONAL: Cannone Ladonna",
+        "pt-BR": "EXTRA: Canhão Ladonna",
+        "pl": "EKSTRA: Cannone Ladonna",
+        "ru": "ДОПОЛНИТЕЛЬНО: Канноне Ладонна",
+        "tr": "EKSTRA: Cannone Ladonna",
+        "zh-CN": "额外：加农 拉多纳",
+        "ja": "追加：キャノーネ・ラドンナ",
+        "ko": "추가: 칸노네 라돈나",
+        "zh-TW": "額外：巨砲女王",
+        "uk": "ДОДАТКОВО: Каноне Ладонна"
+      }
+    }
+  },
+  "Dark_07Cannone": {
+    "description": {
+      "_value": {
+        "en": "EXTRA: VII - Colorful Wall",
+        "fr": "EXTRA : VII - Mur coloré",
+        "it": "EXTRA: VII - Muro variopinto",
+        "de": "EXTRA: VII - Farbenfrohe Wand",
+        "es": "ADICIONAL: VII: Muro colorido",
+        "pt-BR": "EXTRA: VII - Muralha Colorida",
+        "pl": "EKSTRA: VII – Ściana kolorów",
+        "ru": "ДОПОЛНИТЕЛЬНО: VII — Пёстрая стена",
+        "tr": "EKSTRA: VII - Rengârenk Duvar",
+        "zh-CN": "额外： VII - 多彩墙壁",
+        "ja": "追加：VII - 多彩な壁",
+        "ko": "추가: VII - 다채로운 벽",
+        "zh-TW": "額外：VII－繽紛之牆",
+        "uk": "ДОДАТКОВО: VII — «Різнобарвна Стіна»"
+      }
+    }
+  },
+  "FindMPShout": {
+    "description": {
+      "_value": {
+        "en": "EXTRA: MP Shout",
+        "fr": "EXTRA : MP Shout",
+        "it": "EXTRA: Grido MP",
+        "de": "EXTRA: MP Shout",
+        "es": "ADICIONAL: Grito MP",
+        "pt-BR": "EXTRA: MP Shout",
+        "pl": "EKSTRA: MP Shout",
+        "ru": "ДОПОЛНИТЕЛЬНО: Мегакрик",
+        "tr": "EKSTRA: MP Shout",
+        "zh-CN": "额外：MP啸啸",
+        "ja": "追加：MPシャウト",
+        "ko": "추가: MP 샤우트",
+        "zh-TW": "額外：尬廣大聲公",
+        "uk": "ДОДАТКОВО: Крик МП"
+      }
+    }
+  },
+  "Dark_15Challenge": {
+    "description": {
+      "_value": {
+        "en": "EXTRA: Everything to Lose",
+        "fr": "EXTRA : Tout à perdre",
+        "it": "EXTRA: Tutto da perdere",
+        "de": "EXTRA: Alles oder nichts",
+        "es": "ADICIONAL: Todo que perder",
+        "pt-BR": "EXTRA: Tudo a Perder",
+        "pl": "EKSTRA: Wysoka stawka",
+        "ru": "ДОПОЛНИТЕЛЬНО: Всё на кону",
+        "tr": "EKSTRA: Kaybedilecek Her Şey",
+        "zh-CN": "额外：倾家荡产",
+        "ja": "追加：失うものすべて",
+        "ko": "추가: 죄다 잃을 것들",
+        "zh-TW": "額外：傾家蕩產",
+        "uk": "ДОДАТКОВО: Усе програти"
       }
     }
   }

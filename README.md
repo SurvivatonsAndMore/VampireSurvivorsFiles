@@ -1,8 +1,10 @@
 # Vampire Survivors Files
 
+<img src="Images/VS_Logo.png" alt="Vampire Survivors Official Logo" width="40%" height="40%">
+
 Some data files of Vampire Survivors game.
 
-Ripped from v1.16 (see [exact versions](Game%20Version.txt)) using [Vampire Unpacker](https://github.com/SurvivatonsAndMore/VampireUnpacker)
+Ripped from v1.17 (see [exact versions](Game%20Version.txt)) using [Vampire Unpacker](https://github.com/SurvivatonsAndMore/VampireUnpacker)
 * Vampire Survivors
 * Legacy of the Moonspell
 * Legacy of the Bloodmoon

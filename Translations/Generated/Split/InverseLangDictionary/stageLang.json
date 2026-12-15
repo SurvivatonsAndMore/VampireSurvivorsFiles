@@ -1087,6 +1087,28 @@
       "description": {
         "_value": "The mythical place sought by the vile Bloodmoon Clan, said to hide terrible secrets. The relentless pursuit of immortality of its original founders, through atrocious rituals, spawned awful abominations."
       }
+    },
+    "EX_SCUTUM": {
+      "stageName": {
+        "_value": "Biggus Discus"
+      },
+      "description": {
+        "_value": "Medusas dancing all night, fluffy killer rabbits, rich and exciting attractions. Undeads of all kind are having the time of their not-life. What are you waiting for? Come to the Biggus Discus!"
+      },
+      "tips": {
+        "_value": "Bouncy until first completion."
+      }
+    },
+    "EX_TREASURY": {
+      "stageName": {
+        "_value": "Haunted Treasury"
+      },
+      "description": {
+        "_value": null
+      },
+      "tips": {
+        "_value": null
+      }
     }
   },
   "fr": {
@@ -2176,6 +2198,28 @@
       },
       "description": {
         "_value": "L'endroit mythique recherché par l'infâme clan Bloodmoon qui abriterait de terribles secrets. La quête incessante d'immortalité de ses fondateurs originaux, via d'atroces rituels, a donné naissance à d'horribles abominations."
+      }
+    },
+    "EX_SCUTUM": {
+      "stageName": {
+        "_value": "Biggus Discus"
+      },
+      "description": {
+        "_value": "Des méduses qui dansent toute la nuit, des lapins tueurs tout doux, des attractions variées et passionnantes : les morts-vivants en tous genres y passent les meilleurs moments de leur (non-)vie. Alors, qu'est-ce que vous attendez ? Venez découvrir Biggus Discus !"
+      },
+      "tips": {
+        "_value": "Rebondissant jusqu'à la première complétion."
+      }
+    },
+    "EX_TREASURY": {
+      "stageName": {
+        "_value": "Trésor hanté"
+      },
+      "description": {
+        "_value": null
+      },
+      "tips": {
+        "_value": null
       }
     }
   },
@@ -3267,6 +3311,28 @@
       "description": {
         "_value": "Il leggendario luogo tanto bramato dall'empio Clan dei Bloodmoon, che si dice custodisca terribili segreti. L'incessante ricerca dell'immortalità tanto cara agli antichi fondatori ha prodotto mostruosi abomini attraverso atroci rituali."
       }
+    },
+    "EX_SCUTUM": {
+      "stageName": {
+        "_value": "Biggus Discus"
+      },
+      "description": {
+        "_value": "Meduse che ballano fino a notte fonda, soffici coniglietti assassini, ricche ed emozionanti attrazioni. Non-morti di tutti i tipi si stanno divertendo a... morte. Che cosa aspetti? Vieni a Biggus Discus!"
+      },
+      "tips": {
+        "_value": "Elastico fino al primo completamento."
+      }
+    },
+    "EX_TREASURY": {
+      "stageName": {
+        "_value": "Tesoreria infestata"
+      },
+      "description": {
+        "_value": null
+      },
+      "tips": {
+        "_value": null
+      }
     }
   },
   "de": {
@@ -4356,6 +4422,28 @@
       },
       "description": {
         "_value": "Die schrecklichen Geheimnisse, die dieser legendäre Ort verbergen soll, sind wie Sirenengesang für den schändlichen Clan Bloodmoon. Vor langer Zeit schon suchten seine Gründer die Unsterblichkeit, und ihre unheiligen Rituale brachten Abscheulichkeiten hervor."
+      }
+    },
+    "EX_SCUTUM": {
+      "stageName": {
+        "_value": "Biggus Discus"
+      },
+      "description": {
+        "_value": "Furios tanzende Medusen, fluffige Killerhasen und atemberaubende Attraktionen. Untote aus allen Ecken genießen hier die Zeit ihres Nicht-Lebens. Worauf wartest du noch? Komm auch du zum Biggus Discus!"
+      },
+      "tips": {
+        "_value": "Prallt bis zum ersten Abschluss ab."
+      }
+    },
+    "EX_TREASURY": {
+      "stageName": {
+        "_value": "Verfluchte Schatzkammer"
+      },
+      "description": {
+        "_value": null
+      },
+      "tips": {
+        "_value": null
       }
     }
   },
@@ -5447,6 +5535,28 @@
       "description": {
         "_value": "El lugar mítico que busca el vil clan Bloodmoon que, según dicen, está lleno de secretos horribles. La búsqueda implacable de la inmortalidad de sus fundadores originales generó abominaciones aterradoras a través de rituales atroces."
       }
+    },
+    "EX_SCUTUM": {
+      "stageName": {
+        "_value": "Biggus Discus"
+      },
+      "description": {
+        "_value": "Medusas que se pasan la noche bailando, conejos asesinos blanditos, atracciones intensas y emocionantes. Zombis de todo tipo se lo están pasando de muerte. ¿A qué esperas? ¡Ven a Biggus Discus!"
+      },
+      "tips": {
+        "_value": "Rebota hasta completarlo por primera vez."
+      }
+    },
+    "EX_TREASURY": {
+      "stageName": {
+        "_value": "Tesorería embrujada"
+      },
+      "description": {
+        "_value": null
+      },
+      "tips": {
+        "_value": null
+      }
     }
   },
   "pt-BR": {
@@ -6536,6 +6646,28 @@
       },
       "description": {
         "_value": "O lugar mítico procurado pelo vil Clã Bloodmoon que, segundo dizem, esconde segredos terríveis. A busca incansável pela imortalidade de seus fundadores originais por meio de rituais atrozes gerou abominações horríveis."
+      }
+    },
+    "EX_SCUTUM": {
+      "stageName": {
+        "_value": "Biggus Discus"
+      },
+      "description": {
+        "_value": "Medusas dançando toda a noite, coelhos assassinos fofinhos e atrações emocionantes e fartas. Mortos-vivos de todos os tipos aproveitam cada segundo de suas mortes. Tá esperando o quê? Venha para o Biggus Discus!"
+      },
+      "tips": {
+        "_value": "Ricocheteante até a primeira conclusão."
+      }
+    },
+    "EX_TREASURY": {
+      "stageName": {
+        "_value": "Tesouro Terrível"
+      },
+      "description": {
+        "_value": null
+      },
+      "tips": {
+        "_value": null
       }
     }
   },
@@ -7627,6 +7759,28 @@
       "description": {
         "_value": "Mityczne miejsce poszukiwane przez niegodziwy Klan Bloodmoonów, które według legend skrywa potworne tajemnice. Bezwzględna pogoń za nieśmiertelnością jego założycieli oraz ich przerażające rytuały wydały na świat wstrętne stworzenia."
       }
+    },
+    "EX_SCUTUM": {
+      "stageName": {
+        "_value": "Biggus Discus"
+      },
+      "description": {
+        "_value": "Nocne harce meduz, futrzane, zabójcze króliczki oraz bogata oferta ekscytujących atrakcji. Nieumarli wszelkich rodzajów bawią się jak nigdy w nie-życiu. Na co czekasz? Przybywaj do Biggus Discus!"
+      },
+      "tips": {
+        "_value": "Wszystko się odbija aż do pierwszego ukończenia."
+      }
+    },
+    "EX_TREASURY": {
+      "stageName": {
+        "_value": "Nawiedzony skarbiec"
+      },
+      "description": {
+        "_value": null
+      },
+      "tips": {
+        "_value": null
+      }
     }
   },
   "ru": {
@@ -8716,6 +8870,28 @@
       },
       "description": {
         "_value": "Рассказывают, что мифическое место, которое искал гнусный клан Кроволунов, таит в себе кошмарные тайны. Неустанное стремление основателей клана к бессмертию, достигаемому с помощью жестоких ритуалов, порождало до ужаса мерзких существ."
+      }
+    },
+    "EX_SCUTUM": {
+      "stageName": {
+        "_value": "Биггус-Дискус"
+      },
+      "description": {
+        "_value": "Тусующиеся ночи напролёт медузы, пушистые кролики-убийцы, захватывающие дух аттракционы. Нежить всех мастей отрывается здесь на полную катушку. А чего ждёте вы? Добро пожаловать в Биггус-Дискус!"
+      },
+      "tips": {
+        "_value": "Вы будете отскакивающими до первого прохождения."
+      }
+    },
+    "EX_TREASURY": {
+      "stageName": {
+        "_value": "Призрачный клад"
+      },
+      "description": {
+        "_value": null
+      },
+      "tips": {
+        "_value": null
       }
     }
   },
@@ -9807,6 +9983,28 @@
       "description": {
         "_value": "Alçak Bloodmoon Klanı'nın aradığı, içinde korkunç sırlar sakladığına inanılan efsanevi yer. İlk kurucuların, ölümsüzlüğe ulaşmak için dur durak bilmeden yaptığı felaket derecesindeki ayinlerden çirkin ucubeler türedi."
       }
+    },
+    "EX_SCUTUM": {
+      "stageName": {
+        "_value": "Biggus Discus"
+      },
+      "description": {
+        "_value": "Tüm gece dans eden Medusalar, pofuduk katil tavşanlar, kıyak parça ve kıyak ortam. Şu dünyada ne kadar yaşayan ölü türü varsa alayı da buraya akmış ve yaşamlarının en keyifli anlarını geçiriyorlar, tabii buna yaşamak denirse! Hadi, ne duruyorsun? Biggus Discus'a gel!"
+      },
+      "tips": {
+        "_value": "İlk tamamlanmaya kadar sek."
+      }
+    },
+    "EX_TREASURY": {
+      "stageName": {
+        "_value": "Lanetli Hazine."
+      },
+      "description": {
+        "_value": null
+      },
+      "tips": {
+        "_value": null
+      }
     }
   },
   "zh-CN": {
@@ -10896,6 +11094,28 @@
       },
       "description": {
         "_value": "邪恶的血月派所探寻的神秘之地，据说其间隐藏着可怕的秘密。教派的创始人为了追求永生无所不用其极，曾在此进行惨无人道的仪式，导致种种骇人的畸形怪物不断滋生。"
+      }
+    },
+    "EX_SCUTUM": {
+      "stageName": {
+        "_value": "比格迪克斯"
+      },
+      "description": {
+        "_value": "彻夜舞动的美杜莎、毛茸茸的杀手兔子、丰富多彩的游乐项目——各类不死生物在此尽情享受他们非生非死的欢乐时光。还在等什么呢？快来比格迪克斯一探究竟吧！"
+      },
+      "tips": {
+        "_value": "保持弹跳状态，直到首次通关。"
+      }
+    },
+    "EX_TREASURY": {
+      "stageName": {
+        "_value": "闹鬼宝库"
+      },
+      "description": {
+        "_value": null
+      },
+      "tips": {
+        "_value": null
       }
     }
   },
@@ -11987,6 +12207,28 @@
       "description": {
         "_value": "悪のブラッドムーン一族が執念深く追い続けた、忌まわしき伝説の館。始祖たちは永遠の命を求め、残虐な儀式を繰り返した果てに、言葉では言い表せぬ異形の怪物たちをこの世へ解き放った。"
       }
+    },
+    "EX_SCUTUM": {
+      "stageName": {
+        "_value": "大円盤"
+      },
+      "description": {
+        "_value": "一晩中踊り続けるメデューサたち、ふわふわの殺人ウサギ、そして豪華かつエキサイティングなアトラクション。あらゆる種類のアンデッドモンスターが、死後の人生を謳歌している。こんなの参加しなきゃ人生損だ！すぐに大円盤へ飛び込もう！"
+      },
+      "tips": {
+        "_value": "最初のクリアまで跳ね返りまくり。"
+      }
+    },
+    "EX_TREASURY": {
+      "stageName": {
+        "_value": "呪われた宝物庫"
+      },
+      "description": {
+        "_value": null
+      },
+      "tips": {
+        "_value": null
+      }
     }
   },
   "ko": {
@@ -13076,6 +13318,28 @@
       },
       "description": {
         "_value": "흉악한 블러드문 일족이 찾던 전설의 장소로, 끔찍한 비밀을 숨기고 있다고 전해집니다. 처음 장원을 지었던 자들의 끝없는 집착이 가공할 의식을 통해 불멸을 쫓는 끔찍한 괴물이 탄생했습니다."
+      }
+    },
+    "EX_SCUTUM": {
+      "stageName": {
+        "_value": "비거스 디스커스"
+      },
+      "description": {
+        "_value": "메두사들이 밤새 춤추고, 복슬복슬한 살인 토끼와 풍성하고 흥미진진한 볼거리가 가득합니다. 온갖 언데드가 죽은 자답지 않게 삶을 만끽하고 있죠. 뭘 더 기다리세요? 어서 비거스 디스커스로 오세요!"
+      },
+      "tips": {
+        "_value": "첫 완료 전까지 통통 튕깁니다."
+      }
+    },
+    "EX_TREASURY": {
+      "stageName": {
+        "_value": "유령 들린 보물창고"
+      },
+      "description": {
+        "_value": null
+      },
+      "tips": {
+        "_value": null
       }
     }
   },
@@ -14167,6 +14431,28 @@
       "description": {
         "_value": "這個充滿神話色彩的地方便是邪惡的血月氏族迫切追尋的目標；據說，這裡有著某種不為人知的可怕秘密⋯血月氏族的創始人透過一種駭人的儀式來不擇手段地追求永生，最終，卻孕育出了恐怖的異形怪物。"
       }
+    },
+    "EX_SCUTUM": {
+      "stageName": {
+        "_value": "巨碟舞廳"
+      },
+      "description": {
+        "_value": "徹夜熱舞的梅杜莎、毛茸茸的嗜血兔以及既闊氣又刺激的遊樂設施通通都在這裡！各路的不死族生物都會在這裡度過牠們有史以來最棒的不死時光～啊你還在愣著幹嘛？還不趕快一起來巨碟舞廳跳起來！"
+      },
+      "tips": {
+        "_value": "在你首次通關之前，盡情地勁歌熱舞吧。"
+      }
+    },
+    "EX_TREASURY": {
+      "stageName": {
+        "_value": "鬧鬼寶庫"
+      },
+      "description": {
+        "_value": null
+      },
+      "tips": {
+        "_value": null
+      }
     }
   },
   "uk": {
@@ -15256,6 +15542,28 @@
       },
       "description": {
         "_value": "Легендарна обитель, куди так запекло рветься лиходійський Клан Кривавої Повні, охороняє страшні таїни. Перші Кровомісяці, які заснували клан, так несамовито жадали безсмертя, що породили на світ жахливих і моторошних створінь за допомогою своїх нечестивих ритуалів."
+      }
+    },
+    "EX_SCUTUM": {
+      "stageName": {
+        "_value": "Великий Дискач"
+      },
+      "description": {
+        "_value": "Медузи, що танцюють усю ніч, пухнасті кролики-вбивці, розкішні й захопливі атракціони. Нечисть усіх мастей відривається на повну у своєму небутті-нежитті. То чого пригальмували? Гайда на Великий Дискач!"
+      },
+      "tips": {
+        "_value": "Стриб-перестриб-рикошет до першого проходження."
+      }
+    },
+    "EX_TREASURY": {
+      "stageName": {
+        "_value": "Примарносхов"
+      },
+      "description": {
+        "_value": null
+      },
+      "tips": {
+        "_value": null
       }
     }
   }

@@ -10004,20 +10004,20 @@
   "DefeatBatDragons": {
     "description": {
       "_value": {
-        "en": "Defeat 1 Bat Dragon.",
-        "fr": "Éliminez 1 Dragon-souris.",
-        "it": "Sconfiggi un Drago pipistrello.",
-        "de": "Besiege 1 Drachula.",
-        "es": "Derrota a un dragón murciélago.",
-        "pt-BR": "Derrote 1 Morcego Dragão.",
-        "pl": "Pokonaj 1 Nietoperzosmoka.",
-        "ru": "Победите 1 дракона-нетопыря.",
-        "tr": "1 Yarasa Ejderhası öldür.",
-        "zh-CN": "击败1个蝙蝠龙。",
-        "ja": "バットドラゴンを１体倒す。",
+        "en": "Defeat the Bat Dragon in Mad Forest.",
+        "fr": "Éliminez le Dragon-souris dans le Bois dément.",
+        "it": "Sconfiggi il Drago pipistrello nella Foresta folle.",
+        "de": "Besiege den Drachula im Verrückten Wald.",
+        "es": "Derrota al dragón murciélago en el Bosque demente.",
+        "pt-BR": "Derrote o Morcego Dragão na Floresta Insana.",
+        "pl": "Pokonaj Nietoperzosmoka w Szalonym lesie.",
+        "ru": "Победите Дракона-нетопыря в Безумном лесу.",
+        "tr": "Deli Orman'daki Yarasa Ejderhası'nı öldür.",
+        "zh-CN": "在疯狂森林击败蝙蝠龙。",
+        "ja": "狂乱の森でバットドラゴンを倒す。",
         "ko": "박쥐 드래곤 1마리를 처치하세요.",
-        "zh-TW": "擊敗 1 隻蝙蝠魔龍。",
-        "uk": "Здолайте 1 кажанодракона."
+        "zh-TW": "在瘋狂森林中擊敗蝠翼魔龍。",
+        "uk": "Здолайте Кажанодракона у Скажених Хащах."
       }
     }
   },
@@ -10698,6 +10698,246 @@
         "ko": "붉은 달 장원 지도 찾기.",
         "zh-TW": "找到紅月莊園的地圖。",
         "uk": "Знайдіть мапу Замку Червоного Місяця."
+      }
+    }
+  },
+  "FindManyGildedClovers": {
+    "description": {
+      "_value": {
+        "en": "Find 40 Gilded Clovers.",
+        "fr": "Ramassez 40 Trèfles dorés.",
+        "it": "Trova 40 Trifogli dorati.",
+        "de": "Finde 40 vergoldete Kleeblätter.",
+        "es": "Encuentra 40 tréboles dorados.",
+        "pt-BR": "Encontre 40 Trevos Dourados.",
+        "pl": "Znajdź 40 Pozłacanych koniczyn.",
+        "ru": "Найдите 40 позолоченных клеверов.",
+        "tr": "40 Yaldızlı Yonca bul.",
+        "zh-CN": "找到40株镶金三叶草。",
+        "ja": "金箔のクローバーを40個見つける。",
+        "ko": "금박 클로버 40개를 찾으세요.",
+        "zh-TW": "找到 40 個鑲金三葉草。",
+        "uk": "Знайдіть 40 позолочених конюшин."
+      }
+    }
+  },
+  "GetMartHelloToLevel7": {
+    "description": {
+      "_value": {
+        "en": "Get Mart-Hello to Level 7.",
+        "fr": "Améliorez le Mart-Hello jusqu'au niveau 7.",
+        "it": "Porta il Mart-Hello al livello 7.",
+        "de": "Bringe Mart-Hello auf Level 7.",
+        "es": "Mejora el mart-hello al nivel 7.",
+        "pt-BR": "Eleve o Mart-Hello para o nível 7.",
+        "pl": "Doprowadź Mart-hello do 7. poziomu.",
+        "ru": "Повысьте Март-Прив до 7-го уровня.",
+        "tr": "Mart-Hello'yu Seviye 7'ye çıkar.",
+        "zh-CN": "将玛特-哈喽升到7级。",
+        "ja": "マルト・ハローをレベル7に上げる。",
+        "ko": "마트-헬로를 레벨 7까지 올리세요.",
+        "zh-TW": "將哈囉鎚升到 7 級。",
+        "uk": "Отримайте Молотело 7-го рівня."
+      }
+    }
+  },
+  "EvolveMartHello": {
+    "description": {
+      "_value": {
+        "en": "Evolve the Mart-Hello.",
+        "fr": "Faites évoluer le Mart-Hello.",
+        "it": "Migliora il Mart-Hello.",
+        "de": "Verbessere die Mart-Hello.",
+        "es": "Haz evolucionar el mart-hello.",
+        "pt-BR": "Evolua o Mart-Hello.",
+        "pl": "Ulepsz Mart-hello.",
+        "ru": "Улучшите Март-Прив.",
+        "tr": "Mart-Hello'yu evrilt.",
+        "zh-CN": "进化玛特-哈喽。",
+        "ja": "マルト・ハローを進化させる。",
+        "ko": "마트-헬로를 진화시키세요.",
+        "zh-TW": "解放哈囉鎚。",
+        "uk": "Еволюціонуйте Молотело."
+      }
+    }
+  },
+  "Survive20minutesInScutum": {
+    "description": {
+      "_value": {
+        "en": "Survive 20 minutes in Biggus Discus.",
+        "fr": "Survivez 20 minutes dans Biggus Discus.",
+        "it": "Sopravvivi per 20 minuti a Biggus Discus.",
+        "de": "Überlebe 20 Minuten in Biggus Discus.",
+        "es": "Sobrevive 20 minutos en Biggus Discus.",
+        "pt-BR": "Sobreviva por 20 minutos no Biggus Discus.",
+        "pl": "Przeżyj 20 minut w Biggus Discus.",
+        "ru": "Продержитесь 20 минут в Биггус-Дискусе.",
+        "tr": "Biggus Discus'ta 20 dakika hayatta kal.",
+        "zh-CN": "在比格迪克斯存活20分钟。",
+        "ja": "大円盤で20分間生き残る。",
+        "ko": "비거스 디스커스에서 20분 동안 생존하세요.",
+        "zh-TW": "在巨碟舞廳中存活 20 分鐘。",
+        "uk": "Протримайтеся 20 хвилин у Великому Дискачі."
+      }
+    }
+  },
+  "Dark_14Amberborne": {
+    "description": {
+      "_value": {
+        "en": "Remain invulnerable for 30 seconds with Amberborne",
+        "fr": "Restez invulnérable pendant 30 secondes avec Amberborne.",
+        "it": "Rimani invulnerabile per 30 secondi con Ambeborne.",
+        "de": "Bleib mit Amberborne 30 Sekunden unverwundbar",
+        "es": "Permanece invulnerable durante 30 segundos con Ambarino.",
+        "pt-BR": "Fique invulnerável por 30 segundos com Amberborne",
+        "pl": "Zachowaj niezniszczalność na 30 sekund jako Amberbone.",
+        "ru": "Оставайтесь неуязвимыми 30 секунд за Янтарника.",
+        "tr": "Amberborne ile 30 saniye dokunulmaz ol.",
+        "zh-CN": "使用安珀博恩保持无敌状态30秒。",
+        "ja": "アンバーボーンで30秒間無敵状態を維持する。",
+        "ko": "앰버본으로 30초 동안 무적 상태를 유지하세요.",
+        "zh-TW": "讓琥珀仔保持無敵的狀態達 30 秒",
+        "uk": "Протримайтеся 30 секунд без ушкоджень, граючи за Янтарнорода."
+      }
+    }
+  },
+  "FindAntipyretic": {
+    "description": {
+      "_value": {
+        "en": "Deal a lot of damage to the Wall of Greed to find the Antipyretic.",
+        "fr": "Infligez des dégâts au Mur de l'avidité pour trouver l'Antipyrétique.",
+        "it": "Infliggi molti danni al Muro d'avidità per trovare l'Antipiretico.",
+        "de": "Füge der Wand der Gier eine Menge Schaden zu, um den Fiebersenker zu finden.",
+        "es": "Causa mucho daño al Muro de la Avaricia para encontrar el Antipirético.",
+        "pt-BR": "Cause muito dano à Muralha da Ganância para encontrar o Antipirético.",
+        "pl": "Zadaj duże obrażenia Murowi chciwości, aby znaleźć Paracetamol.",
+        "ru": "Нанесите много урона Стене Алчности, чтобы найти Жаропонижающее.",
+        "tr": "Açgözlülük Duvarı'na büyük hasar vererek Antipiretik'i bul.",
+        "zh-CN": "对贪欲之壁造成大量伤害以找到退烧药。",
+        "ja": "強欲の壁に大ダメージを与え、解熱剤を見つける。",
+        "ko": "탐욕의 벽에 큰 피해를 입혀 안티파이레틱을 찾으세요.",
+        "zh-TW": "對貪婪之牆造成大量的傷害，好藉此找到退燒藥。",
+        "uk": "Завдайте багато шкоди Стіні жадоби, щоб знайти Жарознижувальне."
+      }
+    }
+  },
+  "FindAmimic": {
+    "description": {
+      "_value": {
+        "en": "Find an Amimic in Biggus Discus.",
+        "fr": "Trouvez un Amimic dans Biggus Discus.",
+        "it": "Trova un Amimic in Biggus Discus.",
+        "de": "Finde eine Amimic in Biggus Discus.",
+        "es": "Encuentra un amimo en Biggus Discus.",
+        "pt-BR": "Encontre um Amímigo no Biggus Discus.",
+        "pl": "Znajdź Skrzyniowtóra w Biggus Discus.",
+        "ru": "Найдите амимика в Биггус-Дискусе.",
+        "tr": "Biggus Diggus'da bir Amimic bul.",
+        "zh-CN": "在比格迪克斯中找到谜谜怪。",
+        "ja": "大円盤でアミミックを見つける。",
+        "ko": "비거스 디스커스에서 아미믹을 찾으세요.",
+        "zh-TW": "在巨碟舞廳找到寶友箱。",
+        "uk": "Знайдіть Дружньоміміка у Великому Дискачі."
+      }
+    }
+  },
+  "Defeat1000SelfDestructEnemies": {
+    "description": {
+      "_value": {
+        "en": "Defeat 1999 self-destructing enemies.",
+        "fr": "Éliminez 1 999 ennemis autodestructeurs.",
+        "it": "Sconfiggi 1999 nemici auto-distruttivi.",
+        "de": "Besiege 1.999 Gegner, die sich selbst zerstören.",
+        "es": "Derrota a 1999 enemigos autodestructivos.",
+        "pt-BR": "Derrote 1.999 inimigos autodestrutíveis.",
+        "pl": "Pokonaj 1999 samounicestwiających się wrogów.",
+        "ru": "Победите 1999 самоуничтожающихся врагов.",
+        "tr": "1999 kendini yok eden düşman öldür.",
+        "zh-CN": "打败1999个自杀攻击式敌人。",
+        "ja": "自爆型の敵を1999体倒す。",
+        "ko": "자폭하는 적 1999마리를 처치하세요.",
+        "zh-TW": "擊敗 1,999 個會自爆的敵人。",
+        "uk": "Здолайте 1999 ворогів-самогубців."
+      }
+    }
+  },
+  "EvolveGarneton": {
+    "description": {
+      "_value": {
+        "en": "Evolve the Garneton.",
+        "fr": "Faites évoluer le Garneton.",
+        "it": "Migliora il Garneton.",
+        "de": "Verbessere den Garneton.",
+        "es": "Haz evolucionar el garneton.",
+        "pt-BR": "Evolua o Garneton.",
+        "pl": "Ulepsz Garneton.",
+        "ru": "Улучшите Гарнетон.",
+        "tr": "Garneton'u evrilt.",
+        "zh-CN": "进化加内顿。",
+        "ja": "ガルネトンを進化させる。",
+        "ko": "가네톤을 진화시키세요.",
+        "zh-TW": "解放石榴巨砲。",
+        "uk": "Еволюціонуйте Гранатон."
+      }
+    }
+  },
+  "Dark_07Cannone": {
+    "description": {
+      "_value": {
+        "en": "Deal a total of 1000000 damage with Cannone Ladonna's timed explosions.",
+        "fr": "Infligez un total de 1 000 000 dégâts avec les explosions chronométrées de Cannone Ladonna.",
+        "it": "Infliggi 1.000.000 di danni con le esplosioni a tempo di Cannone Ladonna.",
+        "de": "Verursache insgesamt 1.000.000 Schaden mit den Zeitschaltexplosionen von Cannone Ladonna.",
+        "es": "Causa un total de 1 000 000 de daño con las explosiones temporizadas de Cannone Ladonna.",
+        "pt-BR": "Cause um total de 1.000.000 de dano com as explosões temporizadas da Canhão Ladonna.",
+        "pl": "Zadaj 1 000 000 obrażeń za pomocą cyklicznych eksplozji Canonne Ladonny.",
+        "ru": "Нанесите 1 000 000 урона отсчитываемыми взрывами Канноне Ладонны.",
+        "tr": "Cannone Ladonna'nın saatli patlamalarıyla toplam 1000000 hasar ver.",
+        "zh-CN": "使用加农·拉多纳的定时爆炸造成总共1000000点伤害。",
+        "ja": "キャノーネ・ラドンナの時限式爆破で合計100万ダメージを与える。",
+        "ko": "캐노네 라도나의 시간차 폭발로 누적 1000000 피해를 입히세요.",
+        "zh-TW": "以巨砲女王的定時爆炸累計造成 1,000,000 點傷害。",
+        "uk": "Завдайте 1 000 000 шкоди вибухами з таймером за Каноне Ладонну."
+      }
+    }
+  },
+  "FindMPShout": {
+    "description": {
+      "_value": {
+        "en": "Find the MP Shout in Biggus Discus",
+        "fr": "Trouvez le MP Shout dans Biggus Discus.",
+        "it": "Trova il Grido MP a Biggus Discus.",
+        "de": "Finde in Biggus Discus den MP Shout.",
+        "es": "Encuentra el grito MP en Biggus Discus.",
+        "pt-BR": "Encontre o MP Shout no Biggus Discus",
+        "pl": "Znajdź MP Shout w Biggus Discus.",
+        "ru": "Найдите Мегакрик в Биггус-Дискусе.",
+        "tr": "Biggus Discus'taki MP Shout'u bul.",
+        "zh-CN": "在比格迪克斯找到MP啸啸。",
+        "ja": "大円盤でMPシャウトを見つける。",
+        "ko": "비거스 디스커스에서 MP 샤우트를 찾으세요.",
+        "zh-TW": "在巨碟舞廳找到尬廣大聲公",
+        "uk": "Знайдіть Крик МП у Великому Дискачі"
+      }
+    }
+  },
+  "Dark_15Challenge": {
+    "description": {
+      "_value": {
+        "en": "Find the Haunted Treasury in Moongoright and raid it for 1000000 coins.",
+        "fr": "Trouvez le Trésor hanté dans Clair de lunadroite et pillez-le pour obtenir 1 000 000 de pièces.",
+        "it": "Trova la Tesoreria infestata in Moongoright e ruba 1.000.000 di monete.",
+        "de": "Finde die verfluchte Schatzkammer in Moongoright und plündere 1.000.000 Münzen aus ihr.",
+        "es": "Encuentra la Tesorería embrujada en Ciudad lunar derecha y saquéala para conseguir 1 000 000 monedas.",
+        "pt-BR": "Encontre o Tesouro Terrível em Moongoright e saqueie 1.000.000 moedas dele.",
+        "pl": "Znajdź Nawiedzony skarbiec w Moongoprawo i zrabuj z niego 1 000 000 monet.",
+        "ru": "Найди Призрачный клад в Лунаправии и ограбьте его на 1 млн монет.",
+        "tr": "Ay Sağaltısı'ndaki Lanetli Hazine'yi bulup yağmalayarak 1000000 akçe kazan.",
+        "zh-CN": "在右月城中找到闹鬼宝库并从中劫掠1000000枚金币。",
+        "ja": "ムーンゴライトで呪われた宝物庫を見つけ、金貨を100万枚奪う。",
+        "ko": "문고라이트에서 유령의 보물고를 찾아 1000000코인을 털어내세요.",
+        "zh-TW": "在昇月城右境找到鬧鬼寶庫，並洗劫 1,000,000 枚金幣。",
+        "uk": "Знайти Примарносхов у Місячному Правосяйві. Вкрадіть 1 млн монет."
       }
     }
   }

@@ -4982,26 +4982,6 @@
   "DefeatBatDragons": {
     "description": {
       "_value": [
-        "EXTRA: Big Troubler",
-        "EXTRA : Lo-Pain",
-        "EXTRA: Grosso combinaguai",
-        "EXTRA: Po Lan",
-        "ADICIONAL: Golpista",
-        "EXTRA: Po Lan",
-        "EKSTRA: Wielki Drako",
-        "ДОПОЛНИТЕЛЬНО: Большой Переполох",
-        "EKSTRA: Büyük Bela",
-        "额外：大妖魔",
-        "追加：怪奇の魔術師",
-        "추가: 빅 트러블러",
-        "額外：大尾妖魔",
-        "ДОДАТКОВО: Великий Винуватець"
-      ]
-    }
-  },
-  "EvolveUnearthlyBolt": {
-    "description": {
-      "_value": [
         "EXTRA: Unearthly Bolt",
         "EXTRA : Éclair surnaturel",
         "EXTRA: Saetta spettrale",
@@ -5016,6 +4996,26 @@
         "추가: 기이한 볼트",
         "額外：異界之矢",
         "ДОДАТКОВО: Неземна блискавка"
+      ]
+    }
+  },
+  "EvolveUnearthlyBolt": {
+    "description": {
+      "_value": [
+        "EXTRA: Big Troubler",
+        "EXTRA : Lo-Pain",
+        "EXTRA: Grosso combinaguai",
+        "EXTRA: Po Lan",
+        "ADICIONAL: Golpista",
+        "EXTRA: Po Lan",
+        "EKSTRA: Wielki Drako",
+        "ДОПОЛНИТЕЛЬНО: Большой Переполох",
+        "EKSTRA: Büyük Bela",
+        "额外：大妖魔",
+        "追加：怪奇の魔術師",
+        "추가: 빅 트러블러",
+        "額外：大尾妖魔",
+        "ДОДАТКОВО: Великий Винуватець"
       ]
     }
   },
@@ -5676,6 +5676,246 @@
         "붉은 달 장원 지도",
         "紅月莊園的地圖",
         "Мапа Замку Червоного Місяця"
+      ]
+    }
+  },
+  "FindManyGildedClovers": {
+    "description": {
+      "_value": [
+        "EXTRA: BIggus Discus",
+        "EXTRA : Biggus Discus",
+        "EXTRA: Biggus Discus",
+        "EXTRA: Biggus Discus",
+        "ADICIONAL: Biggus Discus",
+        "EXTRA: Biggus Discus",
+        "EKSTRA: Biggus Discus",
+        "ДОПОЛНИТЕЛЬНО: Биггус-Дискус",
+        "EKSTRA: Biggus Discus",
+        "额外：比格迪克斯",
+        "追加：大円盤",
+        "추가: 비거스 디스커스",
+        "額外：巨碟舞廳",
+        "ДОДАТКОВО: Великий Дискач"
+      ]
+    }
+  },
+  "GetMartHelloToLevel7": {
+    "description": {
+      "_value": [
+        "EXTRA: Mart-Hello",
+        "EXTRA : Mart'Ello",
+        "EXTRA: Mart-Hello",
+        "EXTRA: Mart-Hello",
+        "ADICIONAL: Mart-hello",
+        "EXTRA: Mart-Hello",
+        "EKSTRA: Mart-hello",
+        "ДОПОЛНИТЕЛЬНО: Март-Прив",
+        "EKSTRA: Mart-Hello",
+        "额外：玛特-哈喽",
+        "追加：マルト・ハロー",
+        "추가: 마트-헬로",
+        "額外：哈囉鎚",
+        "ДОДАТКОВО: Молотело"
+      ]
+    }
+  },
+  "EvolveMartHello": {
+    "description": {
+      "_value": [
+        "EXTRA: Hammer-Dah",
+        "EXTRA : Hammer-Dah",
+        "EXTRA: Hammer-Dah",
+        "EXTRA: Hammer-Dah",
+        "ADICIONAL: Martillo-dah",
+        "EXTRA: Mertadelo",
+        "EKSTRA: Młot-bum",
+        "ДОПОЛНИТЕЛЬНО: Да-Молот",
+        "EKSTRA: Çekiç-Dah",
+        "额外：锤子-哒",
+        "追加：ハンマー・ダー",
+        "추가: 해머-다",
+        "額外：鏘鏘鎚",
+        "ДОДАТКОВО: Моло-Так"
+      ]
+    }
+  },
+  "Survive20minutesInScutum": {
+    "description": {
+      "_value": [
+        "EXTRA: Amberborne",
+        "EXTRA : Amberborne",
+        "EXTRA: Amberborne",
+        "EXTRA: Amberborne",
+        "ADICIONAL: Ambarino",
+        "EXTRA: Amberborne",
+        "EKSTRA: Amberbone",
+        "ДОПОЛНИТЕЛЬНО: Янтарник",
+        "EKSTRA: Amberborne",
+        "额外：安珀博恩",
+        "追加：アンバーボーン",
+        "추가: 앰버본",
+        "額外：琥珀仔",
+        "ДОДАТКОВО: Янтарнород"
+      ]
+    }
+  },
+  "Dark_14Amberborne": {
+    "description": {
+      "_value": [
+        "EXTRA: XIV - Jaws of a Golden Sky",
+        "EXTRA: XIV - Mâchoires d'un ciel doré",
+        "EXTRA: XIV - Fauci di un cielo dorato",
+        "EXTRA: XIV - Schlund des Goldhimmels",
+        "ADICIONAL: XIV: Fauces de un cielo dorado",
+        "EXTRA: XIV - Confins de um Céu Dourado",
+        "EKSTRA: XIV – Szczęki Złotego Nieba",
+        "ДОПОЛНИТЕЛЬНО: XIV — Жерло золотого неба",
+        "EKSTRA: IV - Altın Gökün Dişleri",
+        "额外：XIV - 金色苍穹之颚",
+        "追加：XIV - 大口開く黄金の空",
+        "추가: XIV - 황금 하늘의 주둥이",
+        "額外：XIV－黃金蒼穹之顎",
+        "ДОДАТКОВО: XIV — «Паща Золотих Небес»"
+      ]
+    }
+  },
+  "FindAntipyretic": {
+    "description": {
+      "_value": [
+        "EXTRA: Antipyretic",
+        "EXTRA : Antipyrétique",
+        "EXTRA: Antipiretico",
+        "EXTRA: Fiebersenker",
+        "ADICIONAL: Antipirético",
+        "EXTRA: Antipirético",
+        "EKSTRA: Paracetamol",
+        "ДОПОЛНИТЕЛЬНО: Жаропонижающее",
+        "EKSTRA: Antipiretik",
+        "额外：退烧药",
+        "追加：解熱剤",
+        "추가: 해열제",
+        "額外：退燒藥",
+        "ДОДАТКОВО: Жарознижувальне"
+      ]
+    }
+  },
+  "FindAmimic": {
+    "description": {
+      "_value": [
+        "EXTRA: Amimic",
+        "EXTRA : Amimic",
+        "EXTRA: Amimic",
+        "EXTRA: Amimic",
+        "ADICIONAL: Amimo",
+        "EXTRA: Amímigo",
+        "EKSTRA: Amimik",
+        "ДОПОЛНИТЕЛЬНО: Амимик",
+        "EKSTRA: Amimic",
+        "额外：谜谜怪",
+        "追加：アミミック",
+        "추가: 아미믹",
+        "額外：寶友箱",
+        "ДОДАТКОВО: Дружньомімік"
+      ]
+    }
+  },
+  "Defeat1000SelfDestructEnemies": {
+    "description": {
+      "_value": [
+        "EXTRA: Garneton",
+        "EXTRA : Garneton",
+        "EXTRA: Garneton",
+        "EXTRA: Garneton",
+        "ADICIONAL: Garneton",
+        "EXTRA: Garneton",
+        "EKSTRA: Garneton",
+        "ДОПОЛНИТЕЛЬНО: Гарнетон",
+        "EKSTRA: Garneton",
+        "额外：加内顿",
+        "追加：ガルネトン",
+        "추가: 가네톤",
+        "額外：石榴巨砲",
+        "ДОДАТКОВО: Гранатон"
+      ]
+    }
+  },
+  "EvolveGarneton": {
+    "description": {
+      "_value": [
+        "EXTRA: Cannone Ladonna",
+        "EXTRA : Cannone Ladonna",
+        "EXTRA: Cannone Ladonna",
+        "EXTRA: Cannone Ladonna",
+        "ADICIONAL: Cannone Ladonna",
+        "EXTRA: Canhão Ladonna",
+        "EKSTRA: Cannone Ladonna",
+        "ДОПОЛНИТЕЛЬНО: Канноне Ладонна",
+        "EKSTRA: Cannone Ladonna",
+        "额外：加农 拉多纳",
+        "追加：キャノーネ・ラドンナ",
+        "추가: 칸노네 라돈나",
+        "額外：巨砲女王",
+        "ДОДАТКОВО: Каноне Ладонна"
+      ]
+    }
+  },
+  "Dark_07Cannone": {
+    "description": {
+      "_value": [
+        "EXTRA: VII - Colorful Wall",
+        "EXTRA : VII - Mur coloré",
+        "EXTRA: VII - Muro variopinto",
+        "EXTRA: VII - Farbenfrohe Wand",
+        "ADICIONAL: VII: Muro colorido",
+        "EXTRA: VII - Muralha Colorida",
+        "EKSTRA: VII – Ściana kolorów",
+        "ДОПОЛНИТЕЛЬНО: VII — Пёстрая стена",
+        "EKSTRA: VII - Rengârenk Duvar",
+        "额外： VII - 多彩墙壁",
+        "追加：VII - 多彩な壁",
+        "추가: VII - 다채로운 벽",
+        "額外：VII－繽紛之牆",
+        "ДОДАТКОВО: VII — «Різнобарвна Стіна»"
+      ]
+    }
+  },
+  "FindMPShout": {
+    "description": {
+      "_value": [
+        "EXTRA: MP Shout",
+        "EXTRA : MP Shout",
+        "EXTRA: Grido MP",
+        "EXTRA: MP Shout",
+        "ADICIONAL: Grito MP",
+        "EXTRA: MP Shout",
+        "EKSTRA: MP Shout",
+        "ДОПОЛНИТЕЛЬНО: Мегакрик",
+        "EKSTRA: MP Shout",
+        "额外：MP啸啸",
+        "追加：MPシャウト",
+        "추가: MP 샤우트",
+        "額外：尬廣大聲公",
+        "ДОДАТКОВО: Крик МП"
+      ]
+    }
+  },
+  "Dark_15Challenge": {
+    "description": {
+      "_value": [
+        "EXTRA: Everything to Lose",
+        "EXTRA : Tout à perdre",
+        "EXTRA: Tutto da perdere",
+        "EXTRA: Alles oder nichts",
+        "ADICIONAL: Todo que perder",
+        "EXTRA: Tudo a Perder",
+        "EKSTRA: Wysoka stawka",
+        "ДОПОЛНИТЕЛЬНО: Всё на кону",
+        "EKSTRA: Kaybedilecek Her Şey",
+        "额外：倾家荡产",
+        "追加：失うものすべて",
+        "추가: 죄다 잃을 것들",
+        "額外：傾家蕩產",
+        "ДОДАТКОВО: Усе програти"
       ]
     }
   }

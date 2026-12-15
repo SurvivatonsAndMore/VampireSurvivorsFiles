@@ -340,6 +340,46 @@
       "description": {
         "_value": "Gets more projectiles every 20 levels (max+4). Complete a stage to gain a Prestige rank."
       }
+    },
+    "SKIN_SEFIROTTO_CHESTELLO": {
+      "description": {
+        "_value": "Might consume coin pickups to gain Might."
+      },
+      "charName": {
+        "_value": "Chest'Ello"
+      }
+    },
+    "SKIN_SEFIROTTO_CICOVA": {
+      "description": {
+        "_value": "Gains an incremental Cooldown bonus while standing still (Max -20%)."
+      },
+      "charName": {
+        "_value": "Cicova"
+      }
+    },
+    "SKIN_SEFIROTTO_SEFIROTTO": {
+      "description": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Sefi Rotto"
+      }
+    },
+    "SKIN_HUSKER_ONLY_EBONY": {
+      "suffix": {
+        "_value": "(Ebony)"
+      },
+      "description": {
+        "_value": "Has only a hidden Ebony Wings."
+      }
+    },
+    "SKIN_HUSKER_ONLY_PAKO": {
+      "suffix": {
+        "_value": "(Pako)"
+      },
+      "description": {
+        "_value": "Has only a hidden Pako Battiliar."
+      }
     }
   },
   "fr": {
@@ -682,6 +722,46 @@
     "SKIN_GAVET_S1": {
       "description": {
         "_value": "Obtient plus de projectiles tous les 20 niveaux (+4 max). Terminez un niveau pour gagner un rang de Prestige."
+      }
+    },
+    "SKIN_SEFIROTTO_CHESTELLO": {
+      "description": {
+        "_value": "Peut consommer des pièces pour gagne de la puissance."
+      },
+      "charName": {
+        "_value": "Chest'Ello"
+      }
+    },
+    "SKIN_SEFIROTTO_CICOVA": {
+      "description": {
+        "_value": "Obtient un bonus de recharge en restant immobile (-20 % max)."
+      },
+      "charName": {
+        "_value": "Cicova"
+      }
+    },
+    "SKIN_SEFIROTTO_SEFIROTTO": {
+      "description": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Sefi Rotto"
+      }
+    },
+    "SKIN_HUSKER_ONLY_EBONY": {
+      "suffix": {
+        "_value": "(Ébène)"
+      },
+      "description": {
+        "_value": "Possède uniquement des Ailes d'ébène cachées."
+      }
+    },
+    "SKIN_HUSKER_ONLY_PAKO": {
+      "suffix": {
+        "_value": "(Pako)"
+      },
+      "description": {
+        "_value": "Possède uniquement un Pako Battiliar caché."
       }
     }
   },
@@ -1026,6 +1106,46 @@
       "description": {
         "_value": "Ottiene proiettili aggiuntivi ogni 20 livelli (max +4). Completa un livello per ottenere un grado di prestigio."
       }
+    },
+    "SKIN_SEFIROTTO_CHESTELLO": {
+      "description": {
+        "_value": "Potrebbe consumare monete d'oro collezionabili per guadagnare Potenza."
+      },
+      "charName": {
+        "_value": "Chest'Ello"
+      }
+    },
+    "SKIN_SEFIROTTO_CICOVA": {
+      "description": {
+        "_value": "Guadagna un bonus incrementale al Tempo di ricarica quando immobile (massimo -20%)."
+      },
+      "charName": {
+        "_value": "Cicova"
+      }
+    },
+    "SKIN_SEFIROTTO_SEFIROTTO": {
+      "description": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Sefi Rotto"
+      }
+    },
+    "SKIN_HUSKER_ONLY_EBONY": {
+      "suffix": {
+        "_value": "(Ebano)"
+      },
+      "description": {
+        "_value": "Ha solo una Ali d'ebano nascosta."
+      }
+    },
+    "SKIN_HUSKER_ONLY_PAKO": {
+      "suffix": {
+        "_value": "(Pako)"
+      },
+      "description": {
+        "_value": "Ha solo una Pako Battiliar nascosta."
+      }
     }
   },
   "de": {
@@ -1368,6 +1488,46 @@
     "SKIN_GAVET_S1": {
       "description": {
         "_value": "Erhält alle 20 Level mehr Geschosse (max. +4). Schließ eine Stage ab, um einen Prestigerang zu erhalten."
+      }
+    },
+    "SKIN_SEFIROTTO_CHESTELLO": {
+      "description": {
+        "_value": "Kann Münzen aufsammeln, um Macht zu erhalten."
+      },
+      "charName": {
+        "_value": "Chest'Ello"
+      }
+    },
+    "SKIN_SEFIROTTO_CICOVA": {
+      "description": {
+        "_value": "Erhält einen inkrementellen Abklingzeit-Bonus, während du stillstehst (max. -20%)."
+      },
+      "charName": {
+        "_value": "Cicova"
+      }
+    },
+    "SKIN_SEFIROTTO_SEFIROTTO": {
+      "description": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Sefi Rotto"
+      }
+    },
+    "SKIN_HUSKER_ONLY_EBONY": {
+      "suffix": {
+        "_value": "(Ebenholz)"
+      },
+      "description": {
+        "_value": "Hat nur einen versteckten Ebenholzflügel."
+      }
+    },
+    "SKIN_HUSKER_ONLY_PAKO": {
+      "suffix": {
+        "_value": "(Pako)"
+      },
+      "description": {
+        "_value": "Hat nur einen versteckten Pako Battiliar."
       }
     }
   },
@@ -1712,6 +1872,46 @@
       "description": {
         "_value": "Consigue más proyectiles cada 20 niveles (máx.: +4). Completa una fase para ganar un rango de prestigio."
       }
+    },
+    "SKIN_SEFIROTTO_CHESTELLO": {
+      "description": {
+        "_value": "Puede que consuma monedas recogidas para ganar poder."
+      },
+      "charName": {
+        "_value": "Chest'Ello"
+      }
+    },
+    "SKIN_SEFIROTTO_CICOVA": {
+      "description": {
+        "_value": "Gana una bonificación progresiva de recarga al permanecer inmóvil (máx.: -20 %)."
+      },
+      "charName": {
+        "_value": "Cicova"
+      }
+    },
+    "SKIN_SEFIROTTO_SEFIROTTO": {
+      "description": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Sefi Rotto"
+      }
+    },
+    "SKIN_HUSKER_ONLY_EBONY": {
+      "suffix": {
+        "_value": "(Ébano)"
+      },
+      "description": {
+        "_value": "Solo tiene unas alas de ébano ocultas."
+      }
+    },
+    "SKIN_HUSKER_ONLY_PAKO": {
+      "suffix": {
+        "_value": "(Pako)"
+      },
+      "description": {
+        "_value": "Solo tiene una banda damurcie oculta."
+      }
     }
   },
   "pt-BR": {
@@ -2054,6 +2254,46 @@
     "SKIN_GAVET_S1": {
       "description": {
         "_value": "Ganha mais projéteis a cada 20 níveis (máx. de +4). Conclua uma fase para ganhar uma classe de Prestígio."
+      }
+    },
+    "SKIN_SEFIROTTO_CHESTELLO": {
+      "description": {
+        "_value": "Pode consumir coletáveis de moedas para ganhar Poder."
+      },
+      "charName": {
+        "_value": "Chest'Ello"
+      }
+    },
+    "SKIN_SEFIROTTO_CICOVA": {
+      "description": {
+        "_value": "Ganha uma Recarga bônus progressiva enquanto estiver imóvel (máx. de -20%)."
+      },
+      "charName": {
+        "_value": "Cicova"
+      }
+    },
+    "SKIN_SEFIROTTO_SEFIROTTO": {
+      "description": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Sefi Rotto"
+      }
+    },
+    "SKIN_HUSKER_ONLY_EBONY": {
+      "suffix": {
+        "_value": "(Ébano)"
+      },
+      "description": {
+        "_value": "Tem apenas Asas de Ébano ocultas."
+      }
+    },
+    "SKIN_HUSKER_ONLY_PAKO": {
+      "suffix": {
+        "_value": "(Pako)"
+      },
+      "description": {
+        "_value": "Tem apenas Pako Battiliar oculto."
       }
     }
   },
@@ -2398,6 +2638,46 @@
       "description": {
         "_value": "Otrzymuje więcej pocisków co 20 poziomów (maks. +4). Ukończ etap, aby osiągnąć rangę Prestiżu."
       }
+    },
+    "SKIN_SEFIROTTO_CHESTELLO": {
+      "description": {
+        "_value": "Może zużyć podniesione monety, aby zyskać Moc."
+      },
+      "charName": {
+        "_value": "Skrzynello"
+      }
+    },
+    "SKIN_SEFIROTTO_CICOVA": {
+      "description": {
+        "_value": "Podczas stania w miejscu otrzymuje stopniową premię do Odnawiania (maks. -20%)."
+      },
+      "charName": {
+        "_value": "Cicova"
+      }
+    },
+    "SKIN_SEFIROTTO_SEFIROTTO": {
+      "description": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Sefi Rotto"
+      }
+    },
+    "SKIN_HUSKER_ONLY_EBONY": {
+      "suffix": {
+        "_value": "(Heban)"
+      },
+      "description": {
+        "_value": "Ma tylko ukryte Czarne skrzydła."
+      }
+    },
+    "SKIN_HUSKER_ONLY_PAKO": {
+      "suffix": {
+        "_value": "(Wielo)"
+      },
+      "description": {
+        "_value": "Ma tylko ukrytego Wielotoperza."
+      }
     }
   },
   "ru": {
@@ -2740,6 +3020,46 @@
     "SKIN_GAVET_S1": {
       "description": {
         "_value": "Получает дополнительные снаряды каждые 20 уровней (макс. +4). При успешном прохождении этапа повышается ранг престижа."
+      }
+    },
+    "SKIN_SEFIROTTO_CHESTELLO": {
+      "description": {
+        "_value": "Может поглощать подобранные монеты для увеличения силы."
+      },
+      "charName": {
+        "_value": "Чест'Элло"
+      }
+    },
+    "SKIN_SEFIROTTO_CICOVA": {
+      "description": {
+        "_value": "Пока вы стоите на месте, постепенно снижает перезарядку (макс. -20%)."
+      },
+      "charName": {
+        "_value": "Чикова"
+      }
+    },
+    "SKIN_SEFIROTTO_SEFIROTTO": {
+      "description": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Сефи Ротто"
+      }
+    },
+    "SKIN_HUSKER_ONLY_EBONY": {
+      "suffix": {
+        "_value": "(Чёрные крылья)"
+      },
+      "description": {
+        "_value": "Имеет только скрытые Чёрные крылья."
+      }
+    },
+    "SKIN_HUSKER_ONLY_PAKO": {
+      "suffix": {
+        "_value": "(Пако)"
+      },
+      "description": {
+        "_value": "Имеет только скрытый Пако Бэтильяр."
       }
     }
   },
@@ -3084,6 +3404,46 @@
       "description": {
         "_value": "Her 20 seviyede bir daha fazla fırlatılabilir alır (maks+4). Bir bölümü tamamladığında bir İtibar rütbesi kazanır."
       }
+    },
+    "SKIN_SEFIROTTO_CHESTELLO": {
+      "description": {
+        "_value": "Toplanan akçeleri hiç ederek Kuvvet kazanır."
+      },
+      "charName": {
+        "_value": "Chest'Ello"
+      }
+    },
+    "SKIN_SEFIROTTO_CICOVA": {
+      "description": {
+        "_value": "Hareketsiz dururken, artan bir Bekleme Süresi bonusu kazanır (Maks -%20)."
+      },
+      "charName": {
+        "_value": "Cicova"
+      }
+    },
+    "SKIN_SEFIROTTO_SEFIROTTO": {
+      "description": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Sefi Rotto"
+      }
+    },
+    "SKIN_HUSKER_ONLY_EBONY": {
+      "suffix": {
+        "_value": "(Abanoz)"
+      },
+      "description": {
+        "_value": "Sadece gizli Abanoz Kanatlar'ı vardır."
+      }
+    },
+    "SKIN_HUSKER_ONLY_PAKO": {
+      "suffix": {
+        "_value": "(Pako)"
+      },
+      "description": {
+        "_value": "Sadece gizli Pako Battiliar'ı vardır."
+      }
     }
   },
   "zh-CN": {
@@ -3426,6 +3786,46 @@
     "SKIN_GAVET_S1": {
       "description": {
         "_value": "每20级，飞射物增加，最多+4。完成1关，则威望等级+1。"
+      }
+    },
+    "SKIN_SEFIROTTO_CHESTELLO": {
+      "description": {
+        "_value": "可能会消耗金币拾取物来获得力量。"
+      },
+      "charName": {
+        "_value": "宝箱饿啰"
+      }
+    },
+    "SKIN_SEFIROTTO_CICOVA": {
+      "description": {
+        "_value": "静止不动时，获得逐渐增加的冷却时间加成，最多-20%。"
+      },
+      "charName": {
+        "_value": "奇卡哇"
+      }
+    },
+    "SKIN_SEFIROTTO_SEFIROTTO": {
+      "description": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "塞菲·罗托"
+      }
+    },
+    "SKIN_HUSKER_ONLY_EBONY": {
+      "suffix": {
+        "_value": "（黑翼）"
+      },
+      "description": {
+        "_value": "只有一个隐藏黑翼。"
+      }
+    },
+    "SKIN_HUSKER_ONLY_PAKO": {
+      "suffix": {
+        "_value": "（蝙蝠群）"
+      },
+      "description": {
+        "_value": "只有一个隐藏蝙蝠群。"
       }
     }
   },
@@ -3770,6 +4170,46 @@
       "description": {
         "_value": "20レベルごとに発射物が増加（最大4つまで）。ステージをクリアすると威信ランクを獲得する。"
       }
+    },
+    "SKIN_SEFIROTTO_CHESTELLO": {
+      "description": {
+        "_value": "攻撃力は拾った金貨を消費して、攻撃力を獲得する。"
+      },
+      "charName": {
+        "_value": "チェステッロ"
+      }
+    },
+    "SKIN_SEFIROTTO_CICOVA": {
+      "description": {
+        "_value": "止まっている間、クールダウンボーナスが徐々に増加する（最大-20%）。"
+      },
+      "charName": {
+        "_value": "チコーヴァ"
+      }
+    },
+    "SKIN_SEFIROTTO_SEFIROTTO": {
+      "description": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "セフィ・ロット"
+      }
+    },
+    "SKIN_HUSKER_ONLY_EBONY": {
+      "suffix": {
+        "_value": "（エボニー）"
+      },
+      "description": {
+        "_value": "隠された漆黒の鳩のみ持っている。"
+      }
+    },
+    "SKIN_HUSKER_ONLY_PAKO": {
+      "suffix": {
+        "_value": "（パコ）"
+      },
+      "description": {
+        "_value": "隠されたパコ・バッティリアのみ持っている。"
+      }
     }
   },
   "ko": {
@@ -4112,6 +4552,46 @@
     "SKIN_GAVET_S1": {
       "description": {
         "_value": "20 레벨마다 발사체를 더 많이 얻습니다.(최대+4) 스테이지를 완료하면 프레스티지 랭크를 획득합니다."
+      }
+    },
+    "SKIN_SEFIROTTO_CHESTELLO": {
+      "description": {
+        "_value": "금화 픽업을 소모해 피해량을 얻을 수도 있습니다."
+      },
+      "charName": {
+        "_value": "체스텔로"
+      }
+    },
+    "SKIN_SEFIROTTO_CICOVA": {
+      "description": {
+        "_value": "가만히 서 있으면 재사용 대기시간 감소 보너스를 점진적으로 얻습니다(최대 -20%)."
+      },
+      "charName": {
+        "_value": "치코바"
+      }
+    },
+    "SKIN_SEFIROTTO_SEFIROTTO": {
+      "description": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "세피 로토"
+      }
+    },
+    "SKIN_HUSKER_ONLY_EBONY": {
+      "suffix": {
+        "_value": "(에보니)"
+      },
+      "description": {
+        "_value": "숨겨진 검은 비둘기만 보유합니다."
+      }
+    },
+    "SKIN_HUSKER_ONLY_PAKO": {
+      "suffix": {
+        "_value": "(파코)"
+      },
+      "description": {
+        "_value": "숨겨진 파코 바틸리아만 보유합니다."
       }
     }
   },
@@ -4456,6 +4936,46 @@
       "description": {
         "_value": "每升 20 級，投射物的數量便會增加，最多能夠加 4。完成關卡即可提升轉生階級。"
       }
+    },
+    "SKIN_SEFIROTTO_CHESTELLO": {
+      "description": {
+        "_value": "有機率透過消耗拾取到的金幣來獲得力量加成。"
+      },
+      "charName": {
+        "_value": "香茲哈羅"
+      }
+    },
+    "SKIN_SEFIROTTO_CICOVA": {
+      "description": {
+        "_value": "在你靜止不動的時候，你可以逐步獲得冷卻時間加成（最多 -20% 的冷卻時間加成）。"
+      },
+      "charName": {
+        "_value": "奇嬌娃"
+      }
+    },
+    "SKIN_SEFIROTTO_SEFIROTTO": {
+      "description": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "賽菲羅托"
+      }
+    },
+    "SKIN_HUSKER_ONLY_EBONY": {
+      "suffix": {
+        "_value": "（黑翼）"
+      },
+      "description": {
+        "_value": "只會有隱藏的黑翼。"
+      }
+    },
+    "SKIN_HUSKER_ONLY_PAKO": {
+      "suffix": {
+        "_value": "（湧動蝙蝠）"
+      },
+      "description": {
+        "_value": "只會有隱藏的湧動蝙蝠。"
+      }
     }
   },
   "uk": {
@@ -4798,6 +5318,46 @@
     "SKIN_GAVET_S1": {
       "description": {
         "_value": "Отримує більше снарядів за кожні 20 рівнів (макс. +4). Пройдіть етап, щоб отримати ранг «Престиж»."
+      }
+    },
+    "SKIN_SEFIROTTO_CHESTELLO": {
+      "description": {
+        "_value": "Може поглинати підібрані монети, щоб отримати силу."
+      },
+      "charName": {
+        "_value": "Скринело"
+      }
+    },
+    "SKIN_SEFIROTTO_CICOVA": {
+      "description": {
+        "_value": "Поступово зменшує бонус відновлення, коли стоїть на місці (макс. -20%)."
+      },
+      "charName": {
+        "_value": "Чікова"
+      }
+    },
+    "SKIN_SEFIROTTO_SEFIROTTO": {
+      "description": {
+        "_value": null
+      },
+      "charName": {
+        "_value": "Сефі Ротто"
+      }
+    },
+    "SKIN_HUSKER_ONLY_EBONY": {
+      "suffix": {
+        "_value": "(Ебеновий)"
+      },
+      "description": {
+        "_value": "Має лише приховані Ебенові крила."
+      }
+    },
+    "SKIN_HUSKER_ONLY_PAKO": {
+      "suffix": {
+        "_value": "(Пако)"
+      },
+      "description": {
+        "_value": "Має лише прихований Пако Бетільяр."
       }
     }
   }

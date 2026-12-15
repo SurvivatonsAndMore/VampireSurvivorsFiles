@@ -1614,5 +1614,195 @@
         "Отримує більше снарядів за кожні 20 рівнів (макс. +4). Пройдіть етап, щоб отримати ранг «Престиж»."
       ]
     }
+  },
+  "SKIN_SEFIROTTO_CHESTELLO": {
+    "description": {
+      "_value": [
+        "Might consume coin pickups to gain Might.",
+        "Peut consommer des pièces pour gagne de la puissance.",
+        "Potrebbe consumare monete d'oro collezionabili per guadagnare Potenza.",
+        "Kann Münzen aufsammeln, um Macht zu erhalten.",
+        "Puede que consuma monedas recogidas para ganar poder.",
+        "Pode consumir coletáveis de moedas para ganhar Poder.",
+        "Może zużyć podniesione monety, aby zyskać Moc.",
+        "Может поглощать подобранные монеты для увеличения силы.",
+        "Toplanan akçeleri hiç ederek Kuvvet kazanır.",
+        "可能会消耗金币拾取物来获得力量。",
+        "攻撃力は拾った金貨を消費して、攻撃力を獲得する。",
+        "금화 픽업을 소모해 피해량을 얻을 수도 있습니다.",
+        "有機率透過消耗拾取到的金幣來獲得力量加成。",
+        "Може поглинати підібрані монети, щоб отримати силу."
+      ]
+    },
+    "charName": {
+      "_value": [
+        "Chest'Ello",
+        "Chest'Ello",
+        "Chest'Ello",
+        "Chest'Ello",
+        "Chest'Ello",
+        "Chest'Ello",
+        "Skrzynello",
+        "Чест'Элло",
+        "Chest'Ello",
+        "宝箱饿啰",
+        "チェステッロ",
+        "체스텔로",
+        "香茲哈羅",
+        "Скринело"
+      ]
+    }
+  },
+  "SKIN_SEFIROTTO_CICOVA": {
+    "description": {
+      "_value": [
+        "Gains an incremental Cooldown bonus while standing still (Max -20%).",
+        "Obtient un bonus de recharge en restant immobile (-20 % max).",
+        "Guadagna un bonus incrementale al Tempo di ricarica quando immobile (massimo -20%).",
+        "Erhält einen inkrementellen Abklingzeit-Bonus, während du stillstehst (max. -20%).",
+        "Gana una bonificación progresiva de recarga al permanecer inmóvil (máx.: -20 %).",
+        "Ganha uma Recarga bônus progressiva enquanto estiver imóvel (máx. de -20%).",
+        "Podczas stania w miejscu otrzymuje stopniową premię do Odnawiania (maks. -20%).",
+        "Пока вы стоите на месте, постепенно снижает перезарядку (макс. -20%).",
+        "Hareketsiz dururken, artan bir Bekleme Süresi bonusu kazanır (Maks -%20).",
+        "静止不动时，获得逐渐增加的冷却时间加成，最多-20%。",
+        "止まっている間、クールダウンボーナスが徐々に増加する（最大-20%）。",
+        "가만히 서 있으면 재사용 대기시간 감소 보너스를 점진적으로 얻습니다(최대 -20%).",
+        "在你靜止不動的時候，你可以逐步獲得冷卻時間加成（最多 -20% 的冷卻時間加成）。",
+        "Поступово зменшує бонус відновлення, коли стоїть на місці (макс. -20%)."
+      ]
+    },
+    "charName": {
+      "_value": [
+        "Cicova",
+        "Cicova",
+        "Cicova",
+        "Cicova",
+        "Cicova",
+        "Cicova",
+        "Cicova",
+        "Чикова",
+        "Cicova",
+        "奇卡哇",
+        "チコーヴァ",
+        "치코바",
+        "奇嬌娃",
+        "Чікова"
+      ]
+    }
+  },
+  "SKIN_SEFIROTTO_SEFIROTTO": {
+    "description": {
+      "_value": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "charName": {
+      "_value": [
+        "Sefi Rotto",
+        "Sefi Rotto",
+        "Sefi Rotto",
+        "Sefi Rotto",
+        "Sefi Rotto",
+        "Sefi Rotto",
+        "Sefi Rotto",
+        "Сефи Ротто",
+        "Sefi Rotto",
+        "塞菲·罗托",
+        "セフィ・ロット",
+        "세피 로토",
+        "賽菲羅托",
+        "Сефі Ротто"
+      ]
+    }
+  },
+  "SKIN_HUSKER_ONLY_EBONY": {
+    "suffix": {
+      "_value": [
+        "(Ebony)",
+        "(Ébène)",
+        "(Ebano)",
+        "(Ebenholz)",
+        "(Ébano)",
+        "(Ébano)",
+        "(Heban)",
+        "(Чёрные крылья)",
+        "(Abanoz)",
+        "（黑翼）",
+        "（エボニー）",
+        "(에보니)",
+        "（黑翼）",
+        "(Ебеновий)"
+      ]
+    },
+    "description": {
+      "_value": [
+        "Has only a hidden Ebony Wings.",
+        "Possède uniquement des Ailes d'ébène cachées.",
+        "Ha solo una Ali d'ebano nascosta.",
+        "Hat nur einen versteckten Ebenholzflügel.",
+        "Solo tiene unas alas de ébano ocultas.",
+        "Tem apenas Asas de Ébano ocultas.",
+        "Ma tylko ukryte Czarne skrzydła.",
+        "Имеет только скрытые Чёрные крылья.",
+        "Sadece gizli Abanoz Kanatlar'ı vardır.",
+        "只有一个隐藏黑翼。",
+        "隠された漆黒の鳩のみ持っている。",
+        "숨겨진 검은 비둘기만 보유합니다.",
+        "只會有隱藏的黑翼。",
+        "Має лише приховані Ебенові крила."
+      ]
+    }
+  },
+  "SKIN_HUSKER_ONLY_PAKO": {
+    "suffix": {
+      "_value": [
+        "(Pako)",
+        "(Pako)",
+        "(Pako)",
+        "(Pako)",
+        "(Pako)",
+        "(Pako)",
+        "(Wielo)",
+        "(Пако)",
+        "(Pako)",
+        "（蝙蝠群）",
+        "（パコ）",
+        "(파코)",
+        "（湧動蝙蝠）",
+        "(Пако)"
+      ]
+    },
+    "description": {
+      "_value": [
+        "Has only a hidden Pako Battiliar.",
+        "Possède uniquement un Pako Battiliar caché.",
+        "Ha solo una Pako Battiliar nascosta.",
+        "Hat nur einen versteckten Pako Battiliar.",
+        "Solo tiene una banda damurcie oculta.",
+        "Tem apenas Pako Battiliar oculto.",
+        "Ma tylko ukrytego Wielotoperza.",
+        "Имеет только скрытый Пако Бэтильяр.",
+        "Sadece gizli Pako Battiliar'ı vardır.",
+        "只有一个隐藏蝙蝠群。",
+        "隠されたパコ・バッティリアのみ持っている。",
+        "숨겨진 파코 바틸리아만 보유합니다.",
+        "只會有隱藏的湧動蝙蝠。",
+        "Має лише прихований Пако Бетільяр."
+      ]
+    }
   }
 }

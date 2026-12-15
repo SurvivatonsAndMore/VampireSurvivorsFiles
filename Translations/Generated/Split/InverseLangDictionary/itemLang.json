@@ -535,10 +535,13 @@
         "_value": "Antipyretic"
       },
       "description": {
-        "_value": "Allows you to buy the Fever PowerUp."
+        "_value": "Allows to buy the Fever PowerUp."
       },
       "achievementTips": {
         "_value": "Fever PowerUp."
+      },
+      "tips": {
+        "_value": null
       }
     },
     "RELIC_MAP_CHAL": {
@@ -1122,6 +1125,86 @@
       "achievementTips": {
         "_value": "Red Moon Manor Map."
       }
+    },
+    "RELIC_JET": {
+      "name": {
+        "_value": "Chaos Jet"
+      },
+      "description": {
+        "_value": "Allows Real Trio to morph when reaching Level 80."
+      },
+      "achievementTips": {
+        "_value": "One Disserting Angel."
+      },
+      "tips": {
+        "_value": null
+      }
+    },
+    "RELIC_MPSHOUT": {
+      "name": {
+        "_value": "MP Shout"
+      },
+      "description": {
+        "_value": "Enables the Announcer."
+      },
+      "achievementTips": {
+        "_value": "Announcer option."
+      }
+    },
+    "SCUTUS_OMEGA": {
+      "name": {
+        "_value": "Omega Shield"
+      },
+      "description": {
+        "_value": "Dramatically named shield temporarily blocks enemy projectiles."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_HILBERT": {
+      "name": {
+        "_value": "Hilbert Shield"
+      },
+      "description": {
+        "_value": "Scientific shield temporarily repels alleged ghostly enemies."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_GRASS": {
+      "name": {
+        "_value": "Grass Crest Shield"
+      },
+      "description": {
+        "_value": "Relaxing shield temporarily slows enemies down."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_AT": {
+      "name": {
+        "_value": "AT Shield"
+      },
+      "description": {
+        "_value": "Traumatic shield temporarily pushes enemies away at fixed intervals."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "RELIC_MAP_BD": {
+      "name": {
+        "_value": "Biggus Discus Map"
+      },
+      "description": {
+        "_value": "Displays a detailed map when in Biggus Discus."
+      },
+      "achievementTips": {
+        "_value": "Biggus Discus Map."
+      }
     }
   },
   "fr": {
@@ -1660,10 +1743,13 @@
         "_value": "Antipyrétique"
       },
       "description": {
-        "_value": "Vous permet d'acheter le bonus Il est l'or."
+        "_value": "Vous permet d'acheter le bonus Fièvre."
       },
       "achievementTips": {
-        "_value": "Bonus Il est l'or."
+        "_value": "Bonus Fièvre."
+      },
+      "tips": {
+        "_value": null
       }
     },
     "RELIC_MAP_CHAL": {
@@ -2247,6 +2333,86 @@
       "achievementTips": {
         "_value": "Carte du Manoir de la Lune Rouge."
       }
+    },
+    "RELIC_JET": {
+      "name": {
+        "_value": "Jais du chaos"
+      },
+      "description": {
+        "_value": "Permet au Véritable trio de fusionner lorsqu'il atteint le niveau 80."
+      },
+      "achievementTips": {
+        "_value": "Un ange rebelle."
+      },
+      "tips": {
+        "_value": null
+      }
+    },
+    "RELIC_MPSHOUT": {
+      "name": {
+        "_value": "MP Shout"
+      },
+      "description": {
+        "_value": "Active l'annonceur."
+      },
+      "achievementTips": {
+        "_value": "Option d'annonceur."
+      }
+    },
+    "SCUTUS_OMEGA": {
+      "name": {
+        "_value": "Bouclier Oméga"
+      },
+      "description": {
+        "_value": "Bouclier au nom dramatique qui bloque temporairement les projectiles ennemis."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_HILBERT": {
+      "name": {
+        "_value": "Bouclier Hilbert"
+      },
+      "description": {
+        "_value": "Bouclier scientifique qui repousse temporairement les ennemis fantomatiques."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_GRASS": {
+      "name": {
+        "_value": "Bouclier Grass Crest"
+      },
+      "description": {
+        "_value": "Bouclier relaxant qui ralentit temporairement les ennemis."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_AT": {
+      "name": {
+        "_value": "Bouclier AT"
+      },
+      "description": {
+        "_value": "Bouclier traumatique qui repousse temporairement les ennemis à intervalles réguliers."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "RELIC_MAP_BD": {
+      "name": {
+        "_value": "Carte de Biggus Discus"
+      },
+      "description": {
+        "_value": "Affiche une carte détaillée de Biggus Discus."
+      },
+      "achievementTips": {
+        "_value": "Carte de Biggus Discus."
+      }
     }
   },
   "it": {
@@ -2785,10 +2951,13 @@
         "_value": "Antipiretico"
       },
       "description": {
-        "_value": "Ti permette di acquistare il potenziamento Febbre."
+        "_value": "Permette di acquistare il potenziamento Febbre."
       },
       "achievementTips": {
         "_value": "Potenziamento Febbre."
+      },
+      "tips": {
+        "_value": null
       }
     },
     "RELIC_MAP_CHAL": {
@@ -3372,6 +3541,86 @@
       "achievementTips": {
         "_value": "Mappa del Maniero della Luna Rossa."
       }
+    },
+    "RELIC_JET": {
+      "name": {
+        "_value": "Getto caotico"
+      },
+      "description": {
+        "_value": "Permette a Real Trio di trasformarsi quando raggiunge il livello 80."
+      },
+      "achievementTips": {
+        "_value": "Un angelo dissertatore."
+      },
+      "tips": {
+        "_value": null
+      }
+    },
+    "RELIC_MPSHOUT": {
+      "name": {
+        "_value": "Grido MP"
+      },
+      "description": {
+        "_value": "Attiva l'Annunciatore."
+      },
+      "achievementTips": {
+        "_value": "Opzioni dell'Annunciatore."
+      }
+    },
+    "SCUTUS_OMEGA": {
+      "name": {
+        "_value": "Scudo omega"
+      },
+      "description": {
+        "_value": "Scudo con un nome altisonante che blocca temporaneamente i proiettili nemici."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_HILBERT": {
+      "name": {
+        "_value": "Scudo Hilbert"
+      },
+      "description": {
+        "_value": "Scudo scientifico che blocca temporaneamente i presunti nemici spettrali."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_GRASS": {
+      "name": {
+        "_value": "Scudo Grass Crest"
+      },
+      "description": {
+        "_value": "Scudo rilassante che rallenta temporaneamente i nemici."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_AT": {
+      "name": {
+        "_value": "Scudo AT"
+      },
+      "description": {
+        "_value": "Scudo traumatico che respinge temporaneamente i nemici a intervalli regolari."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "RELIC_MAP_BD": {
+      "name": {
+        "_value": "Mappa di Biggus Discus"
+      },
+      "description": {
+        "_value": "Mostra una piantina dettagliata quando sei a Biggus Discus."
+      },
+      "achievementTips": {
+        "_value": "Mappa di Biggus Discus."
+      }
     }
   },
   "de": {
@@ -3910,10 +4159,13 @@
         "_value": "Fiebersenker"
       },
       "description": {
-        "_value": "Ermöglicht dir den Kauf des Fieber-Power-ups."
+        "_value": "Ermöglicht den Kauf des Fieber-Power-ups."
       },
       "achievementTips": {
-        "_value": "Fieber-Power-up"
+        "_value": "Fieber-Power-up."
+      },
+      "tips": {
+        "_value": null
       }
     },
     "RELIC_MAP_CHAL": {
@@ -4497,6 +4749,86 @@
       "achievementTips": {
         "_value": "Rotmond-Anwesen-Karte."
       }
+    },
+    "RELIC_JET": {
+      "name": {
+        "_value": "Chaosgagat"
+      },
+      "description": {
+        "_value": "Ermöglicht dem echten Trio die Verwandlung ab Level 80."
+      },
+      "achievementTips": {
+        "_value": "Eingeflügelter Engel."
+      },
+      "tips": {
+        "_value": null
+      }
+    },
+    "RELIC_MPSHOUT": {
+      "name": {
+        "_value": "MP Shout"
+      },
+      "description": {
+        "_value": "Aktiviert den Sprecher."
+      },
+      "achievementTips": {
+        "_value": "Sprecher-Option."
+      }
+    },
+    "SCUTUS_OMEGA": {
+      "name": {
+        "_value": "Omegaschild"
+      },
+      "description": {
+        "_value": "Ein Schild mit dramatischem Namen, der vorübergehend gegnerische Geschosse blockt."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_HILBERT": {
+      "name": {
+        "_value": "Hilbert-Schild"
+      },
+      "description": {
+        "_value": "Hoch wissenschaftlicher Schild, der angebliche gegnerische Geister vorübergehend abstößt."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_GRASS": {
+      "name": {
+        "_value": "Grass Crest Shield"
+      },
+      "description": {
+        "_value": "Ein entspannender Schild, der Gegner vorübergehend verlangsamt."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_AT": {
+      "name": {
+        "_value": "AT-Schild"
+      },
+      "description": {
+        "_value": "Traumaverursachender Schild, der Gegner vorübergehend in bestimmten Abständen zurückstößt."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "RELIC_MAP_BD": {
+      "name": {
+        "_value": "Karte von Biggus Discus"
+      },
+      "description": {
+        "_value": "Zeigt eine detaillierte Karte an, wenn du dich in Biggus Discus befindest."
+      },
+      "achievementTips": {
+        "_value": "Karte von Biggus Discus."
+      }
     }
   },
   "es": {
@@ -5035,10 +5367,13 @@
         "_value": "Antipirético"
       },
       "description": {
-        "_value": "Te permite comprar la mejora fiebre."
+        "_value": "Permite comprar la mejora fiebre."
       },
       "achievementTips": {
         "_value": "Mejora fiebre."
+      },
+      "tips": {
+        "_value": null
       }
     },
     "RELIC_MAP_CHAL": {
@@ -5622,6 +5957,86 @@
       "achievementTips": {
         "_value": "Mapa de la Mansión Luna Roja."
       }
+    },
+    "RELIC_JET": {
+      "name": {
+        "_value": "Azabache del caos"
+      },
+      "description": {
+        "_value": "Permite que el trío real se transforme al alcanzar el nivel 80."
+      },
+      "achievementTips": {
+        "_value": "Ángel de una sola disertación."
+      },
+      "tips": {
+        "_value": null
+      }
+    },
+    "RELIC_MPSHOUT": {
+      "name": {
+        "_value": "Grito MP"
+      },
+      "description": {
+        "_value": "Activa al narrador."
+      },
+      "achievementTips": {
+        "_value": "Opción de narrador."
+      }
+    },
+    "SCUTUS_OMEGA": {
+      "name": {
+        "_value": "Escudo omega"
+      },
+      "description": {
+        "_value": "Escudo de nombre dramático que bloquea temporalmente los proyectiles enemigos."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_HILBERT": {
+      "name": {
+        "_value": "Escudo de Hilbert"
+      },
+      "description": {
+        "_value": "Escudo científico que repele temporalmente a los supuestos enemigos fantasmales."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_GRASS": {
+      "name": {
+        "_value": "Escudo de emblema de hierba"
+      },
+      "description": {
+        "_value": "Escudo relajante que ralentiza temporalmente a los enemigos."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_AT": {
+      "name": {
+        "_value": "Escudo AT"
+      },
+      "description": {
+        "_value": "Escudo traumático que empuja temporalmente a los enemigos a intervalos fijos."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "RELIC_MAP_BD": {
+      "name": {
+        "_value": "Mapa de Biggus Discus"
+      },
+      "description": {
+        "_value": "Muestra un mapa detallado en Biggus Discus."
+      },
+      "achievementTips": {
+        "_value": "Mapa de Biggus Discus."
+      }
     }
   },
   "pt-BR": {
@@ -6160,10 +6575,13 @@
         "_value": "Antipirético"
       },
       "description": {
-        "_value": "Permite comprar o aprimoramento Febre."
+        "_value": "Permite comprar o Aprimoramento Febre."
       },
       "achievementTips": {
         "_value": "Aprimoramento Febre."
+      },
+      "tips": {
+        "_value": null
       }
     },
     "RELIC_MAP_CHAL": {
@@ -6747,6 +7165,86 @@
       "achievementTips": {
         "_value": "Mapa da Mansão Lua Vermelha."
       }
+    },
+    "RELIC_JET": {
+      "name": {
+        "_value": "Azeviche do Caos"
+      },
+      "description": {
+        "_value": "Permite que Real Trio se transforme ao alcançar o nível 80."
+      },
+      "achievementTips": {
+        "_value": "Anjo de Uma Só Tese."
+      },
+      "tips": {
+        "_value": null
+      }
+    },
+    "RELIC_MPSHOUT": {
+      "name": {
+        "_value": "MP Shout"
+      },
+      "description": {
+        "_value": "Ativa a locução."
+      },
+      "achievementTips": {
+        "_value": "Opção de locução."
+      }
+    },
+    "SCUTUS_OMEGA": {
+      "name": {
+        "_value": "Escudo Ômega"
+      },
+      "description": {
+        "_value": "Escudo com nome dramático que bloqueia temporariamente projéteis de inimigos."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_HILBERT": {
+      "name": {
+        "_value": "Escudo de Hilbert"
+      },
+      "description": {
+        "_value": "Escudo com nome científico que repele temporariamente supostos inimigos fantasmas."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_GRASS": {
+      "name": {
+        "_value": "Escudo de Grass Crest"
+      },
+      "description": {
+        "_value": "Escudo relaxante que causa lentidão temporária em inimigos."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_AT": {
+      "name": {
+        "_value": "Escudo AT"
+      },
+      "description": {
+        "_value": "Escudo traumático que afasta inimigos temporariamente em intervalos fixos."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "RELIC_MAP_BD": {
+      "name": {
+        "_value": "Mapa do Biggus Discus"
+      },
+      "description": {
+        "_value": "Exibe um mapa detalhado quando estiver no Biggus Discus."
+      },
+      "achievementTips": {
+        "_value": "Mapa do Biggus Discus."
+      }
     }
   },
   "pl": {
@@ -7282,13 +7780,16 @@
     },
     "RELIC_ANTIPYRETIC": {
       "name": {
-        "_value": "Lek przeciwgorączkowy"
+        "_value": "Paracetamol"
       },
       "description": {
         "_value": "Pozwala na zakup wzmocnienia Gorączka."
       },
       "achievementTips": {
         "_value": "Wzmocnienie Gorączka."
+      },
+      "tips": {
+        "_value": null
       }
     },
     "RELIC_MAP_CHAL": {
@@ -7872,6 +8373,86 @@
       "achievementTips": {
         "_value": "Mapa Dworu Czerwonego Księżyca."
       }
+    },
+    "RELIC_JET": {
+      "name": {
+        "_value": "Kamień chaosu"
+      },
+      "description": {
+        "_value": "Umożliwia Prawdziwemu trio przekształcenie się po osiągnięciu 80. poziomu."
+      },
+      "achievementTips": {
+        "_value": "Jeden anioł niezgody."
+      },
+      "tips": {
+        "_value": null
+      }
+    },
+    "RELIC_MPSHOUT": {
+      "name": {
+        "_value": "MP Shout"
+      },
+      "description": {
+        "_value": "Aktywuje Narratora."
+      },
+      "achievementTips": {
+        "_value": "Opcja Narratora."
+      }
+    },
+    "SCUTUS_OMEGA": {
+      "name": {
+        "_value": "Tarcza Omegi"
+      },
+      "description": {
+        "_value": "Tarcza o dramatycznej nazwie tymczasowo blokuje pociski wroga."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_HILBERT": {
+      "name": {
+        "_value": "Tarcza Hilberta"
+      },
+      "description": {
+        "_value": "Naukowa tarcza tymczasowo odstrasza rzekomo upiornych wrogów."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_GRASS": {
+      "name": {
+        "_value": "Tarcza Grass Crest"
+      },
+      "description": {
+        "_value": "Relaksująca tarcza tymczasowo spowalnia wrogów."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_AT": {
+      "name": {
+        "_value": "Tarcza AT"
+      },
+      "description": {
+        "_value": "Traumatyczna tarcza tymczasowo odpycha wrogów w stałych odstępach czasu."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "RELIC_MAP_BD": {
+      "name": {
+        "_value": "Mapa Biggus Discus"
+      },
+      "description": {
+        "_value": "Wyświetla szczegółową mapę w Biggus Discus."
+      },
+      "achievementTips": {
+        "_value": "Mapa Biggus Discus."
+      }
     }
   },
   "ru": {
@@ -8410,10 +8991,13 @@
         "_value": "Жаропонижающее"
       },
       "description": {
-        "_value": "Позволяет приобрести усиление «Лихорадка»."
+        "_value": "Позволяет купить усиление «Лихорадка»."
       },
       "achievementTips": {
-        "_value": "Усиление «Лихорадка»"
+        "_value": "Усиление «Лихорадка»."
+      },
+      "tips": {
+        "_value": null
       }
     },
     "RELIC_MAP_CHAL": {
@@ -8997,6 +9581,86 @@
       "achievementTips": {
         "_value": "Карта Поместья Красной Луны."
       }
+    },
+    "RELIC_JET": {
+      "name": {
+        "_value": "Агат хаоса"
+      },
+      "description": {
+        "_value": "Позволяет Настоящему Трио изменить форму по достижении 80-го уровня."
+      },
+      "achievementTips": {
+        "_value": "Ангел-диссидент."
+      },
+      "tips": {
+        "_value": null
+      }
+    },
+    "RELIC_MPSHOUT": {
+      "name": {
+        "_value": "Мегакрик"
+      },
+      "description": {
+        "_value": "Включает Диктора."
+      },
+      "achievementTips": {
+        "_value": "Опция «Диктор»."
+      }
+    },
+    "SCUTUS_OMEGA": {
+      "name": {
+        "_value": "Омега-щит"
+      },
+      "description": {
+        "_value": "Щит с пафосным названием, который временно блокирует вражеские снаряды."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_HILBERT": {
+      "name": {
+        "_value": "Щит Гильберта"
+      },
+      "description": {
+        "_value": "Научный щит, который временно отгоняет возможных призрачных врагов."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_GRASS": {
+      "name": {
+        "_value": "Травяной герб-щит"
+      },
+      "description": {
+        "_value": "Успокаивающий щит, который временно замедляет врагов."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_AT": {
+      "name": {
+        "_value": "ПТ-щит"
+      },
+      "description": {
+        "_value": "Травмирующий щит, который временно отталкивает врагов через равные промежутки времени."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "RELIC_MAP_BD": {
+      "name": {
+        "_value": "Карта Биггус-Дискуса"
+      },
+      "description": {
+        "_value": "Отображает подробную карту в Биггус-Дискусе."
+      },
+      "achievementTips": {
+        "_value": "Карта Биггус-Дискуса"
+      }
     }
   },
   "tr": {
@@ -9532,13 +10196,16 @@
     },
     "RELIC_ANTIPYRETIC": {
       "name": {
-        "_value": "Ateş Düşürücü"
+        "_value": "Antipiretik"
       },
       "description": {
-        "_value": "Kasırga Güçlendirmesi'ni satın almana olanak sağlar."
+        "_value": "Kasırga Güçlendirmesi satın almanı sağlar."
       },
       "achievementTips": {
         "_value": "Kasırga Güçlendirmesi."
+      },
+      "tips": {
+        "_value": null
       }
     },
     "RELIC_MAP_CHAL": {
@@ -10122,6 +10789,86 @@
       "achievementTips": {
         "_value": "Kızıl Ay Malikânesi Haritası."
       }
+    },
+    "RELIC_JET": {
+      "name": {
+        "_value": "Kara Kaos Kehribarı"
+      },
+      "description": {
+        "_value": "Seviye 80'e ulaştığında Efsane Üçlü'nün dönüşmesini sağlar."
+      },
+      "achievementTips": {
+        "_value": "Bir Nutukçu Melek."
+      },
+      "tips": {
+        "_value": null
+      }
+    },
+    "RELIC_MPSHOUT": {
+      "name": {
+        "_value": "MP Shout"
+      },
+      "description": {
+        "_value": "Seslendirmen'i etkinleştirir."
+      },
+      "achievementTips": {
+        "_value": "Seslendirmen seçeneği."
+      }
+    },
+    "SCUTUS_OMEGA": {
+      "name": {
+        "_value": "Omega Kalkanı"
+      },
+      "description": {
+        "_value": "Etkileyici bir ismi olan bu kalkan, düşmanların attığı fırlatılabilirleri geçici olarak engeller."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_HILBERT": {
+      "name": {
+        "_value": "Hilbert Kalkanı"
+      },
+      "description": {
+        "_value": "Bu bilimsel kalkan sözde hayalet düşmanları geçici olarak püskürtür."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_GRASS": {
+      "name": {
+        "_value": "Grass Crest Shield"
+      },
+      "description": {
+        "_value": "Bu iç ferahlatan kalkan geçici olarak düşmanları yavaşlatır."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_AT": {
+      "name": {
+        "_value": "AT Kalkanı"
+      },
+      "description": {
+        "_value": "Bu travmatik kalkan, düşmanları belirli aralıklarla geçici olarak iter."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "RELIC_MAP_BD": {
+      "name": {
+        "_value": "Biggus Discus Haritası"
+      },
+      "description": {
+        "_value": "Biggus Discus'tayken ayrıntılı bir haritayı gösterir."
+      },
+      "achievementTips": {
+        "_value": "Biggus Discus Haritası."
+      }
     }
   },
   "zh-CN": {
@@ -10664,6 +11411,9 @@
       },
       "achievementTips": {
         "_value": "强化：狂热。"
+      },
+      "tips": {
+        "_value": null
       }
     },
     "RELIC_MAP_CHAL": {
@@ -11247,6 +11997,86 @@
       "achievementTips": {
         "_value": "红月庄园地图。"
       }
+    },
+    "RELIC_JET": {
+      "name": {
+        "_value": "混沌黑玉"
+      },
+      "description": {
+        "_value": "真三人组在达到80级时可以变身。"
+      },
+      "achievementTips": {
+        "_value": "一言天使。"
+      },
+      "tips": {
+        "_value": null
+      }
+    },
+    "RELIC_MPSHOUT": {
+      "name": {
+        "_value": "MP啸啸"
+      },
+      "description": {
+        "_value": "启用播报员。"
+      },
+      "achievementTips": {
+        "_value": "播报员选项。"
+      }
+    },
+    "SCUTUS_OMEGA": {
+      "name": {
+        "_value": "欧米伽护盾"
+      },
+      "description": {
+        "_value": "名字响亮的护盾，可暂时格挡敌方飞射物。"
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_HILBERT": {
+      "name": {
+        "_value": "希尔伯特护盾"
+      },
+      "description": {
+        "_value": "相信科学的护盾，可暂时击退所谓的幽灵敌人。"
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_GRASS": {
+      "name": {
+        "_value": "格拉斯·克雷斯特盾"
+      },
+      "description": {
+        "_value": "令人放松的护盾，可暂时使敌人减速。"
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_AT": {
+      "name": {
+        "_value": "AT护盾"
+      },
+      "description": {
+        "_value": "激发创伤的护盾，每隔一段时间可暂时推开敌人。"
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "RELIC_MAP_BD": {
+      "name": {
+        "_value": "比格迪克斯地图"
+      },
+      "description": {
+        "_value": "身处比格迪克斯时会显示详细的地图。"
+      },
+      "achievementTips": {
+        "_value": "比格迪克斯地图。"
+      }
     }
   },
   "ja": {
@@ -11785,10 +12615,13 @@
         "_value": "解熱剤"
       },
       "description": {
-        "_value": "フィーバー・パワーアップを購入できるようになる。"
+        "_value": "フィーバー・パワーアップが購入できるようになる。"
       },
       "achievementTips": {
         "_value": "フィーバー・パワーアップ。"
+      },
+      "tips": {
+        "_value": null
       }
     },
     "RELIC_MAP_CHAL": {
@@ -12372,6 +13205,86 @@
       "achievementTips": {
         "_value": "レッドムーン邸のマップ。"
       }
+    },
+    "RELIC_JET": {
+      "name": {
+        "_value": "カオスジェット"
+      },
+      "description": {
+        "_value": "80レベルに到達すると、リアルトリオが進化可能になる。"
+      },
+      "achievementTips": {
+        "_value": "孤独な論争の天使。"
+      },
+      "tips": {
+        "_value": null
+      }
+    },
+    "RELIC_MPSHOUT": {
+      "name": {
+        "_value": "MPシャウト"
+      },
+      "description": {
+        "_value": "アナウンサーを有効にする。"
+      },
+      "achievementTips": {
+        "_value": "アナウンサーオプション。"
+      }
+    },
+    "SCUTUS_OMEGA": {
+      "name": {
+        "_value": "オメガシールド"
+      },
+      "description": {
+        "_value": "敵の発射物を一時的に防ぐことができる、仰々しい名前のシールド。"
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_HILBERT": {
+      "name": {
+        "_value": "ヒルベルトシールド"
+      },
+      "description": {
+        "_value": "ゴースト系とされる敵を一時的に撃退できる、科学のシールド。"
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_GRASS": {
+      "name": {
+        "_value": "グラスクレスト・シールド"
+      },
+      "description": {
+        "_value": "敵の動きを一時的に遅くしてくれる、リラックス系シールド。"
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_AT": {
+      "name": {
+        "_value": "ATシールド"
+      },
+      "description": {
+        "_value": "一定の間隔で敵を一時的に押し返す、トラウマ系シールド。"
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "RELIC_MAP_BD": {
+      "name": {
+        "_value": "大円盤マップ"
+      },
+      "description": {
+        "_value": "大円盤の詳細な地図を表示する。"
+      },
+      "achievementTips": {
+        "_value": "大円盤マップ。"
+      }
     }
   },
   "ko": {
@@ -12914,6 +13827,9 @@
       },
       "achievementTips": {
         "_value": "피버 강화."
+      },
+      "tips": {
+        "_value": null
       }
     },
     "RELIC_MAP_CHAL": {
@@ -13497,6 +14413,86 @@
       "achievementTips": {
         "_value": "붉은 달 장원의 지도입니다."
       }
+    },
+    "RELIC_JET": {
+      "name": {
+        "_value": "카오스 제트"
+      },
+      "description": {
+        "_value": "레벨 80에 도달하면 리얼 트리오가 변신할 수 있습니다."
+      },
+      "achievementTips": {
+        "_value": "디서팅 엔젤 하나."
+      },
+      "tips": {
+        "_value": null
+      }
+    },
+    "RELIC_MPSHOUT": {
+      "name": {
+        "_value": "MP 샤우트"
+      },
+      "description": {
+        "_value": "아나운서를 활성화합니다."
+      },
+      "achievementTips": {
+        "_value": "아나운서 옵션."
+      }
+    },
+    "SCUTUS_OMEGA": {
+      "name": {
+        "_value": "오메가 실드"
+      },
+      "description": {
+        "_value": "이름부터 거창한 방패가 일시적으로 적 투사체를 막습니다."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_HILBERT": {
+      "name": {
+        "_value": "힐베르트 실드"
+      },
+      "description": {
+        "_value": "과학적인 방패가 유령으로 추정되는 적을 일시적으로 밀어냅니다."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_GRASS": {
+      "name": {
+        "_value": "그래스 크레스트 실드"
+      },
+      "description": {
+        "_value": "느긋한 방패가 일시적으로 적의 속도를 늦춥니다."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_AT": {
+      "name": {
+        "_value": "AT 실드"
+      },
+      "description": {
+        "_value": "트라우마를 일으키는 방패가 일정한 간격으로 적을 일시적으로 밀어냅니다."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "RELIC_MAP_BD": {
+      "name": {
+        "_value": "비거스 디스커스 지도"
+      },
+      "description": {
+        "_value": "비거스 디스커스에 있을 때 상세 지도를 표시합니다."
+      },
+      "achievementTips": {
+        "_value": "비거스 디스커스 지도."
+      }
     }
   },
   "zh-TW": {
@@ -14039,6 +15035,9 @@
       },
       "achievementTips": {
         "_value": "強化：狂潮。"
+      },
+      "tips": {
+        "_value": null
       }
     },
     "RELIC_MAP_CHAL": {
@@ -14622,6 +15621,86 @@
       "achievementTips": {
         "_value": "紅月莊園的地圖。"
       }
+    },
+    "RELIC_JET": {
+      "name": {
+        "_value": "混沌黑玉"
+      },
+      "description": {
+        "_value": "正港三人組在達到 80 級後可以變身。"
+      },
+      "achievementTips": {
+        "_value": "論證天使。"
+      },
+      "tips": {
+        "_value": null
+      }
+    },
+    "RELIC_MPSHOUT": {
+      "name": {
+        "_value": "尬廣大聲公"
+      },
+      "description": {
+        "_value": "啟用「解說員」的選項。"
+      },
+      "achievementTips": {
+        "_value": "解說員的選項。"
+      }
+    },
+    "SCUTUS_OMEGA": {
+      "name": {
+        "_value": "歐米茄之盾"
+      },
+      "description": {
+        "_value": "一個名字很戲劇化的護盾，能夠讓你暫時擋下敵人的投射物。"
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_HILBERT": {
+      "name": {
+        "_value": "希爾柏特之盾"
+      },
+      "description": {
+        "_value": "一個乍聽之下很科學的護盾，能夠讓你暫時擊退沒意外是幽靈的敵人。"
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_GRASS": {
+      "name": {
+        "_value": "草紋盾"
+      },
+      "description": {
+        "_value": "一個讓人感到放鬆的護盾，能夠暫時減緩敵人的移動速度。"
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_AT": {
+      "name": {
+        "_value": "AT 力場護盾"
+      },
+      "description": {
+        "_value": "一個在大家心裡留下嚴重創傷的護盾，能夠每隔固定一段時間暫時擊退敵人。"
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "RELIC_MAP_BD": {
+      "name": {
+        "_value": "巨碟舞廳的地圖"
+      },
+      "description": {
+        "_value": "身處在巨碟舞廳裡時，這份詳盡的地圖可以帶給你方向與指引。"
+      },
+      "achievementTips": {
+        "_value": "巨碟舞廳的地圖。"
+      }
     }
   },
   "uk": {
@@ -15160,10 +16239,13 @@
         "_value": "Жарознижувальне"
       },
       "description": {
-        "_value": "Дозволяє придбати посилення «Лихоманка»"
+        "_value": "Дозволяє придбати посилення «Лихоманка»."
       },
       "achievementTips": {
-        "_value": "Підсилення «Лихоманка»"
+        "_value": "Посилення «Лихоманка»."
+      },
+      "tips": {
+        "_value": null
       }
     },
     "RELIC_MAP_CHAL": {
@@ -15746,6 +16828,86 @@
       },
       "achievementTips": {
         "_value": "Мапа Замку Червоного Місяця."
+      }
+    },
+    "RELIC_JET": {
+      "name": {
+        "_value": "Гагат Хаосу"
+      },
+      "description": {
+        "_value": "Дозволяє Реальній трійці змінювати форму на 80-му рівні."
+      },
+      "achievementTips": {
+        "_value": "Один янгол-філософ."
+      },
+      "tips": {
+        "_value": null
+      }
+    },
+    "RELIC_MPSHOUT": {
+      "name": {
+        "_value": "Крик МП"
+      },
+      "description": {
+        "_value": "Вмикає диктора."
+      },
+      "achievementTips": {
+        "_value": "Налаштування диктора."
+      }
+    },
+    "SCUTUS_OMEGA": {
+      "name": {
+        "_value": "Омега-щит"
+      },
+      "description": {
+        "_value": "Щит із гучним іменем. Тимчасово блокує ворожі снаряди."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_HILBERT": {
+      "name": {
+        "_value": "Щит Ґілберта"
+      },
+      "description": {
+        "_value": "Наукова розробка. Тимчасово відштовхує так званих примарних ворогів."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_GRASS": {
+      "name": {
+        "_value": "Трав’яний щит"
+      },
+      "description": {
+        "_value": "Щит спокою. Тимчасово вповільнює ворогів."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "SCUTUS_AT": {
+      "name": {
+        "_value": "АТ-щит"
+      },
+      "description": {
+        "_value": "Щит травми. Тимчасово відштовхує ворогів через певні проміжки часу."
+      },
+      "achievementTips": {
+        "_value": null
+      }
+    },
+    "RELIC_MAP_BD": {
+      "name": {
+        "_value": "Мапа Великого Дискача"
+      },
+      "description": {
+        "_value": "Показує деталізовану мапу, коли ви у Великому Дискачі."
+      },
+      "achievementTips": {
+        "_value": "Мапа Великого Дискача."
       }
     }
   }

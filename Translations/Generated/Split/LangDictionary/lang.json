@@ -3007,7 +3007,7 @@
   },
   "credits_announcer": {
     "_value": {
-      "en": "ANNOUNCER",
+      "en": "TRAILER ANNOUNCER VO",
       "fr": "ANNONCEUR",
       "it": "ANNUNCI",
       "de": "SPRECHER",
@@ -4816,10 +4816,10 @@
       "pl": "W grze występują jasne, migające światła. W razie wystąpienia zawrotów głowy, zaburzeń widzenia, skurczów oczu lub twarzy, drżenia rąk lub nóg, dezorientacji lub chwilowej utraty świadomości należy natychmiast zaprzestać grania i zasięgnąć porady lekarskiej.\\n\\nJeśli u Ciebie lub kogoś z Twoich krewnych występowały ataki epileptyczne, przed przystąpieniem do gry skonsultuj się z lekarzem.",
       "ru": "В игре есть яркие вспышки света! Если вы испытываете головокружение, ухудшение зрения, подергивания глаз или лица, дрожь в руках или ногах, дезориентацию, спутанность или кратковременные потери сознания, пожалуйста, немедленно прекратите играть и обратитесь к врачу.\\n\\nЕсли у вас или у кого-либо из ваших родственников в прошлом были эпилептические припадки, проконсультируйтесь с врачом перед игрой.",
       "tr": "Bu oyun parlak yanıp sönen ışıklar içerir. Baş dönmesi, görme bozukluğu, göz veya yüz seğirmesi, kol veya bacaklarda sarsılma veya titreme, oryantasyon bozukluğu, kafa karışıklığı veya anlık bilinç kaybı yaşarsanız lütfen oynamayı hemen bırakın ve bir doktora danışın.\\n\\nSizin veya akrabalarınızdan herhangi birinin nöbet veya epilepsi geçmişi varsa, oynamadan önce bir doktora danışın.",
-      "zh-CN": "本游戏包含刺眼的闪光视效。 如果您出现头晕, 视物变形, 头眼抽搐, 手脚震颤, 定向障碍, 意识模糊或短暂失去意识, 请立即停止游戏并及时就诊。 \\n\\n如果您或您的任何亲属有痉挛或癫痫发作的病史, 请在游戏前咨询医生。",
-      "ja": "このゲームには明るい点滅光が含まれています。 \\n軽い頭痛, 視界の変化, 目や顔の痙攣, 手足の痙動や震え, \\n方向感覚の喪失, 混乱, 一瞬の意識の喪失などを感じたら, \\n直ちにプレイを中止し, 医師に相談してください。 \\nご本人またはご家族に発作やてんかんの既往症がある場合は, \\nプレイ前に医師にご相談ください。",
+      "zh-CN": "本游戏包含刺眼的闪光视效。 如果您出现头晕，视物变形，头眼抽搐，手脚震颤，定向障碍，意识模糊或短暂失去意识，请立即停止游戏并及时就诊。 \\n\\n如果您或您的任何亲属有痉挛或癫痫发作的病史，请在游戏前咨询医生。",
+      "ja": "このゲームには明るい点滅光が含まれています。 \\n軽い頭痛、視界の変化、目や顔の痙攣、手足の痙動や震え、\\n方向感覚の喪失、混乱、一瞬の意識の喪失などを感じたら、\\n直ちにプレイを中止し、医師に相談してください。 \\nご本人またはご家族に発作やてんかんの既往症がある場合は、\\nプレイ前に医師にご相談ください。",
       "ko": "이 게임에는 밝게 깜박이는 조명이 포함되어 있습니다. 현기증, 시력 변화, 눈이나 얼굴의 경련, 팔이나 다리의 경련 또는 떨림, 방향 감각 상실, 혼란 또는 일시적인 의식 상실을 경험하면 즉시 게임을 중단하고 의사와 상담하십시오.\\n\\n본인이나 친척이 발작이나 간질의 병력이 있는 경우 게임을 하기 전에 의사와 상담하십시오.",
-      "zh-TW": "本遊戲包含刺眼的閃光視覺特效。如果你出現頭暈、視力變化、頭眼抽搐、手腳顫抖、迷失方向感、意識模糊或短暫失去意識等症狀，請立即停止遊玩並迅速就醫。\\n\\n如果你或你的任意親屬有痙攣或癲癇發作的病史，請在進行遊戲前先諮詢醫師的建議。",
+      "zh-TW": "本遊戲包含刺眼的閃光視覺特效。如果你出現頭暈、視力變化、頭眼抽搐、手腳顫抖、迷失方向感、意識模糊或短暫失去意識等症狀、 請立即停止遊玩並迅速就醫。\\n\\n如果你或你的任意親屬有痙攣或癲癇發作的病史、 請在進行遊戲前先諮詢醫師的建議。",
       "uk": "Гра містить яскраві спалахи світла! Якщо відчуваєте запаморочення, погіршення зору, смикання очей або обличчя, тремтіння рук або ніг, дезорієнтацію, сплутаність або короткострокові втрати свідомості негайно зупинить гру й зверніться до лікаря.\\n\\nЯкщо у вас або в когось із родичів у минулому були напади епілепсії, проконсультуйтеся з лікарем перед початком гри."
     }
   },
@@ -8517,13 +8517,13 @@
     "_value": {
       "en": "Random\\nLevelUp",
       "fr": "Sélections du niveau sup\\naléatoires",
-      "it": "Nuovo livello\\casuale",
+      "it": "Nuovo livello\\ncasuale",
       "de": "Zufalls-\\nLevelaufstieg",
       "es": "Subida de nivel\\naleatoria",
       "pt-BR": "Nível+\\nAleatório",
       "pl": "Losowe\\nzdobywanie poziomów",
       "ru": "Случайное\\nповышение ур.",
-      "tr": "Rastgele\\nSeviyeAtlama",
+      "tr": "Rastgele\\nSeviye Atlama",
       "zh-CN": "随机\\n升级",
       "ja": "ランダム\\nレベルアップ",
       "ko": "랜덤\\n레벨업",
@@ -15273,7 +15273,7 @@
       "pt-BR": "Nível+Aleatório",
       "pl": "Losowe zdobywanie poziomów",
       "ru": "Случайное повышение ур.",
-      "tr": "Rastgele SeviyeAtlama",
+      "tr": "Rastgele Seviye Atlama",
       "zh-CN": "随机 升级",
       "ja": "ランダム レベルアップ",
       "ko": "랜덤 레벨업",
@@ -16489,19 +16489,19 @@
     "description": {
       "_value": {
         "en": "Puts a cap on Area at 150%.",
-        "fr": null,
-        "it": null,
-        "de": null,
-        "es": null,
-        "pt-BR": null,
-        "pl": null,
-        "ru": null,
-        "tr": null,
-        "zh-CN": null,
-        "ja": null,
-        "ko": null,
-        "zh-TW": null,
-        "uk": null
+        "fr": "Puts a cap on Area at 150%.",
+        "it": "Puts a cap on Area at 150%.",
+        "de": "Puts a cap on Area at 150%.",
+        "es": "Puts a cap on Area at 150%.",
+        "pt-BR": "Puts a cap on Area at 150%.",
+        "pl": "Puts a cap on Area at 150%.",
+        "ru": "Puts a cap on Area at 150%.",
+        "tr": "Puts a cap on Area at 150%.",
+        "zh-CN": "Puts a cap on Area at 150%.",
+        "ja": "Puts a cap on Area at 150%.",
+        "ko": "Puts a cap on Area at 150%.",
+        "zh-TW": "Puts a cap on Area at 150%.",
+        "uk": "Puts a cap on Area at 150%."
       }
     }
   },
@@ -16525,19 +16525,19 @@
     "description": {
       "_value": {
         "en": "Puts a cap on Move speed and Speed at 150%.",
-        "fr": null,
-        "it": null,
-        "de": null,
-        "es": null,
-        "pt-BR": null,
-        "pl": null,
-        "ru": null,
-        "tr": null,
-        "zh-CN": null,
-        "ja": null,
-        "ko": null,
-        "zh-TW": null,
-        "uk": null
+        "fr": "Puts a cap on Move speed and Speed at 150%.",
+        "it": "Puts a cap on Move speed and Speed at 150%.",
+        "de": "Puts a cap on Move speed and Speed at 150%.",
+        "es": "Puts a cap on Move speed and Speed at 150%.",
+        "pt-BR": "Puts a cap on Move speed and Speed at 150%.",
+        "pl": "Puts a cap on Move speed and Speed at 150%.",
+        "ru": "Puts a cap on Move speed and Speed at 150%.",
+        "tr": "Puts a cap on Move speed and Speed at 150%.",
+        "zh-CN": "Puts a cap on Move speed and Speed at 150%.",
+        "ja": "Puts a cap on Move speed and Speed at 150%.",
+        "ko": "Puts a cap on Move speed and Speed at 150%.",
+        "zh-TW": "Puts a cap on Move speed and Speed at 150%.",
+        "uk": "Puts a cap on Move speed and Speed at 150%."
       }
     }
   },
@@ -16561,19 +16561,19 @@
     "description": {
       "_value": {
         "en": "Blocks the activation of all weapons but those in the first 4 slots.",
-        "fr": null,
-        "it": null,
-        "de": null,
-        "es": null,
-        "pt-BR": null,
-        "pl": null,
-        "ru": null,
-        "tr": null,
-        "zh-CN": null,
-        "ja": null,
-        "ko": null,
-        "zh-TW": null,
-        "uk": null
+        "fr": "Blocks the activation of all weapons but those in the first 4 slots.",
+        "it": "Blocks the activation of all weapons but those in the first 4 slots.",
+        "de": "Blocks the activation of all weapons but those in the first 4 slots.",
+        "es": "Blocks the activation of all weapons but those in the first 4 slots.",
+        "pt-BR": "Blocks the activation of all weapons but those in the first 4 slots.",
+        "pl": "Blocks the activation of all weapons but those in the first 4 slots.",
+        "ru": "Blocks the activation of all weapons but those in the first 4 slots.",
+        "tr": "Blocks the activation of all weapons but those in the first 4 slots.",
+        "zh-CN": "Blocks the activation of all weapons but those in the first 4 slots.",
+        "ja": "Blocks the activation of all weapons but those in the first 4 slots.",
+        "ko": "Blocks the activation of all weapons but those in the first 4 slots.",
+        "zh-TW": "Blocks the activation of all weapons but those in the first 4 slots.",
+        "uk": "Blocks the activation of all weapons but those in the first 4 slots."
       }
     }
   },
@@ -16597,128 +16597,1138 @@
     "description": {
       "_value": {
         "en": "All bought Power Up bonuses for combat stats are ignored.",
-        "fr": null,
-        "it": null,
-        "de": null,
-        "es": null,
-        "pt-BR": null,
-        "pl": null,
-        "ru": null,
-        "tr": null,
-        "zh-CN": null,
-        "ja": null,
-        "ko": null,
-        "zh-TW": null,
-        "uk": null
+        "fr": "All bought Power Up bonuses for combat stats are ignored.",
+        "it": "All bought Power Up bonuses for combat stats are ignored.",
+        "de": "All bought Power Up bonuses for combat stats are ignored.",
+        "es": "All bought Power Up bonuses for combat stats are ignored.",
+        "pt-BR": "All bought Power Up bonuses for combat stats are ignored.",
+        "pl": "All bought Power Up bonuses for combat stats are ignored.",
+        "ru": "All bought Power Up bonuses for combat stats are ignored.",
+        "tr": "All bought Power Up bonuses for combat stats are ignored.",
+        "zh-CN": "All bought Power Up bonuses for combat stats are ignored.",
+        "ja": "All bought Power Up bonuses for combat stats are ignored.",
+        "ko": "All bought Power Up bonuses for combat stats are ignored.",
+        "zh-TW": "All bought Power Up bonuses for combat stats are ignored.",
+        "uk": "All bought Power Up bonuses for combat stats are ignored."
       }
     }
   },
   "law_solitaryexplorer": {
     "_value": {
       "en": "SOLITARY EXPLORER LAW",
-      "fr": null,
-      "it": null,
-      "de": null,
-      "es": null,
-      "pt-BR": null,
-      "pl": null,
-      "ru": null,
-      "tr": null,
-      "zh-CN": null,
-      "ja": null,
-      "ko": null,
-      "zh-TW": null,
-      "uk": null
+      "fr": "SOLITARY EXPLORER LAW",
+      "it": "SOLITARY EXPLORER LAW",
+      "de": "SOLITARY EXPLORER LAW",
+      "es": "SOLITARY EXPLORER LAW",
+      "pt-BR": "SOLITARY EXPLORER LAW",
+      "pl": "SOLITARY EXPLORER LAW",
+      "ru": "SOLITARY EXPLORER LAW",
+      "tr": "SOLITARY EXPLORER LAW",
+      "zh-CN": "SOLITARY EXPLORER LAW",
+      "ja": "SOLITARY EXPLORER LAW",
+      "ko": "SOLITARY EXPLORER LAW",
+      "zh-TW": "SOLITARY EXPLORER LAW",
+      "uk": "SOLITARY EXPLORER LAW"
     },
     "description": {
       "_value": {
         "en": "Enemy quantity is greatly reduced. Enemy Health and XP yield is greatly increased. Player attacks are slower but stronger.",
-        "fr": null,
-        "it": null,
-        "de": null,
-        "es": null,
-        "pt-BR": null,
-        "pl": null,
-        "ru": null,
-        "tr": null,
-        "zh-CN": null,
-        "ja": null,
-        "ko": null,
-        "zh-TW": null,
-        "uk": null
+        "fr": "Enemy quantity is greatly reduced. Enemy Health and XP yield is greatly increased. Player attacks are slower but stronger.",
+        "it": "Enemy quantity is greatly reduced. Enemy Health and XP yield is greatly increased. Player attacks are slower but stronger.",
+        "de": "Enemy quantity is greatly reduced. Enemy Health and XP yield is greatly increased. Player attacks are slower but stronger.",
+        "es": "Enemy quantity is greatly reduced. Enemy Health and XP yield is greatly increased. Player attacks are slower but stronger.",
+        "pt-BR": "Enemy quantity is greatly reduced. Enemy Health and XP yield is greatly increased. Player attacks are slower but stronger.",
+        "pl": "Enemy quantity is greatly reduced. Enemy Health and XP yield is greatly increased. Player attacks are slower but stronger.",
+        "ru": "Enemy quantity is greatly reduced. Enemy Health and XP yield is greatly increased. Player attacks are slower but stronger.",
+        "tr": "Enemy quantity is greatly reduced. Enemy Health and XP yield is greatly increased. Player attacks are slower but stronger.",
+        "zh-CN": "Enemy quantity is greatly reduced. Enemy Health and XP yield is greatly increased. Player attacks are slower but stronger.",
+        "ja": "Enemy quantity is greatly reduced. Enemy Health and XP yield is greatly increased. Player attacks are slower but stronger.",
+        "ko": "Enemy quantity is greatly reduced. Enemy Health and XP yield is greatly increased. Player attacks are slower but stronger.",
+        "zh-TW": "Enemy quantity is greatly reduced. Enemy Health and XP yield is greatly increased. Player attacks are slower but stronger.",
+        "uk": "Enemy quantity is greatly reduced. Enemy Health and XP yield is greatly increased. Player attacks are slower but stronger."
       }
     }
   },
   "law_forebodingascetic": {
     "_value": {
       "en": "FOREBODING ASCETIC LAW",
-      "fr": null,
-      "it": null,
-      "de": null,
-      "es": null,
-      "pt-BR": null,
-      "pl": null,
-      "ru": null,
-      "tr": null,
-      "zh-CN": null,
-      "ja": null,
-      "ko": null,
-      "zh-TW": null,
-      "uk": null
+      "fr": "FOREBODING ASCETIC LAW",
+      "it": "FOREBODING ASCETIC LAW",
+      "de": "FOREBODING ASCETIC LAW",
+      "es": "FOREBODING ASCETIC LAW",
+      "pt-BR": "FOREBODING ASCETIC LAW",
+      "pl": "FOREBODING ASCETIC LAW",
+      "ru": "FOREBODING ASCETIC LAW",
+      "tr": "FOREBODING ASCETIC LAW",
+      "zh-CN": "FOREBODING ASCETIC LAW",
+      "ja": "FOREBODING ASCETIC LAW",
+      "ko": "FOREBODING ASCETIC LAW",
+      "zh-TW": "FOREBODING ASCETIC LAW",
+      "uk": "FOREBODING ASCETIC LAW"
     },
     "description": {
       "_value": {
-        "en": "Puts a cap on Level at 80. Cannot gain Golden Eggs.",
-        "fr": null,
-        "it": null,
-        "de": null,
-        "es": null,
-        "pt-BR": null,
-        "pl": null,
-        "ru": null,
-        "tr": null,
-        "zh-CN": null,
-        "ja": null,
-        "ko": null,
-        "zh-TW": null,
-        "uk": null
+        "en": "Puts a cap on Level at 80.",
+        "fr": "Puts a cap on Level at 80.",
+        "it": "Puts a cap on Level at 80.",
+        "de": "Puts a cap on Level at 80.",
+        "es": "Puts a cap on Level at 80.",
+        "pt-BR": "Puts a cap on Level at 80.",
+        "pl": "Puts a cap on Level at 80.",
+        "ru": "Puts a cap on Level at 80.",
+        "tr": "Puts a cap on Level at 80.",
+        "zh-CN": "Puts a cap on Level at 80.",
+        "ja": "Puts a cap on Level at 80.",
+        "ko": "Puts a cap on Level at 80.",
+        "zh-TW": "Puts a cap on Level at 80.",
+        "uk": "Puts a cap on Level at 80."
       }
     }
   },
   "law_huntedwolf": {
     "_value": {
       "en": "HUNTED WOLF LAW",
-      "fr": null,
-      "it": null,
-      "de": null,
-      "es": null,
-      "pt-BR": null,
-      "pl": null,
-      "ru": null,
-      "tr": null,
-      "zh-CN": null,
-      "ja": null,
-      "ko": null,
-      "zh-TW": null,
-      "uk": null
+      "fr": "HUNTED WOLF LAW",
+      "it": "HUNTED WOLF LAW",
+      "de": "HUNTED WOLF LAW",
+      "es": "HUNTED WOLF LAW",
+      "pt-BR": "HUNTED WOLF LAW",
+      "pl": "HUNTED WOLF LAW",
+      "ru": "HUNTED WOLF LAW",
+      "tr": "HUNTED WOLF LAW",
+      "zh-CN": "HUNTED WOLF LAW",
+      "ja": "HUNTED WOLF LAW",
+      "ko": "HUNTED WOLF LAW",
+      "zh-TW": "HUNTED WOLF LAW",
+      "uk": "HUNTED WOLF LAW"
     },
     "description": {
       "_value": {
         "en": "Light Sources don't spawn.",
-        "fr": null,
-        "it": null,
-        "de": null,
-        "es": null,
-        "pt-BR": null,
-        "pl": null,
-        "ru": null,
-        "tr": null,
-        "zh-CN": null,
-        "ja": null,
-        "ko": null,
-        "zh-TW": null,
-        "uk": null
+        "fr": "Light Sources don't spawn.",
+        "it": "Light Sources don't spawn.",
+        "de": "Light Sources don't spawn.",
+        "es": "Light Sources don't spawn.",
+        "pt-BR": "Light Sources don't spawn.",
+        "pl": "Light Sources don't spawn.",
+        "ru": "Light Sources don't spawn.",
+        "tr": "Light Sources don't spawn.",
+        "zh-CN": "Light Sources don't spawn.",
+        "ja": "Light Sources don't spawn.",
+        "ko": "Light Sources don't spawn.",
+        "zh-TW": "Light Sources don't spawn.",
+        "uk": "Light Sources don't spawn."
       }
+    }
+  },
+  "law_foreordainedraven": {
+    "_value": {
+      "en": "FOREORDAINED RAVEN LAW",
+      "fr": "FOREORDAINED RAVEN LAW",
+      "it": "FOREORDAINED RAVEN LAW",
+      "de": "FOREORDAINED RAVEN LAW",
+      "es": "FOREORDAINED RAVEN LAW",
+      "pt-BR": "FOREORDAINED RAVEN LAW",
+      "pl": "FOREORDAINED RAVEN LAW",
+      "ru": "FOREORDAINED RAVEN LAW",
+      "tr": "FOREORDAINED RAVEN LAW",
+      "zh-CN": "FOREORDAINED RAVEN LAW",
+      "ja": "FOREORDAINED RAVEN LAW",
+      "ko": "FOREORDAINED RAVEN LAW",
+      "zh-TW": "FOREORDAINED RAVEN LAW",
+      "uk": "FOREORDAINED RAVEN LAW"
+    },
+    "description": {
+      "_value": {
+        "en": "Synergies always appear as level up options.",
+        "fr": "Synergies always appear as level up options.",
+        "it": "Synergies always appear as level up options.",
+        "de": "Synergies always appear as level up options.",
+        "es": "Synergies always appear as level up options.",
+        "pt-BR": "Synergies always appear as level up options.",
+        "pl": "Synergies always appear as level up options.",
+        "ru": "Synergies always appear as level up options.",
+        "tr": "Synergies always appear as level up options.",
+        "zh-CN": "Synergies always appear as level up options.",
+        "ja": "Synergies always appear as level up options.",
+        "ko": "Synergies always appear as level up options.",
+        "zh-TW": "Synergies always appear as level up options.",
+        "uk": "Synergies always appear as level up options."
+      }
+    }
+  },
+  "law_steadfastruler": {
+    "_value": {
+      "en": "STEADFAST RULER LAW",
+      "fr": "STEADFAST RULER LAW",
+      "it": "STEADFAST RULER LAW",
+      "de": "STEADFAST RULER LAW",
+      "es": "STEADFAST RULER LAW",
+      "pt-BR": "STEADFAST RULER LAW",
+      "pl": "STEADFAST RULER LAW",
+      "ru": "STEADFAST RULER LAW",
+      "tr": "STEADFAST RULER LAW",
+      "zh-CN": "STEADFAST RULER LAW",
+      "ja": "STEADFAST RULER LAW",
+      "ko": "STEADFAST RULER LAW",
+      "zh-TW": "STEADFAST RULER LAW",
+      "uk": "STEADFAST RULER LAW"
+    },
+    "description": {
+      "_value": {
+        "en": "Cannot gain Golden Eggs.",
+        "fr": "Cannot gain Golden Eggs.",
+        "it": "Cannot gain Golden Eggs.",
+        "de": "Cannot gain Golden Eggs.",
+        "es": "Cannot gain Golden Eggs.",
+        "pt-BR": "Cannot gain Golden Eggs.",
+        "pl": "Cannot gain Golden Eggs.",
+        "ru": "Cannot gain Golden Eggs.",
+        "tr": "Cannot gain Golden Eggs.",
+        "zh-CN": "Cannot gain Golden Eggs.",
+        "ja": "Cannot gain Golden Eggs.",
+        "ko": "Cannot gain Golden Eggs.",
+        "zh-TW": "Cannot gain Golden Eggs.",
+        "uk": "Cannot gain Golden Eggs."
+      }
+    }
+  },
+  "law_jollyrabbit": {
+    "_value": {
+      "en": "JOLLY RABBIT LAW",
+      "fr": "JOLLY RABBIT LAW",
+      "it": "JOLLY RABBIT LAW",
+      "de": "JOLLY RABBIT LAW",
+      "es": "JOLLY RABBIT LAW",
+      "pt-BR": "JOLLY RABBIT LAW",
+      "pl": "JOLLY RABBIT LAW",
+      "ru": "JOLLY RABBIT LAW",
+      "tr": "JOLLY RABBIT LAW",
+      "zh-CN": "JOLLY RABBIT LAW",
+      "ja": "JOLLY RABBIT LAW",
+      "ko": "JOLLY RABBIT LAW",
+      "zh-TW": "JOLLY RABBIT LAW",
+      "uk": "JOLLY RABBIT LAW"
+    }
+  },
+  "law_law_jollyrabbit": {
+    "description": {
+      "_value": {
+        "en": "Playing characters are bouncy.",
+        "fr": "Playing characters are bouncy.",
+        "it": "Playing characters are bouncy.",
+        "de": "Playing characters are bouncy.",
+        "es": "Playing characters are bouncy.",
+        "pt-BR": "Playing characters are bouncy.",
+        "pl": "Playing characters are bouncy.",
+        "ru": "Playing characters are bouncy.",
+        "tr": "Playing characters are bouncy.",
+        "zh-CN": "Playing characters are bouncy.",
+        "ja": "Playing characters are bouncy.",
+        "ko": "Playing characters are bouncy.",
+        "zh-TW": "Playing characters are bouncy.",
+        "uk": "Playing characters are bouncy."
+      }
+    }
+  },
+  "weaponLevelUp_bounces": {
+    "_value": {
+      "en": "Projectiles bounce %0 more time.\\n",
+      "fr": "Projectiles bounce %0 more time.\\n",
+      "it": "Projectiles bounce %0 more time.\\n",
+      "de": "Projectiles bounce %0 more time.\\n",
+      "es": "Projectiles bounce %0 more time.\\n",
+      "pt-BR": "Projectiles bounce %0 more time.\\n",
+      "pl": "Projectiles bounce %0 more time.\\n",
+      "ru": "Projectiles bounce %0 more time.\\n",
+      "tr": "Projectiles bounce %0 more time.\\n",
+      "zh-CN": "Projectiles bounce %0 more time.\\n",
+      "ja": "Projectiles bounce %0 more time.\\n",
+      "ko": "Projectiles bounce %0 more time.\\n",
+      "zh-TW": "Projectiles bounce %0 more time.\\n",
+      "uk": "Projectiles bounce %0 more time.\\n"
+    }
+  },
+  "options_tab_mods": {
+    "_value": {
+      "en": "Mods",
+      "fr": "Mods",
+      "it": "Mod",
+      "de": "Mods",
+      "es": "Mods",
+      "pt-BR": "Modificações",
+      "pl": "Mody",
+      "ru": "Моды",
+      "tr": "Modlar",
+      "zh-CN": "模组",
+      "ja": "モッド",
+      "ko": "모드",
+      "zh-TW": "模組",
+      "uk": "Модифікатори"
+    }
+  },
+  "mods_workshop_page": {
+    "_value": {
+      "en": "Vampire Survivors Steam Workshop",
+      "fr": "Workshop Steam de Vampire Survivors",
+      "it": "Steam Workshop di Vampire Survivors",
+      "de": "Vampire Survivors Steam Workshop",
+      "es": "Steam Workshop de Vampire Survivors",
+      "pt-BR": "Oficina Steam do Vampire Survivors",
+      "pl": "Warsztat Steam Vampire Survivors",
+      "ru": "Мастерская Steam для Vampire Survivors",
+      "tr": "Vampire Survivors Steam Atölyesi",
+      "zh-CN": "《Vampire Survivors》Steam 创意工坊",
+      "ja": "Vampire Survivors Steamワークショップ",
+      "ko": "Vampire Survivors Steam 창작마당",
+      "zh-TW": "《Vampire Survivors》的 Steam 工作坊",
+      "uk": "Майстерня Steam для Vampire Survivors"
+    }
+  },
+  "mods_active_items": {
+    "_value": {
+      "en": "Active Workshop items",
+      "fr": "Objets du Workshop actifs",
+      "it": "Elementi Workshop attivi",
+      "de": "Aktive Workshop-Abonnements",
+      "es": "Elementos activos del Workshop",
+      "pt-BR": "Itens ativos da Oficina",
+      "pl": "Aktywne przedmioty w Warsztacie",
+      "ru": "Активные объекты мастерской",
+      "tr": "Aktif Atölye ögeleri",
+      "zh-CN": "已启用的创意工坊物品",
+      "ja": "アクティブなワークショップアイテム",
+      "ko": "활성화된 창작마당 아이템",
+      "zh-TW": "已有啟用的工作坊項目",
+      "uk": "Активні предмети Майстерні"
+    }
+  },
+  "mods_no_items": {
+    "_value": {
+      "en": "No Workshop items are subscribed.",
+      "fr": "Aucun abonnement à un objet du Workshop.",
+      "it": "Non hai sottoscrizioni attive per nessun elemento del Workshop.",
+      "de": "Du hast keine aktiven Abonnements.",
+      "es": "No hay suscripciones a elementos del Workshop.",
+      "pt-BR": "Você não está inscrito em nenhum item da Oficina.",
+      "pl": "Brak subskrypcji przedmiotów z Warsztatu.",
+      "ru": "Нет подписок на объекты мастерской.",
+      "tr": "Abone olunan atölye ögesi yok.",
+      "zh-CN": "暂未订阅任何创意工坊物品。",
+      "ja": "ワークショップでサブスクリプション登録されているアイテムはありません。",
+      "ko": "구독 중인 창작마당 항목이 없습니다.",
+      "zh-TW": "尚未訂閱任何工作坊項目。",
+      "uk": "Немає підписки на жодний предмет із Майстерні."
+    }
+  },
+  "mods_upload_desc": {
+    "_value": {
+      "en": "Upload a character to the Workshop",
+      "fr": "Charger un personnage sur le Workshop",
+      "it": "Carica un personaggio sul Workshop",
+      "de": "Einen Charakter im Workshop hochladen",
+      "es": "Subir un personaje al Workshop",
+      "pt-BR": "Envie um personagem para a Oficina",
+      "pl": "Prześlij bohatera do Warsztatu",
+      "ru": "Загрузить персонажа в мастерскую",
+      "tr": "Atölyeye karakter yükle.",
+      "zh-CN": "上传角色至创意工坊",
+      "ja": "ワークショップにキャラクターをアップロードする",
+      "ko": "캐릭터를 창작마당에 업로드",
+      "zh-TW": "將角色上傳至工作坊",
+      "uk": "Завантажити персонажа до Майстерні"
+    }
+  },
+  "mods_upload": {
+    "_value": {
+      "en": "UPLOAD",
+      "fr": "PUBLIER",
+      "it": "CARICA",
+      "de": "HOCHLADEN",
+      "es": "SUBIR",
+      "pt-BR": "ENVIAR",
+      "pl": "PRZEŚLIJ",
+      "ru": "ЗАГРУЗИТЬ",
+      "tr": "YÜKLE",
+      "zh-CN": "上传",
+      "ja": "アップロード",
+      "ko": "업로드",
+      "zh-TW": "上傳",
+      "uk": "ЗАВАНТАЖИТИ"
+    }
+  },
+  "mods_upload_title": {
+    "_value": {
+      "en": "Upload a character to the Workshop",
+      "fr": "Publier un personnage sur le Workshop",
+      "it": "Carica un personaggio sul Workshop",
+      "de": "Einen Charakter im Workshop hochladen",
+      "es": "Subir un personaje al Workshop",
+      "pt-BR": "Envie um personagem para a Oficina",
+      "pl": "Prześlij bohatera do Warsztatu",
+      "ru": "Загрузка персонажа в мастерскую",
+      "tr": "Atölyeye karakter yükle",
+      "zh-CN": "上传角色至创意工坊",
+      "ja": "ワークショップにキャラクターをアップロードする",
+      "ko": "캐릭터를 창작마당에 업로드",
+      "zh-TW": "將角色上傳至工作坊",
+      "uk": "Завантажити персонажа до Майстерні"
+    }
+  },
+  "mods_select_file": {
+    "_value": {
+      "en": "Select character file (.zip)",
+      "fr": "Sélectionner un fichier personnage (.zip)",
+      "it": "Seleziona il file di un personaggio (.zip)",
+      "de": "Charakterdatei auswählen (.zip)",
+      "es": "Seleccionar archivo de personaje (.zip)",
+      "pt-BR": "Selecione um arquivo de personagem (.zip)",
+      "pl": "Wybierz plik bohatera (.zip)",
+      "ru": "Выберите файл персонажа (.zip)",
+      "tr": "Karakter dosyası seç (.zip)",
+      "zh-CN": "选择角色文件（.zip）",
+      "ja": "キャラクターファイルを選択する（.zip形式）",
+      "ko": "캐릭터 파일 선택 (.zip)",
+      "zh-TW": "選定角色檔案（.zip）",
+      "uk": "Виберіть файл персонажа (.zip)"
+    }
+  },
+  "mods_select_preview": {
+    "_value": {
+      "en": "Select preview image",
+      "fr": "Sélectionner une image d'aperçu",
+      "it": "Seleziona l'immagine di anteprima",
+      "de": "Vorschaubild auswählen",
+      "es": "Seleccionar imagen de vista previa",
+      "pt-BR": "Selecione uma imagem de pré-visualização",
+      "pl": "Wybierz obraz podglądu",
+      "ru": "Выберите изображение для предпросмотра",
+      "tr": "Önizleme resmi seç",
+      "zh-CN": "选择预览图片",
+      "ja": "プレビュー画像を選択",
+      "ko": "미리보기 이미지 선택",
+      "zh-TW": "選定預覽圖片",
+      "uk": "Виберіть зображення для попереднього перегляду"
+    }
+  },
+  "mods_no_item_id": {
+    "_value": {
+      "en": "No workshop ID",
+      "fr": "Aucun identifiant Workshop",
+      "it": "Nessun ID Workshop",
+      "de": "Keine Workshop-ID",
+      "es": "Sin ID del Workshop",
+      "pt-BR": "Sem ID da Oficina",
+      "pl": "Brak ID Warsztatu",
+      "ru": "Нет ID мастерской",
+      "tr": "Atölye ID'si bulunamadı",
+      "zh-CN": "无创意工坊ID",
+      "ja": "ワークショップIDがありません",
+      "ko": "창작마당 ID 없음",
+      "zh-TW": "沒有工作坊 ID",
+      "uk": "Ідентифікатор у Майстерні відсутній"
+    }
+  },
+  "mods_terms": {
+    "_value": {
+      "en": "By submitting this item, you agree to the",
+      "fr": "En soumettant cet objet, vous acceptez les",
+      "it": "Caricando questo elemento, accetti",
+      "de": "Durch das Hochladen dieser Datei akzeptierst du die",
+      "es": "Al enviar este elemento, aceptas los",
+      "pt-BR": "Ao enviar este item, você concorda com os",
+      "pl": "Przesyłając ten przedmiot, wyrażasz zgodę na",
+      "ru": "Отправляя этот объект, вы принимаете",
+      "tr": "Bu ögeyi yükleyerek atölye servis sözleşmesini",
+      "zh-CN": "提交此物品即表明您同意",
+      "ja": "このアイテムを送信することで、以下の内容に同意したものとみなされます：",
+      "ko": "이 항목을 제출하면",
+      "zh-TW": "提交這個項目即表示你已同意了",
+      "uk": "Публікуючи цей предмет, ви погоджуєтеся"
+    }
+  },
+  "mods_terms_link": {
+    "_value": {
+      "en": "workshop terms of service",
+      "fr": "conditions générales du Workshop",
+      "it": "i termini di servizio del Workshop.",
+      "de": "Nutzungsbedingungen des Workshops",
+      "es": "términos de servicio del Workshop",
+      "pt-BR": "termos de serviço da Oficina.",
+      "pl": "Warunki korzystania Warsztatu",
+      "ru": "Условия использования мастерской",
+      "tr": "kabul etmiş olursun",
+      "zh-CN": "创意工坊服务条款",
+      "ja": "ワークショップ利用規約",
+      "ko": "창작마당 이용 약관에 동의하는 것과 같습니다.",
+      "zh-TW": "《工作坊服務條款》",
+      "uk": "з умовами сервісу Майстерні"
+    }
+  },
+  "mods_instructions": {
+    "_value": {
+      "en": "Instructions",
+      "fr": "Instructions",
+      "it": "Istruzioni",
+      "de": "Anleitung",
+      "es": "Instrucciones",
+      "pt-BR": "Instruções",
+      "pl": "Instrukcja",
+      "ru": "Инструкции",
+      "tr": "Talimatlar",
+      "zh-CN": "操作说明",
+      "ja": "手順",
+      "ko": "안내",
+      "zh-TW": "操作說明",
+      "uk": "Інструкції"
+    }
+  },
+  "mods_instructions_1": {
+    "_value": {
+      "en": "1) Select the character you want to upload (a .zip made with a character editor)",
+      "fr": "1) Sélectionnez le personnage que vous souhaitez publier (un fichier .zip créé via un éditeur de personnage).",
+      "it": "1) Seleziona il personaggio che vuoi caricare (un file .zip creato con un editor di personaggi).",
+      "de": "1) Wähle den Charakter, den du hochladen möchtest (eine .zip-Datei, die mit Hilfe des Charaktereditors erstellt wurde)",
+      "es": "1) Elige el personaje que quieras subir (un archivo .zip creado con un editor de personajes).",
+      "pt-BR": "1) Selecione o personagem que você quer enviar (um arquivo .zip feito com um editor de personagem);",
+      "pl": "1) Wybierz bohatera, którego chcesz przesłać (plik .zip stworzony za pomocą edytora bohaterów)",
+      "ru": "1) Выберите персонажа, которого вы хотите загрузить (архив .zip, созданный в редакторе персонажа).",
+      "tr": "1) Yüklemek istediğin karakteri seç (karakter editörüyle oluşturulmuş .zip dosyası)",
+      "zh-CN": "1) 选择您要上传的角色（使用角色编辑器制作，格式为.zip）",
+      "ja": "1）アップロードするキャラクターを選択（キャラクターエディターで作成した.zipファイル）",
+      "ko": "1) 업로드할 캐릭터를 선택하세요(캐릭터 편집기로 만든 .zip 파일)",
+      "zh-TW": "1) 選定你要上傳的角色（以角色編輯器所製作出的 .zip 檔）",
+      "uk": "1) Виберіть персонажа, якого потрібно завантажити (файл із розширенням .zip, створений у редакторі персонажів)"
+    }
+  },
+  "mods_instructions_2": {
+    "_value": {
+      "en": "2) Select a preview image (.png or .jpg, up to 1 MB)",
+      "fr": "2) Sélectionnez une image d'aperçu (.png ou .jpg, taille maximale de 1 Mo).",
+      "it": "2) Seleziona l'immagine di anteprima (in formato .png o .jpg, fino a 1 MB di dimensioni).",
+      "de": "2) Wähle ein Vorschaubild (.png oder .jpg, bis zu 1 MB)",
+      "es": "2) Elige una imagen de vista previa (.png o .jpg de hasta 1 MB).",
+      "pt-BR": "2) Selecione uma imagem de pré-visualização (.png ou .jpg de até 1 MB);",
+      "pl": "2) Wybierz obraz poglądu (plik .png lub .jpg, do 1 MB)",
+      "ru": "2) Выберите изображение для предпросмотра (.png или .jpg до 1 МБ).",
+      "tr": "2) Önizleme resmi seç (en fazla 1 MB boyutunda .png veya .jpg)",
+      "zh-CN": "2) 选择一张预览图片（格式为.png或.jpg，不超过1 MB）",
+      "ja": "2）プレビュー画像を選択（1 MBまでの.png、.jpgファイル）",
+      "ko": "2) 미리보기 이미지를 선택하세요(.png 또는 .jpg, 최대 1MB)",
+      "zh-TW": "2) 選定一張預覽圖片（.png 或是 .jpg 檔，檔案大小不得超過 1 MB）",
+      "uk": "2) Виберіть зображення для попереднього перегляду (у форматі .png або .jpg, до 1 МБ)"
+    }
+  },
+  "mods_instructions_3": {
+    "_value": {
+      "en": "3) Add the character's Workshop ID if you're updating it, leave empty if it's a new character",
+      "fr": "3) Ajoutez l'identifiant Workshop du personnage s'il s'agit d'une mise à jour de personnage, laissez le champ vide s'il s'agit d'un nouveau personnage.",
+      "it": "3) Se si tratta di un aggiornamento, aggiungi l'identificativo Workshop del personaggio; se si tratta di un nuovo personaggio, non è necessario aggiungerlo.",
+      "de": "3) Gib die Workshop-ID des Charakters ein, falls du ein Update hochlädst. Leer lassen, wenn es ein neuer Charakter ist",
+      "es": "3) Añade el ID del Workshop del personaje si vas a actualizarlo o déjalo vacío si es un personaje nuevo.",
+      "pt-BR": "3) Adicione o ID da Oficina do personagem se estiver atualizando-o. Deixe vazio se for um personagem novo;",
+      "pl": "3) Dodaj ID Warsztatu bohatera, jeśli go edytujesz, albo pozostaw pole puste, jeśli to nowy bohater",
+      "ru": "3) Укажите ID мастерской для персонажа, если обновляете его. Оставьте поле пустым, если это новый персонаж.",
+      "tr": "3) Karakteri güncelliyorsan karakterin Atölye ID'sini ekle ama yeni bir karakterse boş bırak",
+      "zh-CN": "3) 更新角色时请添加角色的创意工坊ID，新建角色时此栏留空",
+      "ja": "3）既存ファイルを更新する場合はキャラクターのワークショップIDを追記し、新規でアップロードする場合は空欄のまま送信してください",
+      "ko": "3) 업데이트하는 경우 캐릭터의 창작마당 ID를 입력하세요. 새 캐릭터인 경우 비워 두세요",
+      "zh-TW": "3) 想要更新工作坊項目的話，請輸入該角色的工作坊 ID；如果你是要上傳全新角色的話，那麼留空即可",
+      "uk": "3) Додайте ідентифікатор персонажа в Майстерні, якщо оновлюєте його, або залиште поле порожнім, якщо це новий персонаж"
+    }
+  },
+  "mods_instructions_4": {
+    "_value": {
+      "en": "4) Upload it and take note of the Workshop ID if it's a new character. Use it when you want to update it",
+      "fr": "4) Publiez-le et notez l'identifiant Workshop s'il s'agit d'un nouveau personnage. Vous en aurez besoin lorsque vous souhaiterez le mettre à jour.",
+      "it": "4) Se si tratta di un nuovo personaggio, caricalo e annota l'identificativo Workshop. Ti servirà quando vorrai aggiornarlo.",
+      "de": "4) Lade die Datei hoch und notiere dir die Workshop-ID, wenn es ein neuer Charakter ist. Willst du ihn später updaten, benötigst du sie",
+      "es": "4) Súbelo y anota el ID del Workshop si es un personaje nuevo, lo tendrás que usar cuando quieras actualizarlo.",
+      "pt-BR": "4) Envie o personagem e guarde o ID da Oficina se for um personagem novo. Utilize o ID para atualizá-lo;",
+      "pl": "4) Prześlij go i zapisz ID Warsztatu, jeśli to nowy bohater. Użyj ID, aby edytować bohatera",
+      "ru": "4) Загрузите его и запишите ID мастерской, если это новый персонаж. Используйте его для будущих обновлений.",
+      "tr": "4) Yükle ve yeni karakterse Atölye ID'sini bir yere kaydet ki karakteri güncelleyeceğin zaman kullanabilesin",
+      "zh-CN": "4) 上传角色（如果是新角色，请记下创意工坊ID，以便后续更新时使用）",
+      "ja": "4）新規キャラクターの場合は、アップロード実行後にワークショップIDをお控えください。こちらはファイル更新の際に必要となります",
+      "ko": "4) 업로드한 뒤, 새 캐릭터라면 창작마당 ID를 기록해 두세요. 업데이트할 때 사용하세요.",
+      "zh-TW": "4) 在成功上傳了角色以後，請記得要記錄好你全新角色的工作坊 ID；如果你之後要更新角色的話，你會需要知道你角色的工作坊 ID 才能夠更新角色",
+      "uk": "4) Завантажте його й запишіть ідентифікатор у Майстерні, якщо це новий персонаж. Використайте цей ідентифікатор, коли захочете оновити персонажа"
+    }
+  },
+  "mods_instructions_5": {
+    "_value": {
+      "en": "5) Check and edit your character in the Steam Workshop, then set it public when it's ready",
+      "fr": "5) Vérifiez et modifiez votre personnage sur le Workshop Steam, puis rendez-le public lorsqu'il est prêt.",
+      "it": "5) Controlla e modifica il tuo personaggio nel Workshop di Steam, e quando è pronto impostalo come pubblico.",
+      "de": "5) Überprüfe deinen Charakter im Steam-Workshop und passe ihn eventuell an. Wenn alles bereit ist, setz ihn auf Öffentlich",
+      "es": "5) Revisa y edita tu personaje en el Steam Workshop y publícalo cuando esté listo.",
+      "pt-BR": "5) Confira e edite o seu personagem na Oficina Steam, e publique quando estiver tudo pronto.",
+      "pl": "5) Sprawdź i edytuj swojego bohatera w Warsztacie Steam, a gdy będzie gotowy, udostępnij go publicznie",
+      "ru": "5) Проверьте и отредактируйте персонажа в мастерской Steam, а затем откройте к нему доступ, когда всё будет готово.",
+      "tr": "5) Karakterine Steam Atölyesi'nden bakıp düzenle, sonra hazır olduğunda herkese açık olarak paylaş",
+      "zh-CN": "5) 在 Steam 创意工坊中查看和编辑您的角色，确认准备就绪后将其设为公开",
+      "ja": "5）Steamワークショップでキャラクターの確認・編集が完了したら、ファイルを公開してください",
+      "ko": "5) Steam 창작마당에서 캐릭터를 확인하고 편집한 다음, 준비가 되면 공개로 설정하세요.",
+      "zh-TW": "5) 到 Steam 工作坊檢查並編輯你的角色，在確認了所有資訊都正確無誤之後，再將你角色的狀態調整為「公開」",
+      "uk": "5) Перевірте й відредагуйте свого персонажа в Майстерні Steam, а потім зробіть його відкритим, коли все буде готово"
+    }
+  },
+  "mods_steam_ok": {
+    "_value": {
+      "en": "Steam initialization OK!",
+      "fr": "Initialisation de Steam réussie !",
+      "it": "Inizializzazione di Steam riuscita!",
+      "de": "Steam erfolgreich initialisiert!",
+      "es": "¡Inicialización de Steam completada!",
+      "pt-BR": "Inicialização do Steam OK!",
+      "pl": "Inicjalizacja Steam UDANA!",
+      "ru": "Инициализация Steam прошла успешно!",
+      "tr": "Steam başarıyla başlatıldı!",
+      "zh-CN": "Steam 初始化完成！",
+      "ja": "Steam初期化が完了しました！",
+      "ko": "Steam 시작 성공!",
+      "zh-TW": "Steam 初始化成功！",
+      "uk": "Ініціалізація в Steam УСПІШНА!"
+    }
+  },
+  "mods_steam_missing": {
+    "_value": {
+      "en": "Steam is not running, so uploading is not available.",
+      "fr": "Steam n'est pas en cours d'exécution, la publication n'est donc pas disponible.",
+      "it": "Steam non è in esecuzione, pertanto non è possibile caricare file.",
+      "de": "Steam ist nicht geöffnet. Keine Uploads verfügbar.",
+      "es": "Steam no se está ejecutando, así que no se puede subir.",
+      "pt-BR": "Envio indisponível. O Steam não está em execução.",
+      "pl": "Steam nie jest uruchomiony, więc przesłanie nie jest możliwe.",
+      "ru": "Steam не работает. Загрузка недоступна.",
+      "tr": "Steam açık olmadığı için dosya yüklemesi yapılamıyor.",
+      "zh-CN": "Steam 未运行，因此无法上传。",
+      "ja": "Steamが起動していないため、アップロードができません。",
+      "ko": "Steam이 실행되고 있지 않아 업로드할 수 없습니다.",
+      "zh-TW": "未啟動 Steam，故無法進行上傳。",
+      "uk": "Клієнт Steam не запущено, тому завантаження неможливе."
+    }
+  },
+  "mods_no_picker": {
+    "_value": {
+      "en": "No file dialog is available here. Type or paste the path instead.",
+      "fr": "Il n'y a pas de boîte de dialogue de sélection de fichier. À la place, saisissez ou collez le chemin d'accès.",
+      "it": "Nessuna finestra informativa dei file disponibile. Digita manualmente o incolla il percorso.",
+      "de": "Kein Dateidialog verfügbar. Gib oder füge stattdessen den Pfad ein.",
+      "es": "No hay ningún cuadro de diálogo de archivo disponible. Escribe o pega la ruta en su lugar.",
+      "pt-BR": "Sem diálogo de arquivo disponível aqui. Digite ou cole o caminho.",
+      "pl": "Okno dialogowe wyboru pliku jest niedostępne. Zamiast tego wpisz lub wklej ścieżkę.",
+      "ru": "Диалоговое окно для выбора файла недоступно. Введите или вставьте путь вручную.",
+      "tr": "Burada dosya seçme penceresi bulunmuyor. O yüzden dizin adresini yaz veya yapıştır.",
+      "zh-CN": "此处不支持文件对话框，请直接输入或粘贴路径。",
+      "ja": "利用可能なファイルダイアログがありません。代わりにパスを入力するか、貼り付けてください。",
+      "ko": "파일 대화 상자를 사용할 수 없습니다. 대신 경로를 직접 입력하거나 붙여 넣으세요.",
+      "zh-TW": "無法在這裡開啟選擇檔案的對話方塊，請直接輸入或是貼上檔案路徑。",
+      "uk": "Діалог вибору файлу недоступний. Введіть або вставте шлях вручну."
+    }
+  },
+  "mods_selected": {
+    "_value": {
+      "en": "Selected",
+      "fr": "Sélectionné",
+      "it": "Selezionato",
+      "de": "Ausgewählt",
+      "es": "Seleccionado",
+      "pt-BR": "Selecionado",
+      "pl": "Wybrano",
+      "ru": "Выбрано",
+      "tr": "Seçildi",
+      "zh-CN": "已选",
+      "ja": "選択済み",
+      "ko": "선택됨",
+      "zh-TW": "已選定",
+      "uk": "Вибрано"
+    }
+  },
+  "mods_uploading": {
+    "_value": {
+      "en": "Uploading",
+      "fr": "Publication en cours",
+      "it": "Caricamento in corso",
+      "de": "Lädt hoch",
+      "es": "Subiendo",
+      "pt-BR": "Enviando",
+      "pl": "Przesyłanie",
+      "ru": "Загрузка",
+      "tr": "Yükleniyor",
+      "zh-CN": "正在上传",
+      "ja": "アップロード中",
+      "ko": "업로드 중",
+      "zh-TW": "上傳中",
+      "uk": "Завантаження"
+    }
+  },
+  "mods_item_id_title": {
+    "_value": {
+      "en": "Mod ID (optional)",
+      "fr": "Identifiant du mod (facultatif)",
+      "it": "ID mod (opzionale)",
+      "de": "Mod-ID (optional)",
+      "es": "ID del mod (opcional)",
+      "pt-BR": "ID da modificação (opcional)",
+      "pl": "ID modu (opcjonalne)",
+      "ru": "ID мода (необязательно)",
+      "tr": "MOD ID'si (isteğe bağlı)",
+      "zh-CN": "模组ID（可选）",
+      "ja": "モッドID（任意）",
+      "ko": "모드 ID (선택 사항)",
+      "zh-TW": "模組 ID（選填）",
+      "uk": "Ідентифікатор модифікації (необов’язково)"
+    }
+  },
+  "mods_status_downloading": {
+    "_value": {
+      "en": "Downloading {0}%",
+      "fr": "Téléchargement à {0} %",
+      "it": "Download {0}%",
+      "de": "Lädt runter {0}%",
+      "es": "Descargando {0} %",
+      "pt-BR": "Baixando {0}%",
+      "pl": "Pobieranie {0}%",
+      "ru": "Скачивание {0}%",
+      "tr": "İndiriliyor %{0}",
+      "zh-CN": "正在下载{0}%",
+      "ja": "ダウンドード中：{0}%",
+      "ko": "{0}% 다운로드 중",
+      "zh-TW": "下載中 {0}%",
+      "uk": "Завантаження {0}%"
+    }
+  },
+  "mods_status_pending": {
+    "_value": {
+      "en": "Waiting to download",
+      "fr": "En attente de téléchargement",
+      "it": "Download in attesa",
+      "de": "Warte auf Download",
+      "es": "Esperando descarga",
+      "pt-BR": "Esperando download",
+      "pl": "Oczekiwanie na pobranie",
+      "ru": "Ожидание скачивания",
+      "tr": "İndirme bekleniyor",
+      "zh-CN": "正在等待下载",
+      "ja": "ダウンロード待ち中",
+      "ko": "다운로드 대기 중",
+      "zh-TW": "準備下載",
+      "uk": "Очікування завантаження"
+    }
+  },
+  "mods_status_not_downloaded": {
+    "_value": {
+      "en": "Not downloaded",
+      "fr": "Téléchargement non effectué",
+      "it": "Non scaricato",
+      "de": "Nicht heruntergeladen",
+      "es": "No descargado",
+      "pt-BR": "Não baixado",
+      "pl": "Nie pobrano",
+      "ru": "Не скачано",
+      "tr": "İndirilmedi",
+      "zh-CN": "未下载",
+      "ja": "ダウンロード未完",
+      "ko": "다운로드되지 않음",
+      "zh-TW": "尚未下載",
+      "uk": "Не завантажено"
+    }
+  },
+  "mods_status_update": {
+    "_value": {
+      "en": "Update pending",
+      "fr": "Mise à jour en attente",
+      "it": "Aggiornamento in attesa",
+      "de": "Ausstehendes Update",
+      "es": "Actualización pendiente",
+      "pt-BR": "Atualização pendente",
+      "pl": "Oczekująca aktualizacja",
+      "ru": "Ожидает обновления",
+      "tr": "Güncelleme bekleniyor",
+      "zh-CN": "待更新",
+      "ja": "更新中",
+      "ko": "업데이트 대기 중",
+      "zh-TW": "待更新",
+      "uk": "Оновлення в черзі"
+    }
+  },
+  "mods_status_not_loaded": {
+    "_value": {
+      "en": "Downloaded, reload to play",
+      "fr": "Téléchargement effectué, actualisez pour jouer",
+      "it": "Scaricato, pronto all'uso",
+      "de": "Heruntergeladen, neu laden zum Spielen",
+      "es": "Descargado, recarga para jugar",
+      "pt-BR": "Baixado. Recarregue para jogar.",
+      "pl": "Pobrano, wczytaj ponownie, by zagrać",
+      "ru": "Скачано, перезагрузите для игры",
+      "tr": "İndirme tamamlandı, oynamak için yeniden yükle",
+      "zh-CN": "已下载，重新加载即可游玩",
+      "ja": "ダウンロード済み、プレイを開始するには再度読み込んでください",
+      "ko": "다운로드됨, 새로고침 후 플레이 가능",
+      "zh-TW": "已下載，只要重新載入遊戲，就可以開始遊玩了",
+      "uk": "Завантажено, потрібен перезапуск"
+    }
+  },
+  "mods_status_unsubscribed": {
+    "_value": {
+      "en": "Unsubscribed, reload to remove",
+      "fr": "Désabonné, actualisez pour retirer",
+      "it": "Sottoscrizione annullata, ricarica per rimuoverla",
+      "de": "Abonnement entfernt, neu laden zum Entfernen",
+      "es": "Suscripción cancelada, recarga para eliminar",
+      "pt-BR": "Inscrição cancelada. Recarregue para remover.",
+      "pl": "Zrezygnowano z subskrypcji, wczytaj ponownie, by usunąć",
+      "ru": "Отписано, перезагрузите для удаления",
+      "tr": "Abonelikten çıkıldı, kaldırmak için yeniden yükle",
+      "zh-CN": "已退订，重新加载即可移除",
+      "ja": "サブスクリプション解除済み：再度読み込むと削除されます",
+      "ko": "구독 해제됨, 새로고침 후 제거",
+      "zh-TW": "已取消訂閱，只要重新載入遊戲，就可以將其移除了",
+      "uk": "Підписку скасовано, перезавантажте для видалення"
+    }
+  },
+  "mods_load_new": {
+    "_value": {
+      "en": "RELOAD",
+      "fr": "ACTUALISER",
+      "it": "RICARICA",
+      "de": "NEU LADEN",
+      "es": "RECARGAR",
+      "pt-BR": "RECARREGAR",
+      "pl": "WCZYTAJ PONOWNIE",
+      "ru": "ПЕРЕЗАГРУЗИТЬ",
+      "tr": "YENİDEN YÜKLE",
+      "zh-CN": "重新加载",
+      "ja": "再読み込み",
+      "ko": "새로고침",
+      "zh-TW": "重新載入",
+      "uk": "ПЕРЕЗАВАНТАЖЕННЯ"
+    }
+  },
+  "mods_loading": {
+    "_value": {
+      "en": "Reloading the Workshop characters...",
+      "fr": "Actualisation des personnages du Workshop…",
+      "it": "Ricaricamento dei personaggi del Workshop...",
+      "de": "Lädt Workshop-Charaktere neu ...",
+      "es": "Recargando los personajes del Workshop...",
+      "pt-BR": "Recarregando personagens da Oficina...",
+      "pl": "Ponowne wczytywanie bohaterów z Warsztatu...",
+      "ru": "Перезагрузка персонажей мастерской...",
+      "tr": "Atölye karakterleri yeniden yükleniyor…",
+      "zh-CN": "正在重新加载创意工坊角色……",
+      "ja": "ワークショップのキャラクターを読み込んでいます…",
+      "ko": "창작마당 캐릭터 새로고침 중...",
+      "zh-TW": "正在重新載入工作坊角色⋯",
+      "uk": "Триває перезавантаження персонажів у Майстерні..."
+    }
+  },
+  "mods_status_unsubscribed_done": {
+    "_value": {
+      "en": "Unsubscribed",
+      "fr": "Désabonné",
+      "it": "Sottoscrizione annullata",
+      "de": "Abonnement entfernt",
+      "es": "Suscripción cancelada",
+      "pt-BR": "Inscrição cancelada",
+      "pl": "Zrezygnowano z subskrypcji",
+      "ru": "Отписано",
+      "tr": "Abonelikten çıkıldı",
+      "zh-CN": "已退订",
+      "ja": "サブスクリプション解除済み",
+      "ko": "구독 해제됨",
+      "zh-TW": "已取消訂閱",
+      "uk": "Підписку скасовано"
+    }
+  },
+  "mods_reload_changes": {
+    "_value": {
+      "en": "Since the characters were loaded: {0} downloaded, {1} unsubscribed",
+      "fr": "Depuis le chargement des personnages : {0} téléchargé(s), {1} désabonné(s)",
+      "it": "Da quando sono stati caricati i personaggi: download {0}, sottoscrizioni annullate {1}",
+      "de": "Seit Charaktere geladen wurden: {0} heruntergeladen, {1} Abonnement(s) entfernt",
+      "es": "Desde que se cargaron los personajes: descargas ({0}), suscripciones canceladas ({1})",
+      "pt-BR": "Desde que os personagens foram carregados: Baixados - {0}, Inscrições canceladas - {1}",
+      "pl": "Od momentu wczytania bohaterów: pobrania: {0}, rezygnacje z subskrypcji: {1}",
+      "ru": "С момента загрузки персонажей: скачано — {0}, отписано — {1}",
+      "tr": "Karakterler yüklendikten bu yana: {0} indirme, {1} abonelikten çıkma",
+      "zh-CN": "自角色上次加载后：{0}已下载，{1}已退订",
+      "ja": "キャラクターの読み込み完了後のダウンロード数：{0}\nサブスクリプション解除数：{1}",
+      "ko": "캐릭터를 불러온 후 변경 사항: {0}개 다운로드됨, {1}개 구독 해제됨",
+      "zh-TW": "自載入了這個角色以來：有 {0} 位玩家下載了這個角色，有 {1} 位玩家取消訂閱了這個角色",
+      "uk": "Після завантаження персонажів: отримано — {0}, підписок скасовано — {1}"
+    }
+  },
+  "mods_unsubscribe_confirm": {
+    "_value": {
+      "en": "Unsubscribe from this item?",
+      "fr": "Se désabonner de cet objet ?",
+      "it": "Vuoi rimuovere la sottoscrizione per questo elemento?",
+      "de": "Abonnement entfernen?",
+      "es": "¿Cancelar la suscripción a este elemento?",
+      "pt-BR": "Cancelar inscrição neste item?",
+      "pl": "Przestać subskrybować ten przedmiot?",
+      "ru": "Отписаться от этого объекта?",
+      "tr": "Bu ögenin aboneliğinden çık",
+      "zh-CN": "是否退订此物品？",
+      "ja": "このアイテムのサブスクリプションを解除しますか？",
+      "ko": "이 아이템의 구독을 해제하시겠습니까?",
+      "zh-TW": "確定要取消訂閱這個項目嗎？",
+      "uk": "Скасувати підписку на цей предмет?"
+    }
+  },
+  "options_announcer": {
+    "_value": {
+      "en": "Announcer (Menu)",
+      "fr": "ANNONCEUR (Menu)",
+      "it": "Annunciatore (Menu)",
+      "de": "Sprecher (Menü)",
+      "es": "Narrador (menú)",
+      "pt-BR": "Locução (Menu)",
+      "pl": "Narrator (menu)",
+      "ru": "Диктор (меню)",
+      "tr": "Seslendirmen (Menü)",
+      "zh-CN": "播报员（菜单）",
+      "ja": "アナウンサー（メニュー）",
+      "ko": "아나운서(메뉴)",
+      "zh-TW": "解說員（選單）",
+      "uk": "Диктор (Меню)"
+    }
+  },
+  "options_announcer_volume": {
+    "_value": {
+      "en": "Voice volume",
+      "fr": "Volume des voix",
+      "it": "Volume voce",
+      "de": "Sprachlautstärke",
+      "es": "Volumen de voz",
+      "pt-BR": "Volume da voz",
+      "pl": "Głośność głosu",
+      "ru": "Громкость голоса",
+      "tr": "Konuşma ses seviyesi",
+      "zh-CN": "音量",
+      "ja": "音声音量",
+      "ko": "음성 볼륨",
+      "zh-TW": "語音音量",
+      "uk": "Гучність голосу"
+    }
+  },
+  "scutusSelector_title": {
+    "_value": {
+      "en": "Shield Selector",
+      "fr": "Sélectionneur de bouclier",
+      "it": "Selezione scudo",
+      "de": "Schildauswahl",
+      "es": "Selector de escudo",
+      "pt-BR": "Seleção de escudo",
+      "pl": "Wybór tarczy",
+      "ru": "Выбор щита",
+      "tr": "Kalkan Seçici",
+      "zh-CN": "护盾选择器",
+      "ja": "シールドセレクター",
+      "ko": "방패 선택기",
+      "zh-TW": "護盾選擇工具",
+      "uk": "Вибір щита"
+    }
+  },
+  "options_announcer_gameplay": {
+    "_value": {
+      "en": "Announcer (Game)",
+      "fr": "ANNONCEUR (Jeu)",
+      "it": "Annunciatore (Gioco)",
+      "de": "Sprecher (Spiel)",
+      "es": "Narrador (partida)",
+      "pt-BR": "Locução (Jogo)",
+      "pl": "Narrator (gra)",
+      "ru": "Диктор (игра)",
+      "tr": "Seslendirmen (Oyun)",
+      "zh-CN": "播报员（游戏）",
+      "ja": "アナウンサー（ゲーム）",
+      "ko": "아나운서(게임)",
+      "zh-TW": "解說員（遊戲中）",
+      "uk": "Диктор (Гра)"
+    }
+  },
+  "credits_announcer_game": {
+    "_value": {
+      "en": "GAME ANNOUNCER VO",
+      "fr": "ANNONCEUR DE JEU VO",
+      "it": "DOPPIAGGIO ANNUNCIATORE GIOCO",
+      "de": "SPRECHER (SPIEL)",
+      "es": "VOZ DEL NARRADOR DE LA PARTIDA",
+      "pt-BR": "LOCUÇÃO DO JOGO",
+      "pl": "LEKTOR W GRZE",
+      "ru": "ГОЛОС ДИКТОРА В ИГРЕ",
+      "tr": "OYUN SESLENDİRMENİ",
+      "zh-CN": "游戏播报员配音",
+      "ja": "ゲームアナウンサー音声",
+      "ko": "게임 아나운서 음성",
+      "zh-TW": "遊戲解說員",
+      "uk": "ДИКТОР"
+    }
+  },
+  "joyConsAttached_title": {
+    "_value": {
+      "en": "Joy-Con attached",
+      "fr": "Joy-Con attaché",
+      "it": "Joy-Con collegato",
+      "de": "Joy-Con angeschlossen",
+      "es": "Mandos Joy-Con encajados",
+      "pt-BR": "Joy-Con conectado",
+      "pl": "Podłączono Joy-Con",
+      "ru": "Joy-Con прикреплён",
+      "tr": "Joy-Con bağlı",
+      "zh-CN": "Joy-Con已装上",
+      "ja": "Joy-Con接続あり",
+      "ko": "Joy-Con이 본체에 장착되어 있습니다",
+      "zh-TW": "已安裝好 Joy-Con",
+      "uk": "Joy-Con під’єднано"
+    }
+  },
+  "joyConsAttached_desc": {
+    "_value": {
+      "en": "Please detach the Joy-Con from the console to continue playing co-op.",
+      "fr": "Veuillez détacher le Joy-Con de la console pour continuer à jouer en coop.",
+      "it": "Scollega il Joy-Con dalla console per continuare a giocare in modalità cooperativa.",
+      "de": "Bitte entferne den Joy-Con von der Konsole, um weiter im Koop zu spielen.",
+      "es": "Desencaja los mandos Joy-Con de la consola para continuar jugando en cooperativo.",
+      "pt-BR": "Desconecte o Joy-Con do console para continuar jogando o modo cooperativo.",
+      "pl": "Odłącz Joy-Con od konsoli, aby kontynuować grę w trybie kooperacji.",
+      "ru": "Открепите Joy-Con от консоли, чтобы продолжить совместную игру.",
+      "tr": "Eşli oynamaya devam etmek için lütfen Joy-Con'u konsoldan çıkar.",
+      "zh-CN": "请从主机上取下Joy-Con以继续游玩合作模式。",
+      "ja": "マルチプレイを続行するには、本体からJoy-Conの接続を解除してください。",
+      "ko": "계속 코옵 모드로 플레이하려면 본체에서 Joy-Con을 분리해 주세요.",
+      "zh-TW": "請將 Joy-Con 從主機上取下，以繼續遊玩合作模式。",
+      "uk": "Від’єднайте Joy-Con від консолі, щоб продовжити гру в кооперативі."
+    }
+  },
+  "options_showHelpers": {
+    "_value": {
+      "en": "Show menu helpers",
+      "fr": "Afficher les aides de menu",
+      "it": "Mostra gli aiuti nel menu",
+      "de": "Menü-Hilfen anzeigen",
+      "es": "Mostrar ayuda en menús",
+      "pt-BR": "Mostrar descrições de menu",
+      "pl": "Pokaż asystenta menu",
+      "ru": "Показывать вспомогательные элементы меню",
+      "tr": "Menü ipuçlarını göster",
+      "zh-CN": "显示菜单帮助",
+      "ja": "メニューヘルプを表示",
+      "ko": "메뉴 조작 안내 표시",
+      "zh-TW": "顯示選單輔助提示",
+      "uk": "Показувати підказки меню"
+    }
+  },
+  "stageSelection_baseGame": {
+    "_value": {
+      "en": "Base Game",
+      "fr": "Jeu de base",
+      "it": "Gioco di base",
+      "de": "Basisspiel",
+      "es": "Juego base",
+      "pt-BR": "Jogo base",
+      "pl": "Gra podstawowa",
+      "ru": "Базовая игра",
+      "tr": "Ana Oyun",
+      "zh-CN": "游戏本体",
+      "ja": "本編",
+      "ko": "기본 게임",
+      "zh-TW": "遊戲本體",
+      "uk": "Основна гра"
+    }
+  },
+  "stageSelection_expansions": {
+    "_value": {
+      "en": "Expansions",
+      "fr": "Extensions",
+      "it": "Espansioni",
+      "de": "Erweiterungen",
+      "es": "Expansiones",
+      "pt-BR": "Expansões",
+      "pl": "Rozszerzenia",
+      "ru": "Расширения",
+      "tr": "Genişlemeler",
+      "zh-CN": "拓展内容",
+      "ja": "追加コンテンツ",
+      "ko": "확장 콘텐츠",
+      "zh-TW": "擴充內容",
+      "uk": "Розширення"
+    }
+  },
+  "workshopItemDownload_title": {
+    "_value": {
+      "en": "Downloading Character",
+      "fr": "Downloading Character",
+      "it": "Downloading Character",
+      "de": "Downloading Character",
+      "es": "Downloading Character",
+      "pt-BR": "Downloading Character",
+      "pl": "Downloading Character",
+      "ru": "Downloading Character",
+      "tr": "Downloading Character",
+      "zh-CN": "Downloading Character",
+      "ja": "Downloading Character",
+      "ko": "Downloading Character",
+      "zh-TW": "Downloading Character",
+      "uk": "Downloading Character"
+    }
+  },
+  "workshopItemDownload_desc": {
+    "_value": {
+      "en": "Downloading a teammate's custom character from the Steam Workshop. Please wait...",
+      "fr": "Downloading a teammate's custom character from the Steam Workshop. Please wait...",
+      "it": "Downloading a teammate's custom character from the Steam Workshop. Please wait...",
+      "de": "Downloading a teammate's custom character from the Steam Workshop. Please wait...",
+      "es": "Downloading a teammate's custom character from the Steam Workshop. Please wait...",
+      "pt-BR": "Downloading a teammate's custom character from the Steam Workshop. Please wait...",
+      "pl": "Downloading a teammate's custom character from the Steam Workshop. Please wait...",
+      "ru": "Downloading a teammate's custom character from the Steam Workshop. Please wait...",
+      "tr": "Downloading a teammate's custom character from the Steam Workshop. Please wait...",
+      "zh-CN": "Downloading a teammate's custom character from the Steam Workshop. Please wait...",
+      "ja": "Downloading a teammate's custom character from the Steam Workshop. Please wait...",
+      "ko": "Downloading a teammate's custom character from the Steam Workshop. Please wait...",
+      "zh-TW": "Downloading a teammate's custom character from the Steam Workshop. Please wait...",
+      "uk": "Downloading a teammate's custom character from the Steam Workshop. Please wait..."
+    }
+  },
+  "workshopItemDownloadFailed_desc": {
+    "_value": {
+      "en": "A teammate's custom character couldn't be downloaded from the Steam Workshop. They'll need to pick another character.",
+      "fr": "A teammate's custom character couldn't be downloaded from the Steam Workshop. They'll need to pick another character.",
+      "it": "A teammate's custom character couldn't be downloaded from the Steam Workshop. They'll need to pick another character.",
+      "de": "A teammate's custom character couldn't be downloaded from the Steam Workshop. They'll need to pick another character.",
+      "es": "A teammate's custom character couldn't be downloaded from the Steam Workshop. They'll need to pick another character.",
+      "pt-BR": "A teammate's custom character couldn't be downloaded from the Steam Workshop. They'll need to pick another character.",
+      "pl": "A teammate's custom character couldn't be downloaded from the Steam Workshop. They'll need to pick another character.",
+      "ru": "A teammate's custom character couldn't be downloaded from the Steam Workshop. They'll need to pick another character.",
+      "tr": "A teammate's custom character couldn't be downloaded from the Steam Workshop. They'll need to pick another character.",
+      "zh-CN": "A teammate's custom character couldn't be downloaded from the Steam Workshop. They'll need to pick another character.",
+      "ja": "A teammate's custom character couldn't be downloaded from the Steam Workshop. They'll need to pick another character.",
+      "ko": "A teammate's custom character couldn't be downloaded from the Steam Workshop. They'll need to pick another character.",
+      "zh-TW": "A teammate's custom character couldn't be downloaded from the Steam Workshop. They'll need to pick another character.",
+      "uk": "A teammate's custom character couldn't be downloaded from the Steam Workshop. They'll need to pick another character."
+    }
+  },
+  "workshopItemSharedFailed_desc": {
+    "_value": {
+      "en": "A teammate couldn't download this character. Pick another one.",
+      "fr": "A teammate couldn't download this character. Pick another one.",
+      "it": "A teammate couldn't download this character. Pick another one.",
+      "de": "A teammate couldn't download this character. Pick another one.",
+      "es": "A teammate couldn't download this character. Pick another one.",
+      "pt-BR": "A teammate couldn't download this character. Pick another one.",
+      "pl": "A teammate couldn't download this character. Pick another one.",
+      "ru": "A teammate couldn't download this character. Pick another one.",
+      "tr": "A teammate couldn't download this character. Pick another one.",
+      "zh-CN": "A teammate couldn't download this character. Pick another one.",
+      "ja": "A teammate couldn't download this character. Pick another one.",
+      "ko": "A teammate couldn't download this character. Pick another one.",
+      "zh-TW": "A teammate couldn't download this character. Pick another one.",
+      "uk": "A teammate couldn't download this character. Pick another one."
     }
   }
 }

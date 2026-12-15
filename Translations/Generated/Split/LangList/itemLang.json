@@ -2668,9 +2668,9 @@
         "Fiebersenker",
         "Antipirético",
         "Antipirético",
-        "Lek przeciwgorączkowy",
+        "Paracetamol",
         "Жаропонижающее",
-        "Ateş Düşürücü",
+        "Antipiretik",
         "退烧药",
         "解熱剤",
         "해열제",
@@ -2680,38 +2680,56 @@
     },
     "description": {
       "_value": [
-        "Allows you to buy the Fever PowerUp.",
-        "Vous permet d'acheter le bonus Il est l'or.",
-        "Ti permette di acquistare il potenziamento Febbre.",
-        "Ermöglicht dir den Kauf des Fieber-Power-ups.",
-        "Te permite comprar la mejora fiebre.",
-        "Permite comprar o aprimoramento Febre.",
+        "Allows to buy the Fever PowerUp.",
+        "Vous permet d'acheter le bonus Fièvre.",
+        "Permette di acquistare il potenziamento Febbre.",
+        "Ermöglicht den Kauf des Fieber-Power-ups.",
+        "Permite comprar la mejora fiebre.",
+        "Permite comprar o Aprimoramento Febre.",
         "Pozwala na zakup wzmocnienia Gorączka.",
-        "Позволяет приобрести усиление «Лихорадка».",
-        "Kasırga Güçlendirmesi'ni satın almana olanak sağlar.",
+        "Позволяет купить усиление «Лихорадка».",
+        "Kasırga Güçlendirmesi satın almanı sağlar.",
         "可以购买强化：狂热。",
-        "フィーバー・パワーアップを購入できるようになる。",
+        "フィーバー・パワーアップが購入できるようになる。",
         "피버 강화를 구매할 수 있습니다.",
         "讓你可以購買強化選項：狂潮。",
-        "Дозволяє придбати посилення «Лихоманка»"
+        "Дозволяє придбати посилення «Лихоманка»."
       ]
     },
     "achievementTips": {
       "_value": [
         "Fever PowerUp.",
-        "Bonus Il est l'or.",
+        "Bonus Fièvre.",
         "Potenziamento Febbre.",
-        "Fieber-Power-up",
+        "Fieber-Power-up.",
         "Mejora fiebre.",
         "Aprimoramento Febre.",
         "Wzmocnienie Gorączka.",
-        "Усиление «Лихорадка»",
+        "Усиление «Лихорадка».",
         "Kasırga Güçlendirmesi.",
         "强化：狂热。",
         "フィーバー・パワーアップ。",
         "피버 강화.",
         "強化：狂潮。",
-        "Підсилення «Лихоманка»"
+        "Посилення «Лихоманка»."
+      ]
+    },
+    "tips": {
+      "_value": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
       ]
     }
   },
@@ -5754,6 +5772,416 @@
         "붉은 달 장원의 지도입니다.",
         "紅月莊園的地圖。",
         "Мапа Замку Червоного Місяця."
+      ]
+    }
+  },
+  "RELIC_JET": {
+    "name": {
+      "_value": [
+        "Chaos Jet",
+        "Jais du chaos",
+        "Getto caotico",
+        "Chaosgagat",
+        "Azabache del caos",
+        "Azeviche do Caos",
+        "Kamień chaosu",
+        "Агат хаоса",
+        "Kara Kaos Kehribarı",
+        "混沌黑玉",
+        "カオスジェット",
+        "카오스 제트",
+        "混沌黑玉",
+        "Гагат Хаосу"
+      ]
+    },
+    "description": {
+      "_value": [
+        "Allows Real Trio to morph when reaching Level 80.",
+        "Permet au Véritable trio de fusionner lorsqu'il atteint le niveau 80.",
+        "Permette a Real Trio di trasformarsi quando raggiunge il livello 80.",
+        "Ermöglicht dem echten Trio die Verwandlung ab Level 80.",
+        "Permite que el trío real se transforme al alcanzar el nivel 80.",
+        "Permite que Real Trio se transforme ao alcançar o nível 80.",
+        "Umożliwia Prawdziwemu trio przekształcenie się po osiągnięciu 80. poziomu.",
+        "Позволяет Настоящему Трио изменить форму по достижении 80-го уровня.",
+        "Seviye 80'e ulaştığında Efsane Üçlü'nün dönüşmesini sağlar.",
+        "真三人组在达到80级时可以变身。",
+        "80レベルに到達すると、リアルトリオが進化可能になる。",
+        "레벨 80에 도달하면 리얼 트리오가 변신할 수 있습니다.",
+        "正港三人組在達到 80 級後可以變身。",
+        "Дозволяє Реальній трійці змінювати форму на 80-му рівні."
+      ]
+    },
+    "achievementTips": {
+      "_value": [
+        "One Disserting Angel.",
+        "Un ange rebelle.",
+        "Un angelo dissertatore.",
+        "Eingeflügelter Engel.",
+        "Ángel de una sola disertación.",
+        "Anjo de Uma Só Tese.",
+        "Jeden anioł niezgody.",
+        "Ангел-диссидент.",
+        "Bir Nutukçu Melek.",
+        "一言天使。",
+        "孤独な論争の天使。",
+        "디서팅 엔젤 하나.",
+        "論證天使。",
+        "Один янгол-філософ."
+      ]
+    },
+    "tips": {
+      "_value": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "RELIC_MPSHOUT": {
+    "name": {
+      "_value": [
+        "MP Shout",
+        "MP Shout",
+        "Grido MP",
+        "MP Shout",
+        "Grito MP",
+        "MP Shout",
+        "MP Shout",
+        "Мегакрик",
+        "MP Shout",
+        "MP啸啸",
+        "MPシャウト",
+        "MP 샤우트",
+        "尬廣大聲公",
+        "Крик МП"
+      ]
+    },
+    "description": {
+      "_value": [
+        "Enables the Announcer.",
+        "Active l'annonceur.",
+        "Attiva l'Annunciatore.",
+        "Aktiviert den Sprecher.",
+        "Activa al narrador.",
+        "Ativa a locução.",
+        "Aktywuje Narratora.",
+        "Включает Диктора.",
+        "Seslendirmen'i etkinleştirir.",
+        "启用播报员。",
+        "アナウンサーを有効にする。",
+        "아나운서를 활성화합니다.",
+        "啟用「解說員」的選項。",
+        "Вмикає диктора."
+      ]
+    },
+    "achievementTips": {
+      "_value": [
+        "Announcer option.",
+        "Option d'annonceur.",
+        "Opzioni dell'Annunciatore.",
+        "Sprecher-Option.",
+        "Opción de narrador.",
+        "Opção de locução.",
+        "Opcja Narratora.",
+        "Опция «Диктор».",
+        "Seslendirmen seçeneği.",
+        "播报员选项。",
+        "アナウンサーオプション。",
+        "아나운서 옵션.",
+        "解說員的選項。",
+        "Налаштування диктора."
+      ]
+    }
+  },
+  "SCUTUS_OMEGA": {
+    "name": {
+      "_value": [
+        "Omega Shield",
+        "Bouclier Oméga",
+        "Scudo omega",
+        "Omegaschild",
+        "Escudo omega",
+        "Escudo Ômega",
+        "Tarcza Omegi",
+        "Омега-щит",
+        "Omega Kalkanı",
+        "欧米伽护盾",
+        "オメガシールド",
+        "오메가 실드",
+        "歐米茄之盾",
+        "Омега-щит"
+      ]
+    },
+    "description": {
+      "_value": [
+        "Dramatically named shield temporarily blocks enemy projectiles.",
+        "Bouclier au nom dramatique qui bloque temporairement les projectiles ennemis.",
+        "Scudo con un nome altisonante che blocca temporaneamente i proiettili nemici.",
+        "Ein Schild mit dramatischem Namen, der vorübergehend gegnerische Geschosse blockt.",
+        "Escudo de nombre dramático que bloquea temporalmente los proyectiles enemigos.",
+        "Escudo com nome dramático que bloqueia temporariamente projéteis de inimigos.",
+        "Tarcza o dramatycznej nazwie tymczasowo blokuje pociski wroga.",
+        "Щит с пафосным названием, который временно блокирует вражеские снаряды.",
+        "Etkileyici bir ismi olan bu kalkan, düşmanların attığı fırlatılabilirleri geçici olarak engeller.",
+        "名字响亮的护盾，可暂时格挡敌方飞射物。",
+        "敵の発射物を一時的に防ぐことができる、仰々しい名前のシールド。",
+        "이름부터 거창한 방패가 일시적으로 적 투사체를 막습니다.",
+        "一個名字很戲劇化的護盾，能夠讓你暫時擋下敵人的投射物。",
+        "Щит із гучним іменем. Тимчасово блокує ворожі снаряди."
+      ]
+    },
+    "achievementTips": {
+      "_value": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "SCUTUS_HILBERT": {
+    "name": {
+      "_value": [
+        "Hilbert Shield",
+        "Bouclier Hilbert",
+        "Scudo Hilbert",
+        "Hilbert-Schild",
+        "Escudo de Hilbert",
+        "Escudo de Hilbert",
+        "Tarcza Hilberta",
+        "Щит Гильберта",
+        "Hilbert Kalkanı",
+        "希尔伯特护盾",
+        "ヒルベルトシールド",
+        "힐베르트 실드",
+        "希爾柏特之盾",
+        "Щит Ґілберта"
+      ]
+    },
+    "description": {
+      "_value": [
+        "Scientific shield temporarily repels alleged ghostly enemies.",
+        "Bouclier scientifique qui repousse temporairement les ennemis fantomatiques.",
+        "Scudo scientifico che blocca temporaneamente i presunti nemici spettrali.",
+        "Hoch wissenschaftlicher Schild, der angebliche gegnerische Geister vorübergehend abstößt.",
+        "Escudo científico que repele temporalmente a los supuestos enemigos fantasmales.",
+        "Escudo com nome científico que repele temporariamente supostos inimigos fantasmas.",
+        "Naukowa tarcza tymczasowo odstrasza rzekomo upiornych wrogów.",
+        "Научный щит, который временно отгоняет возможных призрачных врагов.",
+        "Bu bilimsel kalkan sözde hayalet düşmanları geçici olarak püskürtür.",
+        "相信科学的护盾，可暂时击退所谓的幽灵敌人。",
+        "ゴースト系とされる敵を一時的に撃退できる、科学のシールド。",
+        "과학적인 방패가 유령으로 추정되는 적을 일시적으로 밀어냅니다.",
+        "一個乍聽之下很科學的護盾，能夠讓你暫時擊退沒意外是幽靈的敵人。",
+        "Наукова розробка. Тимчасово відштовхує так званих примарних ворогів."
+      ]
+    },
+    "achievementTips": {
+      "_value": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "SCUTUS_GRASS": {
+    "name": {
+      "_value": [
+        "Grass Crest Shield",
+        "Bouclier Grass Crest",
+        "Scudo Grass Crest",
+        "Grass Crest Shield",
+        "Escudo de emblema de hierba",
+        "Escudo de Grass Crest",
+        "Tarcza Grass Crest",
+        "Травяной герб-щит",
+        "Grass Crest Shield",
+        "格拉斯·克雷斯特盾",
+        "グラスクレスト・シールド",
+        "그래스 크레스트 실드",
+        "草紋盾",
+        "Трав’яний щит"
+      ]
+    },
+    "description": {
+      "_value": [
+        "Relaxing shield temporarily slows enemies down.",
+        "Bouclier relaxant qui ralentit temporairement les ennemis.",
+        "Scudo rilassante che rallenta temporaneamente i nemici.",
+        "Ein entspannender Schild, der Gegner vorübergehend verlangsamt.",
+        "Escudo relajante que ralentiza temporalmente a los enemigos.",
+        "Escudo relaxante que causa lentidão temporária em inimigos.",
+        "Relaksująca tarcza tymczasowo spowalnia wrogów.",
+        "Успокаивающий щит, который временно замедляет врагов.",
+        "Bu iç ferahlatan kalkan geçici olarak düşmanları yavaşlatır.",
+        "令人放松的护盾，可暂时使敌人减速。",
+        "敵の動きを一時的に遅くしてくれる、リラックス系シールド。",
+        "느긋한 방패가 일시적으로 적의 속도를 늦춥니다.",
+        "一個讓人感到放鬆的護盾，能夠暫時減緩敵人的移動速度。",
+        "Щит спокою. Тимчасово вповільнює ворогів."
+      ]
+    },
+    "achievementTips": {
+      "_value": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "SCUTUS_AT": {
+    "name": {
+      "_value": [
+        "AT Shield",
+        "Bouclier AT",
+        "Scudo AT",
+        "AT-Schild",
+        "Escudo AT",
+        "Escudo AT",
+        "Tarcza AT",
+        "ПТ-щит",
+        "AT Kalkanı",
+        "AT护盾",
+        "ATシールド",
+        "AT 실드",
+        "AT 力場護盾",
+        "АТ-щит"
+      ]
+    },
+    "description": {
+      "_value": [
+        "Traumatic shield temporarily pushes enemies away at fixed intervals.",
+        "Bouclier traumatique qui repousse temporairement les ennemis à intervalles réguliers.",
+        "Scudo traumatico che respinge temporaneamente i nemici a intervalli regolari.",
+        "Traumaverursachender Schild, der Gegner vorübergehend in bestimmten Abständen zurückstößt.",
+        "Escudo traumático que empuja temporalmente a los enemigos a intervalos fijos.",
+        "Escudo traumático que afasta inimigos temporariamente em intervalos fixos.",
+        "Traumatyczna tarcza tymczasowo odpycha wrogów w stałych odstępach czasu.",
+        "Травмирующий щит, который временно отталкивает врагов через равные промежутки времени.",
+        "Bu travmatik kalkan, düşmanları belirli aralıklarla geçici olarak iter.",
+        "激发创伤的护盾，每隔一段时间可暂时推开敌人。",
+        "一定の間隔で敵を一時的に押し返す、トラウマ系シールド。",
+        "트라우마를 일으키는 방패가 일정한 간격으로 적을 일시적으로 밀어냅니다.",
+        "一個在大家心裡留下嚴重創傷的護盾，能夠每隔固定一段時間暫時擊退敵人。",
+        "Щит травми. Тимчасово відштовхує ворогів через певні проміжки часу."
+      ]
+    },
+    "achievementTips": {
+      "_value": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "RELIC_MAP_BD": {
+    "name": {
+      "_value": [
+        "Biggus Discus Map",
+        "Carte de Biggus Discus",
+        "Mappa di Biggus Discus",
+        "Karte von Biggus Discus",
+        "Mapa de Biggus Discus",
+        "Mapa do Biggus Discus",
+        "Mapa Biggus Discus",
+        "Карта Биггус-Дискуса",
+        "Biggus Discus Haritası",
+        "比格迪克斯地图",
+        "大円盤マップ",
+        "비거스 디스커스 지도",
+        "巨碟舞廳的地圖",
+        "Мапа Великого Дискача"
+      ]
+    },
+    "description": {
+      "_value": [
+        "Displays a detailed map when in Biggus Discus.",
+        "Affiche une carte détaillée de Biggus Discus.",
+        "Mostra una piantina dettagliata quando sei a Biggus Discus.",
+        "Zeigt eine detaillierte Karte an, wenn du dich in Biggus Discus befindest.",
+        "Muestra un mapa detallado en Biggus Discus.",
+        "Exibe um mapa detalhado quando estiver no Biggus Discus.",
+        "Wyświetla szczegółową mapę w Biggus Discus.",
+        "Отображает подробную карту в Биггус-Дискусе.",
+        "Biggus Discus'tayken ayrıntılı bir haritayı gösterir.",
+        "身处比格迪克斯时会显示详细的地图。",
+        "大円盤の詳細な地図を表示する。",
+        "비거스 디스커스에 있을 때 상세 지도를 표시합니다.",
+        "身處在巨碟舞廳裡時，這份詳盡的地圖可以帶給你方向與指引。",
+        "Показує деталізовану мапу, коли ви у Великому Дискачі."
+      ]
+    },
+    "achievementTips": {
+      "_value": [
+        "Biggus Discus Map.",
+        "Carte de Biggus Discus.",
+        "Mappa di Biggus Discus.",
+        "Karte von Biggus Discus.",
+        "Mapa de Biggus Discus.",
+        "Mapa do Biggus Discus.",
+        "Mapa Biggus Discus.",
+        "Карта Биггус-Дискуса",
+        "Biggus Discus Haritası.",
+        "比格迪克斯地图。",
+        "大円盤マップ。",
+        "비거스 디스커스 지도.",
+        "巨碟舞廳的地圖。",
+        "Мапа Великого Дискача."
       ]
     }
   }
