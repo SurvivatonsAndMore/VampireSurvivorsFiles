@@ -16629,7 +16629,13 @@
         "offsetY": 12
       },
       "skipCredits": true,
-      "bInclude": false
+      "bIndex": 187,
+      "bInclude": true,
+      "bName": "Sir Tristevere",
+      "bDesc": " ",
+      "bPlaces": [
+        "EX_SCUTUM"
+      ]
     }
   ],
   "EX_TRISTE_KNIGHT": [
@@ -16691,7 +16697,41 @@
         "offsetY": 12
       },
       "skipCredits": true,
-      "bInclude": false
+      "bIndex": 188,
+      "bInclude": true,
+      "bName": "Chestello",
+      "bDesc": " ",
+      "bPlaces": [
+        "EX_SCUTUM"
+      ]
+    }
+  ],
+  "EX_BOSS_CICOVA": [
+    {
+      "level": 1,
+      "maxHp": 1,
+      "speed": 0,
+      "power": 0,
+      "knockback": 0,
+      "maxKnockback": 0,
+      "deathKB": 0,
+      "xp": 0,
+      "scale": 1,
+      "idleFrameCount": 0,
+      "killedAmount": 0,
+      "textureName": "character_sefirotto",
+      "end": 0,
+      "frameNames": [
+        "player_cicova01"
+      ],
+      "skipCredits": true,
+      "bIndex": 189,
+      "bInclude": true,
+      "bName": "Cicova",
+      "bDesc": " ",
+      "bPlaces": [
+        "EX_SCUTUM"
+      ]
     }
   ],
   "EX_NEMIMIC": [

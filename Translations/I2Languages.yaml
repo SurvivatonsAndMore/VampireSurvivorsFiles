@@ -130490,42 +130490,61 @@ MonoBehaviour:
       - "Істота, створена з особливо пилоподібного пилу, — давній ворог божественних близнюків Шаїка та Вака. Так стверджує один із міфів. Інший міф говорить, що вони приходять із майбутнього, а їхній пил — це попіл тих, про чию смерть істоти прийшли сповістити. Узагалі-то це справді чудова ідея, я мав би зберегти її для науково-фантастичної повісті. \n\n«Повелителі пилу завтрашнього дня» — перша книга трилогії «Пилу майбутнього», яку можна придбати скрізь, де книги ще не пускають на паливо. "
       Flags: 0000000000000000000000000000
       Languages_Touch: []
+    - Term: enemiesLang/{EX_BOSS_MIDASMEDUSAS}bName
+      TermType: 0
+      Languages:
+      - Wall of Greed
+      - Mur de l'avidité
+      - Muro d'avidità
+      - Wand der Gier
+      - Muro de la Avaricia
+      - Muralha da Ganância
+      - Mur chciwości
+      - Стена Алчности
+      - Açgözlülük Duvarı
+      - 贪欲之壁
+      - 強欲の壁
+      - 탐욕의 벽
+      - 貪婪之牆
+      - Стіна жадоби
+      Flags: 0000000000000000000000000000
+      Languages_Touch: []
     - Term: enemiesLang/{EX_BOSS_MIDASMEDUSAS}bDesc
       TermType: 0
       Languages:
       - "The road that takes you from rags to riches doesn’t run forever, and neither can you with what waits at the end. Every coin to have passed through your grasping fingers added another layer of unflinching stone, the first check you ever cashed was in truth a death warrant. When it inevitably crushes your flesh and bones and hair and stuff, it will add your mangled corpse to the horrible squishy green bit in its center. \nBest of luck with all that!"
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
+      - "Le chemin qui mène à la richesse finit par s'essouffler, et ce sera le cas pour vous aussi, vu ce qui vous attend au bout. Chaque pièce qui est passée par vos mains avides l'a renforcé d'une nouvelle couche de pierre inébranlable ; en réalité, le premier chèque que vous avez encaissé a signé votre arrêt de mort. Quand il détruira inévitablement votre chair, vos os, vos cheveux et tout le reste, il ajoutera votre cadavre mutilé à cette horrible masse verte et visqueuse qui se trouve en son centre. \nBref, je vous souhaite quand même bonne chance !"
+      - "La strada che ti conduce dalle stalle alle stelle non è eterna e neanche tu lo sei, considerato ciò che attende in fondo. Ogni moneta passata dalle tue avide mani ha aggiunto uno strato d'inamovibile pietra; il primo assegno riscosso era una condanna a morte sotto mentite spoglie. Quando tutto ciò inevitabilmente triturerà le tue carni, le tue ossa, i tuoi capelli e compagnia bella, il tuo cadavere straziato andrà a unirsi al suo disgustoso nucleo verde e viscido.\nBuona fortuna!"
+      - "Der Weg, der dich vom Tellerwäscher zum Millionär geführt hat, kann nicht ewig weiterführen und auch du zögerst ob der Schrecken, die an seinem Ende liegen. Jede Münze, die durch deine Finger rann, ist nur ein weiteres Stück Futter für das unnachgiebige Pflaster. Der erste Scheck, den du je eingelöst hast, war in Wahrheit dein Todesurteil. Wenn es irgendwann endlich dein Fleisch, deine Knochen, deine Haare und alles andere zermalmt, wird deine verstümmelte Leiche nur ein Bestandteil der schrecklich matschigen grünen Masse in ihrer Mitte sein.\nWill sagen, viel Glück auch!"
+      - "El camino que te lleva de la pobreza a la riqueza no dura para siempre, y tú tampoco con lo que te espera al final. Cada moneda que ha caído en tus avariciosas manos ha añadido otra capa de dura piedra. Tu primerísimo sueldo era, en realidad, una sentencia de muerte. Cuando aplaste tu carne, tus huesos y todo tu ser, añadirá tu cadáver mutilado a la horrible parte verde y blandurria en el centro de su ser. \n¡Buena suerte con eso!"
+      - "O caminho da miséria à riqueza não pode durar pra sempre, e você também não vai conseguir fugir para sempre do que te espera no fim dele. Cada moeda que passou pelos seus dedinhos gananciosos agregou mais uma camada de pedra implacável; o primeiro cheque que você descontou era, na verdade, uma sentença de morte. Quando essa inevitavelmente esmagar sua carne, seus ossos, cabelo e tudo, seus restos estropiados serão adicionados à terrível partezinha verde e mole no centro dela. \nBoa sorte com isso!"
+      - "Droga, która prowadzi od nędzy do bogactwa, nie ciągnie się w nieskończoność, a przed tym, co czeka na końcu, nie ma ucieczki. Każda moneta, która przeszła przez twoje łapczywe ręce, dodawała kolejną warstwę nieustępliwego kamienia; pierwszy spieniężony czek był tak naprawdę wyrokiem śmierci. Gdy nieuchronnie zmiażdży twe ciało i kości, i włosy i tak dalej, twoje zmielone zwłoki zostaną dodane do potwornej, zielonej papki w środku. \nPowodzonka!"
+      - "Дорога из грязи в князи не бесконечна, как и ваши силы перед концом. Каждая монета, побывавшая в ваших цепких пальцах, наносила ещё один слой несокрушимого камня, однако первый же обналиченный чек на деле оказался смертным приговором. Когда она неизбежно сокрушит ваши плоть, кости, волосы и потроха, ваш изувеченный труп присоединится к хлюпающей жиже в её центре.\nУдачи разобраться со всем этим!"
+      - "Seni çulsuzluktan zenginliğe götüren yol sonsuza kadar gitmez, elbet bir yerde son bulur. O yolun sonunda seni bekleyen şeyle de sen sonsuza kadar gidemezsin. Tutmak isteyip de parmaklarının arasından kayıp giden her akçe, yerinden oynamayan bir taşa dönüşüp üst üste bindi, bozdurduğun ilk çekse aslında bir ölüm fermanıydı. Bedenin, kemiklerin, saçların ve her bir şeyin kaçınılmaz olarak bütün bu yükün altında ezilip paramparça olduğunda pestili çıkmış cesedin o korkunç, yeşil süngerimsi şeyin tam ortasına basılacak.\nBütün bu macerada sana iyi şanslar!"
+      - "你从一贫如洗走向腰缠万贯，但这条致富之路并非无穷无尽，你的脚步也终会因为尽头等待着你的东西而停下。你贪婪的指尖滑过的每一枚金币，都会额外添加一层坚不可摧的石衣；而你兑现的第一张支票，实际上却是死刑执行令。当它不可避免地碾碎你的血肉、骨骼、毛发乃至一切后，还会将你残破不堪的尸体加入其核心处那软塌塌的可怕绿色物质中。\n祝你好运！"
+      - "無一文から大金持ちへと至る道は、どこまでも続いているわけではない。そして、その先に待つものを思えば、君だって永遠には走れない。欲に駆られ必死に掴もうとする指を金貨がすり抜けるたび、揺るぎない石の層がまた一枚、積み上がっていく。君が人生で初めて換金した小切手……あれは本当は、死への片道切符だったのだ。やがてそれが君の肉体を、骨も髪の毛もろとも無慈悲に押し潰す時、無惨な肉塊と化した君の亡骸は、中央にあるおぞましい緑色のブヨブヨした部分の一部となるだろう。\nだがそれでも、君の幸運を祈っているぞ！"
+      - 빈털터리에서 부자가 되는 길에도 끝은 있습니다. 그 끝에서 당신을 기다리는 것 또한 피할 수 없고요. 탐욕에 절여진 손가락을 거쳐 간 동전 한 닢 한 닢이 조금씩 더 단단한 돌층을 이루었고, 당신이 처음 현금으로 바꾼 수표는 사실상 사망 선고서였습니다. 놈은 결국 살이고 뼈고 머리카락이고 뭐고 다 으깨 버리고, 처참하게 뭉개진 당신의 시체를 제 몸 한가운데 있는 그 징그럽고 물컹한 초록색 덩어리에 집어넣겠죠. 그 모든 일에 행운을 빌게요!
+      - "由一貧如洗到富甲一方的人生道路其實並不算長，而你也無法逃離在盡頭等著你的事物——死亡。每一枚從你貪婪的指間穿過的金幣，都為貪婪之牆多增添了一層不可動搖的石層，而你人生中所兌現的第一張支票，其實就是一道死亡絕命令！在終於把你的血肉、骨頭與頭髮等一切通通都壓碎之後，貪婪之牆就會把你的那攤爛屍一併吸進正中央那塊噁心又黏滑的綠色玩意兒裡。\n只能說⋯⋯祝你好運囉！"
+      - "Хто був ніким, той стане всім — шлях, треба сказати, не з легких, але навіть він має кінець, і від того, що чекає наприкінці на всіх, неможливо втекти. Кожна монета, що пройшла крізь ваші загребущі пальці, додавала ще один шар найтвердішого каменю, а перша ж отримана виплата насправді була смертним вироком. Коли ця брила неминуче розчавить плоть, кістки, волосся та все інше, вона додасть ваш понівечений труп до огидної м’якої зеленої маси в самому своєму центрі. \nНехай щастить вам із цим усім!"
       Flags: 0000000000000000000000000000
       Languages_Touch: []
     - Term: enemiesLang/{EX_BOSS_MIDASMEDUSAS}bDefeatedAt
       TermType: 0
       Languages:
-      - Defeated at %0 Hax Health.
-      - Defeated at %0 Hax Health.
-      - Defeated at %0 Hax Health.
-      - Defeated at %0 Hax Health.
-      - Defeated at %0 Hax Health.
-      - Defeated at %0 Hax Health.
-      - Defeated at %0 Hax Health.
-      - Defeated at %0 Hax Health.
-      - Defeated at %0 Hax Health.
-      - Defeated at %0 Hax Health.
-      - Defeated at %0 Hax Health.
-      - Defeated at %0 Hax Health.
-      - Defeated at %0 Hax Health.
-      - Defeated at %0 Hax Health.
+      - Defeated at %0 Max Health.
+      - Vaincue à %0 de PV max.
+      - Sconfitto con salute massima a %0.
+      - Wird bei %0 max. LP besiegt.
+      - Se derrota con %0 de salud máx.
+      - Derrotada com %0 de Vida Máx.
+      - Pokonywany przy %0 Maks. zdrowia.
+      - Побеждается при %0 макс. здоровья.
+      - Maks Sağlık %0'dayken öldürüldü.
+      - 在%0的最大生命值时被击败。
+      - 最大HP%0で倒すことができる。
+      - '%0 Hax 체력에서 처치됨.'
+      - 只要將貪婪之牆的生命值消耗到 %0，就可以將其擊敗。
+      - Знищено за %0 макс. ОЗ.
       Flags: 0000000000000000000000000000
       Languages_Touch: []
     - Term: enemiesLang/{EX_GORGONZOLA}bName
@@ -130550,20 +130569,20 @@ MonoBehaviour:
     - Term: enemiesLang/{EX_GORGONZOLA}bDesc
       TermType: 0
       Languages:
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
+      - If you look directly into her eyes, your body will turn to solid chhurpi. Nobody knows how or why a gorgon has become so cheesy. We tried asking the Cheese Witches of Old Cheesewich, who love to make cheese golems in the shape of mythological creatures, but they said it definitely wasn’t them and nobody can prove it. Case closed.
+      - Si vous plongez votre regard dans le sien, votre corps se transformera en chhurpi dur. Personne ne sait comment une Gorgone a pu devenir aussi gratinée. Lorsque nous avons interrogé les Sorcières Fromagères de Fromageville, qui passent leur temps à créer des golems de fromage prenant la forme de créatures mythiques, elles ont juré que ce n'était pas leur œuvre. Et personne ne peut prouver le contraire. Affaire classée.
+      - Basta un solo sguardo dritto nei suoi occhi e il tuo corpo si trasformerà in solido formaggio di yak. Nessuno sa perché o per come una gorgone abbia preso così tanto d'acido. Abbiamo provato a chiederlo alle Fattucchiere Formaggere di Cagliata Vecchia che amano realizzare golem di formaggio a forma di creature mitologiche, ma hanno risposto che di sicuro loro c’entrano niente e che nessuno può dimostrarlo. Caseo chiuso.
+      - Blickt man in ihre Augen, verwandelt man sich in steinharten Churbi. Niemand weiß, wie und warum eine Gorgone so käsig geworden sein konnte. Wir haben selbst die Käsehexen aus Alt Käsheim gefragt. Ihr Lieblingszeitvertreib ist es, Käsegolems in Form verschiedenster mythologischer Kreaturen herzustellen, aber sie meinten, dass sie es definitiv nicht waren. Und wenn, dann könnte es niemand beweisen. Fall abgeschlossen, finden wir.
+      - Si las miras directamente a los ojos, tu cuerpo se convertirá en chhurpi macizo. Nadie sabe cómo ni por qué estas gorgonas tienen tanto cuajo. Intentamos preguntarles a las brujas del caserío, a las que les encanta hacer gólems de queso con forma de criaturas mitológicas, pero dijeron que no eran las responsables. De todas formas, nadie puede demostrarlo, y aunque vengan de un caserío, yo no me fío.
+      - Se você olhar diretamente nos olhos dela, seu corpo vai se transformar em um pedaço sólido de parmesão. Ninguém sabe como nem por que uma górgona ficou tão "queijosa". Tentamos perguntar às Bruxas Queijas da Velha Queijuxeria, que adoram fazer golens de queijo na forma de criaturas mitológicas, mas elas disseram que definitivamente não foram elas e que ninguém pode provar o contrário. Caso encerrado.
+      - Jeśli spojrzysz jej prosto w oczy, twoje ciało zamieni się w ser chhurpi. Nikt nie wie, jak ani dlaczego gorgon tak upodobał sobie sery. Spytaliśmy Serowych Wiedźm z Parmezanówka, które uwielbiają powoływać do życia serowe golemy w kształcie stworzeń mitologicznych, ale powiedziały, że to zdecydowanie nie one i nikt nie może tego udowodnić. Sprawa zamknięta.
+      - Если посмотреть ей прямо в глаза, ваше тело превратится в твёрдый чхурпи. Никто не знает, как и почему горгона настолько полюбила сыр. Мы попытались выведать это у Сырных Ведьм из Старых Сырнюков, обожающих делать сырных големов в виде мифических тварей, но те заявили, что это точно не они, и вообще — никто ничего не докажет, так что дело закрыто.
+      - Direkt gözlerine bakarsan bedenin sert bir chhurpi peynirine dönüşür. Bir gorgonun neden veya nasıl bu kadar kaşarlanabildiğini kimse anlayabilmiş değil doğrusu. Efsanevi yaratıklar şeklinde peynir golemleri yapmayı pek bir sevdikleri için acaba işin içinde Tulumköylü Peynir Cadıları mı var diye gidip onlara sorduk ama onlar da kesinlikle bir ilgilerinin olmadığını söylediler ve kimse de bunu kanıtlayamıyor. O yüzden dosya kapandı gitti.
+      - 如果直视她的眼睛，你的身体就会变成坚硬的丘尔皮奶酪。无人知晓蛇发女妖怎么变得如此酪里酪气，抑或因何缘故。我们询问古老奶酪明治的奶酪女巫，尽管她们十分热衷于参照神话生物的体型制造奶酪魔像，但却坚决否认那是她们的作品，也没有人能够证明。结案。
+      - 彼女の目をまともに見てしまうと、体がカチカチのチュルピ（世界一硬いとも言われるチーズ）に変えられてしまう。ゴルゴン族は、なぜこうもチーズ好きになってしまったのだろうか。神話に登場する怪物を模したチーズゴーレム作りが大好きな、オールド・チーズウィッチのチーズの魔女たちに尋ねてみたが、彼女たちは自分たちとは一切関係ないときっぱり否定。証拠もなく、真相は闇の中……というわけで、この事件はひとまず迷宮入りとなった。
+      - 그녀의 눈을 똑바로 바라보면 몸이 단단한 추르피 치즈로 변합니다. 고르곤이 어떻게, 왜 이렇게 치즈투성이가 됐는지는 아무도 모릅니다. 신화 속 생물의 형상으로 치즈 골렘을 만드는 걸 좋아하는 올드 치즈위치의 치즈 마녀들에게 물어봤지만, 절대로 자기들이 한 짓이 아니라고 했죠 그 말이 거짓이라고 증명할 사람도 없습니다. 사건은 종결됐어요.
+      - 只要直視她的雙眼，你的身體就會變得跟「氂牛起司」一樣硬邦邦。沒有人知道這隻戈爾貢到底是怎麼變得這麼有「起司味」的，更沒有人知道這隻戈爾貢為什麼會變得這麼有「起司味」。我們試著去請教老起司威治鎮的起司女巫（畢竟，起司女巫是這世界上最愛以神話生物為原型來雕塑起司魔像的傢伙了），但起司女巫說這鍋她們不背，但也沒有誰可以出面證明。所以⋯⋯只好不了了之囉，結案～
+      - Якщо подивитися їй прямо в очі, то тіло перетвориться на твердий гімалайський сир. Ніхто не знає, як і чому Горгона стала такою сирно-пліснявою. Ми намагалися розпитати Сирних Відьом зі Старого Сирвіча, які обожнюють ліпити сирних големів у формі міфологічних істот, але вони сказали, що це точно не їхніх рук справа, та й ніхто нічого не доведе. Справу закрито.
       Flags: 0000000000000000000000000000
       Languages_Touch: []
     - Term: enemiesLang/{EX_KRABBIT}bName
@@ -130588,20 +130607,20 @@ MonoBehaviour:
     - Term: enemiesLang/{EX_KRABBIT}bDesc
       TermType: 0
       Languages:
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
+      - It was born to be the most fearsome apex predator the world has ever seen, yet it died within three weeks. A deadlier creature there never was if not for such a compromised immune system, but that’s the problem with selective breeding, isn’t it?
+      - Né pour devenir le prédateur ultime le plus terrifiant au monde, mort en trois semaines. Il n'aurait jamais existé de créature plus redoutable si son système immunitaire n'avait pas été aussi déficient. C'est là tout le problème de l'élevage sélectif.
+      - Nacque per essere il più temibile superpredatore mai visto al mondo, ma sopravvisse solo per tre settimane. Mai creatura fu più letale, se sorvoliamo sul suo sistema immunitario compromesso. Ma è proprio questo il problema della riproduzione selettiva, no?
+      - Geboren als der furchteinflößendste Spitzenprädator, den die Welt je gesehen hat. Und doch ist er nach kurzen drei Wochen bereits verstorben. Keine andere Kreatur wäre je tödlicher, wenn da nicht dieses lästige, extrem geschwächte Immunsystem gewesen wäre. Aber das ist nun einmal das Problem bei solch gerichteter Zuchtwahl, nicht wahr?
+      - Nació para ser el depredador alfa más aterrador del mundo, pero murió a las tres semanas. No existiría una criatura más letal si no fuera por su frágil sistema inmunitario, pero, al fin y al cabo, ese es el problema de la cría selectiva, ¿no?
+      - Ele nasceu pra ser o predador alfa mais aterrorizante que o mundo já viu, mas em três semanas já estava morto. Teria sido a criatura mais mortífera já vista se não fosse o sistema imunológico comprometido, mas esse é o problema da reprodução seletiva, né?
+      - Miał być najstraszliwszym, najskuteczniejszym drapieżnikiem, jakiego widział świat, jednak zmarł w ciągu trzech tygodni. Nie byłoby bardziej zabójczej istoty, gdyby nie jego słaby układ odpornościowy, ale takie właśnie jest ryzyko doboru hodowlanego, czyż nie?
+      - Ему суждено было стать самым грозным хищником в истории, однако он сдох через три недели после рождения. На свете не было ещё твари смертоноснее — если бы не столь плачевный иммунитет. Но в этом ведь и заключается вся беда селекции?
+      - Dünyanın görüp görebileceği en yusuf yusuf ettiren süper avcı olmak için doğdu ama şu işe bakın ki üç hafta içinde ölüverdi. Böyle zayıf bir bağışıklık sistemine sahip olmasaydı kesinlikle ondan daha tehlikeli bir yaratık olmazdı ama yapay seçilimin sorunu da bu değil mi zaten?
+      - 它生来就该是世上古往今来最可怕的顶尖掠食者，却在短短三周内死亡。若非免疫系统的缺陷如此严重，它本应成为最致命的生物。不过选择性繁育就是存在这种问题，不是吗？
+      - 世界で最も恐ろしい頂点捕食者となるべく生まれてきたこの怪物だったが、その命はわずか3週間と儚く散ってしまった。免疫力がこれほど低くなければ、史上最も危険な生物となっていたに違いない。まことに残念なことだが、品種改良にはこうした弊害もつきものというわけだ。
+      - 세상에서 가장 무시무시한 최상위 포식자가 되도록 태어났지만, 3주 만에 죽었습니다. 면역 체계가 그렇게 망가져 있지만 않았어도 이보다 치명적인 생물은 없었을 거예요. 하지만 그게 바로 선택 교배의 문제가 아닐까요?
+      - 本來是這世上最可怕的頂級掠食者，結果嗜血兔在三週內就暴斃了。要不是牠們的免疫系統這麼不堪一擊，古往今來恐怕找不到比嗜血兔更為致命的生物了，但這就是選擇性育種的老毛病了，你說是吧？
+      - Ця тваринка народилася, щоб стати найстрашнішим верхівковим хижаком, якого тільки бачив світ, проте померла лише за три тижні. І то була б найсмертоносніша істота на землі, якби не настільки ослаблена імунна система! Але ж у цьому й полягає проблема селекції, чи не так?
       Flags: 0000000000000000000000000000
       Languages_Touch: []
     - Term: enemiesLang/{EX_ARMLESS}bName
@@ -130626,20 +130645,20 @@ MonoBehaviour:
     - Term: enemiesLang/{EX_ARMLESS}bDesc
       TermType: 0
       Languages:
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
+      - This guy would love to tell you it’s only a flesh wound, but he can’t stop screaming in agony because having your limbs sequentially lopped off is horrible in real life (to say nothing of the cauterization). He just howls now, occasionally pausing to throw up blood.
+      - Il aimerait vous dire que ce n'est qu'une blessure superficielle, mais il est incapable de s'arrêter de hurler de douleur. Eh oui, se faire sectionner les membres les uns après les autres est loin d'être une partie de plaisir (sans parler de la cautérisation). Du coup, il ne fait que hurler et s'arrête de temps à autre pour vomir du sang.
+      - Questo tizio vorrebbe poterti dire che è solo una ferita superficiale, ma non riesce a smettere di gridare in agonia, perché nella vita vera farsi strappare una dopo l'altro le proprie membra è atroce (per non parlare della cauterizzazione). Ora non fa che gemere, fermandosi di tanto in tanto solo per vomitare sangue.
+      - Dieser Typ würde nichts lieber behaupten, als dass das alles nur eine Fleischwunde sei, aber er kann einfach nicht aufhören, vor Schmerzen zu schreien. Seine Gliedmaßen eins nach dem anderen abgehackt zu bekommen, ist im echten Leben nun mal ziemlich schrecklich (ganz zu schweigen vom Ausbrennen). Jetzt jault er nur noch und hält lediglich ab und zu inne, um Blut zu erbrechen.
+      - A este tipo le encantaría decirte que solo tiene una herida superficial, pero no puede dejar de chillar de dolor porque, en la vida real, es horrible que te corten las extremidades por partes (por no hablar de la cauterización). Ahora solo aúlla y, de vez en cuando, se detiene para vomitar sangre.
+      - Esse cara adoraria dizer que foi só um arranhãozinho, mas não consegue parar de gritar de dor porque ter os membros decepados um por um é horrível na vida real (sem falar na cauterização). Agora ele só berra, parando de vez em quando pra vomitar sangue.
+      - Ten gość chciałby móc powiedzieć, że to tylko draśnięcie, ale nie może przestać krzyczeć w agonii, bo utrata jednej kończyny za drugą to potworne doświadczenie (nie wspominając o przypalaniu ran). Teraz tylko zawodzi, co jakiś czas przerywając, aby zwymiotować krwią.
+      - Он с радостью сказал бы, что это всего лишь царапинка, но он занят тем, что истошно вопит от боли, ведь последовательное отрубание конечностей в реальной жизни — штука болезненная (не говоря уже о последующем прижигании кровоточащего места). Сейчас он лишь воет, время от времени прерываясь на кровавую рвоту.
+      - Bu elemana gidip sorsan aslında sadece bir sıyrık olduğunu söylemeyi çok isterdi ama gel gör ki acıdan ortalığı velveleye veriyor, çünkü tahmin edersin ki gerçek hayatta uzuvlarının teker teker kopması çok korkunç bir şey (yara dağlamadan bahsetmeye bile gerek yok). Şimdiyse sadece inleyip duruyor, arada bir kan kusmak için sesini kesip geri devam ediyor.
+      - 这家伙倒是很想说那不过是皮肉伤，但痛楚的叫喊却停不下来，毕竟在现实中，肢体被一截截砍断是非常可怕的，甚至之后还要进行烧灼止血。现在他只有凄厉地嚎叫，偶尔停下来呕出一口血。
+      - この怪物に言わせれば、どれも「かすり傷程度」にすぎないらしい。だが響き続ける断末魔のような叫びを聞けば、その痛みは明らかだ。そもそも、手足を次々と切り落とされる（ましてや、その傷口を焼灼されるとなればなおさらだ）など、誰にとっても地獄のような苦痛に違いない。今ではただ咆哮を上げ、ときおり動きを止めては吐血しながら移動するという、見るもおぞましい姿となっている。
+      - 이 녀석은 그저 살짝 베인 상처일 뿐이라고 말하고 싶어 하지만, 팔다리가 차례대로 잘려 나가는 건 현실에선 끔찍한 일이기에 (절단면을 지지는 건 말할 것도 없고) 고통에 찬 비명을 멈출 수 없습니다. 이제는 그저 울부짖기만 하며, 가끔 멈춰 피를 토합니다.
+      - 這位騎士其實很想跟你逞強說這只是皮肉傷，但他痛苦到只能慘叫個不停，畢竟，在現實生活中，四肢一個接著一個被人剁掉是一件慘到不行的事情（更別提燒灼止血時的苦痛了，真的是慘）。他現在也只能不停地哀嚎，偶爾停下來吐一口鮮血了。
+      - Цей хлоп залюбки патякає, що то «лише подряпина», але безперестанку кричить через лютий біль. У реальному житті відрубування кінцівок — одна за одною — це жахливо. А припікання ран — й поготів. Тепер він лише виє, час від часу замовкаючи, щоб виблювати кров.
       Flags: 0000000000000000000000000000
       Languages_Touch: []
     - Term: enemiesLang/{EX_SHADEYELLOW}bName
@@ -130664,20 +130683,20 @@ MonoBehaviour:
     - Term: enemiesLang/{EX_SHADEYELLOW}bDesc
       TermType: 0
       Languages:
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
-      - ...
+      - "The ghost of a renowned thriller author, or at least that’s what every single one of them claims. Literally thousands of them can be found in Biggus Discus’ arena, so one or two of them must be lying. \nBe sure it’s not your murder they write next."
+      - "Le fantôme d'un célèbre auteur de thrillers. Du moins, c'est ce qu'ils prétendent tous être. Vous les trouverez littéralement par milliers dans l'arène de Biggus Discus, donc il doit bien y en avoir quelques-uns qui mentent. \nAssurez-vous que leur prochain livre ne raconte pas l'histoire de votre meurtre…"
+      - "Il fantasma di una rinomata autrice di gialli. O almeno questo è ciò che giura ognuno di loro. Nell'arena di Biggus Discus se ne trovano letteralmente a migliaia, pertanto immagino che almeno uno o due di loro stiano mentendo.\nAssicurati che il prossimo giallo della collana non indaghi sul tuo omicidio."
+      - "Der Geist einer berühmten Thriller-Autorin, zumindest behauptet jede einzelne von ihnen das. In Biggus Diccus‘ Arena finden sich buchstäblich tausende von ihnen, also müssen statistisch gesehen eine oder zwei von ihnen lügen.\nLenk sie lieber ab, sonst ist es noch Mord, der ihr nächstes Hobby wird."
+      - "El fantasma de una famosa autora de suspense o, al menos, eso es lo que dicen todas. Prácticamente, se pueden encontrar miles de ellas en la arena de Biggus Discus, así que alguna debe de estar mintiendo. \nAsegúrate que su próximo éxito en ventas no sea sobre tu asesinato."
+      - "O fantasma de um renomado autor de livros de suspense — ou, pelo menos, é o que cada um deles diz. Literalmente milhares deles podem ser encontrados na arena de Biggus Discus; portanto, um ou dois deles devem estar mentindo. \nNão deixe que a sua morte seja o tema da próxima trama deles."
+      - "Duch uznanej autorki kryminałów, a przynajmniej tak twierdzi każda z nich. Na arenie Biggus Discus można znaleźć ich dosłownie tysiące, więc jedna czy dwie muszą kłamać. \nUpewnij się, że to nie twoje morderstwo opisze w następnej kolejności."
+      - "Призрак известного автора триллеров — по крайней мере, так утверждает каждый из них. На арене Биггус-Дискуса их буквально тысячи, так что парочка-другая явно привирает.\nГлавное — убедитесь, что в следующий раз он напишет не о вашем убийстве."
+      - "Tanınmış bir gerilim yazarının hayaleti ya da en azından her birinin iddiası bu yönde. Ama işin gerçeği bunların binlercesine Biggus Discus arenasında rastlayabilirsin, yani bir iki tanesi mutlaka yalan atıyor olmalı.\nAman dikkat et de sonraki kitapları senin cinayetini işlemesin."
+      - "一位知名惊悚小说作家的鬼魂——至少他们每一个对外都是这么说的。毫不夸张，比格迪克斯的竞技场内有千千万万个他们，因此其中总有一两个必在撒谎。\n只是千万别让自己成为他们书中下一个谋杀案的受害者。"
+      - "かつて名を馳せたホラー作家の亡霊。少なくとも、本人たちは全員そう主張している。大円盤アリーナには文字どおり何千もの亡霊がいるため、そのうち少なくとも何人かは嘘をついているに違いない。\nいずれにせよ、次に彼らが書く殺人小説の犠牲者にならないよう、くれぐれも気をつけよう。"
+      - 유명한 스릴러 작가의 유령입니다. 아니면 적어도 그들 모두가 그렇다고 주장하죠. 말 그대로 수천 명이나 비거스 디커스의 경기장에서 발견되니, 그중 한두 명은 거짓말을 하고 있을 것입니다. 다음에 쓸 살인 사건 이야기의 주인공이 당신이 되지 않도록 조심하세요.
+      - "（祂們每一位都自稱是）某位知名驚悚小說作家的鬼魂。在巨碟舞廳的競技場裡，這種鬼魂多如牛毛，所以其中肯定至少有一兩個在說謊。\n你各位可要小心了，可別讓你的命案成為祂們下一部作品的靈感來源囉。"
+      - "Привид шанованого автора трилерів — принаймні так вони стверджують. На арені Великого Дискача цих типів буквально тисячі, тож один чи двоє точно кажуть неправду. \nПодбайте про те, щоб вони не написали новий роман, у якому вб'ють саме вас."
       Flags: 0000000000000000000000000000
       Languages_Touch: []
     - Term: enemiesLang/{EX_SKELEBEAN_O}bName
@@ -130702,6 +130721,7 @@ MonoBehaviour:
     - Term: enemiesLang/{EX_SKELEBEAN_O}bDesc
       TermType: 0
       Languages:
+      - Cheerful mascots of the Biggus Diccus Circus, tasked with delighting visitors. Also merciless undead killers who hate circuses and, by extension, all those who’d support the circus industry by visiting one. If you’re wondering why they loathe their own business, you’ve never worked in entertainment.
       - ...
       - ...
       - ...
@@ -130715,7 +130735,120 @@ MonoBehaviour:
       - ...
       - ...
       - ...
-      - ...
+      Flags: 0000000000000000000000000000
+      Languages_Touch: []
+    - Term: enemiesLang/{EX_BOSS_TRISTEVERE}bName
+      TermType: 0
+      Languages:
+      - Sir Tristevere
+      - Sir Tristevere
+      - Sir Tristevere
+      - Sir Tristevere
+      - Sir Tristevere
+      - Sir Tristevere
+      - Sir Tristevere
+      - Сэр Тристевере
+      - Sir Tristevere
+      - 特里斯泰维尔爵士
+      - サー・トリステヴェーレ
+      - 트리스테베레 경
+      - 崔斯特維爾爵士
+      - Сер Сумновере
+      Flags: 0000000000000000000000000000
+      Languages_Touch: []
+    - Term: enemiesLang/{EX_BOSS_TRISTEVERE}bDesc
+      TermType: 0
+      Languages:
+      - "Once in service to a house lost to time, he wanders roads that lead him back to where he started, searching for a “Vergamena”, which he believes can break a cycle no one can prove exists outside his mind. \nHis Fear of what awaits beyond freedom is matched by his Hunger for it, and with every return his shadow seems less his own, as though the Abyss were claiming it. He remembers a Final promise, but not to whom; some call it Fantasy, though he still awaits its end."
+      - "Autrefois au service d'un foyer perdu dans les méandres du temps, il erre désormais sur des routes qui le ramènent à son point de départ, à la recherche d'un « Vergamena », dont il croit qu'il peut briser un cycle qui ne semble exister que dans son esprit. \nSa peur de ce qui l'attend au-delà de la liberté n'a d'égale que la soif qu'il en a, et à chaque retour, son ombre lui semble de moins en moins lui appartenir, comme si l'Abîme s'en emparait. Il se souvient d'une ultime promesse, mais il ne sait plus à qui il l'a faite. Certains disent qu'il s'agit d'un songe ; il attend toujours sa fin."
+      - "Un tempo di servizio presso una casa ai confini del tempo, ora vaga ramingo lungo strade che lo hanno ricondotto al punto di partenza; si aggira in cerca di una \"Vergamena\", convinto che possa spezzare un circolo vizioso di cui nessuno può dimostrare l'esistenza, se non nella sua testa.\nÈ tanto terrorizzato dalla libertà quanto desideroso di ottenerla e con ogni giro che porta a conclusione, la sua ombra gli appare sempre meno sua, quasi come fosse l'Abisso stesso a reclamarla. Ha memorie di una promessa Finale, ma non ricorda a chi l'abbia fatta. Alcuni la riconducono a una semplice Fantasia, ma lui ancora ne attende l'epilogo."
+      - "Einst stand er im Dienste eines Hauses, das nunmehr verloren ist im Strom der Zeit. Nun wandert er auf der Straße, die ihn zurück an den Anfang führt, und sucht nach der „Vergamena“. Er glaubt, sie kann den Kreislauf brechen, von dem niemand außer ihm so recht gehört haben will.\nDie Angst vor dem, was ihn hinter der Freiheit erwartet, wird nur übertroffen von seinem Verlangen. Mit jedem Schritt scheint sein Schatten ein bisschen weniger ihm selbst zu gehören, als greife der Abgrund nach ihm. Er erinnert sich an ein letztes Versprechen, doch nicht an sein Gegenstück. Manche nennen das alles nur Fantasie, doch am Ende … wartet er."
+      - "Aunque antaño servía a una familia ya olvidada, ahora transita caminos que lo llevan al punto de partida en busca del vergamino, ya que cree que con él podría romper un ciclo el cual nadie puede demostrar que existe fuera de su mente. \nEl miedo que tiene a lo que le espera más allá de la libertad está al mismo nivel que su hambre de ser libre, y cada vez que vuelve a empezar, su sombra cambia, como si el abismo se estuviera haciendo con ella. Recuerda una última promesa, pero no a quién se la hizo; hay quien dice que no es más que fantasía, pero él sigue esperando su final."
+      - "Antes a serviço de uma casa perdida para o tempo, agora ele vagueia pelas estradas que o levam aonde ele começou, buscando pela \"Pergamaligno\", que ele acredita poder quebrar um ciclo cuja existência fora da sua mente ninguém consegue provar. \nSeu Medo do que o espera para além da liberdade só é comparável à Fome que sente por ela, e a cada retorno, sua sombra parece menos a sua própria, como se o Abismo a estivesse reivindicando para si. Ele se lembra de uma promessa Final, mas não a quem ela foi feita; alguns a chamam de Fantasia, mas ele ainda aguarda o seu fim."
+      - "Niegdyś służył rodowi, który odszedł w zapomnienie. Teraz przemierza drogi, które wciąż prowadzą go z powrotem do punktu wyjścia, szukając „Vergameny”, która, jak wierzy, pozwoli mu przerwać cykl, którego istnienia poza jego głową nikt nie jest w stanie udowodnić. \nJego lęk przed tym, co przyniesie wolność, jest równie silny, jak jej pragnienie, a z każdym powrotem jego cień zdaje się coraz mniej jego własnością, jakby upominała się o niego Nicość. Pamięta ostateczną obietnicę, lecz nie to, komu ją złożył; niektórzy nazwą to fantazja, jednak on wciąż czeka na jej koniec."
+      - "Некогда служивший канувшему в Лету роду, он скитается по дорогам, неизменно приводящим его назад, в поисках «Вергамены», способной, по его убеждению, разорвать цикл, чьё существование за пределами его разума никто не доказал.\nЕго Страх перед тем, что ждёт за гранью свободы, не способен преодолеть лишь Голод по ней, и с каждым возвращением его тень кажется всё менее родной, будто Бездна заявляет на неё свои права. Ему помнится Последняя просьба, но он не знает, кто её высказал; иные говорят, что это Фантазия, хотя он всё ещё ждёт её конца."
+      - "Eskiden zamanla yitip giden bir evin hizmetçisiyken, şimdilerde onu başladığı yere geri götüren yolları arşınlayıp zihninin dışında hiç kimsenin varlığını kanıtlayamayacağı bir döngüyü kıracağına inandığı bir \"Vergamena\" arıyor. \nÖzgürlüğün ötesinde onu bekleyen şeyden, özgürlüğü Arzuladığı kadar Korkuyor. Gölgesi, sanki Uçurum onu çekiyormuş gibi her döngüde daha az kendisine aitmiş gibi duruyor. Kime verdiğini hatırlamadığı Son bir Sözü var. Bazıları buna Fantezi diyor ama o yine de bunun son bulmasını bekliyor."
+      - "他曾效力的家族已湮灭在时间长河中，如今的他在不断引他回到原点的道路上游荡，苦苦搜寻着“维尔加梅纳”，他认为此物能够打破循环——可所谓的循环除了在他脑海中，是否真正存在，却无人能够证明。\n自由之后等待着他的会是什么？他对此既恐惧又渴望。而他每一次折返，他的影子似乎都愈发不再属于自己，仿佛在被深渊一点点吞噬。他脑海里浮现了一份最终的承诺，却不记得是向谁而承诺；有人称之为“幻想”，可他依然等待着它的终结。"
+      - "かつて、時の彼方に失われた館に仕えていた彼は、今も出発点へと戻る道をさまよい、「ヴェルガメナ」を探している。それが、自分の心の中にしか存在しないかもしれない、永遠に続く循環を断ち切ってくれると信じて。\n彼は自由の先にあるものへの恐怖と、自由を求める渇望…どちらも同じほどに強い思いを抱いている。そして帰還を重ねるたび、その影は少しずつ彼自身から離れ、深淵に取り込まれつつあるようだった。まだ彼の記憶には、「最後の約束」が残っているが、誰と交わしたものなのかはもう思い出せない。それを幻想だと呼ぶ者もいるが、彼は今もその終わりを待ち続けている。"
+      - 시간 속에 사라진 가문을 섬기던 그는, 자신이 시작한 곳으로 되돌아가는 길을 따라 떠돌며 “베르가메나”를 찾고 있습니다. 존재한다는 증거조차 없지만 순환을 끊을 수 있다고 믿거든요. 자유 너머에서 기다리는 존재에 대한 공포는 자유를 향한 갈망만큼이나 큽니다. 돌아올 때마다 그림자는 점점 자신의 것이 아닌 듯 보이고, 마치 심연이 그림자를 차지하려는 것 같습니다. 그는 최후의 약속을 기억하지만, 누구에게 한 약속인지는 기억하지 못합니다. 어떤 이들은 그것을 환상이라 부르지만, 여전히 그 끝을 기다리죠.
+      - "曾效忠於一個早已被時間遺忘的家族，如今的他卻走在一個總會把他帶回原點的路上，只為了尋找一份「羊皮卷」——他堅信這個「羊皮卷」能夠打破一個除了他自己以外，沒有人能夠證實其存在的無限循環。\n對於將自己自循環中解放出來後的未知，他既興奮又畏懼，而在反覆回歸原點的過程中，他似乎也逐漸失去了一部分的自我，彷彿深淵正慢慢將其收歸己有一般⋯⋯他始終記得自己有許下一個最終的承諾，卻不記得是對誰許下的，有人說，那不過是他一廂情願的幻想罷了，但他依然在等待著一個結局的到來。"
+      - "Колись він служив дому, загубленому в часі, а тепер блукає дорогами, що завжди повертають його туди, звідки почав. Він шукає «Вергамент» і вірить, що той здатен розірвати цикл, існування якого поза межами його розуму ніхто не може довести. \nЙого Страх перед тим, що чекає за межами свободи, дорівнює Голоду за нею. З кожним поверненням його тінь здається дедалі менш власною, немов її привласнює Безодня. Він пам’ятає Останню обітницю, та не знає, кому; дехто називає її Фантазією, хоча він досі чекає на її кінець."
+      Flags: 0000000000000000000000000000
+      Languages_Touch: []
+    - Term: enemiesLang/{EX_BOSS_CHESTELLO}bName
+      TermType: 0
+      Languages:
+      - Chest’Ello
+      - Chest'Ello
+      - Chest'Ello
+      - Chest‘Ello
+      - Chest’Ello
+      - Chest'Ello
+      - Skrzynello
+      - Чест'Элло
+      - Chest'Ello
+      - 宝箱饿啰
+      - チェステッロ
+      - 체스텔로
+      - 香茲哈羅
+      - Скринело
+      Flags: 0000000000000000000000000000
+      Languages_Touch: []
+    - Term: enemiesLang/{EX_BOSS_CHESTELLO}bDesc
+      TermType: 0
+      Languages:
+      - "He left everything to seek fortune in a land that does not exist, where a pine tree nearly killed him. Daring to Look in a cursed chest, he transformed into the coffer itself as wood grew Outside his flesh, sealing his fate. \nNow, Chest’Ello wanders endless worlds, a solitary soul chained to his greed. \nYet, behind the wood, a human heart still beats, clinging to a beastly shadow’s whisper of a “Vergamena”... \nhis only, uncertain hope of freedom."
+      - "Il a tout quitté pour partir en quête d'un trésor dans une contrée qui n'existe pas, où un sapin a bien failli lui coûter la vie. Lorsqu'il osa regarder dans un coffre maudit, du bois jaillit hors de sa chair, le transformant en coffre lui-même. \nDésormais, Chest’Ello erre dans des mondes sans fin, une âme solitaire enchaînée à sa cupidité. \nEt pourtant, un cœur humain bat toujours derrière le bois, s'accrochant à l'espoir incertain de redevenir libre : un « Vergamena »."
+      - "Ha abbandonato ogni cosa per partire in cerca di fortuna in una terra che non esiste, laddove un abete lo ha quasi ucciso. Nell'audace tentativo di scrutare in uno scrigno maledetto, si è trasformato nel forziere stesso e il legno ha iniziato a soppiantare le sue carni e a sigillare il suo destino.\nOra Chest'ello vaga attraverso mondi sconfinati, un'anima solinga incatenata alla sua avidità.\nCiononostante, dietro a quel legno, batte ancora un cuore umano, aggrappato alle dicerie di un'ombra bestiale a proposito di una certa \"Vergamena\"... la sua unica e vacillante speranza di tornare libero."
+      - "Er hat alles zurückgelassen, um in einem Land, das nicht existiert, Ruhm und Reichtum zu suchen. Eine Pinie hat ihn beinahe getötet. Als er es wagte, in eine verfluchte Truhe zu blicken, verwandelte er sich selbst in sie. Holz wuchs um sein Fleisch und versiegelte sein Schicksal endgültig.\nNun wandert Chest‘ello durch endlose Welten, nichts als eine einsame Seele, die an ihre Gier gebunden ist.\nUnd doch schlägt hinter dem Holz noch ein menschliches Herz und wird von dem schrecklichen Flüstern eines Schattens festgehalten … Es flüstert „Vergamena“ …\nSeine einzige noch so kleine Hoffnung auf Freiheit."
+      - "Lo dejó todo para buscar riquezas en un lugar que no existe, donde un pino casi lo mata. Tras osar a mirar en un baúl maldito, una capa de madera recubrió su piel y se transformó en el mismísimo cofre, lo que selló su destino. \nAhora, Chest’Ello deambula por mundos infinitos cual alma encadenada a su avaricia. \nAun así, un corazón humano sigue latiendo tras la madera, aferrado al susurro de una sombra voraz, que habla del vergamino... \nSu única esperanza incierta."
+      - "Deixou tudo pra trás para buscar riquezas em uma terra que não existe, onde um pinheiro quase o matou. Ao ousar Olhar dentro do baú amaldiçoado, ele se transformou no próprio baú, com a madeira brotando para Fora da sua pele, selando seu destino. \nAgora, Chest'Ello vaga por mundos sem fim, uma alma solitária aprisionada à sua ganância. \nMesmo assim, por trás da madeira, um coração humano ainda bate, agarrando-se a uma sombra bestial que sussurra \"Pergamaligno\"... \nsua única esperança incerta de liberdade."
+      - "Zostawił wszystko i wyruszył na poszukiwania fortuny na ziemiach, które nie istnieją i gdzie niemal zabiła go szyszka. Pokusiwszy się o zajrzenie do przeklętej skrzyni, sam zamienił się w kufer, a drewno zarosło jego ciało, przypieczętowując jego los. \nTeraz Skrzynello przemierza niekończące się światy, samotna dusza zniewolona przez swoją chciwość. \nJednak pod drewnem wciąż bije ludzkie serce, kurczowo trzymające się potwornych podszeptów o „Vergamenie”... \njego jedynej, niepewnej nadziei na wolność."
+      - "Он бросил всё ради поисков богатства на несуществующей земле, где едва не погиб от простой сосны. Осмелившись Заглянуть в проклятый сундук, он сам превратился в ларь, когда древесина проросла Наружу, запечатав его судьбу.\nТеперь Чест’Элло бродит по бескрайним мирам — одинокая душа, скованная собственной алчностью.\nИ всё же под слоем дерева по-прежнему бьётся человеческое сердце, цепляющееся за шёпот звериной тени о «Вергамене»...\nего единственной, зыбкой надежде на свободу."
+      - "Her şeyi geride bırakıp hiç var olmayan bir ülkeye zengin olmaya gitti ama az kalsın orada da bir çam ağacı yüzünden ölecekti. Gözü karartıp lanetli bir sandığa Bakınca vücudunda ağaçlar çıkıp sandığın kendisi oldu ve böylece amel defteri kapanıverdi.\nŞimdi Chest'Ello, açgözlülüğünün esiri olmuş ıssız bir ruh olarak uçsuz bucaksız âlemlerde dolaşıp duruyor. Her ne kadar kendi ağaç olsa da içindeki insan kalbi, sevimsiz bir gölgenin fısıldayıp durduğu \"Vergamena\"' denen şeye tutunurcasına atmaya devam ediyor...\nDoğru olup olmadığı belli değil ama bu onun tek özgürlük bileti. Umut fakirin ekmeği işte, n'aparsın!"
+      - "他抛下一切，只为前往不存在的土地寻找财富，却险些被一棵松树杀死。在大胆窥探一个被诅咒的宝箱后，他变成了箱体本身，木头在他的血肉外生长，就此封印他的命运。\n如今，宝箱饿啰在无尽的世界中游荡，孤独的灵魂永远与他的贪欲所绑定。\n不过，在木壳之下，一颗人类心脏仍在跳动，执着于某个野兽般阴影关于“维尔加梅纳”的低语……\n那是他唯一而又渺茫的自由希望。"
+      - "すべてを捨てて富を追い求めた彼は、存在しない土地へと足を踏み入れ、松の木に命を奪われかけた。呪われた宝箱を覗くという禁忌を犯した彼は、その代償として肌を木に覆われ、ついには自らが宝箱となる運命を背負うことになった。\n今、チェステッロは終わりなき世界をさまよい、孤独な欲望に囚われている。\n木と一体化したその体の奥では、今なお人間の心臓が鼓動を刻んでいる。そして、獣じみた影が囁く「ヴェルガメナ」という、確かなものとは言い難い自由への希望にすがり続けている。"
+      - 그는 존재하지 않는 땅에서 행운을 찾기 위해 모든 것을 버렸고, 그곳에서 소나무에 죽을 뻔했습니다. 저주받은 상자 안을 들여다보는 대담한 짓을 한 그는, 살갗 바깥에서 나무가 자라나서 상자 그 자체로 변해 버렸고, 그렇게 운명이 봉인되었습니다. 이제 체스텔로는 탐욕에 묶인 채 끝없는 세계를 떠도는 고독한 영혼입니다. 그러나 나무 껍질 뒤에서는 여전히 인간의 심장이 뛰고 있으며, 야수 같은 그림자가 속삭이는 “베르가메나”는… 자유에 대한 유일하고도 불확실한 희망입니다.
+      - "他拋下了一切，只為了前往一塊並不存在的土地尋找財富，在那裡，他差點被一棵松樹殺死⋯⋯不知道哪來的勇氣，驅使他探究那只受詛咒的箱子，結果，害得自己變成了那只櫃子，木頭從他的血肉之軀不斷長出，而他悲慘的命運也就此註定了。\n如今，香茲哈羅漫無目的地遊走在無盡的世界裡，淪為一個被自己的貪婪慾望所束縛的孤獨靈魂。 \n然而，在成堆的木頭底下，仍有一顆人類的心臟在奮力跳動著，死命堅信著某個野獸般的影子所呢喃的「羊皮卷」⋯⋯\n「羊皮卷」究竟能否帶給他自由，我們無從得知，但是，現在的他也只剩下「羊皮卷」這個信仰了。"
+      - "Він покинув усе заради пошуку щастя в землях, яких не існує, де його ледь не вбила сосна. Наважившись зазирнути до Проклятої скриньки, він сам на неї перетворився — плоть вкрилася деревиною, і це вирішило його долю. \nВідтоді Скринело блукає нескінченними світами — самотня душа, прикута до своєї жадоби. \nПроте в дерев’яних грудях досі калатає людське серце, чіпляючись за шепіт звіротіні про якийсь «Вергамент»... \nєдину, хоча примарну надію на звільнення."
+      Flags: 0000000000000000000000000000
+      Languages_Touch: []
+    - Term: enemiesLang/{EX_BOSS_CICOVA}bName
+      TermType: 0
+      Languages:
+      - Cicova
+      - Cicova
+      - Cicova
+      - Cicova
+      - Cicova
+      - Cicova
+      - Cicova
+      - Чикова
+      - Cicova
+      - 奇卡哇
+      - チコーヴァ
+      - 치코바
+      - 奇嬌娃
+      - Чікова
+      Flags: 0000000000000000000000000000
+      Languages_Touch: []
+    - Term: enemiesLang/{EX_BOSS_CICOVA}bDesc
+      TermType: 0
+      Languages:
+      - "They say that ‘curiosity killed the cat’, but when Cicova found the crystal and started playing with it, it didn’t kill him: it tied itself round his neck, choosing him as its owner. \nNow it suffers from acid reflux and vomits hairballs, and it’s convinced that the vampires are to blame, even though that’s probably not the case. \nIt has heard about a “Vergamena” that might solve the problem, and it wanders around the average Italian countryside, rushing from one place to another."
+      - "On dit qu'il faut appeler un chat un chat, sauf que ce n'est pas vrai, car celui-ci s'appelle Cicova. Lorsqu'il a fait mumuse avec le cristal, ce dernier s'est enroulé autour de son cou et l'a choisi comme propriétaire. \nAujourd'hui, il souffre de brûlures d'estomac, vomit des boules de poils et se persuade que les vampires en sont responsables, même si ce n'est probablement pas le cas. \nIl a entendu parler d'un « Vergamena » qui serait capable de résoudre ses problèmes, et c'est pour ça qu'il visite chaque lieu de la campagne ordinaire italienne."
+      - "Dicono che quando la gatta va troppo al lardo ci lascia lo zampino, ma quando Cicova ha trovato il cristallo e ha iniziato a giocarci, questo non l'ha ucciso e si è invece attorcigliato al suo collo, eleggendolo a suo proprietario.\nOra Cicova soffre di riflusso acido e vomita palle di pelo, convinto che sia tutta colpa dei vampiri, per quanto improbabile.\nHa sentito parlare di una \"Vergamena\" che potrebbe risolvere il suo problema e ora vaga nella banale campagna italiana, sgattaiolando da un borgo all'altro."
+      - "Vorsicht mag die Mutter der Porzellankiste sein, aber als Cicova diesen Kristall in einer Porzellankiste fand, musste er ihn einfach herausnehmen. Vorsichtig war er nicht dabei, denn im nächsten Augenblick hatte er sich bereits um seinen Hals geschlungen und ihn als neuen Besitzer auserkoren.\nJetzt leidet er an Sodbrennen und würgt Haarballen hoch und ist felsenfest überzeugt davon, dass die Vampire daran schuld sind. Auch wenn das wahrscheinlich nicht stimmt.\nEr hat gehört, dass eine gewisse „Vergamena“ das Problem lösen könnte und wandert nun durch die italienische Landschaft auf der Suche nach ihr."
+      - "Dicen que «la curiosidad mató al gato», pero cuando Cicova encontró el cristal y comenzó a jugar con él, no lo mató, sino que se anudó alrededor de su cuello y lo eligió como dueño. \nAhora sufre de reflujo ácido y vomita bolas de pelo, y está convencido de que los vampiros tienen la culpa, aunque probablemente no sea el caso. \nHa oído que un tal «vergamino» podría solucionar sus problemas, así que deambula por la típica campiña italiana, corriendo de un lugar a otro."
+      - "Dizem que \"a curiosidade matou o gato\", mas quando Cicova encontrou o cristal e começou a brincar com ele, isso não o matou: ele se prendeu em volta do seu pescoço, escolhendo-o como dono. \nAgora ele sofre de refluxo e vomita bolas de pelo, convencido de que a culpa é dos vampiros, mesmo que provavelmente esse não seja o caso. \nEle ouviu falar de uma \"Pergamaligno\" que poderia resolver o problema e vaga pela típica zona rural italiana, correndo pra lá e pra cá."
+      - "Mówi się, że ciekawość to pierwszy stopień do piekła, i może coś w tym jest, bo gdy Cicova znalazł kryształ i zaczął się nim bawić, oplótł jego szyję i obrał go sobie za właściciela. \nTeraz cierpi na refluks kwasowy i wymiotuje kłaczkami, przekonany, że winę za to ponoszą wampiry, choć pewnie mija się to z prawdą. \nSłyszał, że „Vergamena” może rozwiązać problem, więc wędruje przez typowe włoskie wsie w jej poszukiwaniu."
+      - "Говорят, «любопытство сгубило кошку», но когда Чикова нашёл кристалл и стал с ним играть, тот не убил его, а обвязался вокруг шеи, избрав его своим хозяином.\nТеперь бедолага страдает от изжоги и срыгивает шерсть, будучи свято уверенным в то, что во всём виноваты вампиры (хотя это вряд ли так).\nПрослышав о некой «Вергамене», способной решить его проблему, он рыщет по типичной итальянской глубинке, мечась с места на место."
+      - "\"Merak kediyi öldürür.\" derler ama Cicova sihirli küreyi bulup onunla oynayınca onu öldürmedi: küre boynuna dolanarak onu sahibi seçtiğini gösterdi.\n\nŞimdi kürenin asit reflüsü var ve tüy yumağı kusuyor. Ondan değildir muhtemelen ama o bunun vampirlerin işi olduğuna inanıyor. Bir \"Vergamena\"'nın derdine deva olabileceğini duydu ve sıradan bir İtalyan kırsalının birinden diğerine koşturup duruyor."
+      - "俗话说“好奇心害死猫”，但奇卡哇找到那水晶并开始把玩时，并没有因此而死：水晶环绕在它的脖子上，选择它作为自己的主人。\n现在它承受着胃酸反流和吐毛球的双重痛苦，深信这都要怪吸血鬼头上，不过事实大概并非如此。\n它听说“维尔加梅纳”或许能解决这个问题，于是便在平平无奇的意大利乡间游荡，急匆匆地辗转一地又一地。"
+      - "「好奇心は猫をも殺す」と言うが、チコーヴァがクリスタルを見つけて遊び始めたとき、それは彼の命を奪うどころか、自ら彼の首に巻きつき、彼を主人に選んでしまった。\n今では胃酸の逆流や嘔吐、さらには毛玉とまで格闘する日々を送っている。そして、その原因はヴァンパイアにあると固く信じているが、おそらく見当違いだろう。\n問題を解決してくれるかもしれない「ヴェルガメナ」のウワサを耳にし、イタリアのごくありふれた田園地帯を、あちこち忙しなく駆け回っている。"
+      - ‘호기심이 고양이를 죽인다’고들 하지만, 치코바가 크리스털을 찾아서 가지고 놀기 시작했을 때, 치코바는 크리스털 때문에 죽지는 않았습니다. 대신 크리스털이 스스로 치코바의 목에 감겨 그를 주인으로 선택했죠. 이제 크리스털은 위산 역류에 시달리며 털 뭉치를 토하면서 뱀파이어들이 원인이라고 확신합니다. 아마 사실은 그렇지 않을 텐데도요. “베르가메나”가 문제를 해결해 줄지도 모른다는 소문이 들려오자, 치코바는 평범한 이탈리아 시골을 돌아다니며 이곳저곳을 분주히 들쑤시고 다닙니다.
+      - "俗話說得好，「好奇心會害死一隻貓」，但在奇嬌娃找到那顆水晶並開始將其當玩具把玩的時候，水晶並沒有殺死牠，而是自顧自地纏上了牠的脖子，認定牠是自己的主人。\n現在，牠會有胃食道逆流的毛病，還會吐毛球！牠深信這一切都是吸血鬼害的，雖然事實應該不是如此⋯⋯\n牠聽說有一個「羊皮卷」能夠幫牠解決這個問題，於是牠就開始在日常到不行的義大利鄉間內四處奔波。"
+      - "Подейкують, що цікавість убила кота, проте вона пощадила Чікову, коли той натрапив на кристал і почав із ним гратися. Знахідка сама прив’язалася до його шиї, обравши своїм власником. \nТепер бідолаха страждає від кислотного рефлюксу та блює грудками шерсті. Він свято переконаний, що в усьому винні вампіри, хоча вони тут, здається, ні до чого. \nМуркотун чув, що допомогти йому може «Вергамент», тож і досі поневіряється італійською глибинкою, кидаючись з місця на місце."
       Flags: 0000000000000000000000000000
       Languages_Touch: []
     - Term: Glossary/1
@@ -136735,7 +136868,7 @@ MonoBehaviour:
     Google_WebServiceURL: https://script.google.com/macros/s/AKfycbyR3MclFruqK65vlhmoVux_5i5UOXO-uCnOb3iQnQeIbZMpjH5_4CvTYEt8ekoj48CG/exec
     Google_SpreadsheetKey: 1pdZ1t7vPFoQQFk-BIysecQRmoTCu09h-VVYrj8eAiVA
     Google_SpreadsheetName: I2Loc VS - 1.17 - MAIN - BIGGUS
-    Google_LastUpdatedVersion: 1796143904230
+    Google_LastUpdatedVersion: 1796679439173
     GoogleUpdateFrequency: 1
     GoogleInEditorCheckFrequency: 1
     GoogleUpdateSynchronization: 0
